@@ -1,0 +1,484 @@
+{
+  "asset_id": "white_dual_hinge_stand_001",
+  "revision": "v5",
+  "checks": {
+    "base_plate_dimensions": true,
+    "tray_plate_and_inset_pad_dimensions": true,
+    "collision_solids_are_closed": true,
+    "folded_topology": true,
+    "folded_anchors": true,
+    "folded_axis_distance": true,
+    "folded_masses": true,
+    "folded_free_base": true,
+    "folded_self_collision": true,
+    "folded_left_hook_direction": true,
+    "folded_right_hook_direction": true,
+    "raised_topology": true,
+    "raised_anchors": true,
+    "raised_axis_distance": true,
+    "raised_masses": true,
+    "raised_free_base": true,
+    "raised_self_collision": true,
+    "raised_left_hook_direction": true,
+    "raised_right_hook_direction": true,
+    "tray_open_topology": true,
+    "tray_open_anchors": true,
+    "tray_open_axis_distance": true,
+    "tray_open_masses": true,
+    "tray_open_free_base": true,
+    "tray_open_self_collision": true,
+    "tray_open_left_hook_direction": true,
+    "tray_open_right_hook_direction": true,
+    "open_topology": true,
+    "open_anchors": true,
+    "open_axis_distance": true,
+    "open_masses": true,
+    "open_free_base": true,
+    "open_self_collision": true,
+    "open_left_hook_direction": true,
+    "open_right_hook_direction": true
+  },
+  "dimensions_m": {
+    "base": [
+      0.11,
+      0.07,
+      0.01
+    ],
+    "tray": [
+      0.1,
+      0.07,
+      0.002
+    ],
+    "axis_distance": 0.11,
+    "lower_pivot_height": 0.02
+  },
+  "poses": {
+    "folded": {
+      "rigid_bodies": [
+        "/PhoneStand/base",
+        "/PhoneStand/arm",
+        "/PhoneStand/tray",
+        "/PhoneStand/hook_left",
+        "/PhoneStand/hook_right"
+      ],
+      "mass_kg": {
+        "base": 0.3199999928474426,
+        "arm": 0.07999999821186066,
+        "tray": 0.06499999761581421,
+        "hook_left": 0.004999999888241291,
+        "hook_right": 0.004999999888241291
+      },
+      "axes": [
+        {
+          "name": "lower_hinge",
+          "world_anchor_m": [
+            0.012000000104308128,
+            0.0,
+            0.019999999552965164
+          ],
+          "anchor_mismatch_m": 4.5904284156707375e-10,
+          "world_positive_axis": [
+            0.0,
+            -1.0,
+            1.2246468525851679e-16
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.6499999761581421,
+          "dynamic_friction_nm": 0.6499999761581421,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "upper_hinge",
+          "world_anchor_m": [
+            0.12199999940395355,
+            0.0,
+            0.02
+          ],
+          "anchor_mismatch_m": 5.960464483090178e-10,
+          "world_positive_axis": [
+            7.498798786105971e-33,
+            -1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.18000000715255737,
+          "dynamic_friction_nm": 0.18000000715255737,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "hook_left_hinge",
+          "world_anchor_m": [
+            0.04799999904632568,
+            0.02500000037252903,
+            0.015199999772012225
+          ],
+          "anchor_mismatch_m": 1.048928491699258e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        },
+        {
+          "name": "hook_right_hinge",
+          "world_anchor_m": [
+            0.04799999904632568,
+            -0.02500000037252903,
+            0.015199999772012225
+          ],
+          "anchor_mismatch_m": 1.048928491699258e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        }
+      ],
+      "drives": []
+    },
+    "raised": {
+      "rigid_bodies": [
+        "/PhoneStand/base",
+        "/PhoneStand/arm",
+        "/PhoneStand/tray",
+        "/PhoneStand/hook_left",
+        "/PhoneStand/hook_right"
+      ],
+      "mass_kg": {
+        "base": 0.3199999928474426,
+        "arm": 0.07999999821186066,
+        "tray": 0.06499999761581421,
+        "hook_left": 0.004999999888241291,
+        "hook_right": 0.004999999888241291
+      },
+      "axes": [
+        {
+          "name": "lower_hinge",
+          "world_anchor_m": [
+            0.012000000104308128,
+            0.0,
+            0.019999999552965164
+          ],
+          "anchor_mismatch_m": 4.5904284156707375e-10,
+          "world_positive_axis": [
+            0.0,
+            -1.0,
+            1.2246468525851679e-16
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.6499999761581421,
+          "dynamic_friction_nm": 0.6499999761581421,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "upper_hinge",
+          "world_anchor_m": [
+            0.06699999970197681,
+            0.0,
+            0.11526279390009686
+          ],
+          "anchor_mismatch_m": 5.960464631127065e-10,
+          "world_positive_axis": [
+            3.749399393052988e-33,
+            -1.0,
+            6.49415024663568e-33
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.18000000715255737,
+          "dynamic_friction_nm": 0.18000000715255737,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "hook_left_hinge",
+          "world_anchor_m": [
+            0.03415692165877135,
+            0.02500000037252903,
+            0.04877691359633973
+          ],
+          "anchor_mismatch_m": 1.0489284833574236e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        },
+        {
+          "name": "hook_right_hinge",
+          "world_anchor_m": [
+            0.03415692165877135,
+            -0.02500000037252903,
+            0.04877691359633973
+          ],
+          "anchor_mismatch_m": 1.0489284833574236e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        }
+      ],
+      "drives": []
+    },
+    "tray_open": {
+      "rigid_bodies": [
+        "/PhoneStand/base",
+        "/PhoneStand/arm",
+        "/PhoneStand/tray",
+        "/PhoneStand/hook_left",
+        "/PhoneStand/hook_right"
+      ],
+      "mass_kg": {
+        "base": 0.3199999928474426,
+        "arm": 0.07999999821186066,
+        "tray": 0.06499999761581421,
+        "hook_left": 0.004999999888241291,
+        "hook_right": 0.004999999888241291
+      },
+      "axes": [
+        {
+          "name": "lower_hinge",
+          "world_anchor_m": [
+            0.012000000104308128,
+            0.0,
+            0.019999999552965164
+          ],
+          "anchor_mismatch_m": 4.5904284156707375e-10,
+          "world_positive_axis": [
+            0.0,
+            -1.0,
+            1.2246468525851679e-16
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.6499999761581421,
+          "dynamic_friction_nm": 0.6499999761581421,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "upper_hinge",
+          "world_anchor_m": [
+            0.06699999970197681,
+            0.0,
+            0.11526279390009686
+          ],
+          "anchor_mismatch_m": 5.960464631127065e-10,
+          "world_positive_axis": [
+            3.749399393052988e-33,
+            -1.0,
+            6.49415024663568e-33
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.18000000715255737,
+          "dynamic_friction_nm": 0.18000000715255737,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "hook_left_hinge",
+          "world_anchor_m": [
+            0.11824329723143384,
+            0.02500000037252903,
+            0.061660885567970086
+          ],
+          "anchor_mismatch_m": 1.0489284964369013e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        },
+        {
+          "name": "hook_right_hinge",
+          "world_anchor_m": [
+            0.11824329723143384,
+            -0.02500000037252903,
+            0.061660885567970086
+          ],
+          "anchor_mismatch_m": 1.0489284964369013e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        }
+      ],
+      "drives": []
+    },
+    "open": {
+      "rigid_bodies": [
+        "/PhoneStand/base",
+        "/PhoneStand/arm",
+        "/PhoneStand/tray",
+        "/PhoneStand/hook_left",
+        "/PhoneStand/hook_right"
+      ],
+      "mass_kg": {
+        "base": 0.3199999928474426,
+        "arm": 0.07999999821186066,
+        "tray": 0.06499999761581421,
+        "hook_left": 0.004999999888241291,
+        "hook_right": 0.004999999888241291
+      },
+      "axes": [
+        {
+          "name": "lower_hinge",
+          "world_anchor_m": [
+            0.012000000104308128,
+            0.0,
+            0.019999999552965164
+          ],
+          "anchor_mismatch_m": 4.5904284156707375e-10,
+          "world_positive_axis": [
+            0.0,
+            -1.0,
+            1.2246468525851679e-16
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.6499999761581421,
+          "dynamic_friction_nm": 0.6499999761581421,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "upper_hinge",
+          "world_anchor_m": [
+            0.06699999970197681,
+            0.0,
+            0.11526279390009686
+          ],
+          "anchor_mismatch_m": 5.960464631127065e-10,
+          "world_positive_axis": [
+            3.749399393052988e-33,
+            -1.0,
+            6.49415024663568e-33
+          ],
+          "limits_deg": [
+            0.0,
+            100.0
+          ],
+          "static_friction_nm": 0.18000000715255737,
+          "dynamic_friction_nm": 0.18000000715255737,
+          "viscous_usd_nm_per_deg_s": 0.00043633230961859226
+        },
+        {
+          "name": "hook_left_hinge",
+          "world_anchor_m": [
+            0.11824329723143384,
+            0.02500000037252903,
+            0.061660885567970086
+          ],
+          "anchor_mismatch_m": 1.0489284964369013e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        },
+        {
+          "name": "hook_right_hinge",
+          "world_anchor_m": [
+            0.11824329723143384,
+            -0.02500000037252903,
+            0.061660885567970086
+          ],
+          "anchor_mismatch_m": 1.0489284964369013e-09,
+          "world_positive_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "limits_deg": [
+            0.0,
+            90.0
+          ],
+          "static_friction_nm": 0.006000000052154064,
+          "dynamic_friction_nm": 0.006000000052154064,
+          "viscous_usd_nm_per_deg_s": 8.726646228751633e-06
+        }
+      ],
+      "drives": []
+    }
+  },
+  "folded_initial_state": {
+    "arm_elevation_deg": 0.0,
+    "joint_deg": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "basis": "User-specified 0 degrees with photo-aligned backward folding"
+  },
+  "limitations": [
+    "The zero-degree folded pose is specified by the user; travel endpoints and thin-plate thickness are estimated.",
+    "Collision meshes and inertia use simplified overlapping solids; mass and friction are estimated.",
+    "User confirms hook motion; two independent hook hinges are a model assumption, not a confirmed linkage description."
+  ]
+}

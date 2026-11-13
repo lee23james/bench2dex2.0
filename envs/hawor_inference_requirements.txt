@@ -1,0 +1,22 @@
+# Minimal HAWOR core + detector environment; no DROID-SLAM/Metric3D/PyTorch3D.
+# Install torch==2.7.0 torchvision==0.22.0 from the official cu128 index first.
+numpy==1.26.4
+opencv-python==4.11.0.86
+smplx==0.1.28
+pytorch-lightning==2.2.4
+torchmetrics==1.4.0
+lightning-utilities
+setuptools<81
+yacs==0.1.8
+timm==0.9.16
+einops==0.8.1
+scikit-image==0.25.2
+scipy==1.15.3
+rich
+loguru
+joblib
+natsort
+ultralytics==8.3.0
+hydra-core==1.3.2
+dill
+av==16.0.1

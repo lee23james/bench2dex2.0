@@ -1,0 +1,141 @@
+{
+  "asset_id": "white_dual_hinge_stand_001",
+  "revision": "v5",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "angle": "deg"
+  },
+  "user_reported_approximate_dimensions": {
+    "base_plate_xyz": [
+      0.11,
+      0.07,
+      0.01
+    ],
+    "tray_plate_xy": [
+      0.1,
+      0.07
+    ],
+    "axis_distance": 0.11,
+    "lower_pivot_height": 0.02
+  },
+  "user_clarifications": [
+    "The prior 10 mm tray thickness was an estimate, not a measurement; estimating thinner plate is authorized.",
+    "Initial arm elevation must be horizontal 0 degrees.",
+    "User confirms both small phone hooks can fold and unfold."
+  ],
+  "estimated_tray_thickness_m": 0.002,
+  "tray_thickness_estimation_basis": "Thin edge in source photographs and folded stack clearance; not caliper data.",
+  "estimated_geometry_parameters": {
+    "base_corner_radius": 0.01,
+    "pivot_x": 0.012,
+    "arm_width": 0.024,
+    "arm_thickness": 0.014,
+    "sleeve_fraction": 0.58,
+    "inner_width": 0.018,
+    "inner_thickness": 0.01,
+    "hinge_radius": 0.0085,
+    "lower_hinge_width": 0.044,
+    "upper_hinge_width": 0.048,
+    "tray_hinge_from_top": 0.022,
+    "tray_hinge_offset": 0.0088,
+    "tray_neck_width": 0.034,
+    "tray_neck_length": 0.03,
+    "tray_corner_radius": 0.007,
+    "hook_width": 0.014,
+    "hook_projection": 0.016,
+    "hook_lip": 0.01,
+    "arm_corner_radius": 0.004,
+    "inner_corner_radius": 0.003,
+    "sleeve_collar_length": 0.004,
+    "collar_overhang": 0.0006,
+    "hinge_endcap_radius": 0.0085,
+    "hinge_endcap_thickness": 0.003,
+    "tray_edge_bevel": 0.0003,
+    "pad_inset": 0.002,
+    "pad_thickness": 0.0008,
+    "pad_diamond_pitch": 0.003,
+    "pad_relief": 0.0002,
+    "hook_section_thickness": 0.0025,
+    "hook_curve_radius": 0.0065,
+    "hook_center_spacing": 0.05,
+    "hook_pivot_radius": 0.0045,
+    "hook_pivot_cap_thickness": 0.001,
+    "upper_hinge_radius": 0.0075,
+    "upper_hinge_endcap_radius": 0.0075,
+    "hook_pivot_setback": 0.004
+  },
+  "estimated_part_masses_kg": {
+    "base": 0.32,
+    "arm": 0.08,
+    "tray": 0.065,
+    "hook_left": 0.005,
+    "hook_right": 0.005
+  },
+  "estimated_joint_physics": {
+    "lower_friction_nm": 0.65,
+    "upper_friction_nm": 0.18,
+    "damping_nm_s": 0.025,
+    "hook_friction_nm": 0.006,
+    "hook_damping_nm_s": 0.0005
+  },
+  "estimated_contact_physics": {
+    "static_friction": 0.8,
+    "dynamic_friction": 0.65,
+    "restitution": 0,
+    "status": "estimated; not measured on real table"
+  },
+  "kinematics": {
+    "lower_fold_elevation_deg": 0.0,
+    "lower_fold_status": "User required horizontal 0 degree initial pose, confirmed by folded photograph; thickness and unmeasured fittings estimated to fit.",
+    "lower_opening_limit_deg": 100.0,
+    "upper_fold_relative_y_deg": 180.0,
+    "upper_opening_limit_deg": 100.0,
+    "limit_status": "0 degree folded lower stop set by user; remaining travel limits estimated, not measured.",
+    "joint_axes_in_parent": [
+      0,
+      -1,
+      0
+    ],
+    "hook_fold_relative_y_deg": -90,
+    "hook_opening_limit_deg": 90,
+    "hook_axis_in_tray": [
+      0,
+      1,
+      0
+    ]
+  },
+  "parameter_sources": {
+    "dimensions_m.base": "User approximate dimensions retained: 110 x 70 x 10 mm.",
+    "dimensions_m.tray[0:2]": "User approximate planar dimensions: 100 x 70 mm.",
+    "dimensions_m.tray[2]": "Estimated 2 mm including pad and shallow relief; user explicitly corrected prior 10 mm as an estimate, not a measurement.",
+    "dimensions_m.axis_distance": "User corrected measured pivot distance: 110 mm.",
+    "dimensions_m.lower_pivot_height": "User approximate 20 mm retained.",
+    "kinematics.lower_fold_elevation_deg": "User explicitly requires horizontal fully folded 0 degrees.",
+    "parameters.tray_hinge_offset": "Estimated 8.8 mm: planar tray fits between 10 mm base and sleeve collar at 20 mm pivot height.",
+    "parameters.upper_hinge_radius": "Estimated 7.5 mm; lower hinge remains 8.5 mm.",
+    "parameters.hook_pivot_radius": "Estimated 4.5 mm moving root radius; hinge axis at tray [bottom-4mm, +/-25mm, plane offset-4mm].",
+    "mass_kg": "Estimated: split prior 0.075 kg tray assembly into 0.065 kg tray and two 0.005 kg hooks; not measured.",
+    "joint_physics": "Estimated, uncalibrated.",
+    "contact_physics": "Estimated, uncalibrated.",
+    "joint_physics.hook_friction_nm": "Estimated 0.006 Nm per passive hook hinge; unmeasured.",
+    "kinematics.hook_opening_limit_deg": "Estimated 90-degree travel; user confirms hooks movable, photos support separate folded/outward states. No coupling assumed."
+  },
+  "other_assets": "No independent dimensions supplied; use separate IDs and blank template.",
+  "hook_motion_model": {
+    "body_count": 5,
+    "joint_count": 4,
+    "independent_hooks": "Conservative modeling assumption; real coupling unconfirmed.",
+    "estimated_hook_travel_deg": [
+      0,
+      90
+    ],
+    "confirmed": "Hooks can fold/unfold",
+    "unmeasured": [
+      "Each hook actual pivot location",
+      "Each hook exact stop angle",
+      "Each hook breakaway torque",
+      "Independent versus synchronized motion"
+    ]
+  }
+}

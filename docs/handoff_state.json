@@ -1,0 +1,140 @@
+{
+  "schema": "bench2dex.handoff.v1",
+  "recorded_at_utc": "2026-11-13T14:44:59.010935+00:00",
+  "state_kind": "curated handoff, verify artifacts before new work",
+  "implementation_root": "/home/guagua/bench2dex2",
+  "desktop_planning_root": "/home/guagua/Documents/ChatGPT/bench2dex2.0",
+  "objective": "Human video -> simulation task -> S0 assisted teleoperation OR planner/RL data generation -> policy -> evaluation",
+  "scope": {
+    "first_task": "two-axis folding phone stand",
+    "scale_goal": "repeatable data production across multiple objects/tasks",
+    "s0_definition": "team term for assistance layer; specific algorithm not yet selected",
+    "robot": "not selected by user; official Sharpa is development reference"
+  },
+  "frozen_baseline": {
+    "status": "user_accepted_visual_reference",
+    "task_package": "runs/phone_stand_task_v1/task_package.json",
+    "snapshot_manifest": "runs/phone_stand_task_v1/snapshot/manifest.json",
+    "file_count_excluding_manifest": 79,
+    "hand_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b",
+    "source_frames": [
+      80,
+      324
+    ],
+    "frame_count": 245,
+    "full_video_frames": 410,
+    "fps": 30,
+    "units": {
+      "length": "m",
+      "angle": "rad"
+    },
+    "camera_transform": "camera_T_world maps world to camera",
+    "write_policy": "new experiments outside snapshot"
+  },
+  "milestones": {
+    "visual_reconstruction": "passed_for_visual_reference_with_limits",
+    "trajectory_acceptance": "conditional",
+    "contact_annotation": "automatic_candidates_with_coarse_keyframe_review",
+    "mujoco_replay": "passed_kinematic_and_virtual_joint_servo_probe",
+    "mujoco4_retarget_compatibility": "passed_official_rigid_demo_short_tests_only",
+    "geocalib": "planned_not_run",
+    "sam3d_fast_sam3d": "main_weights_downloaded_inference_not_run",
+    "phone_stand_robot_ik": "planned_not_run",
+    "hand_contact_driven_articulation": "planned_not_run",
+    "s0_assistance": "not_implemented",
+    "rl_training": "not_run",
+    "robot_episode_dataset": "not_generated",
+    "policy_training": "not_run",
+    "hardware_evaluation": "not_run"
+  },
+  "important_limits": [
+    "Replay hand skeleton does not collide or apply forces; stand servo probe is not hand-driven validation.",
+    "Hidden finger poses/contact forces and actual mass/friction remain uncertain.",
+    "Left hand can be 2.55mm below assumed table; coordinate/plane checks remain.",
+    "One heldout feature residual is about15.6px; post-release joint drift is about3deg.",
+    "Hooks unknown, replay nominal-zero locked; fixed base is an assumption.",
+    "MuJoCo4 profile retains old pinned Warp kernels; full tasks and new4 physics features not validated."
+  ],
+  "paths": {
+    "framework": "docs/CURRENT_FRAMEWORK.md",
+    "reproduction": "docs/REPRODUCE_CURRENT_PIPELINE.md",
+    "roadmap": "docs/RESEARCH_ROADMAP.md",
+    "integration_plan": "docs/NEXT_INTEGRATION_PLAN.md",
+    "mujoco4_profile": "docs/MUJOCO4_RETARGETING_COMPATIBILITY.md",
+    "task_report": "runs/phone_stand_task_v1/README.md",
+    "reconstruction_report": "runs/articulated_temporal_reprocess/README.md",
+    "compatibility_results": "runs/retarget_mujoco4_compat/summary.json",
+    "contact_labels": "runs/phone_stand_task_v1/contact_annotations.json"
+  },
+  "environments": {
+    "vision": ".venv",
+    "hawor": ".venv-hawor",
+    "simulation": ".venv-sim",
+    "retarget_mj4": ".venv-retarget-mj4",
+    "retarget_mj34_fallback": ".venv-retarget-mj34",
+    "cuda_build": ".cuda-build"
+  },
+  "next_actions": [
+    {
+      "id": "G1",
+      "status": "planned",
+      "task": "GeoCalib and table diagnostics",
+      "entry": "third_party/do-as-i-do/reconstruction/scripts/predict_video_gravity.py",
+      "output_proposal": "runs/gravity_audit",
+      "acceptance": "gravity/confidence and consistent coordinate/plane diagnostics; do not overwrite baseline"
+    },
+    {
+      "id": "R1",
+      "status": "planned",
+      "task": "Shared articulated stand plus selected robot hands; short IK reference adapter",
+      "inputs": [
+        "runs/phone_stand_task_v1/task_package.json",
+        "third_party/do-as-i-do/retargeting/retargeting/pipeline/solve_ik.py"
+      ],
+      "output_proposal": "runs/phone_stand_robot_ik",
+      "acceptance": "finite, bounded joints, aligned wrist/tips and continuous reference; robot embodiment explicitly recorded"
+    },
+    {
+      "id": "D1",
+      "status": "planned",
+      "task": "Fixed-base right hand drives passive hinges through contacts",
+      "depends_on": [
+        "R1"
+      ],
+      "output_proposal": "runs/phone_stand_contact_dynamics",
+      "acceptance": "no stand actuators/runtime qpos overwrite; actual contacts and bounded controls; task outcome logged"
+    },
+    {
+      "id": "D2",
+      "status": "planned",
+      "task": "Free-base bimanual stabilization and articulated MPC",
+      "depends_on": [
+        "D1"
+      ],
+      "acceptance": "no hidden supports, repeated resets, release stability and failure logs"
+    },
+    {
+      "id": "V1",
+      "status": "planned_optional_comparison",
+      "task": "Part-wise SAM3D/Fast-SAM3D short comparison",
+      "acceptance": "auxiliary models/env verified; compare visible geometry/tracking and uncertainty against existing CAD/TAPIR"
+    },
+    {
+      "id": "DATA1",
+      "status": "planned",
+      "task": "Choose assistance/planning generator and export unified episodes",
+      "depends_on": [
+        "D2"
+      ],
+      "acceptance": "documented observations/actions, independent success checks and grouped dataset splits"
+    }
+  ],
+  "experiment_template": "docs/EXPERIMENT_RUN_TEMPLATE.json",
+  "resume_read_order": [
+    "HANDOFF.md",
+    "docs/handoff_state.json",
+    "docs/RESEARCH_ROADMAP.md",
+    "docs/CURRENT_FRAMEWORK.md",
+    "docs/NEXT_INTEGRATION_PLAN.md"
+  ]
+}

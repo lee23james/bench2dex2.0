@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bench2dex2-hoi"
+version = "0.1.0"
+description = "Auditable known-asset hand-object trajectory reconstruction prototype"
+requires-python = ">=3.11"
+dependencies = ["numpy<2", "scipy", "opencv-contrib-python<5", "mediapipe", "av", "trimesh", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

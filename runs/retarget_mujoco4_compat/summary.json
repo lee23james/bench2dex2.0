@@ -1,0 +1,24 @@
+{
+  "ik": {
+    "status": "passed",
+    "elapsed_s": 0.3483092160022352
+  },
+  "ik_pipeline": {
+    "status": "passed",
+    "elapsed_s": 0.8334920559973398
+  },
+  "warp": {
+    "status": "passed",
+    "elapsed_s": 9.602612770999258
+  },
+  "mpc": {
+    "status": "passed",
+    "elapsed_s": 5.4603075820014055
+  },
+  "mj34_mpc_baseline": {
+    "status": "passed"
+  },
+  "warp_commit": "5d5a6450a7699e695f1767efd7715251713da2ac",
+  "io_patch_sha256": "1586cb4957f6a524480cf2afa7a00e31daaa921f5965e8e2b4eff86dbbda150b",
+  "limits": "Rigid-demo short compatibility tests only; old Warp kernels retained, phone-stand articulation and full trajectories not validated"
+}

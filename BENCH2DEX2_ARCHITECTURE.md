@@ -1,5 +1,7 @@
 # Bench2Dex 2.0 architecture proposal
 
+> 2026-11-06 调研补充：本文是早期迁移草案，其中 Isaac Lab 3.0 beta 版本组合、示例 API 以及 Newton 流体能力判断需要按固定正式版本重新验证。官方 3.0 发布材料现已包含 MPM 倒液体与耦合演示；这不等同于本项目已具备批量 RL 流体能力。研究定位、公开来源和验证计划见 [BENCH2DEX2_RESEARCH_DIRECTION.md](BENCH2DEX2_RESEARCH_DIRECTION.md)。
+
 本文档把现有 Bench2Dex 代码整理成一个可落地的 2.0 迁移方案。目标是保留已有的场景 YAML、teleop、HDF5、replay、指标和 policy 代码，同时把 Isaac Lab 3.0、Newton、多物理资产、批量评测和真机部署放到同一个可版本化的协议下。
 
 ## 1. 目标和边界

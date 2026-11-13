@@ -1,0 +1,31 @@
+{
+  "source_video": "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov",
+  "source_sha256": "86044594d8dc5bc8f5821dacc3c4914cfdae81238775085253b7f1ca5cebb491",
+  "full_hawor_frames": 410,
+  "delivered_action_source_frames": [
+    80,
+    324
+  ],
+  "fps": 30,
+  "modules": {
+    "HaWoR": {
+      "commit": "2c3fa0c06e54a1b192c1ff692eaa89d526cd6317"
+    },
+    "tapnet": {
+      "commit": "f2f8888a803051ea42cd79c89cfca6c25dfeae77"
+    },
+    "sam3": {
+      "commit": "b8e18f5f021fb27c4f6eeb1a8f4ecfa3fa0bec39"
+    }
+  },
+  "scripts": {
+    "run_hawor_chain.py": "d76972c8bf684ceed97e74245a35b02327221daf5fdf7ac7af5c1cf91aee4611",
+    "fit_articulated_tapir.py": "3927fbff4d3935a8801a34eff1ac9d276f29f2c53e00c1cdb6960168d4f67140",
+    "refine_hawor_mesh.py": "b8c8e9d2ec25aaf3c900b21db7dfe49e050a44631c4fd4830bf87cc505e9efaf",
+    "refresh_articulated_constraints.py": "ff7004f15e6d6f0d934aa5b79e51c697a748a0e74928eeffbb4e2d8b38325e28",
+    "audit_finger_temporal.py": "fbf071969601513f78db7a221dcd5124ca76b77033861b6e80bad3be0db33f3c",
+    "initialize_contact_shift.py": "975b86d2fb3cbb39004da28ae0037191966d31338ca6e184ab0b5111853c54d8",
+    "run_articulated_hawor_reprocess.sh": "199f61909d5f552ca9841dec93274f39ea3e6b3b51dc97dbbcd4badfa5d13d69",
+    "mesh_scene_config.py": "13f4dd2ee072342e0513eeea985030db3ecbd8214db74f0287be15a00f7db823"
+  }
+}
