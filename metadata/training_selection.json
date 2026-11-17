@@ -16,5 +16,7 @@
     "evaluation_seconds": "115.13674283027649"
   },
   "evaluation_partial": true,
-  "note": "Checkpoint files contain inference actor/critic/world model; optimizer/RNG resume state is not saved by this runner."
+  "note": "Checkpoint files contain inference actor/critic/world model; optimizer/RNG resume state is not saved by this runner.",
+  "historical_snapshot": true,
+  "superseded_for_current_evaluation_by": "metadata/progress_snapshot.json"
 }

@@ -119,7 +119,7 @@ WANDB_MODE=offline SUPERMIMIC_UPLOAD_WANDB_ARTIFACTS=0 \
 
 此命令根据保存的任务配置和当前入口字段整理，尚未在新主机启动；执行前用同一入口 `--help` 核对CLI。完整训练参数见保存的 `run_config.txt`，world model/policy各自默认值和学习率见源码配置。小测试先降低环境数/迭代数；完整重现实验再恢复记录的参数。
 
-评估代码在 `~/supermimic_ws/experiments/evaluate_full_lafan1_v3.py`。它硬编码旧训练日期目录：先将 `CHECKPOINT_DIR` 改为本次训练目录，将 `OUTPUT_DIR` 改为新目录，再用SuperMimic环境运行。历史checkpoint不随本分支携带，需要重新训练；原runner仅保存actor/critic/world model，没有optimizer/RNG精确续训状态。`latest-evaluation/`是保存时点的部分结果，不等于81份检查点已全部评完。
+评估代码在 `~/supermimic_ws/experiments/evaluate_full_lafan1_v3.py`。它硬编码旧训练日期目录：先将 `CHECKPOINT_DIR` 改为本次训练目录，将 `OUTPUT_DIR` 改为新目录，再用SuperMimic环境运行。历史checkpoint不随本分支携带，需要重新训练；原runner仅保存actor/critic/world model，没有optimizer/RNG精确续训状态。当前 `latest-evaluation/` 已补齐81检查点×40动作的完整结果，统计与下一步泛化实验见 [进度报告](PROGRESS_AND_NEXT_STEPS.md#26-supermimic完整评估已结束接下来需要测试泛化)。
 
 ## 8. Bench2Dex、API/VLM、资产和其他实验
 

@@ -1,0 +1,52 @@
+{
+  "schema": "research.progress.v1",
+  "recorded_at_utc": "2026-11-17T09:11:42.702231+00:00",
+  "recorded_at_local": "2026-11-17T17:11:42.702231+08:00",
+  "report": "PROGRESS_AND_NEXT_STEPS.md",
+  "new_gpu_experiments_run_for_this_report": false,
+  "main_task_scope": "phone stand HOI, articulated asset, retargeting and contact control; no main-task RL/policy/hardware run",
+  "supermimic": {
+    "scope": "separate humanoid motion tracking training experiment",
+    "completed_checkpoints": 81,
+    "evaluated_motions_per_checkpoint": 40,
+    "total_motion_evaluations": 3240,
+    "all_expected_checkpoint_ids_present": true,
+    "unique_motion_count_checked": true,
+    "summary_success_and_mean_return_checked_against_per_motion_rows": true,
+    "final_checkpoint": {
+      "checkpoint_iteration": "319999",
+      "completed_iterations": "320000",
+      "num_motions": "40",
+      "success_count": "40",
+      "failure_count": "0",
+      "success_rate": "1.0",
+      "failure_rate": "0.0",
+      "mean_normalized_return": "0.8702471451497968",
+      "median_normalized_return": "0.8648672809125132",
+      "mean_episode_return": "959.7957821075776",
+      "mean_episode_steps": "11028.5",
+      "evaluation_seconds": "113.32224559783936"
+    },
+    "highest_ranked_on_current_motion_set": {
+      "checkpoint_iteration": "256000",
+      "completed_iterations": "256001",
+      "num_motions": "40",
+      "success_count": "40",
+      "failure_count": "0",
+      "success_rate": "1.0",
+      "failure_rate": "0.0",
+      "mean_normalized_return": "0.870948404110892",
+      "median_normalized_return": "0.8671029423959058",
+      "mean_episode_return": "960.2310748199001",
+      "mean_episode_steps": "11028.5",
+      "evaluation_seconds": "113.1265459060669"
+    },
+    "heldout_test_set": false,
+    "checkpoint_selection_rule": "success_rate then mean_normalized_return on current training-motion evaluation; not a heldout model selection guarantee",
+    "files": {
+      "latest-evaluation/checkpoint_summary.csv": "0850b6093ec1bbeb5cb784e8a625574393a6695ff8247aedb2ccbf5c1b351789",
+      "latest-evaluation/per_motion_results.csv": "60d39ec24b54d9f41608062c72186dfa8cc574f277c308463f7f7b368048cba8",
+      "latest-evaluation/evaluation_config.json": "085eacbacc394337e202bd730cdd373d3be8c7e11079b4971d27df91bd2abf1a"
+    }
+  }
+}

@@ -4,6 +4,8 @@
 
 分支：`codex/reproduce-20261117`。旧的 `codex/migration-20261117` 是另一个完整现场归档，保留作可选参考，本分支不依赖它。
 
+**[当前实验进度与后续实验建议](PROGRESS_AND_NEXT_STEPS.md)**：含已有结果、失败与限制、建议实验顺序，以及SuperMimic完整81检查点评估。
+
 ## 新机器从这里开始
 
 ```bash
