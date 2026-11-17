@@ -1,0 +1,5161 @@
+{
+  "schema": "bench2dex2.dense_depth.moge2.v1",
+  "source_video": "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov",
+  "video_sha256": "86044594d8dc5bc8f5821dacc3c4914cfdae81238775085253b7f1ca5cebb491",
+  "model_id": "Ruicheng/moge-2-vitl-normal",
+  "model_revision": "cb0e8bbd6b1e243589717c78e750b1ba4c093acf",
+  "model_checkpoint": "/home/guagua/bench2dex2/weights/moge-2-vitl-normal/model.pt",
+  "model_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+  "moge_repository": "https://github.com/microsoft/MoGe",
+  "moge_commit": "74fbce054ebed49800de42d0ad0e83495065719a",
+  "utils3d_repository": "https://github.com/EasternJournalist/utils3d-moge",
+  "utils3d_commit": "62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+  "inference": "local CUDA batch 1, MoGeModel v2.infer; no inference API",
+  "num_tokens": 2500,
+  "fp16": true,
+  "max_gpu_gib": 16.0,
+  "scale_semantics": "learned metric prediction in meters from MoGe-2 scale head; NOT measured/calibrated scene scale",
+  "coordinates": "OpenCV camera axes: X right, Y down, Z forward; independently estimated per frame",
+  "intrinsics_semantics": {
+    "intrinsics_normalized": "MoGe normalized intrinsics for pixel centers (x+0.5)/W, (y+0.5)/H",
+    "intrinsics_px": "diag(W,H,1) @ normalized intrinsics; pixel centers at x+0.5,y+0.5",
+    "intrinsics_opencv_px": "pixel matrix with principal point reduced by 0.5 for integer-index OpenCV pixel centers"
+  },
+  "fields": {
+    "rgb": "uint8 [H,W,3], source decoded RGB, no resize/rotation/mirroring",
+    "points_camera_m": "float32 [H,W,3], predicted visible camera-space point map; invalid=NaN",
+    "depth_m": "float32 [H,W], predicted camera Z; invalid=NaN",
+    "normal_camera": "float32 [H,W,3], model camera-space unit normals; invalid=NaN",
+    "mask": "bool [H,W], MoGe geometric validity AND finite/positive depth; NOT semantic segmentation",
+    "intrinsics_normalized": "float32 [3,3], learned pinhole estimate",
+    "intrinsics_px": "float32 [3,3], rescaled learned pinhole estimate",
+    "intrinsics_opencv_px": "float32 [3,3], rescaled estimate for integer-centered pixel indices",
+    "frame_index": "scalar int64 source frame index",
+    "timestamp_s": "scalar float64 source PTS seconds"
+  },
+  "limitations": [
+    "Visible surfaces only; no completion behind occlusions",
+    "No semantic hand/object mask",
+    "No hand pose/MANO model or articulation tracking",
+    "No temporal geometry optimization/fusion",
+    "Metric scale and intrinsics are model predictions, not calibrated truth",
+    "Specular/white/occluded thin structures may be inaccurate; inspect normals and dense points"
+  ],
+  "versions": {
+    "torch": "2.7.0+cu128",
+    "numpy": "1.26.0",
+    "av": "18.1.0",
+    "scipy": "1.15.3"
+  },
+  "frames": {
+    "0": {
+      "npz": "frame_000000.npz",
+      "preview": "frame_000000_preview.jpg",
+      "timestamp_s": 0.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24356458634138106,
+        0.4532918334007263,
+        3.9086232185363765
+      ],
+      "intrinsics_opencv_px": [
+        [
+          807.044677734375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          807.044677734375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.2435739869979443,
+      "peak_gpu_allocated_gib": 2.581627368927002,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "75": {
+      "npz": "frame_000075.npz",
+      "preview": "frame_000075_preview.jpg",
+      "timestamp_s": 2.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.1909553177654743,
+        0.3135009706020355,
+        0.7925523728132248
+      ],
+      "intrinsics_opencv_px": [
+        [
+          712.0526733398438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          712.0526733398438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04536993900546804,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "90": {
+      "npz": "frame_000090.npz",
+      "preview": "frame_000090_preview.jpg",
+      "timestamp_s": 3.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2299666538834572,
+        0.3863699734210968,
+        4.129113960266112
+      ],
+      "intrinsics_opencv_px": [
+        [
+          836.3388061523438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          836.3388061523438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045201119006378576,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "120": {
+      "npz": "frame_000120.npz",
+      "preview": "frame_000120_preview.jpg",
+      "timestamp_s": 4.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2410546973347664,
+        0.3736935555934906,
+        4.36297149658203
+      ],
+      "intrinsics_opencv_px": [
+        [
+          774.624755859375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          774.624755859375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04541196199716069,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "150": {
+      "npz": "frame_000150.npz",
+      "preview": "frame_000150_preview.jpg",
+      "timestamp_s": 5.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23654795438051224,
+        0.3687209337949753,
+        0.948626884818077
+      ],
+      "intrinsics_opencv_px": [
+        [
+          779.9210205078125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          779.9210815429688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045303121994948015,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "180": {
+      "npz": "frame_000180.npz",
+      "preview": "frame_000180_preview.jpg",
+      "timestamp_s": 6.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2290338769555092,
+        0.3853599727153778,
+        1.5085061490535732
+      ],
+      "intrinsics_opencv_px": [
+        [
+          738.2675170898438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          738.2675170898438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045289845002116635,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "210": {
+      "npz": "frame_000210.npz",
+      "preview": "frame_000210_preview.jpg",
+      "timestamp_s": 7.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22645194083452225,
+        0.366791233420372,
+        1.2411454200744592
+      ],
+      "intrinsics_opencv_px": [
+        [
+          727.2937622070312,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          727.2938232421875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04520122900430579,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "240": {
+      "npz": "frame_000240.npz",
+      "preview": "frame_000240_preview.jpg",
+      "timestamp_s": 8.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24431036785244942,
+        0.39078305661678314,
+        0.8725286573171614
+      ],
+      "intrinsics_opencv_px": [
+        [
+          742.3783569335938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          742.3783569335938,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045376437992672436,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "270": {
+      "npz": "frame_000270.npz",
+      "preview": "frame_000270_preview.jpg",
+      "timestamp_s": 9.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23783126696944237,
+        0.3949076533317566,
+        0.8600269347429275
+      ],
+      "intrinsics_opencv_px": [
+        [
+          718.632080078125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          718.632080078125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04511287600325886,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "300": {
+      "npz": "frame_000300.npz",
+      "preview": "frame_000300_preview.jpg",
+      "timestamp_s": 10.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22182530611753465,
+        0.3789016306400299,
+        0.8560510396957397
+      ],
+      "intrinsics_opencv_px": [
+        [
+          724.5198974609375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          724.5198974609375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04522013300447725,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "315": {
+      "npz": "frame_000315.npz",
+      "preview": "frame_000315_preview.jpg",
+      "timestamp_s": 10.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.204819218814373,
+        0.34914441406726837,
+        0.7697895914316177
+      ],
+      "intrinsics_opencv_px": [
+        [
+          767.7151489257812,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          767.7151489257812,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04514537200157065,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "330": {
+      "npz": "frame_000330.npz",
+      "preview": "frame_000330_preview.jpg",
+      "timestamp_s": 11.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23680374771356583,
+        0.3551171123981476,
+        3.147166848182676
+      ],
+      "intrinsics_opencv_px": [
+        [
+          779.2637329101562,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          779.2637329101562,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04516140799387358,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "360": {
+      "npz": "frame_000360.npz",
+      "preview": "frame_000360_preview.jpg",
+      "timestamp_s": 12.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2368033707141876,
+        0.38715749979019165,
+        4.109302139282226
+      ],
+      "intrinsics_opencv_px": [
+        [
+          758.7064208984375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          758.7064208984375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04517287100316025,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "390": {
+      "npz": "frame_000390.npz",
+      "preview": "frame_000390_preview.jpg",
+      "timestamp_s": 13.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23662812411785125,
+        0.38686372339725494,
+        4.3633498430252065
+      ],
+      "intrinsics_opencv_px": [
+        [
+          757.360595703125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          757.3606567382812,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04523698499542661,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "409": {
+      "npz": "frame_000409.npz",
+      "preview": "frame_000409_preview.jpg",
+      "timestamp_s": 13.633333,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23835356086492537,
+        0.38923870027065277,
+        4.292774510383605
+      ],
+      "intrinsics_opencv_px": [
+        [
+          756.6629638671875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          756.6629638671875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04526037500181701,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "3": {
+      "npz": "frame_000003.npz",
+      "preview": "frame_000003_preview.jpg",
+      "timestamp_s": 0.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24250395521521567,
+        0.4527697414159775,
+        3.9891477108001707
+      ],
+      "intrinsics_opencv_px": [
+        [
+          798.1574096679688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          798.1574096679688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.24062295698968228,
+      "peak_gpu_allocated_gib": 2.581627368927002,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "6": {
+      "npz": "frame_000006.npz",
+      "preview": "frame_000006_preview.jpg",
+      "timestamp_s": 0.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24047866240143775,
+        0.4509754627943039,
+        3.9706288814544672
+      ],
+      "intrinsics_opencv_px": [
+        [
+          787.9378662109375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          787.9378051757812,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04530950100161135,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "9": {
+      "npz": "frame_000009.npz",
+      "preview": "frame_000009_preview.jpg",
+      "timestamp_s": 0.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23219379559159278,
+        0.44117212295532227,
+        4.070139670372008
+      ],
+      "intrinsics_opencv_px": [
+        [
+          765.1000366210938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          765.1000366210938,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04521385500265751,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "12": {
+      "npz": "frame_000012.npz",
+      "preview": "frame_000012_preview.jpg",
+      "timestamp_s": 0.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23336103931069374,
+        0.44256003201007843,
+        4.117199492454528
+      ],
+      "intrinsics_opencv_px": [
+        [
+          765.2195434570312,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          765.2195434570312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045283087994903326,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "15": {
+      "npz": "frame_000015.npz",
+      "preview": "frame_000015_preview.jpg",
+      "timestamp_s": 0.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23365776613354683,
+        0.44346557557582855,
+        4.217946219444275
+      ],
+      "intrinsics_opencv_px": [
+        [
+          766.8451538085938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          766.8450927734375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04515152800013311,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "18": {
+      "npz": "frame_000018.npz",
+      "preview": "frame_000018_preview.jpg",
+      "timestamp_s": 0.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22973878234624862,
+        0.4384322017431259,
+        4.192878150939942
+      ],
+      "intrinsics_opencv_px": [
+        [
+          755.30859375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          755.3085327148438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04514475600444712,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "21": {
+      "npz": "frame_000021.npz",
+      "preview": "frame_000021_preview.jpg",
+      "timestamp_s": 0.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22766376957297324,
+        0.4359232783317566,
+        4.245279765129089
+      ],
+      "intrinsics_opencv_px": [
+        [
+          747.9630737304688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          747.9630737304688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.0451623310073046,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "24": {
+      "npz": "frame_000024.npz",
+      "preview": "frame_000024_preview.jpg",
+      "timestamp_s": 0.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22867320775985717,
+        0.43639929592609406,
+        4.234607100486754
+      ],
+      "intrinsics_opencv_px": [
+        [
+          745.0237426757812,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          745.0237426757812,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04513093599234708,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "27": {
+      "npz": "frame_000027.npz",
+      "preview": "frame_000027_preview.jpg",
+      "timestamp_s": 0.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22622122019529342,
+        0.43240007758140564,
+        4.223193120956418
+      ],
+      "intrinsics_opencv_px": [
+        [
+          742.9710693359375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          742.9710693359375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04499680000299122,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "30": {
+      "npz": "frame_000030.npz",
+      "preview": "frame_000030_preview.jpg",
+      "timestamp_s": 1.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22316692918539047,
+        0.42793533205986023,
+        4.492119407653808
+      ],
+      "intrinsics_opencv_px": [
+        [
+          731.7454833984375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          731.7454833984375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04505923499527853,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "33": {
+      "npz": "frame_000033.npz",
+      "preview": "frame_000033_preview.jpg",
+      "timestamp_s": 1.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22307312339544297,
+        0.4280189275741577,
+        4.498891282081601
+      ],
+      "intrinsics_opencv_px": [
+        [
+          731.7730712890625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          731.7730712890625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045025314000668004,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "36": {
+      "npz": "frame_000036.npz",
+      "preview": "frame_000036_preview.jpg",
+      "timestamp_s": 1.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22258781194686889,
+        0.4274502247571945,
+        4.509057736396787
+      ],
+      "intrinsics_opencv_px": [
+        [
+          733.08984375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          733.0899047851562,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04597547699813731,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "39": {
+      "npz": "frame_000039.npz",
+      "preview": "frame_000039_preview.jpg",
+      "timestamp_s": 1.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22255359068512917,
+        0.4269837737083435,
+        4.503263211250302
+      ],
+      "intrinsics_opencv_px": [
+        [
+          734.6904296875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          734.6904296875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.0450368700112449,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "42": {
+      "npz": "frame_000042.npz",
+      "preview": "frame_000042_preview.jpg",
+      "timestamp_s": 1.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22314582243561745,
+        0.42790888249874115,
+        4.474576091766357
+      ],
+      "intrinsics_opencv_px": [
+        [
+          734.2139892578125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          734.2139892578125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045538239006418735,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "45": {
+      "npz": "frame_000045.npz",
+      "preview": "frame_000045_preview.jpg",
+      "timestamp_s": 1.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2227170065045357,
+        0.4274936318397522,
+        4.477180123329162
+      ],
+      "intrinsics_opencv_px": [
+        [
+          734.0835571289062,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          734.0835571289062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04526906200044323,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "48": {
+      "npz": "frame_000048.npz",
+      "preview": "frame_000048_preview.jpg",
+      "timestamp_s": 1.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2225595995783806,
+        0.4269281029701233,
+        4.437829136848448
+      ],
+      "intrinsics_opencv_px": [
+        [
+          732.3548583984375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          732.3548583984375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045021694008028135,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "51": {
+      "npz": "frame_000051.npz",
+      "preview": "frame_000051_preview.jpg",
+      "timestamp_s": 1.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22392715141177177,
+        0.42877258360385895,
+        4.458514475822448
+      ],
+      "intrinsics_opencv_px": [
+        [
+          735.16748046875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          735.16748046875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04494227500981651,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "54": {
+      "npz": "frame_000054.npz",
+      "preview": "frame_000054_preview.jpg",
+      "timestamp_s": 1.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22453785240650176,
+        0.42988185584545135,
+        4.483476161956787
+      ],
+      "intrinsics_opencv_px": [
+        [
+          735.8182373046875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          735.8182983398438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04497045700554736,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "57": {
+      "npz": "frame_000057.npz",
+      "preview": "frame_000057_preview.jpg",
+      "timestamp_s": 1.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22497100457549096,
+        0.4317077547311783,
+        4.474018192291256
+      ],
+      "intrinsics_opencv_px": [
+        [
+          735.7950439453125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          735.7950439453125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04509713199513499,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "60": {
+      "npz": "frame_000060.npz",
+      "preview": "frame_000060_preview.jpg",
+      "timestamp_s": 2.0,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22307695224881172,
+        0.4292919784784317,
+        4.490243458747863
+      ],
+      "intrinsics_opencv_px": [
+        [
+          733.6668090820312,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          733.6668090820312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.044939936997252516,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "63": {
+      "npz": "frame_000063.npz",
+      "preview": "frame_000063_preview.jpg",
+      "timestamp_s": 2.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22359680086374284,
+        0.42982880771160126,
+        4.539545273780821
+      ],
+      "intrinsics_opencv_px": [
+        [
+          735.5625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          735.5624389648438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04505949700251222,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "66": {
+      "npz": "frame_000066.npz",
+      "preview": "frame_000066_preview.jpg",
+      "timestamp_s": 2.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22299904748797417,
+        0.42940884828567505,
+        4.460792541503903
+      ],
+      "intrinsics_opencv_px": [
+        [
+          735.3390502929688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          735.3389892578125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045098572998540476,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "69": {
+      "npz": "frame_000069.npz",
+      "preview": "frame_000069_preview.jpg",
+      "timestamp_s": 2.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22651059031486512,
+        0.43632330000400543,
+        4.416035676002502
+      ],
+      "intrinsics_opencv_px": [
+        [
+          738.6123046875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          738.6123046875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04493552100029774,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "72": {
+      "npz": "frame_000072.npz",
+      "preview": "frame_000072_preview.jpg",
+      "timestamp_s": 2.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.21641677245497704,
+        0.38365647196769714,
+        0.8867002099752426
+      ],
+      "intrinsics_opencv_px": [
+        [
+          723.768310546875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          723.768310546875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04494142498879228,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "78": {
+      "npz": "frame_000078.npz",
+      "preview": "frame_000078_preview.jpg",
+      "timestamp_s": 2.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.1594769462943077,
+        0.2988794147968292,
+        0.8526107281446457
+      ],
+      "intrinsics_opencv_px": [
+        [
+          739.6649169921875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          739.6648559570312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.044995104006375186,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "81": {
+      "npz": "frame_000081.npz",
+      "preview": "frame_000081_preview.jpg",
+      "timestamp_s": 2.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.18064775466918945,
+        0.2883218973875046,
+        1.7985877990722656
+      ],
+      "intrinsics_opencv_px": [
+        [
+          753.06103515625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          753.06103515625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04506559600122273,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "84": {
+      "npz": "frame_000084.npz",
+      "preview": "frame_000084_preview.jpg",
+      "timestamp_s": 2.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.1989779457449913,
+        0.31727316975593567,
+        2.25815407037735
+      ],
+      "intrinsics_opencv_px": [
+        [
+          788.6064453125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          788.6063842773438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045089485007338226,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "87": {
+      "npz": "frame_000087.npz",
+      "preview": "frame_000087_preview.jpg",
+      "timestamp_s": 2.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.21038758903741836,
+        0.3480739891529083,
+        2.482576560974121
+      ],
+      "intrinsics_opencv_px": [
+        [
+          809.102294921875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          809.102294921875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04507470999669749,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "93": {
+      "npz": "frame_000093.npz",
+      "preview": "frame_000093_preview.jpg",
+      "timestamp_s": 3.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23748412877321243,
+        0.38681232929229736,
+        4.248235177993775
+      ],
+      "intrinsics_opencv_px": [
+        [
+          858.381103515625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          858.381103515625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045114280001143925,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "96": {
+      "npz": "frame_000096.npz",
+      "preview": "frame_000096_preview.jpg",
+      "timestamp_s": 3.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.25051953792572024,
+        0.41948115825653076,
+        4.45711736679077
+      ],
+      "intrinsics_opencv_px": [
+        [
+          849.4209594726562,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          849.4209594726562,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04536190601356793,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "99": {
+      "npz": "frame_000099.npz",
+      "preview": "frame_000099_preview.jpg",
+      "timestamp_s": 3.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24956616759300232,
+        0.4179334044456482,
+        4.484887480735779
+      ],
+      "intrinsics_opencv_px": [
+        [
+          838.6015625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          838.6015014648438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045496564998757094,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "102": {
+      "npz": "frame_000102.npz",
+      "preview": "frame_000102_preview.jpg",
+      "timestamp_s": 3.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24499583914875983,
+        0.4131001979112625,
+        4.644635462760924
+      ],
+      "intrinsics_opencv_px": [
+        [
+          823.759521484375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          823.759521484375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04509944299934432,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "105": {
+      "npz": "frame_000105.npz",
+      "preview": "frame_000105_preview.jpg",
+      "timestamp_s": 3.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24401542842388152,
+        0.4144098609685898,
+        4.703648066520691
+      ],
+      "intrinsics_opencv_px": [
+        [
+          819.1527709960938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          819.1527709960938,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04501224900013767,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "108": {
+      "npz": "frame_000108.npz",
+      "preview": "frame_000108_preview.jpg",
+      "timestamp_s": 3.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24981094747781754,
+        0.4156036972999573,
+        4.71847813129425
+      ],
+      "intrinsics_opencv_px": [
+        [
+          824.0384521484375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          824.0384521484375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045075677990098484,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "111": {
+      "npz": "frame_000111.npz",
+      "preview": "frame_000111_preview.jpg",
+      "timestamp_s": 3.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2495623469352722,
+        0.4046930521726608,
+        4.456646084785461
+      ],
+      "intrinsics_opencv_px": [
+        [
+          821.3657836914062,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          821.3657836914062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04539603600278497,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "114": {
+      "npz": "frame_000114.npz",
+      "preview": "frame_000114_preview.jpg",
+      "timestamp_s": 3.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2518506199121475,
+        0.3980902433395386,
+        4.544360256195067
+      ],
+      "intrinsics_opencv_px": [
+        [
+          816.5775146484375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          816.5775146484375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045125899006961845,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "117": {
+      "npz": "frame_000117.npz",
+      "preview": "frame_000117_preview.jpg",
+      "timestamp_s": 3.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.25259784907102584,
+        0.3950681984424591,
+        4.618203830718993
+      ],
+      "intrinsics_opencv_px": [
+        [
+          815.6203002929688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          815.6203002929688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04523674400115851,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "123": {
+      "npz": "frame_000123.npz",
+      "preview": "frame_000123_preview.jpg",
+      "timestamp_s": 4.099999,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2444850653409958,
+        0.38283926248550415,
+        4.4659841299057
+      ],
+      "intrinsics_opencv_px": [
+        [
+          791.9005737304688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          791.900634765625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045355997994192876,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "126": {
+      "npz": "frame_000126.npz",
+      "preview": "frame_000126_preview.jpg",
+      "timestamp_s": 4.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2407035045325756,
+        0.3738245517015457,
+        4.4389573097229
+      ],
+      "intrinsics_opencv_px": [
+        [
+          792.524169921875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          792.5242309570312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04509597099968232,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "129": {
+      "npz": "frame_000129.npz",
+      "preview": "frame_000129_preview.jpg",
+      "timestamp_s": 4.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23949528113007545,
+        0.3708025962114334,
+        4.3577304601669296
+      ],
+      "intrinsics_opencv_px": [
+        [
+          789.068603515625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          789.068603515625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04514477599877864,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "132": {
+      "npz": "frame_000132.npz",
+      "preview": "frame_000132_preview.jpg",
+      "timestamp_s": 4.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23462999984622002,
+        0.36365020275115967,
+        4.1531715154647815
+      ],
+      "intrinsics_opencv_px": [
+        [
+          780.64404296875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          780.64404296875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04514781999750994,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "135": {
+      "npz": "frame_000135.npz",
+      "preview": "frame_000135_preview.jpg",
+      "timestamp_s": 4.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2245304800570011,
+        0.3401176333427429,
+        3.4757485032081594
+      ],
+      "intrinsics_opencv_px": [
+        [
+          788.0352783203125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          788.0352783203125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04505936799978372,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "138": {
+      "npz": "frame_000138.npz",
+      "preview": "frame_000138_preview.jpg",
+      "timestamp_s": 4.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.21938380151987075,
+        0.3305252492427826,
+        1.461668032407758
+      ],
+      "intrinsics_opencv_px": [
+        [
+          802.8026123046875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          802.8026733398438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.0452042239921866,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "141": {
+      "npz": "frame_000141.npz",
+      "preview": "frame_000141_preview.jpg",
+      "timestamp_s": 4.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24258362501859665,
+        0.36557452380657196,
+        0.9850074291229247
+      ],
+      "intrinsics_opencv_px": [
+        [
+          822.3924560546875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          822.3924560546875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045226057001855224,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "144": {
+      "npz": "frame_000144.npz",
+      "preview": "frame_000144_preview.jpg",
+      "timestamp_s": 4.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2517143085598946,
+        0.35428208112716675,
+        0.9717446148395539
+      ],
+      "intrinsics_opencv_px": [
+        [
+          817.3387451171875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          817.3388061523438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04509033600334078,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "147": {
+      "npz": "frame_000147.npz",
+      "preview": "frame_000147_preview.jpg",
+      "timestamp_s": 4.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2407719761133194,
+        0.35653021931648254,
+        0.9159377455711364
+      ],
+      "intrinsics_opencv_px": [
+        [
+          793.2828369140625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          793.2828369140625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045140610993257724,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "153": {
+      "npz": "frame_000153.npz",
+      "preview": "frame_000153_preview.jpg",
+      "timestamp_s": 5.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24606072828173636,
+        0.3765731602907181,
+        0.9728042989969251
+      ],
+      "intrinsics_opencv_px": [
+        [
+          809.5263061523438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          809.5263671875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04524836801283527,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "156": {
+      "npz": "frame_000156.npz",
+      "preview": "frame_000156_preview.jpg",
+      "timestamp_s": 5.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2461990959942341,
+        0.39152295887470245,
+        0.9377053380012512
+      ],
+      "intrinsics_opencv_px": [
+        [
+          809.5133056640625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          809.5133056640625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04511312000977341,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "159": {
+      "npz": "frame_000159.npz",
+      "preview": "frame_000159_preview.jpg",
+      "timestamp_s": 5.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24761562868952752,
+        0.40363815426826477,
+        0.9620381623506545
+      ],
+      "intrinsics_opencv_px": [
+        [
+          810.2348022460938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          810.2347412109375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045137495995732024,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "162": {
+      "npz": "frame_000162.npz",
+      "preview": "frame_000162_preview.jpg",
+      "timestamp_s": 5.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24294252172112465,
+        0.40162695944309235,
+        0.9408735692501067
+      ],
+      "intrinsics_opencv_px": [
+        [
+          802.8339233398438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          802.8339233398438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045143626994104125,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "165": {
+      "npz": "frame_000165.npz",
+      "preview": "frame_000165_preview.jpg",
+      "timestamp_s": 5.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.243038622289896,
+        0.40825900435447693,
+        0.9528646379709238
+      ],
+      "intrinsics_opencv_px": [
+        [
+          794.3078002929688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          794.3078002929688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045106649005902,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "168": {
+      "npz": "frame_000168.npz",
+      "preview": "frame_000168_preview.jpg",
+      "timestamp_s": 5.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23890490606427192,
+        0.4017803817987442,
+        0.9885369569063177
+      ],
+      "intrinsics_opencv_px": [
+        [
+          783.1055908203125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          783.1055908203125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045034335998934694,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "171": {
+      "npz": "frame_000171.npz",
+      "preview": "frame_000171_preview.jpg",
+      "timestamp_s": 5.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2372561827301979,
+        0.3948505222797394,
+        1.2852440953254671
+      ],
+      "intrinsics_opencv_px": [
+        [
+          773.18701171875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          773.18701171875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04504800098948181,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "174": {
+      "npz": "frame_000174.npz",
+      "preview": "frame_000174_preview.jpg",
+      "timestamp_s": 5.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2387348897755146,
+        0.39162397384643555,
+        1.3459852099418632
+      ],
+      "intrinsics_opencv_px": [
+        [
+          774.68408203125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          774.6841430664062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045065633006743155,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "177": {
+      "npz": "frame_000177.npz",
+      "preview": "frame_000177_preview.jpg",
+      "timestamp_s": 5.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2381570428609848,
+        0.39770936965942383,
+        1.1719596087932578
+      ],
+      "intrinsics_opencv_px": [
+        [
+          769.813232421875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          769.813232421875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04518192500108853,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "183": {
+      "npz": "frame_000183.npz",
+      "preview": "frame_000183_preview.jpg",
+      "timestamp_s": 6.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23285257071256638,
+        0.3932850807905197,
+        1.4611903786659242
+      ],
+      "intrinsics_opencv_px": [
+        [
+          750.670166015625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          750.670166015625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04510446199856233,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "186": {
+      "npz": "frame_000186.npz",
+      "preview": "frame_000186_preview.jpg",
+      "timestamp_s": 6.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23523549512028694,
+        0.39925941824913025,
+        1.515286242961881
+      ],
+      "intrinsics_opencv_px": [
+        [
+          759.6951904296875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          759.6951904296875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045089186998666264,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "189": {
+      "npz": "frame_000189.npz",
+      "preview": "frame_000189_preview.jpg",
+      "timestamp_s": 6.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23586366102099418,
+        0.4006742089986801,
+        1.556238156557083
+      ],
+      "intrinsics_opencv_px": [
+        [
+          758.229736328125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          758.229736328125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04504017600265797,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "192": {
+      "npz": "frame_000192.npz",
+      "preview": "frame_000192_preview.jpg",
+      "timestamp_s": 6.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2313958540558815,
+        0.39842794835567474,
+        1.620285671949386
+      ],
+      "intrinsics_opencv_px": [
+        [
+          752.4368896484375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          752.4368896484375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04496790200937539,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "195": {
+      "npz": "frame_000195.npz",
+      "preview": "frame_000195_preview.jpg",
+      "timestamp_s": 6.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22960291877388955,
+        0.39485974609851837,
+        1.507266610860823
+      ],
+      "intrinsics_opencv_px": [
+        [
+          747.4284057617188,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          747.4284057617188,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045079631003318354,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "198": {
+      "npz": "frame_000198.npz",
+      "preview": "frame_000198_preview.jpg",
+      "timestamp_s": 6.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23306802809238433,
+        0.39484280347824097,
+        1.7507104098796755
+      ],
+      "intrinsics_opencv_px": [
+        [
+          748.1895751953125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          748.1896362304688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04513868800131604,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "201": {
+      "npz": "frame_000201.npz",
+      "preview": "frame_000201_preview.jpg",
+      "timestamp_s": 6.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22883084118366243,
+        0.38922813534736633,
+        1.8541398346423978
+      ],
+      "intrinsics_opencv_px": [
+        [
+          742.3011474609375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          742.3011474609375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04495200200472027,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "204": {
+      "npz": "frame_000204.npz",
+      "preview": "frame_000204_preview.jpg",
+      "timestamp_s": 6.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2243056684732437,
+        0.37468501925468445,
+        1.1022313714027379
+      ],
+      "intrinsics_opencv_px": [
+        [
+          741.2097778320312,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          741.2097778320312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04496731000836007,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "207": {
+      "npz": "frame_000207.npz",
+      "preview": "frame_000207_preview.jpg",
+      "timestamp_s": 6.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2256139986217022,
+        0.38153600692749023,
+        1.06177555322647
+      ],
+      "intrinsics_opencv_px": [
+        [
+          734.1229248046875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          734.1229248046875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04504515600274317,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "213": {
+      "npz": "frame_000213.npz",
+      "preview": "frame_000213_preview.jpg",
+      "timestamp_s": 7.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2297386683523655,
+        0.3747236579656601,
+        1.543160158395763
+      ],
+      "intrinsics_opencv_px": [
+        [
+          734.703369140625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          734.703369140625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04504039799212478,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "216": {
+      "npz": "frame_000216.npz",
+      "preview": "frame_000216_preview.jpg",
+      "timestamp_s": 7.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23149095848202705,
+        0.38123106956481934,
+        1.8413555920124027
+      ],
+      "intrinsics_opencv_px": [
+        [
+          739.3505249023438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          739.3505249023438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04504949400143232,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "219": {
+      "npz": "frame_000219.npz",
+      "preview": "frame_000219_preview.jpg",
+      "timestamp_s": 7.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23463199734687806,
+        0.38699015974998474,
+        1.9429572522640206
+      ],
+      "intrinsics_opencv_px": [
+        [
+          740.7642822265625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          740.7642211914062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04511512699536979,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "222": {
+      "npz": "frame_000222.npz",
+      "preview": "frame_000222_preview.jpg",
+      "timestamp_s": 7.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2367189384996891,
+        0.38717932999134064,
+        2.0634501576423623
+      ],
+      "intrinsics_opencv_px": [
+        [
+          744.9127197265625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          744.9127197265625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.044958800994209014,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "225": {
+      "npz": "frame_000225.npz",
+      "preview": "frame_000225_preview.jpg",
+      "timestamp_s": 7.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23738705441355706,
+        0.38688573241233826,
+        1.791507959365844
+      ],
+      "intrinsics_opencv_px": [
+        [
+          746.8063354492188,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          746.8063354492188,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04497843899298459,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "228": {
+      "npz": "frame_000228.npz",
+      "preview": "frame_000228_preview.jpg",
+      "timestamp_s": 7.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2405397579073906,
+        0.38969606161117554,
+        0.9891448616981505
+      ],
+      "intrinsics_opencv_px": [
+        [
+          743.7618408203125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          743.7618408203125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04496955400099978,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "231": {
+      "npz": "frame_000231.npz",
+      "preview": "frame_000231_preview.jpg",
+      "timestamp_s": 7.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2407623328268528,
+        0.38948798179626465,
+        0.8890969634056091
+      ],
+      "intrinsics_opencv_px": [
+        [
+          742.3070678710938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          742.3070678710938,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.044993853007326834,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "234": {
+      "npz": "frame_000234.npz",
+      "preview": "frame_000234_preview.jpg",
+      "timestamp_s": 7.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24423661455512047,
+        0.39650504291057587,
+        0.8844816833734512
+      ],
+      "intrinsics_opencv_px": [
+        [
+          749.8383178710938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          749.8382568359375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04510570199636277,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "237": {
+      "npz": "frame_000237.npz",
+      "preview": "frame_000237_preview.jpg",
+      "timestamp_s": 7.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2468334622681141,
+        0.401025652885437,
+        0.8880154103040695
+      ],
+      "intrinsics_opencv_px": [
+        [
+          760.7677612304688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          760.7677612304688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04507048800587654,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "243": {
+      "npz": "frame_000243.npz",
+      "preview": "frame_000243_preview.jpg",
+      "timestamp_s": 8.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.246883138269186,
+        0.39499881863594055,
+        0.8732447057962417
+      ],
+      "intrinsics_opencv_px": [
+        [
+          759.6588745117188,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          759.6588745117188,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045165179995819926,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "246": {
+      "npz": "frame_000246.npz",
+      "preview": "frame_000246_preview.jpg",
+      "timestamp_s": 8.199999,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2470382735133171,
+        0.3979981988668442,
+        0.869411501288414
+      ],
+      "intrinsics_opencv_px": [
+        [
+          762.888671875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          762.888671875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04508296700078063,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "249": {
+      "npz": "frame_000249.npz",
+      "preview": "frame_000249_preview.jpg",
+      "timestamp_s": 8.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24708162546157836,
+        0.40259653329849243,
+        0.8695956736803054
+      ],
+      "intrinsics_opencv_px": [
+        [
+          760.458984375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          760.458984375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04526475499733351,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "252": {
+      "npz": "frame_000252.npz",
+      "preview": "frame_000252_preview.jpg",
+      "timestamp_s": 8.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24415597096085548,
+        0.3999365121126175,
+        0.8768715560436248
+      ],
+      "intrinsics_opencv_px": [
+        [
+          768.0255737304688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          768.0255737304688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045151486992836,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "255": {
+      "npz": "frame_000255.npz",
+      "preview": "frame_000255_preview.jpg",
+      "timestamp_s": 8.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24318602979183196,
+        0.4064515382051468,
+        0.8849442839622498
+      ],
+      "intrinsics_opencv_px": [
+        [
+          766.8794555664062,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          766.8794555664062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04505592699570116,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "258": {
+      "npz": "frame_000258.npz",
+      "preview": "frame_000258_preview.jpg",
+      "timestamp_s": 8.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2412222996354103,
+        0.4021699130535126,
+        0.8761535733938217
+      ],
+      "intrinsics_opencv_px": [
+        [
+          757.1591186523438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          757.1591796875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04523969900037628,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "261": {
+      "npz": "frame_000261.npz",
+      "preview": "frame_000261_preview.jpg",
+      "timestamp_s": 8.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2434152916073799,
+        0.4073762148618698,
+        0.873369574546814
+      ],
+      "intrinsics_opencv_px": [
+        [
+          755.684814453125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          755.684814453125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04506800200033467,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "264": {
+      "npz": "frame_000264.npz",
+      "preview": "frame_000264_preview.jpg",
+      "timestamp_s": 8.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2448365181684494,
+        0.40973977744579315,
+        0.8764635652303695
+      ],
+      "intrinsics_opencv_px": [
+        [
+          760.8088989257812,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          760.8088989257812,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04506384900014382,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "267": {
+      "npz": "frame_000267.npz",
+      "preview": "frame_000267_preview.jpg",
+      "timestamp_s": 8.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24578223526477813,
+        0.4107011556625366,
+        0.8748606592416762
+      ],
+      "intrinsics_opencv_px": [
+        [
+          760.350830078125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          760.350830078125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04509051301283762,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "273": {
+      "npz": "frame_000273.npz",
+      "preview": "frame_000273_preview.jpg",
+      "timestamp_s": 9.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23817956447601318,
+        0.39667069911956787,
+        0.8615455329418182
+      ],
+      "intrinsics_opencv_px": [
+        [
+          722.781494140625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          722.781494140625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04516976999002509,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "276": {
+      "npz": "frame_000276.npz",
+      "preview": "frame_000276_preview.jpg",
+      "timestamp_s": 9.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23964287117123603,
+        0.3980701416730881,
+        0.8604400873184204
+      ],
+      "intrinsics_opencv_px": [
+        [
+          728.9274291992188,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          728.9274291992188,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04503953899256885,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "279": {
+      "npz": "frame_000279.npz",
+      "preview": "frame_000279_preview.jpg",
+      "timestamp_s": 9.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23971628472208978,
+        0.4037216156721115,
+        0.8608250021934509
+      ],
+      "intrinsics_opencv_px": [
+        [
+          734.9476318359375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          734.9476318359375,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045220936997793615,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "282": {
+      "npz": "frame_000282.npz",
+      "preview": "frame_000282_preview.jpg",
+      "timestamp_s": 9.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24064046144485474,
+        0.40633822977542877,
+        0.863065156340599
+      ],
+      "intrinsics_opencv_px": [
+        [
+          742.0203857421875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          742.0203857421875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.044976327000767924,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "285": {
+      "npz": "frame_000285.npz",
+      "preview": "frame_000285_preview.jpg",
+      "timestamp_s": 9.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23658698052167892,
+        0.39796775579452515,
+        0.8630666196346283
+      ],
+      "intrinsics_opencv_px": [
+        [
+          736.6600952148438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          736.6600952148438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04492541299259756,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "288": {
+      "npz": "frame_000288.npz",
+      "preview": "frame_000288_preview.jpg",
+      "timestamp_s": 9.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23596449568867683,
+        0.4028247743844986,
+        0.8682513535022734
+      ],
+      "intrinsics_opencv_px": [
+        [
+          739.1455078125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          739.1455078125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.044954331999178976,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "291": {
+      "npz": "frame_000291.npz",
+      "preview": "frame_000291_preview.jpg",
+      "timestamp_s": 9.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.233059298992157,
+        0.40143224596977234,
+        0.8703434020280837
+      ],
+      "intrinsics_opencv_px": [
+        [
+          737.479736328125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          737.4796752929688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.0449874480109429,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "294": {
+      "npz": "frame_000294.npz",
+      "preview": "frame_000294_preview.jpg",
+      "timestamp_s": 9.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23744303062558175,
+        0.40507684648036957,
+        0.8734447330236434
+      ],
+      "intrinsics_opencv_px": [
+        [
+          744.3921508789062,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          744.3921508789062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04491751900059171,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "297": {
+      "npz": "frame_000297.npz",
+      "preview": "frame_000297_preview.jpg",
+      "timestamp_s": 9.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24132102057337762,
+        0.3968808352947235,
+        0.8772787570953369
+      ],
+      "intrinsics_opencv_px": [
+        [
+          743.23681640625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          743.23681640625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04507886200735811,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "303": {
+      "npz": "frame_000303.npz",
+      "preview": "frame_000303_preview.jpg",
+      "timestamp_s": 10.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2275920182466507,
+        0.3831205666065216,
+        0.8721773713827132
+      ],
+      "intrinsics_opencv_px": [
+        [
+          750.5027465820312,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          750.5027465820312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045169093005824834,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "306": {
+      "npz": "frame_000306.npz",
+      "preview": "frame_000306_preview.jpg",
+      "timestamp_s": 10.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23945189043879508,
+        0.39228709042072296,
+        0.8761007934808731
+      ],
+      "intrinsics_opencv_px": [
+        [
+          755.4226684570312,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          755.4226684570312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04518259900214616,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "309": {
+      "npz": "frame_000309.npz",
+      "preview": "frame_000309_preview.jpg",
+      "timestamp_s": 10.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.22767311111092567,
+        0.3776348829269409,
+        0.8659236699342727
+      ],
+      "intrinsics_opencv_px": [
+        [
+          750.4482421875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          750.4482421875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045129771999199875,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "312": {
+      "npz": "frame_000312.npz",
+      "preview": "frame_000312_preview.jpg",
+      "timestamp_s": 10.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.19868062883615495,
+        0.38308656215667725,
+        0.8235057860612869
+      ],
+      "intrinsics_opencv_px": [
+        [
+          756.9937133789062,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          756.9937133789062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045073285000398755,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "318": {
+      "npz": "frame_000318.npz",
+      "preview": "frame_000318_preview.jpg",
+      "timestamp_s": 10.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24620096012949944,
+        0.3424770087003708,
+        0.811363792419433
+      ],
+      "intrinsics_opencv_px": [
+        [
+          778.3588256835938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          778.3588256835938,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04516022298776079,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "321": {
+      "npz": "frame_000321.npz",
+      "preview": "frame_000321_preview.jpg",
+      "timestamp_s": 10.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24808634147047998,
+        0.34403520822525024,
+        0.8238781094551086
+      ],
+      "intrinsics_opencv_px": [
+        [
+          788.8596801757812,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          788.859619140625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04507113200088497,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "324": {
+      "npz": "frame_000324.npz",
+      "preview": "frame_000324_preview.jpg",
+      "timestamp_s": 10.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2468472935259342,
+        0.35166046023368835,
+        0.8428137570619583
+      ],
+      "intrinsics_opencv_px": [
+        [
+          794.986572265625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          794.9865112304688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04502472799504176,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "327": {
+      "npz": "frame_000327.npz",
+      "preview": "frame_000327_preview.jpg",
+      "timestamp_s": 10.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24619006663560866,
+        0.35403238236904144,
+        0.978785640001297
+      ],
+      "intrinsics_opencv_px": [
+        [
+          800.1865844726562,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          800.1865844726562,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045022018006420694,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "333": {
+      "npz": "frame_000333.npz",
+      "preview": "frame_000333_preview.jpg",
+      "timestamp_s": 11.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23642903342843055,
+        0.37494638562202454,
+        3.8249782085418698
+      ],
+      "intrinsics_opencv_px": [
+        [
+          786.0599975585938,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          786.0599975585938,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04506046400638297,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "336": {
+      "npz": "frame_000336.npz",
+      "preview": "frame_000336_preview.jpg",
+      "timestamp_s": 11.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2400396518409252,
+        0.3896133601665497,
+        3.9595897912979123
+      ],
+      "intrinsics_opencv_px": [
+        [
+          787.08837890625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          787.08837890625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04517334699630737,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "339": {
+      "npz": "frame_000339.npz",
+      "preview": "frame_000339_preview.jpg",
+      "timestamp_s": 11.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24156411439180375,
+        0.39178285002708435,
+        3.994088804721832
+      ],
+      "intrinsics_opencv_px": [
+        [
+          787.1347045898438,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          787.1347045898438,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04518443199049216,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "342": {
+      "npz": "frame_000342.npz",
+      "preview": "frame_000342_preview.jpg",
+      "timestamp_s": 11.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23682702779769899,
+        0.38498231768608093,
+        3.9318174362182616
+      ],
+      "intrinsics_opencv_px": [
+        [
+          778.2427368164062,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          778.2427368164062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04512848400918301,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "345": {
+      "npz": "frame_000345.npz",
+      "preview": "frame_000345_preview.jpg",
+      "timestamp_s": 11.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24097881689667702,
+        0.3898567408323288,
+        3.932612109184265
+      ],
+      "intrinsics_opencv_px": [
+        [
+          783.81103515625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          783.81103515625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04507503000786528,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "348": {
+      "npz": "frame_000348.npz",
+      "preview": "frame_000348_preview.jpg",
+      "timestamp_s": 11.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23951320797204972,
+        0.39051297307014465,
+        3.9690554022789
+      ],
+      "intrinsics_opencv_px": [
+        [
+          780.1890869140625,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          780.1890869140625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045071078988257796,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "351": {
+      "npz": "frame_000351.npz",
+      "preview": "frame_000351_preview.jpg",
+      "timestamp_s": 11.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.24044141098856925,
+        0.3910438269376755,
+        4.029231476783751
+      ],
+      "intrinsics_opencv_px": [
+        [
+          781.4619750976562,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          781.4619750976562,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04505778099701274,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "354": {
+      "npz": "frame_000354.npz",
+      "preview": "frame_000354_preview.jpg",
+      "timestamp_s": 11.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.241461231559515,
+        0.39228692650794983,
+        4.0915895223617555
+      ],
+      "intrinsics_opencv_px": [
+        [
+          782.5632934570312,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          782.5632934570312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04512123500171583,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "357": {
+      "npz": "frame_000357.npz",
+      "preview": "frame_000357_preview.jpg",
+      "timestamp_s": 11.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23686085268855095,
+        0.38756389915943146,
+        4.089498782157897
+      ],
+      "intrinsics_opencv_px": [
+        [
+          776.1080932617188,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          776.1080932617188,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.0451231619954342,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "363": {
+      "npz": "frame_000363.npz",
+      "preview": "frame_000363_preview.jpg",
+      "timestamp_s": 12.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23811044171452522,
+        0.3880564421415329,
+        4.081627774238586
+      ],
+      "intrinsics_opencv_px": [
+        [
+          760.3931274414062,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          760.3931274414062,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04507515700242948,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "366": {
+      "npz": "frame_000366.npz",
+      "preview": "frame_000366_preview.jpg",
+      "timestamp_s": 12.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2369527205824852,
+        0.3861917406320572,
+        4.049946761131286
+      ],
+      "intrinsics_opencv_px": [
+        [
+          760.151611328125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          760.151611328125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04517873498843983,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "369": {
+      "npz": "frame_000369.npz",
+      "preview": "frame_000369_preview.jpg",
+      "timestamp_s": 12.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.236969293653965,
+        0.3858054429292679,
+        4.0648003816604605
+      ],
+      "intrinsics_opencv_px": [
+        [
+          756.29638671875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          756.29638671875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045117842993931845,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "372": {
+      "npz": "frame_000372.npz",
+      "preview": "frame_000372_preview.jpg",
+      "timestamp_s": 12.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23565613552927972,
+        0.3837924599647522,
+        4.136660146713256
+      ],
+      "intrinsics_opencv_px": [
+        [
+          754.9542236328125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          754.9541625976562,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04506094299722463,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "375": {
+      "npz": "frame_000375.npz",
+      "preview": "frame_000375_preview.jpg",
+      "timestamp_s": 12.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23353738263249396,
+        0.3814075440168381,
+        4.19691002368927
+      ],
+      "intrinsics_opencv_px": [
+        [
+          752.2522583007812,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          752.2522583007812,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045060456002829596,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "378": {
+      "npz": "frame_000378.npz",
+      "preview": "frame_000378_preview.jpg",
+      "timestamp_s": 12.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23335771560668944,
+        0.3819514960050583,
+        4.148193192481994
+      ],
+      "intrinsics_opencv_px": [
+        [
+          750.78564453125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          750.78564453125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.044960008992347866,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "381": {
+      "npz": "frame_000381.npz",
+      "preview": "frame_000381_preview.jpg",
+      "timestamp_s": 12.7,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23454322293400764,
+        0.3826146870851517,
+        4.15355703830719
+      ],
+      "intrinsics_opencv_px": [
+        [
+          752.9143676757812,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          752.914306640625,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045196342005510814,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "384": {
+      "npz": "frame_000384.npz",
+      "preview": "frame_000384_preview.jpg",
+      "timestamp_s": 12.8,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23383788615465165,
+        0.3817654103040695,
+        4.141755676269531
+      ],
+      "intrinsics_opencv_px": [
+        [
+          752.6857299804688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          752.6857299804688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04509220000181813,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "387": {
+      "npz": "frame_000387.npz",
+      "preview": "frame_000387_preview.jpg",
+      "timestamp_s": 12.9,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23516695722937583,
+        0.38437288999557495,
+        4.153712701797482
+      ],
+      "intrinsics_opencv_px": [
+        [
+          753.264892578125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          753.264892578125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04515000399260316,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "393": {
+      "npz": "frame_000393.npz",
+      "preview": "frame_000393_preview.jpg",
+      "timestamp_s": 13.1,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23701007068157195,
+        0.3865963965654373,
+        4.367513346672058
+      ],
+      "intrinsics_opencv_px": [
+        [
+          757.0819091796875,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          757.0819091796875,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04506788701110054,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "396": {
+      "npz": "frame_000396.npz",
+      "preview": "frame_000396_preview.jpg",
+      "timestamp_s": 13.2,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23843589201569557,
+        0.38832567632198334,
+        4.320278429985046
+      ],
+      "intrinsics_opencv_px": [
+        [
+          755.116455078125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          755.116455078125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04517902000225149,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "399": {
+      "npz": "frame_000399.npz",
+      "preview": "frame_000399_preview.jpg",
+      "timestamp_s": 13.3,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23962852060794831,
+        0.3906782269477844,
+        4.389390182495115
+      ],
+      "intrinsics_opencv_px": [
+        [
+          756.9176635742188,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          756.9176635742188,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04517515600309707,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "402": {
+      "npz": "frame_000402.npz",
+      "preview": "frame_000402_preview.jpg",
+      "timestamp_s": 13.4,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.2388617590069771,
+        0.3900906443595886,
+        4.387764477729797
+      ],
+      "intrinsics_opencv_px": [
+        [
+          757.21142578125,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          757.21142578125,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04534226800024044,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "405": {
+      "npz": "frame_000405.npz",
+      "preview": "frame_000405_preview.jpg",
+      "timestamp_s": 13.5,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23846112340688705,
+        0.38963864743709564,
+        4.400898265838621
+      ],
+      "intrinsics_opencv_px": [
+        [
+          755.5929565429688,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          755.5929565429688,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.045306301006348804,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    },
+    "408": {
+      "npz": "frame_000408.npz",
+      "preview": "frame_000408_preview.jpg",
+      "timestamp_s": 13.6,
+      "image_size_wh": [
+        960,
+        540
+      ],
+      "valid_pixels": 518400,
+      "valid_fraction": 1.0,
+      "depth_m_p05_p50_p95": [
+        0.23854525461792947,
+        0.38956235349178314,
+        4.277476000785827
+      ],
+      "intrinsics_opencv_px": [
+        [
+          757.173583984375,
+          0.0,
+          479.5
+        ],
+        [
+          0.0,
+          757.1736450195312,
+          269.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inference_s": 0.04521481799019966,
+      "peak_gpu_allocated_gib": 2.5818934440612793,
+      "peak_gpu_reserved_gib": 2.849609375
+    }
+  },
+  "source_time_base": "1/1000000",
+  "processed_frames": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    60,
+    63,
+    66,
+    69,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96,
+    99,
+    102,
+    105,
+    108,
+    111,
+    114,
+    117,
+    120,
+    123,
+    126,
+    129,
+    132,
+    135,
+    138,
+    141,
+    144,
+    147,
+    150,
+    153,
+    156,
+    159,
+    162,
+    165,
+    168,
+    171,
+    174,
+    177,
+    180,
+    183,
+    186,
+    189,
+    192,
+    195,
+    198,
+    201,
+    204,
+    207,
+    210,
+    213,
+    216,
+    219,
+    222,
+    225,
+    228,
+    231,
+    234,
+    237,
+    240,
+    243,
+    246,
+    249,
+    252,
+    255,
+    258,
+    261,
+    264,
+    267,
+    270,
+    273,
+    276,
+    279,
+    282,
+    285,
+    288,
+    291,
+    294,
+    297,
+    300,
+    303,
+    306,
+    309,
+    312,
+    315,
+    318,
+    321,
+    324,
+    327,
+    330,
+    333,
+    336,
+    339,
+    342,
+    345,
+    348,
+    351,
+    354,
+    357,
+    360,
+    363,
+    366,
+    369,
+    372,
+    375,
+    378,
+    381,
+    384,
+    387,
+    390,
+    393,
+    396,
+    399,
+    402,
+    405,
+    408,
+    409
+  ]
+}

@@ -16,8 +16,8 @@
   },
   {
     "path": "latest-evaluation/checkpoint_summary.csv",
-    "bytes": 7626,
-    "sha256": "c93e73b7911912aa520b7032bc703f8c20c625791ab3b4922f1333d9536de54c"
+    "bytes": 7760,
+    "sha256": "189393ff58e8accb26eb394086485da3586f5c0b5e88a681cc784f8a72db640d"
   },
   {
     "path": "latest-evaluation/evaluation_config.json",
@@ -26,13 +26,13 @@
   },
   {
     "path": "latest-evaluation/per_motion_results.csv",
-    "bytes": 303684,
-    "sha256": "9f0f41cb51c96dbdfd8932eb79f011cf0f5c06519492e990278dd0840f5bae1b"
+    "bytes": 308869,
+    "sha256": "f3dd9ed29f7c19a933255de49ada6e5ba1da044cd4d28c3f593f58a949170abe"
   },
   {
     "path": "latest-evaluation/snapshot.json",
     "bytes": 566,
-    "sha256": "010078543a824eca13f0363ca481a45dee6fa457889271ea1c7eca1f3e5858aa"
+    "sha256": "5c1ea1d5ae2b1e268670db0d280bcdaee24f16d2ed4a440f20a18551639168b7"
   },
   {
     "path": "metadata/dependencies.json",
@@ -1243,6 +1243,11 @@
     "path": "projects/Bench2Dex/policy/ACT/utils.py",
     "bytes": 11387,
     "sha256": "411e3171f3ad6c079a86a900e8c01f8ac2e94e8d91586ca7af16a1facc048315"
+  },
+  {
+    "path": "projects/Bench2Dex/policy/API_VLM/.env.example",
+    "bytes": 326,
+    "sha256": "181e0922a801927e79cbcd0ae3b44bea83489f2bf81ed59bcf81ef82c21c2737"
   },
   {
     "path": "projects/Bench2Dex/policy/API_VLM/README.md",
@@ -6978,6 +6983,11 @@
     "path": "projects/bench2dex2/runs/oblique_reconstruction/contact_targets.json",
     "bytes": 1831,
     "sha256": "895971ef3b7454dd64108de5d0dae1ab2f1fcef21de62f5047ecfe07d0c786f3"
+  },
+  {
+    "path": "projects/bench2dex2/runs/oblique_reconstruction/depth/manifest.json",
+    "bytes": 110132,
+    "sha256": "d35d65845ce5cdbb9a58f4849217d1f33276f9e3c9a200548b929d321420b2f8"
   },
   {
     "path": "projects/bench2dex2/runs/oblique_reconstruction/final_render/report.json",
