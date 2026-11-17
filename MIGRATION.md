@@ -4,6 +4,8 @@
 
 ## 推荐入口
 
+[当前实验进度与后续实验建议](https://github.com/lee23james/bench2dex2.0/blob/codex/reproduce-20261117/PROGRESS_AND_NEXT_STEPS.md)
+
 [轻量复现分支](https://github.com/lee23james/bench2dex2.0/tree/codex/reproduce-20261117)
 
 [复现总指南：输入、阶段顺序、命令、环境与模型来源](https://github.com/lee23james/bench2dex2.0/blob/codex/reproduce-20261117/REPRODUCE.md)
@@ -27,4 +29,4 @@ python3 restore_sources.py --target "$HOME"
 
 旧的`codex/migration-20261117`完整现场分支和原机`/home/guagua/migration-20261117/offline/`仍保留，但不再作为必需迁移步骤。本次没有删除它们，也没有删除原机项目。
 
-SuperMimic评估报告是保存时点的部分结果，覆盖范围以轻量分支`latest-evaluation/snapshot.json`为准。最终结果可之后用`refresh_evaluation.py`补取；不需要为了搬运模型而等待。
+SuperMimic的81检查点×40动作完整评估已补齐，最终检查点在当前40段训练动作上成功40/40；该结果不等于新动作泛化。详细进度、失败边界和下一步实验见上方进度报告，原始汇总和逐动作数据在轻量分支`latest-evaluation/`。
