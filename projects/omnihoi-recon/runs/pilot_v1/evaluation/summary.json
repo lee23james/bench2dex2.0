@@ -1,0 +1,108 @@
+{
+  "source_frames": [
+    80,
+    120,
+    145,
+    160,
+    200,
+    240,
+    270,
+    300,
+    324
+  ],
+  "methods": {
+    "legacy": {
+      "hand_visible_iou_median": 0.8403833217795731,
+      "object_visible_iou_median": 0.7537095249609813,
+      "max_sample_penetration_mm_median": 0.0,
+      "max_sample_penetration_mm_worst": 0.0,
+      "penetration_over_1mm_handframes": 0,
+      "penetrating_face_area_mm2_median": 0.0,
+      "closest_tip_gap_mm_median": 2.1504878131620155,
+      "crossing_fingers_total": 0,
+      "pixel_motion_median": 54.475538677089844
+    },
+    "selected": {
+      "hand_visible_iou_median": 0.6636787369122765,
+      "object_visible_iou_median": 0.7026643385631917,
+      "max_sample_penetration_mm_median": 0.0,
+      "max_sample_penetration_mm_worst": 5.166461052663554,
+      "penetration_over_1mm_handframes": 3,
+      "penetrating_face_area_mm2_median": 0.0,
+      "closest_tip_gap_mm_median": 10.730184151166643,
+      "crossing_fingers_total": 4,
+      "pixel_motion_median": 24.3020603867634
+    },
+    "raw": {
+      "hand_visible_iou_median": 0.6914157294124882,
+      "object_visible_iou_median": 0.6720095995958065,
+      "max_sample_penetration_mm_median": 1.1987184872865195,
+      "max_sample_penetration_mm_worst": 7.900706938195574,
+      "penetration_over_1mm_handframes": 10,
+      "penetrating_face_area_mm2_median": 66.74022290339352,
+      "closest_tip_gap_mm_median": 3.848319979649852,
+      "crossing_fingers_total": 12,
+      "pixel_motion_median": 0.0
+    },
+    "unweighted": {
+      "hand_visible_iou_median": 0.6292996268246827,
+      "object_visible_iou_median": 0.688079111989088,
+      "max_sample_penetration_mm_median": 0.0,
+      "max_sample_penetration_mm_worst": 4.99845584915006,
+      "penetration_over_1mm_handframes": 8,
+      "penetrating_face_area_mm2_median": 0.0,
+      "closest_tip_gap_mm_median": 6.1264873613014394,
+      "crossing_fingers_total": 12,
+      "pixel_motion_median": 55.040852313553145
+    },
+    "dense": {
+      "hand_visible_iou_median": 0.6030657142229376,
+      "object_visible_iou_median": 0.6867407659534512,
+      "max_sample_penetration_mm_median": 1.45972913864769,
+      "max_sample_penetration_mm_worst": 7.07561090697162,
+      "penetration_over_1mm_handframes": 9,
+      "penetrating_face_area_mm2_median": 62.38807076058182,
+      "closest_tip_gap_mm_median": 4.641934934564803,
+      "crossing_fingers_total": 14,
+      "pixel_motion_median": 57.11935018476382
+    },
+    "trusted": {
+      "hand_visible_iou_median": 0.6900084486381616,
+      "object_visible_iou_median": 0.6730494751866214,
+      "max_sample_penetration_mm_median": 0.2595128462425408,
+      "max_sample_penetration_mm_worst": 7.971212937542105,
+      "penetration_over_1mm_handframes": 8,
+      "penetrating_face_area_mm2_median": 6.3433343126320585,
+      "closest_tip_gap_mm_median": 6.194267202177819,
+      "crossing_fingers_total": 12,
+      "pixel_motion_median": 1.106196605649728
+    },
+    "refined_dense": {
+      "hand_visible_iou_median": 0.5441842081324931,
+      "object_visible_iou_median": 0.6841349517065328,
+      "max_sample_penetration_mm_median": 0.0,
+      "max_sample_penetration_mm_worst": 0.6810756120882405,
+      "penetration_over_1mm_handframes": 0,
+      "penetrating_face_area_mm2_median": 0.0,
+      "closest_tip_gap_mm_median": 7.1084797928172065,
+      "crossing_fingers_total": 1,
+      "pixel_motion_median": 69.30263359965707
+    },
+    "refined_trusted": {
+      "hand_visible_iou_median": 0.6925923942191969,
+      "object_visible_iou_median": 0.673653603034134,
+      "max_sample_penetration_mm_median": 0.0,
+      "max_sample_penetration_mm_worst": 7.914950857288602,
+      "penetration_over_1mm_handframes": 7,
+      "penetrating_face_area_mm2_median": 0.0,
+      "closest_tip_gap_mm_median": 14.217784511024906,
+      "crossing_fingers_total": 7,
+      "pixel_motion_median": 2.055431082712488
+    }
+  },
+  "limitations": [
+    "Shared SAM3 observations are not ground truth or independent of all fitting.",
+    "No continuous collision-free guarantee or measured 3D accuracy.",
+    "Initial object/table gauge is an approximation; table is not independently calibrated."
+  ]
+}

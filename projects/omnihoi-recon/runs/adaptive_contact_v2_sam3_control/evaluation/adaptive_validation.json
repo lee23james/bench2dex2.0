@@ -1,0 +1,390 @@
+{
+  "status": "integrity_and_timebase_passed_not_quality_acceptance",
+  "source_frames": 245,
+  "video_fps": 30,
+  "seconds": 8.166666666666666,
+  "keys_per_hand": [
+    49,
+    49
+  ],
+  "interpolated_per_hand": [
+    196,
+    196
+  ],
+  "actually_refined_key_handframes": 70,
+  "gated_out_key_handframes": 28,
+  "keyframe_projection_rollbacks": 31,
+  "enclosure_nonzero_samples": 482,
+  "enclosure_exponent_capped_samples": 0,
+  "enclosure_degenerate_hulls": 0,
+  "MANO_roundtrip": {
+    "previous": {
+      "vertices_max_m": 8.940696716308594e-08,
+      "joints_max_m": 5.960464477539063e-08
+    },
+    "coarse": {
+      "vertices_max_m": 0.0,
+      "joints_max_m": 0.0
+    },
+    "keyframe_optimized": {
+      "vertices_max_m": 5.960464477539063e-08,
+      "joints_max_m": 4.470348358154297e-08
+    },
+    "adaptive": {
+      "vertices_max_m": 0.0,
+      "joints_max_m": 0.0
+    }
+  },
+  "motion": {
+    "previous": {
+      "camera_joint_step_mm_p50_p95_max": [
+        2.383586883544922,
+        19.895651817321774,
+        85.60684967041016
+      ],
+      "camera_wrist_step_mm_p50_p95_max": [
+        1.7343398332595825,
+        17.222951793670653,
+        69.28943634033203
+      ],
+      "root_relative_joint_second_difference_mm_p50_p95_max": [
+        2.6164674758911133,
+        13.676594495773315,
+        75.83850860595703
+      ],
+      "projected_joint_step_px_p50_p95_max": [
+        3.260232078559853,
+        19.042250414581048,
+        181.18127262339988
+      ],
+      "largest_steps": [
+        {
+          "hand_index": 0,
+          "source_frame_before": 322,
+          "source_frame_after": 323,
+          "mean_joint_step_mm": 78.41860961914062
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 321,
+          "source_frame_after": 322,
+          "mean_joint_step_mm": 57.140380859375
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 320,
+          "source_frame_after": 321,
+          "mean_joint_step_mm": 51.97816848754883
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 97,
+          "source_frame_after": 98,
+          "mean_joint_step_mm": 38.75042724609375
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 113,
+          "source_frame_after": 114,
+          "mean_joint_step_mm": 37.46973419189453
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 144,
+          "source_frame_after": 145,
+          "mean_joint_step_mm": 45.65498733520508
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 154,
+          "source_frame_after": 155,
+          "mean_joint_step_mm": 38.29945373535156
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 208,
+          "source_frame_after": 209,
+          "mean_joint_step_mm": 37.34210968017578
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 316,
+          "source_frame_after": 317,
+          "mean_joint_step_mm": 30.46932029724121
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 209,
+          "source_frame_after": 210,
+          "mean_joint_step_mm": 25.23894691467285
+        }
+      ],
+      "caution": "Descriptive per-frame differences contain actual motion and monocular scale/pose ambiguity; not a 3D accuracy or pure jitter metric."
+    },
+    "coarse": {
+      "camera_joint_step_mm_p50_p95_max": [
+        0.8403851091861725,
+        7.282035923004148,
+        21.880142211914062
+      ],
+      "camera_wrist_step_mm_p50_p95_max": [
+        0.6573878228664398,
+        6.4383451461791905,
+        21.880142211914062
+      ],
+      "root_relative_joint_second_difference_mm_p50_p95_max": [
+        0.3476610332727432,
+        1.68339404463768,
+        8.349119186401367
+      ],
+      "projected_joint_step_px_p50_p95_max": [
+        1.2871262105210532,
+        15.199678004510993,
+        49.20393760781142
+      ],
+      "largest_steps": [
+        {
+          "hand_index": 0,
+          "source_frame_before": 322,
+          "source_frame_after": 323,
+          "mean_joint_step_mm": 15.1763334274292
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 321,
+          "source_frame_after": 322,
+          "mean_joint_step_mm": 14.730196952819824
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 320,
+          "source_frame_after": 321,
+          "mean_joint_step_mm": 11.956940650939941
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 323,
+          "source_frame_after": 324,
+          "mean_joint_step_mm": 11.237741470336914
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 319,
+          "source_frame_after": 320,
+          "mean_joint_step_mm": 8.956929206848145
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 143,
+          "source_frame_after": 144,
+          "mean_joint_step_mm": 14.476110458374023
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 144,
+          "source_frame_after": 145,
+          "mean_joint_step_mm": 14.46740436553955
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 145,
+          "source_frame_after": 146,
+          "mean_joint_step_mm": 12.529252052307129
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 142,
+          "source_frame_after": 143,
+          "mean_joint_step_mm": 12.520727157592773
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 141,
+          "source_frame_after": 142,
+          "mean_joint_step_mm": 11.038302421569824
+        }
+      ],
+      "caution": "Descriptive per-frame differences contain actual motion and monocular scale/pose ambiguity; not a 3D accuracy or pure jitter metric."
+    },
+    "keyframe_optimized": {
+      "camera_joint_step_mm_p50_p95_max": [
+        1.010606288909912,
+        15.957756853103636,
+        35.78459167480469
+      ],
+      "camera_wrist_step_mm_p50_p95_max": [
+        0.7728648483753204,
+        16.115036106109613,
+        21.880142211914062
+      ],
+      "root_relative_joint_second_difference_mm_p50_p95_max": [
+        0.4593549817800522,
+        8.932503461837769,
+        49.76310729980469
+      ],
+      "projected_joint_step_px_p50_p95_max": [
+        1.5706188547641604,
+        15.501777105880029,
+        49.20393760781142
+      ],
+      "largest_steps": [
+        {
+          "hand_index": 0,
+          "source_frame_before": 89,
+          "source_frame_after": 90,
+          "mean_joint_step_mm": 20.988239288330078
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 90,
+          "source_frame_after": 91,
+          "mean_joint_step_mm": 19.509037017822266
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 111,
+          "source_frame_after": 112,
+          "mean_joint_step_mm": 19.465106964111328
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 82,
+          "source_frame_after": 83,
+          "mean_joint_step_mm": 19.43193817138672
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 112,
+          "source_frame_after": 113,
+          "mean_joint_step_mm": 19.11479949951172
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 152,
+          "source_frame_after": 153,
+          "mean_joint_step_mm": 19.40006446838379
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 161,
+          "source_frame_after": 162,
+          "mean_joint_step_mm": 17.48253059387207
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 166,
+          "source_frame_after": 167,
+          "mean_joint_step_mm": 16.430316925048828
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 205,
+          "source_frame_after": 206,
+          "mean_joint_step_mm": 15.958185195922852
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 209,
+          "source_frame_after": 210,
+          "mean_joint_step_mm": 15.856337547302246
+        }
+      ],
+      "caution": "Descriptive per-frame differences contain actual motion and monocular scale/pose ambiguity; not a 3D accuracy or pure jitter metric."
+    },
+    "adaptive": {
+      "camera_joint_step_mm_p50_p95_max": [
+        0.8210058510303497,
+        8.525432491302483,
+        20.51626205444336
+      ],
+      "camera_wrist_step_mm_p50_p95_max": [
+        0.6914691925048828,
+        7.337997364997862,
+        20.51626205444336
+      ],
+      "root_relative_joint_second_difference_mm_p50_p95_max": [
+        0.042600369080901146,
+        2.035758852958679,
+        18.46840476989746
+      ],
+      "projected_joint_step_px_p50_p95_max": [
+        1.2346066158480804,
+        15.210203600437453,
+        47.40241529010025
+      ],
+      "largest_steps": [
+        {
+          "hand_index": 0,
+          "source_frame_before": 322,
+          "source_frame_after": 323,
+          "mean_joint_step_mm": 14.289909362792969
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 321,
+          "source_frame_after": 322,
+          "mean_joint_step_mm": 13.730047225952148
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 320,
+          "source_frame_after": 321,
+          "mean_joint_step_mm": 12.976786613464355
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 323,
+          "source_frame_after": 324,
+          "mean_joint_step_mm": 12.211627960205078
+        },
+        {
+          "hand_index": 0,
+          "source_frame_before": 84,
+          "source_frame_after": 85,
+          "mean_joint_step_mm": 10.370393753051758
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 143,
+          "source_frame_after": 144,
+          "mean_joint_step_mm": 12.750931739807129
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 142,
+          "source_frame_after": 143,
+          "mean_joint_step_mm": 12.591827392578125
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 141,
+          "source_frame_after": 142,
+          "mean_joint_step_mm": 12.314908981323242
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 144,
+          "source_frame_after": 145,
+          "mean_joint_step_mm": 12.176529884338379
+        },
+        {
+          "hand_index": 1,
+          "source_frame_before": 154,
+          "source_frame_after": 155,
+          "mean_joint_step_mm": 12.148167610168457
+        }
+      ],
+      "caution": "Descriptive per-frame differences contain actual motion and monocular scale/pose ambiguity; not a 3D accuracy or pure jitter metric."
+    }
+  },
+  "baseline_promoted": false,
+  "cache_origin": "/home/guagua/omnihoi-recon/runs/continuous_v1",
+  "SAM3_1_used": false,
+  "SAM3D_FoundationPose_used_for_this_hand_result": false,
+  "limitations": [
+    "source video unchanged; reused previous fresh MoGe/WiLoR cache, not newly inferred",
+    "CAD object still sparse-fit/interpolated; no new articulated object tracking",
+    "interpolation can reintroduce collisions between optimized keys",
+    "no ground truth, no collision-free proof; smoothness is not accuracy"
+  ]
+}

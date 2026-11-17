@@ -1,0 +1,14 @@
+{
+  "network": "Official rolpotamias/WiLoR FP32, no layer dropping",
+  "checkpoint_sha256": "3e97aafc7dd08d883a4cc5a027df61fdb6fda6136dbd1319405413862ada6bb2",
+  "source_video": "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov",
+  "frame_range": [
+    80,
+    324
+  ],
+  "intrinsics": "Shared frozen camera for controlled comparison; not measured calibration",
+  "identity": "shared SAM3 masks; detection and fallback boxes logged",
+  "missing_state_keys": [],
+  "unexpected_state_keys": [],
+  "seconds": 17.14823842048645
+}

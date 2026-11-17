@@ -1,0 +1,290 @@
+{
+  "association": [
+    {
+      "point": 32,
+      "accepted": true,
+      "body": "base",
+      "body_index": 0,
+      "local_xyz_m": [
+        0.08079967067353958,
+        -0.006262767196376529,
+        0.009999999776482575
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 33,
+      "accepted": true,
+      "body": "tray",
+      "body_index": 2,
+      "local_xyz_m": [
+        -0.021005169664844663,
+        -0.017454369349959087,
+        0.009800000116229057
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 34,
+      "accepted": true,
+      "body": "arm",
+      "body_index": 1,
+      "local_xyz_m": [
+        0.05242185749064489,
+        -0.011260123965152719,
+        -0.005699059422803021
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 35,
+      "accepted": false,
+      "reason": "no CAD ray hit within 6 pixels"
+    },
+    {
+      "point": 36,
+      "accepted": true,
+      "body": "base",
+      "body_index": 0,
+      "local_xyz_m": [
+        0.02050000056624421,
+        -0.021456044691560372,
+        0.016247330999474473
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 37,
+      "accepted": false,
+      "reason": "no CAD ray hit within 6 pixels"
+    },
+    {
+      "point": 38,
+      "accepted": true,
+      "body": "base",
+      "body_index": 0,
+      "local_xyz_m": [
+        0.10751854083367404,
+        0.030134543159797855,
+        0.009999999776482589
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 39,
+      "accepted": true,
+      "body": "tray",
+      "body_index": 2,
+      "local_xyz_m": [
+        0.01721944079887244,
+        -0.011819306273311375,
+        0.00960000045597556
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 40,
+      "accepted": true,
+      "body": "base",
+      "body_index": 0,
+      "local_xyz_m": [
+        0.020500000566244236,
+        0.021639413144961123,
+        0.015490495482257755
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 41,
+      "accepted": true,
+      "body": "tray",
+      "body_index": 2,
+      "local_xyz_m": [
+        0.040809855012556295,
+        0.012887444934693904,
+        0.00960700781522672
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 42,
+      "accepted": true,
+      "body": "tray",
+      "body_index": 2,
+      "local_xyz_m": [
+        -0.007948868507719985,
+        0.016395701068383894,
+        0.009600000455975505
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 43,
+      "accepted": true,
+      "body": "base",
+      "body_index": 0,
+      "local_xyz_m": [
+        0.07145032559151798,
+        -0.034937115109886424,
+        0.008922910746457145
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 44,
+      "accepted": true,
+      "body": "tray",
+      "body_index": 2,
+      "local_xyz_m": [
+        0.0748220836739012,
+        0.001183865446896859,
+        0.009705449735770644
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 45,
+      "accepted": true,
+      "body": "base",
+      "body_index": 0,
+      "local_xyz_m": [
+        0.07272005616340152,
+        0.03425494599404469,
+        0.009999999776482575
+      ],
+      "anchor_pixel_offset": 3
+    },
+    {
+      "point": 46,
+      "accepted": true,
+      "body": "arm",
+      "body_index": 1,
+      "local_xyz_m": [
+        0.023004836204409018,
+        -0.011613703822564353,
+        -0.005066761224393368
+      ],
+      "anchor_pixel_offset": 0
+    },
+    {
+      "point": 47,
+      "accepted": true,
+      "body": "base",
+      "body_index": 0,
+      "local_xyz_m": [
+        0.10987948803159864,
+        -0.006092357163326734,
+        0.008941781544057066
+      ],
+      "anchor_pixel_offset": 0
+    }
+  ],
+  "history": [
+    {
+      "iteration": 0,
+      "loss": 1.8516982793807983,
+      "track_loss": 1.1917392015457153,
+      "contact_loss": 1.845014214515686
+    },
+    {
+      "iteration": 100,
+      "loss": 1.3922317028045654,
+      "track_loss": 1.0902584791183472,
+      "contact_loss": 0.8741797804832458
+    },
+    {
+      "iteration": 200,
+      "loss": 1.3687533140182495,
+      "track_loss": 1.0658842325210571,
+      "contact_loss": 0.8771052956581116
+    },
+    {
+      "iteration": 300,
+      "loss": 1.3643711805343628,
+      "track_loss": 1.059863805770874,
+      "contact_loss": 0.8793002963066101
+    },
+    {
+      "iteration": 400,
+      "loss": 1.366251826286316,
+      "track_loss": 1.0583770275115967,
+      "contact_loss": 0.8788639307022095
+    },
+    {
+      "iteration": 500,
+      "loss": 1.3656567335128784,
+      "track_loss": 1.0578248500823975,
+      "contact_loss": 0.8785274624824524
+    }
+  ],
+  "track_diagnostics": {
+    "initial": {
+      "base": {
+        "visible_residual_count": 1368,
+        "median_p95_error_px": [
+          3.485201120376587,
+          13.024507188796996
+        ]
+      },
+      "arm": {
+        "visible_residual_count": 340,
+        "median_p95_error_px": [
+          5.874017953872681,
+          16.82102918624878
+        ]
+      },
+      "tray": {
+        "visible_residual_count": 849,
+        "median_p95_error_px": [
+          8.443941116333008,
+          28.847367477416988
+        ]
+      }
+    },
+    "fitted": {
+      "base": {
+        "visible_residual_count": 1368,
+        "median_p95_error_px": [
+          3.485201120376587,
+          13.024507188796996
+        ]
+      },
+      "arm": {
+        "visible_residual_count": 340,
+        "median_p95_error_px": [
+          4.548778295516968,
+          12.63662052154541
+        ]
+      },
+      "tray": {
+        "visible_residual_count": 849,
+        "median_p95_error_px": [
+          9.202197074890137,
+          23.845196533203076
+        ]
+      }
+    }
+  },
+  "body_counts": {
+    "base": 7,
+    "arm": 2,
+    "tray": 5
+  },
+  "median_joint_change_deg": [
+    0.9427759449614576,
+    0.8723513010477453
+  ],
+  "max_joint_change_deg": [
+    7.993903391690722,
+    5.484422306500167
+  ],
+  "contact_pairs": 653,
+  "limitations": [
+    "Fixed estimated camera/base and CAD dimensions.",
+    "Correspondences inferred from anchor-frame CAD ray intersections.",
+    "Hooks excluded.",
+    "Contact nearest surfaces and phase labels are hypotheses.",
+    "Sparse visibility cannot prove hidden articulation.",
+    "Legacy feature diagnostics refer to source track; no claim of held-out accuracy."
+  ]
+}

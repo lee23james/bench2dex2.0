@@ -1,0 +1,18 @@
+{
+  "method": "actual SAM3D generation with externally supplied pointmap",
+  "frame": 240,
+  "seed": 7,
+  "seconds": 23.32357931137085,
+  "depth": "MoGe-2 monocular prediction; shared intrinsics; no sensor depth",
+  "depth_frames": [
+    240,
+    243
+  ],
+  "depth_weight_hi": 0.0,
+  "mesh_vertices": 200006,
+  "mesh_faces": 399992,
+  "scope": "Single-frame rigid whole stand. No hinge recovery or FoundationPose motion is claimed.",
+  "mesh_postprocess": false,
+  "texture_baking": false,
+  "checkpoint_root": "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf"
+}

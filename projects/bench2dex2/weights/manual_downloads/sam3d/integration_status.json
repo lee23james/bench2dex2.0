@@ -1,0 +1,89 @@
+{
+  "checkpoint_root": "/home/guagua/bench2dex2/weights/manual_downloads/sam3d/checkpoints",
+  "modules": {
+    "sam-3d-objects": {
+      "commit": "875b010016f4c86936985b74ffcd7230e6979d02",
+      "linked_files": [
+        "ss_encoder.safetensors",
+        "ss_decoder.yaml",
+        "ss_decoder.ckpt",
+        "slat_decoder_gs.ckpt",
+        "slat_encoder.ckpt",
+        "slat_decoder_gs.yaml",
+        "ss_encoder.yaml",
+        "slat_decoder_mesh.pt",
+        "slat_decoder_gs_4.ckpt",
+        "ss_generator.ckpt",
+        "slat_encoder.yaml",
+        "slat_decoder_gs_4.yaml",
+        "ss_generator.yaml",
+        "slat_decoder_mesh.ckpt",
+        "slat_decoder_mesh.yaml",
+        "ss_encoder.ckpt",
+        "slat_generator.yaml",
+        "pipeline.yaml",
+        "slat_generator.ckpt"
+      ],
+      "preserved_repository_configs": [],
+      "pipeline_file_references_validated": {
+        "ss_generator_config_path": "ss_generator.yaml",
+        "ss_generator_ckpt_path": "ss_generator.ckpt",
+        "slat_generator_config_path": "slat_generator.yaml",
+        "slat_generator_ckpt_path": "slat_generator.ckpt",
+        "ss_decoder_config_path": "ss_decoder.yaml",
+        "ss_decoder_ckpt_path": "ss_decoder.ckpt",
+        "slat_decoder_gs_config_path": "slat_decoder_gs.yaml",
+        "slat_decoder_gs_ckpt_path": "slat_decoder_gs.ckpt",
+        "slat_decoder_gs_4_config_path": "slat_decoder_gs_4.yaml",
+        "slat_decoder_gs_4_ckpt_path": "slat_decoder_gs_4.ckpt",
+        "slat_decoder_mesh_config_path": "slat_decoder_mesh.yaml",
+        "slat_decoder_mesh_ckpt_path": "slat_decoder_mesh.ckpt"
+      }
+    },
+    "Fast-SAM3D": {
+      "commit": "823d4784dbf73a9a58ca8b2384dee1eaf8fc1c6b",
+      "linked_files": [
+        "ss_encoder.safetensors",
+        "ss_decoder.ckpt",
+        "slat_decoder_gs.ckpt",
+        "slat_encoder.ckpt",
+        "slat_decoder_mesh.pt",
+        "slat_decoder_gs_4.ckpt",
+        "ss_generator.ckpt",
+        "slat_encoder.yaml",
+        "slat_decoder_mesh.ckpt",
+        "ss_encoder.ckpt",
+        "slat_generator.ckpt"
+      ],
+      "preserved_repository_configs": [
+        "ss_decoder.yaml",
+        "slat_decoder_gs.yaml",
+        "ss_encoder.yaml",
+        "slat_decoder_gs_4.yaml",
+        "ss_generator.yaml",
+        "slat_decoder_mesh.yaml",
+        "slat_generator.yaml",
+        "pipeline.yaml"
+      ],
+      "pipeline_file_references_validated": {
+        "ss_generator_config_path": "ss_generator.yaml",
+        "ss_generator_ckpt_path": "ss_generator.ckpt",
+        "slat_generator_config_path": "slat_generator.yaml",
+        "slat_generator_ckpt_path": "slat_generator.ckpt",
+        "ss_decoder_config_path": "ss_decoder.yaml",
+        "ss_decoder_ckpt_path": "ss_decoder.ckpt",
+        "slat_decoder_gs_config_path": "slat_decoder_gs.yaml",
+        "slat_decoder_gs_ckpt_path": "slat_decoder_gs.ckpt",
+        "slat_decoder_gs_4_config_path": "slat_decoder_gs_4.yaml",
+        "slat_decoder_gs_4_ckpt_path": "slat_decoder_gs_4.ckpt",
+        "slat_decoder_mesh_config_path": "slat_decoder_mesh.yaml",
+        "slat_decoder_mesh_ckpt_path": "slat_decoder_mesh.ckpt"
+      }
+    }
+  },
+  "extra_runtime_models": [
+    "dinov2_vitl14_reg",
+    "Ruicheng/moge-vitl"
+  ],
+  "inference_status": "not run"
+}

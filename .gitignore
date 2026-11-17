@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+!.env.template
+.venv*/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.pkl
+*.ckpt
+*.safetensors
+*.onnx

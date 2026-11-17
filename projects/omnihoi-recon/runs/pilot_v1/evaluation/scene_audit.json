@@ -1,0 +1,132 @@
+{
+  "table_pointmap_vs_new_CAD_gauge": [
+    {
+      "source_frame_idx": 80,
+      "angle_to_assumed_table_up_deg": 2.821241650280217,
+      "height_p05_p50_p95_mm": [
+        4.226321769451003,
+        6.597306387779903,
+        9.441874354842934
+      ],
+      "plane_rms_mm": 0.5875214854169291
+    },
+    {
+      "source_frame_idx": 120,
+      "angle_to_assumed_table_up_deg": 2.8003505991988833,
+      "height_p05_p50_p95_mm": [
+        3.788442888581312,
+        7.279400918879187,
+        9.564435914771293
+      ],
+      "plane_rms_mm": 0.4341017036296922
+    },
+    {
+      "source_frame_idx": 145,
+      "angle_to_assumed_table_up_deg": 2.7755747461316465,
+      "height_p05_p50_p95_mm": [
+        4.7142788168561705,
+        6.3367930893060285,
+        9.54020072972164
+      ],
+      "plane_rms_mm": 0.06464613777386523
+    },
+    {
+      "source_frame_idx": 160,
+      "angle_to_assumed_table_up_deg": 2.838609191178828,
+      "height_p05_p50_p95_mm": [
+        4.566183728189174,
+        6.264092132926197,
+        9.468932682398663
+      ],
+      "plane_rms_mm": 0.07169466243646257
+    },
+    {
+      "source_frame_idx": 200,
+      "angle_to_assumed_table_up_deg": 2.738391336097446,
+      "height_p05_p50_p95_mm": [
+        4.608302417120227,
+        6.322846878587404,
+        9.46184307284753
+      ],
+      "plane_rms_mm": 0.0643801197601386
+    },
+    {
+      "source_frame_idx": 240,
+      "angle_to_assumed_table_up_deg": 2.7006905640278913,
+      "height_p05_p50_p95_mm": [
+        4.686930021468844,
+        6.2682332432614505,
+        9.484387076945131
+      ],
+      "plane_rms_mm": 0.1053757856768157
+    },
+    {
+      "source_frame_idx": 270,
+      "angle_to_assumed_table_up_deg": 2.744497244377409,
+      "height_p05_p50_p95_mm": [
+        4.712278255969965,
+        6.316775390629845,
+        9.501181136693232
+      ],
+      "plane_rms_mm": 0.10330098897349332
+    },
+    {
+      "source_frame_idx": 300,
+      "angle_to_assumed_table_up_deg": 2.746283201389782,
+      "height_p05_p50_p95_mm": [
+        4.726730395457829,
+        6.26333148864619,
+        9.490689835202017
+      ],
+      "plane_rms_mm": 0.10943092501363993
+    },
+    {
+      "source_frame_idx": 324,
+      "angle_to_assumed_table_up_deg": 2.798147667626764,
+      "height_p05_p50_p95_mm": [
+        4.515792309543837,
+        6.4240043570381875,
+        9.462758923730762
+      ],
+      "plane_rms_mm": 0.07073907022131501
+    }
+  ],
+  "object_2d_unused_by_new_fit": [
+    {
+      "source_frame_idx": 185,
+      "errors_px": {
+        "shoulder_neg": 15.313246554740063,
+        "shoulder_pos": 9.083442056903705,
+        "bottom_neg": 10.627257972724948,
+        "bottom_pos": 4.897948657210622,
+        "hook_neg": 22.73317890089284
+      },
+      "median_error_px": 10.627257972724948
+    },
+    {
+      "source_frame_idx": 270,
+      "errors_px": {
+        "shoulder_neg": 11.145930178092351,
+        "shoulder_pos": 23.018964382000284,
+        "bottom_neg": 4.647964097780616,
+        "bottom_pos": 7.908596828352869,
+        "hook_neg": 7.82459746257629
+      },
+      "median_error_px": 7.908596828352869
+    },
+    {
+      "source_frame_idx": 170,
+      "errors_px": {
+        "shoulder_neg": 16.330226079269526,
+        "shoulder_pos": 11.168490591489062,
+        "bottom_neg": 7.77131699199809,
+        "bottom_pos": 1.6660979738340334,
+        "hook_neg": 16.99869965053187
+      },
+      "median_error_px": 11.168490591489062
+    }
+  ],
+  "caution": "Same shared monocular pointmap and approximate manual 2D observations; not independent metric validation.",
+  "base_static": true,
+  "camera_calibrated": false
+}

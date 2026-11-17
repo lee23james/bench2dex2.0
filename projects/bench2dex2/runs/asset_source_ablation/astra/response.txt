@@ -1,0 +1,31 @@
+{
+  "base_length": 115,
+  "base_width": 72,
+  "base_thickness": 6,
+  "base_corner_radius": 8,
+  "lower_pivot_from_rear": 8,
+  "lower_pivot_height": 16,
+  "arm_hinge_distance": 120,
+  "arm_width": 24,
+  "arm_thickness": 11,
+  "hinge_radius": 6.5,
+  "hinge_barrel_width": 47,
+  "tray_width": 75,
+  "tray_length": 102,
+  "tray_thickness": 3,
+  "tray_corner_radius": 9,
+  "tray_neck_width": 38,
+  "tray_neck_length": 31,
+  "upper_axis_from_tray_bottom": 73,
+  "hook_width": 18,
+  "hook_reach": 19,
+  "hook_lip_height": 5,
+  "folded_arm_elevation_deg": 1,
+  "notes": [
+    "All lengths are in mm. The 115 mm base length is a desktop phone stand size prior. The photos provide proportions but no absolute scale.",
+    "Use three rigid links with parallel hinge axes running across the base width. Arm length is measured axis to axis. Lower pivot height is measured from the base underside. Barrel width spans the full hinge assembly.",
+    "Measure the tray from the bottom of the narrow neck to the broad top edge. The shoulders begin 31 mm up from the bottom. The upper hinge sits behind the face, with its axis projected 73 mm up from the bottom along the tray.",
+    "In the folded pose the arm points toward the base front, almost parallel to the base. The tray neck points back toward the rear hinge, leaving 29 mm of broad face extending forward past the upper axis.",
+    "The arm appears telescopic and the hook roots may pivot. For a three-link reconstruction, use the photographed arm extension and attach both hooks to the tray. Hook width is per hook, and reach is measured outward from the tray face."
+  ]
+}

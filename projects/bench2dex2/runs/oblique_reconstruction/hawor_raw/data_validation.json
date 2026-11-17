@@ -1,0 +1,55 @@
+{
+  "schema_and_numerical_checks_passed": true,
+  "frames": 245,
+  "first_last": [
+    80,
+    324
+  ],
+  "duplicate_source_frames": 0,
+  "timestamps_match_same_video_tracker": true,
+  "camera_K": [
+    [
+      757.166015625,
+      0.0,
+      479.5
+    ],
+    [
+      0.0,
+      757.166015625,
+      269.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "valid_frames_by_slot": [
+    245,
+    245
+  ],
+  "bbox_observed_counts": [
+    237,
+    245
+  ],
+  "bbox_interpolated_counts": [
+    8,
+    0
+  ],
+  "primary_interaction_frames": [
+    85,
+    309
+  ],
+  "primary_interaction_detection_counts": [
+    225,
+    225
+  ],
+  "last_window_real_frames": [
+    320,
+    324
+  ],
+  "last_window_padding_count": 11,
+  "padding_note": "Repeated last frame used only inside 16-frame network input; no duplicate rows written to output.",
+  "image_boundary_cropping_exceptions": 0,
+  "validity_semantics": "finite and positive-Z surfaces; accuracy, hand-object contact, and occluded truth unvalidated"
+}

@@ -1,0 +1,18 @@
+# Install torch/torchvision separately from https://download.pytorch.org/whl/cu128:
+# torch==2.10.0 torchvision==0.25.0 (Python 3.12)
+# Then install the pinned source checkout with: uv pip install --python
+# .venv-sam31/bin/python -e third_party/sam3 -r envs/sam31-requirements.txt
+# Official sam3 commit: eef6839bcfc3458dd52ea80535dc6bd62aea86b1
+# pkg_resources is used by this official commit and was removed in setuptools 81.
+setuptools<81
+av
+opencv-python-headless<4.12
+einops
+pycocotools
+# sam3 pins numpy<2, so use SciPy/scikit-image builds that support NumPy 1.26.
+scipy>=1.13,<1.16
+# decord/torchcodec are only imported for video-FILE loading; this run uses an
+# image folder, so they are deliberately not required.
+hydra-core
+psutil
+scikit-image>=0.24,<0.26

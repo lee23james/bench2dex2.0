@@ -1,0 +1,44 @@
+{
+  "native_hands": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/hawor/upstream_meshes_camera.npz",
+  "native_hands_sha256": "c05e09af36f3bd2267ee671dce331774c76e2f24fb43b9c0035cd480e93ecf26",
+  "reference_video": "/home/guagua/bench2dex2/runs/hoi_method_comparison/individual_videos/01_native_hawor_mano.mp4",
+  "reference_video_sha256": "e4521eb43256c4124f35c856c007c8c0d8c6e7c925c26b6b3d8575c447ddfd4c",
+  "inference": {
+    "v2": {
+      "manifest": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v2/inference.json",
+      "sha256": "17f8229234da03f9d74e24dbf8ca368b50139e4338ae1bcd21452f33984ea6d0",
+      "identity": {
+        "model": "v2",
+        "profile": "v2",
+        "weights_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+        "num_tokens": 2500,
+        "refine_steps": 0,
+        "force_projection": false,
+        "use_fp16": true,
+        "apply_mask": true,
+        "fov_prior": null,
+        "save_step0": false,
+        "rgb_source": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+        "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b"
+      }
+    },
+    "v3_default": {
+      "manifest": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3_default/inference.json",
+      "sha256": "9809b386c1c0076151756da630c8f18653ea4887bf53a7a4fe0afde5342c60c4",
+      "identity": {
+        "model": "v3",
+        "profile": "v3_default",
+        "weights_sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925",
+        "num_tokens": 3600,
+        "refine_steps": 3,
+        "force_projection": false,
+        "use_fp16": true,
+        "apply_mask": true,
+        "fov_prior": null,
+        "save_step0": false,
+        "rgb_source": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+        "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b"
+      }
+    }
+  }
+}

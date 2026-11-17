@@ -1,0 +1,51 @@
+{
+  "gravity": "actual GeoCalib on source frame80 only",
+  "source_frame": 80,
+  "table_rectangle_xyxy": [
+    740,
+    420,
+    940,
+    525
+  ],
+  "table_depth": "inferred monocular MoGe-2, not measured RGB-D",
+  "plane_normal_camera": [
+    0.01622924623165061,
+    -0.9761667868072944,
+    -0.2164139919253718
+  ],
+  "plane_point_camera": [
+    0.1171751454773975,
+    0.06505847098338169,
+    0.24634194528843675
+  ],
+  "ransac_inlier_fraction": 1.0,
+  "gravity_to_table_normal_degrees": 3.318947649085938,
+  "world_T_camera": [
+    [
+      0.9998935265226067,
+      0.011112663021099737,
+      -0.009457501718985793,
+      -0.11555586292587709
+    ],
+    [
+      0.011112663021099737,
+      -0.1598313725060313,
+      0.9870817803421446,
+      -0.23406338912397825
+    ],
+    [
+      0.009457501718985793,
+      -0.9870817803421446,
+      -0.15993784598342453,
+      0.10250924732963845
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "applies_to": "all hand vertices/joints and all independently tracked object poses",
+  "no_CAD_input": true
+}

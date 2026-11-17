@@ -1,0 +1,13 @@
+{
+  "repo": "facebook/sam3.1",
+  "revision": "daa63191845a41281374e725f4c9e51c7a824460",
+  "filename": "sam3.1_multiplex.pt",
+  "local_HF_credentials_available": false,
+  "SAM3_1_inference_executed": false,
+  "minimum_runtime": "Python >=3.12; Torch >=2.7; latest official sam3 source",
+  "fallback_used": false,
+  "status": "blocked_weights_unavailable",
+  "http_status": 401,
+  "error_type": "GatedRepoError",
+  "action": "Obtain official model access, then log in locally with hf auth login; do not send tokens in chat. Or pass --checkpoint /path/to/sam3.1_multiplex.pt."
+}

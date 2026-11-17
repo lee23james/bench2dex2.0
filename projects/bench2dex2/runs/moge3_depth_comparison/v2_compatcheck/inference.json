@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "model": "v2",
+    "profile": "v2_compatcheck",
+    "weights_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+    "num_tokens": 2500,
+    "refine_steps": 0,
+    "force_projection": false,
+    "use_fp16": true,
+    "apply_mask": true,
+    "fov_prior": null,
+    "save_step0": false,
+    "rgb_source": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+    "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b"
+  },
+  "frames": {
+    "200": {
+      "image_sha256": "c8b18bc7347a9f29c499d5bd55c3186d008cfe2b0aabe97e25b043f616cd3d8e",
+      "inference_s": 0.23994925399892963,
+      "focal_px": 744.2109489440918,
+      "valid_fraction": 1.0,
+      "peak_gpu_gib": 2.581627368927002,
+      "refiner_change_mm_mean": null
+    }
+  },
+  "versions": {
+    "torch": "2.7.0+cu128",
+    "numpy": "2.2.6",
+    "triton": "3.5.1",
+    "flex-gemm": "1.0.0"
+  },
+  "flex_gemm_autotune": "never",
+  "complete_requested_frames": [
+    200
+  ],
+  "weights_checked_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01"
+}

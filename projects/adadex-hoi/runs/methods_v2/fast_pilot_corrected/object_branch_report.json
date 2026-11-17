@@ -1,0 +1,87 @@
+{
+  "scope": "Real SAM3D generation + FastSAM3D guided pose prediction + official camera conversion and hand-anchored scale alignment",
+  "frame_count": 3,
+  "source_range": [
+    80,
+    82
+  ],
+  "mesh_scale": 0.13827307210225231,
+  "anchor_hand": "left",
+  "reference_frame": 80,
+  "hand_input": "frozen previous hand fit, retained for controlled object-only replacement",
+  "no_old_object_geometry_or_motion_used": true,
+  "official_alignment_cmd": [
+    "/home/guagua/adadex-hoi/.venv-object/bin/python",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/scripts/optimize_translation_scale.py",
+    "--layout-json",
+    "/home/guagua/adadex-hoi/runs/methods_v2/fast_pilot_corrected/combined_visualization/layout_camera_frame.json",
+    "--mesh",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/video_segmentation/masks/frame_000080_masks/stand/stand.obj",
+    "--scale",
+    "0.545762300491333",
+    "--pointmap-dir",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/all_frames",
+    "--mask-dir",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/video_segmentation/masks",
+    "--mask-name",
+    "stand",
+    "--hand-meshes",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/frozen_hands_source_indexed.npz",
+    "--anchor-hand",
+    "left",
+    "--ref-frame",
+    "80",
+    "--output",
+    "/home/guagua/adadex-hoi/runs/methods_v2/fast_pilot_corrected/combined_visualization/layout_camera_frame_optimized.json"
+  ],
+  "alignment_records": {
+    "method": "hand_anchored_pointmap",
+    "mesh_scale_original": 0.545762300491333,
+    "mesh_scale": 0.13827307210225231,
+    "ref_frame": 80,
+    "ref_frame_k": 0.25335768333167996,
+    "mask_name": "stand",
+    "anchor_hand": "left",
+    "per_frame": [
+      {
+        "frame_idx": 80,
+        "translation_scale": 0.8832994526121243,
+        "pointmap_scale": 0.25170568643382096,
+        "error_before": 0.03355781909809285,
+        "error_after": 0.0118944667700132,
+        "obj_target": [
+          -0.001998741338637061,
+          0.04674862410111416,
+          0.23928980980110934
+        ],
+        "mask_pixels": 42337
+      },
+      {
+        "frame_idx": 81,
+        "translation_scale": 0.9298457392212017,
+        "pointmap_scale": 0.2635149362783308,
+        "error_before": 0.01976755243855409,
+        "error_after": 0.00712641754724419,
+        "obj_target": [
+          -0.0017152948433574594,
+          0.04852741660382956,
+          0.24773755855695337
+        ],
+        "mask_pixels": 42322
+      },
+      {
+        "frame_idx": 82,
+        "translation_scale": 0.8868147594488566,
+        "pointmap_scale": 0.25882769301721964,
+        "error_before": 0.031297061222089015,
+        "error_after": 0.005852547370525346,
+        "obj_target": [
+          -0.00337066132752277,
+          0.04725773298727988,
+          0.24430537377849795
+        ],
+        "mask_pixels": 42201
+      }
+    ]
+  }
+}

@@ -1,0 +1,2188 @@
+{
+  "config": {
+    "source_frames": [
+      80,
+      324
+    ],
+    "fps": 30,
+    "references": [
+      {
+        "name": "selected_right",
+        "hands": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/hands.npz",
+        "manifest": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/manifest.json",
+        "description": "Latest user-selected WiLoR/Dyn + existing depth-translation frozen hand reference",
+        "hands_sha256": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b"
+      },
+      {
+        "name": "previous_fitted",
+        "hands": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/hands.npz",
+        "manifest": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/manifest.json",
+        "description": "Earlier HaWoR/MANO CAD-constrained fitted reference",
+        "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b"
+      }
+    ],
+    "primary_reference": "selected_right",
+    "object_track": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/object_track.npz",
+    "images": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+    "models": {
+      "v1": {
+        "pointmaps": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+        "num_tokens": 2500
+      },
+      "v2": {
+        "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v2/pointmaps",
+        "num_tokens": 2500
+      },
+      "v3": {
+        "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3/pointmaps",
+        "num_tokens": 2500,
+        "refine_steps": 3
+      },
+      "v3_default": {
+        "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3_default/pointmaps",
+        "num_tokens": 3600,
+        "refine_steps": 3
+      }
+    },
+    "additional_diagnostic": {
+      "v3_step0": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3_step0/pointmaps"
+    },
+    "main_camera": "Frozen K for projection/raycast; native model K recorded, not applied to hand/CAD",
+    "primary_interval": [
+      95,
+      309
+    ],
+    "sampling_rays": 2000,
+    "rng": "source_frame*2 + hand_side; same rays on common valid support across models",
+    "candidate_scope": "Only whole-object translation along existing camera translation ray; no angle, shape, scale, hand or camera update",
+    "metric_limits": [
+      "Geometry compatibility with frozen reference, not metric depth ground truth.",
+      "Latest selected hands already used MoGe-v1 depth alignment, which favors v1 compatibility.",
+      "TAPIR points partly participated in CAD fitting; held-out manual points are few."
+    ]
+  },
+  "summary": {
+    "selected_right__baseline": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          4.568774744325571,
+          18.400736974459956
+        ],
+        "base_shift_mm_median_p95_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_height_mm_p05_p50_p95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_drift_span_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_depth_abs_residual_mm_median_p95": null,
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              10.716289401378242,
+              29.33917073900532
+            ],
+            "sampled_sdf_penetration_mm_max": 6.610656622797251,
+            "frames_over_3mm_sampled_penetration": 40
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              18.824301080945276,
+              44.354274989255316
+            ],
+            "sampled_sdf_penetration_mm_max": 6.604236550629139,
+            "frames_over_3mm_sampled_penetration": 38
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 0.0,
+          "root_displacement_from_first_mm_max": 0.0,
+          "root_step_mm_p50_p95_max": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          4.27146614076977,
+          18.188008920224988
+        ],
+        "base_shift_mm_median_p95_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_height_mm_p05_p50_p95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_drift_span_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_depth_abs_residual_mm_median_p95": null,
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              10.552325182192439,
+              14.01964129229735
+            ],
+            "sampled_sdf_penetration_mm_max": 6.610656622797251,
+            "frames_over_3mm_sampled_penetration": 39
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.888055022733674,
+              23.626488249283064
+            ],
+            "sampled_sdf_penetration_mm_max": 6.604236550629139,
+            "frames_over_3mm_sampled_penetration": 38
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 0.0,
+          "root_displacement_from_first_mm_max": 0.0,
+          "root_step_mm_p50_p95_max": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "selected_right__v1__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          6.157950497244528,
+          25.31016090256987
+        ],
+        "base_shift_mm_median_p95_max": [
+          5.565113773625274,
+          9.929937525555014,
+          16.593538349650682
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -3.4396222922825053,
+          0.23517406638504365,
+          2.807080737774478
+        ],
+        "base_drift_span_xyz_mm": [
+          21.75304292256433,
+          14.310971271102275,
+          9.738409979954886
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          4.130663447008445,
+          8.379903908056065
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              11.912155043635083,
+              33.31614742529744
+            ],
+            "sampled_sdf_penetration_mm_max": 6.6141788847744465,
+            "frames_over_3mm_sampled_penetration": 50
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              18.388827760066306,
+              45.303747457788376
+            ],
+            "sampled_sdf_penetration_mm_max": 7.059878204017878,
+            "frames_over_3mm_sampled_penetration": 61
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 27.799917338922533,
+          "root_displacement_from_first_mm_max": 27.278197795939708,
+          "root_step_mm_p50_p95_max": [
+            0.7441663322330685,
+            3.0909943536961793,
+            22.483872987448525
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          5.668716648399008,
+          24.88242114320347
+        ],
+        "base_shift_mm_median_p95_max": [
+          4.921392264667063,
+          9.386985289083762,
+          10.897630045685418
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -3.2882943537718465,
+          0.2077267696302268,
+          2.17000997470016
+        ],
+        "base_drift_span_xyz_mm": [
+          15.62973843101138,
+          10.282549363658369,
+          6.997126850826013
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          4.20803502004658,
+          6.5060857683753905
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              11.654401066207607,
+              19.024550670206647
+            ],
+            "sampled_sdf_penetration_mm_max": 6.6141788847744465,
+            "frames_over_3mm_sampled_penetration": 42
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.897852456940694,
+              22.87244477325212
+            ],
+            "sampled_sdf_penetration_mm_max": 7.059878204017878,
+            "frames_over_3mm_sampled_penetration": 60
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 19.974466926665542,
+          "root_displacement_from_first_mm_max": 16.041126128489545,
+          "root_step_mm_p50_p95_max": [
+            0.6831196157271915,
+            2.3151745830277557,
+            8.125578471820829
+          ]
+        }
+      }
+    },
+    "selected_right__v1__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          7.386121491322663,
+          30.758216963386314
+        ],
+        "base_shift_mm_median_p95_max": [
+          8.330236243393275,
+          15.290042437583544,
+          16.421467312076924
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -5.356156281070022,
+          -2.8792571834778506,
+          2.4437469771729248
+        ],
+        "base_drift_span_xyz_mm": [
+          20.85763739117813,
+          13.721898612106052,
+          9.337554513710524
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          3.5578726585256994,
+          9.689799020688389
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              15.225633139288925,
+              38.738204020808524
+            ],
+            "sampled_sdf_penetration_mm_max": 6.613726727664471,
+            "frames_over_3mm_sampled_penetration": 70
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              18.807274848634094,
+              44.18230340810899
+            ],
+            "sampled_sdf_penetration_mm_max": 6.611052434891462,
+            "frames_over_3mm_sampled_penetration": 66
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 26.655608478504217,
+          "root_displacement_from_first_mm_max": 23.468124626225013,
+          "root_step_mm_p50_p95_max": [
+            0.5889909809115608,
+            2.3838360765052657,
+            7.359873907122453
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          6.825214393382045,
+          30.409026175042094
+        ],
+        "base_shift_mm_median_p95_max": [
+          8.219320388332424,
+          15.500051561463321,
+          16.421467312076924
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -5.4297232245590585,
+          -2.8792571834778506,
+          1.956511586530753
+        ],
+        "base_drift_span_xyz_mm": [
+          18.32589483718841,
+          12.056306580455574,
+          8.204143108133087
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          4.023933656904797,
+          9.75299934602301
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              15.219337785351115,
+              22.924094481730005
+            ],
+            "sampled_sdf_penetration_mm_max": 6.613726727664471,
+            "frames_over_3mm_sampled_penetration": 63
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              18.518077055097773,
+              23.191280491515222
+            ],
+            "sampled_sdf_penetration_mm_max": 6.611052434891462,
+            "frames_over_3mm_sampled_penetration": 65
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 23.420096372225988,
+          "root_displacement_from_first_mm_max": 23.420096372225988,
+          "root_step_mm_p50_p95_max": [
+            0.5538329340072758,
+            2.398961943099103,
+            7.359873907122453
+          ]
+        }
+      }
+    },
+    "selected_right__v2__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          12.429147799140535,
+          35.987152120284996
+        ],
+        "base_shift_mm_median_p95_max": [
+          20.6695900198163,
+          26.680802008461317,
+          32.06946697196665
+        ],
+        "base_height_mm_p05_p50_p95": [
+          3.079005448521871,
+          7.240630944205409,
+          9.346379896914849
+        ],
+        "base_drift_span_xyz_mm": [
+          32.40056008331005,
+          21.31579872160766,
+          14.505094243350054
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          24.345731297721834,
+          31.845121288654454
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.325293134130092,
+              21.626653295989538
+            ],
+            "sampled_sdf_penetration_mm_max": 8.099217899143696,
+            "frames_over_3mm_sampled_penetration": 144
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.79603894877039,
+              40.73457306375536
+            ],
+            "sampled_sdf_penetration_mm_max": 6.897436920553446,
+            "frames_over_3mm_sampled_penetration": 60
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 41.40721347616551,
+          "root_displacement_from_first_mm_max": 23.617571645295538,
+          "root_step_mm_p50_p95_max": [
+            1.319687995990419,
+            5.827464044667169,
+            16.1549568111502
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          12.721098802430305,
+          35.32770106097591
+        ],
+        "base_shift_mm_median_p95_max": [
+          20.944529642113636,
+          26.6635067285601,
+          32.06946697196665
+        ],
+        "base_height_mm_p05_p50_p95": [
+          4.838120804474138,
+          7.336943272368942,
+          9.3403212988139
+        ],
+        "base_drift_span_xyz_mm": [
+          15.204493513379305,
+          10.00278768520821,
+          6.806753055098445
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          24.945258418084556,
+          32.02956297632466
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.104948250540322,
+              7.230091938040472
+            ],
+            "sampled_sdf_penetration_mm_max": 8.099217899143696,
+            "frames_over_3mm_sampled_penetration": 135
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.132873641124213,
+              32.49628157469176
+            ],
+            "sampled_sdf_penetration_mm_max": 6.897436920553446,
+            "frames_over_3mm_sampled_penetration": 58
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 19.43101313948499,
+          "root_displacement_from_first_mm_max": 12.432068936904335,
+          "root_step_mm_p50_p95_max": [
+            1.20702018583264,
+            4.614238346267831,
+            9.182700497557546
+          ]
+        }
+      }
+    },
+    "selected_right__v2__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          16.3749468105647,
+          47.99132505107182
+        ],
+        "base_shift_mm_median_p95_max": [
+          26.76757576258584,
+          33.34374299534504,
+          47.13535780708127
+        ],
+        "base_height_mm_p05_p50_p95": [
+          0.44576564124757845,
+          9.376777051800675,
+          11.680431837122299
+        ],
+        "base_drift_span_xyz_mm": [
+          53.054259359866435,
+          34.903529782542876,
+          23.751349669489453
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          30.082114029906165,
+          47.20577628922187
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              6.136870571319211,
+              16.059646315710882
+            ],
+            "sampled_sdf_penetration_mm_max": 8.075343444943428,
+            "frames_over_3mm_sampled_penetration": 204
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              20.241235998852233,
+              46.543409700202325
+            ],
+            "sampled_sdf_penetration_mm_max": 6.985316518694162,
+            "frames_over_3mm_sampled_penetration": 62
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 67.80219346471904,
+          "root_displacement_from_first_mm_max": 39.478521736185414,
+          "root_step_mm_p50_p95_max": [
+            1.2300789519865793,
+            6.835875300682185,
+            19.164964942327263
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          16.355098223388456,
+          46.77858300181107
+        ],
+        "base_shift_mm_median_p95_max": [
+          26.76757576258584,
+          32.92326537028842,
+          34.565225423432544
+        ],
+        "base_height_mm_p05_p50_p95": [
+          1.013814436274052,
+          9.376777051800675,
+          11.533137028642203
+        ],
+        "base_drift_span_xyz_mm": [
+          43.2183081967676,
+          28.432618332583807,
+          19.347987560103295
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          30.082114029906165,
+          46.71537780639577
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              5.725052222388456,
+              12.118576862360333
+            ],
+            "sampled_sdf_penetration_mm_max": 8.075343444943428,
+            "frames_over_3mm_sampled_penetration": 194
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              19.46829367733603,
+              46.38657833061537
+            ],
+            "sampled_sdf_penetration_mm_max": 6.985316518694162,
+            "frames_over_3mm_sampled_penetration": 60
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 55.23206108107031,
+          "root_displacement_from_first_mm_max": 41.27917668357385,
+          "root_step_mm_p50_p95_max": [
+            1.1212838986994151,
+            5.336988657188199,
+            13.169995763028407
+          ]
+        }
+      }
+    },
+    "selected_right__v3__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          10.978487073763567,
+          35.892531004161654
+        ],
+        "base_shift_mm_median_p95_max": [
+          18.43229595957368,
+          24.937687581081665,
+          39.26029026312429
+        ],
+        "base_height_mm_p05_p50_p95": [
+          1.2753838529536694,
+          6.371230434251801,
+          8.638702621042329
+        ],
+        "base_drift_span_xyz_mm": [
+          52.76759034933208,
+          34.714934927621826,
+          23.62301358505891
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          21.43773643329881,
+          27.95188743457413
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.883404723875112,
+              38.38892280757632
+            ],
+            "sampled_sdf_penetration_mm_max": 8.093825541436672,
+            "frames_over_3mm_sampled_penetration": 119
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.86900382272106,
+              48.80651407547859
+            ],
+            "sampled_sdf_penetration_mm_max": 7.0118373259902,
+            "frames_over_3mm_sampled_penetration": 61
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 67.43583668305614,
+          "root_displacement_from_first_mm_max": 46.990169250111315,
+          "root_step_mm_p50_p95_max": [
+            1.4776612491123364,
+            7.459117169038801,
+            25.79865620675559
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          10.880792467194366,
+          33.90620572158803
+        ],
+        "base_shift_mm_median_p95_max": [
+          18.56976455585483,
+          24.81462018650757,
+          28.17554641993184
+        ],
+        "base_height_mm_p05_p50_p95": [
+          3.3692537810949528,
+          6.505054611186057,
+          8.692649763196792
+        ],
+        "base_drift_span_xyz_mm": [
+          18.44660305441007,
+          12.13571854295638,
+          8.258181805681676
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          21.877615010413564,
+          28.10431406427819
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.59359999798541,
+              8.585367958992316
+            ],
+            "sampled_sdf_penetration_mm_max": 8.093825541436672,
+            "frames_over_3mm_sampled_penetration": 111
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.12036598214322,
+              28.796763215006607
+            ],
+            "sampled_sdf_penetration_mm_max": 7.0118373259902,
+            "frames_over_3mm_sampled_penetration": 59
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 23.57435885737973,
+          "root_displacement_from_first_mm_max": 15.964630212062985,
+          "root_step_mm_p50_p95_max": [
+            1.322452326952241,
+            5.718775169542755,
+            10.988910063311682
+          ]
+        }
+      }
+    },
+    "selected_right__v3__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          10.816832416194098,
+          34.52957702780897
+        ],
+        "base_shift_mm_median_p95_max": [
+          16.935914772223523,
+          24.01161022223731,
+          46.47160789288855
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -1.2748740340482392,
+          5.823380151170787,
+          8.411352514909511
+        ],
+        "base_drift_span_xyz_mm": [
+          54.70906440028788,
+          35.99219896216287,
+          24.492173377597148
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          20.328770130832165,
+          38.475483505914134
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.669189230694912,
+              18.403197630389073
+            ],
+            "sampled_sdf_penetration_mm_max": 7.944841869175434,
+            "frames_over_3mm_sampled_penetration": 133
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              18.628643944318494,
+              37.438510398646834
+            ],
+            "sampled_sdf_penetration_mm_max": 6.994775962084532,
+            "frames_over_3mm_sampled_penetration": 55
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 69.91699843703992,
+          "root_displacement_from_first_mm_max": 47.178255455168916,
+          "root_step_mm_p50_p95_max": [
+            1.2021517985492198,
+            5.8231855649740245,
+            15.536962946401836
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          10.647973052851338,
+          31.450078598305453
+        ],
+        "base_shift_mm_median_p95_max": [
+          16.935914772223523,
+          23.144116681748557,
+          25.765467210540358
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -0.5388159659518343,
+          5.823380151170787,
+          8.01865825421495
+        ],
+        "base_drift_span_xyz_mm": [
+          38.506801583011715,
+          25.332995165696765,
+          17.23873860622798
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          20.328770130832165,
+          36.502899901691336
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.2742178437617495,
+              14.096219650989552
+            ],
+            "sampled_sdf_penetration_mm_max": 7.944841869175434,
+            "frames_over_3mm_sampled_penetration": 127
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.458127238657124,
+              35.62852427154123
+            ],
+            "sampled_sdf_penetration_mm_max": 6.994775962084532,
+            "frames_over_3mm_sampled_penetration": 54
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 49.210857754691745,
+          "root_displacement_from_first_mm_max": 40.767007671312356,
+          "root_step_mm_p50_p95_max": [
+            1.1500274111735034,
+            5.5611463095637195,
+            12.156840396589685
+          ]
+        }
+      }
+    },
+    "selected_right__v3_default__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          10.921084349309384,
+          35.96954867217355
+        ],
+        "base_shift_mm_median_p95_max": [
+          18.768712230593877,
+          25.731946098498618,
+          42.67434601077295
+        ],
+        "base_height_mm_p05_p50_p95": [
+          0.4232745200670642,
+          6.350548460875955,
+          8.85583603730623
+        ],
+        "base_drift_span_xyz_mm": [
+          54.960310221020336,
+          36.1574894796912,
+          24.604651195838606
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          21.277256427581108,
+          26.765558056876124
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.834821225102027,
+              41.71110673281787
+            ],
+            "sampled_sdf_penetration_mm_max": 8.105719462037086,
+            "frames_over_3mm_sampled_penetration": 122
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.723959551832444,
+              49.774702840461295
+            ],
+            "sampled_sdf_penetration_mm_max": 7.017284166067839,
+            "frames_over_3mm_sampled_penetration": 59
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 70.23808514996443,
+          "root_displacement_from_first_mm_max": 51.20115443960127,
+          "root_step_mm_p50_p95_max": [
+            1.3846927562207663,
+            5.397578870432536,
+            28.427357351144263
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          10.747891996971425,
+          33.15386944809197
+        ],
+        "base_shift_mm_median_p95_max": [
+          18.347999647724723,
+          25.497787444419682,
+          27.563739139191487
+        ],
+        "base_height_mm_p05_p50_p95": [
+          3.317251814716457,
+          6.427369574636889,
+          8.931965684942895
+        ],
+        "base_drift_span_xyz_mm": [
+          22.589026983799034,
+          14.860951516441622,
+          10.112663621341603
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          21.905171349592692,
+          26.790169836007674
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.546201414456033,
+              8.679946873478388
+            ],
+            "sampled_sdf_penetration_mm_max": 8.092173375189304,
+            "frames_over_3mm_sampled_penetration": 113
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              16.737436524963915,
+              28.546681110676992
+            ],
+            "sampled_sdf_penetration_mm_max": 7.017284166067839,
+            "frames_over_3mm_sampled_penetration": 57
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 28.86828684849926,
+          "root_displacement_from_first_mm_max": 23.38696155245301,
+          "root_step_mm_p50_p95_max": [
+            1.3132000226219507,
+            4.875310636427963,
+            12.11525768139332
+          ]
+        }
+      }
+    },
+    "selected_right__v3_default__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          11.035775932038526,
+          35.0022354583444
+        ],
+        "base_shift_mm_median_p95_max": [
+          16.419670600646093,
+          24.89550085127321,
+          52.24067136164203
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -1.176406653233566,
+          5.688630281414523,
+          8.647453519074247
+        ],
+        "base_drift_span_xyz_mm": [
+          61.250138274949585,
+          40.29546451612089,
+          27.42048365250367
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          20.60910762057128,
+          36.58425077884355
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.719129016176719,
+              17.97709586984939
+            ],
+            "sampled_sdf_penetration_mm_max": 8.027861826121807,
+            "frames_over_3mm_sampled_penetration": 146
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              18.731493058169004,
+              36.75909934588743
+            ],
+            "sampled_sdf_penetration_mm_max": 7.010448724031448,
+            "frames_over_3mm_sampled_penetration": 56
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 78.27634906539537,
+          "root_displacement_from_first_mm_max": 51.31714587580545,
+          "root_step_mm_p50_p95_max": [
+            1.238156861254734,
+            6.941835989157755,
+            19.110789719612747
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          10.701787044486009,
+          31.543906309742848
+        ],
+        "base_shift_mm_median_p95_max": [
+          16.451732022072427,
+          23.049202367271175,
+          26.035677703753343
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -0.9131484500576263,
+          5.706572220480856,
+          7.978719232180397
+        ],
+        "base_drift_span_xyz_mm": [
+          40.27638188531878,
+          26.497173113507266,
+          18.030944944332653
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          20.60910762057128,
+          35.24350423180431
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.053939610437196,
+              15.085328773975018
+            ],
+            "sampled_sdf_penetration_mm_max": 7.878957316279411,
+            "frames_over_3mm_sampled_penetration": 139
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.672451872343895,
+              35.74945159545124
+            ],
+            "sampled_sdf_penetration_mm_max": 7.010448724031448,
+            "frames_over_3mm_sampled_penetration": 55
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 51.47234302384886,
+          "root_displacement_from_first_mm_max": 42.64963812436936,
+          "root_step_mm_p50_p95_max": [
+            1.1775500513830468,
+            5.557804341203589,
+            13.183241256968962
+          ]
+        }
+      }
+    },
+    "previous_fitted__baseline": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          4.568774744325571,
+          18.400736974459956
+        ],
+        "base_shift_mm_median_p95_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_height_mm_p05_p50_p95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_drift_span_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_depth_abs_residual_mm_median_p95": null,
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              2.44097975052148,
+              13.8039845082663
+            ],
+            "sampled_sdf_penetration_mm_max": 0.0,
+            "frames_over_3mm_sampled_penetration": 0
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              4.153165497063129,
+              57.4574161591185
+            ],
+            "sampled_sdf_penetration_mm_max": 0.3573635476641357,
+            "frames_over_3mm_sampled_penetration": 0
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 0.0,
+          "root_displacement_from_first_mm_max": 0.0,
+          "root_step_mm_p50_p95_max": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          4.27146614076977,
+          18.188008920224988
+        ],
+        "base_shift_mm_median_p95_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_height_mm_p05_p50_p95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_drift_span_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_depth_abs_residual_mm_median_p95": null,
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              2.2442429146320735,
+              5.330731344327632
+            ],
+            "sampled_sdf_penetration_mm_max": 0.0,
+            "frames_over_3mm_sampled_penetration": 0
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              3.9670852988622523,
+              7.636587739106119
+            ],
+            "sampled_sdf_penetration_mm_max": 0.3573635476641357,
+            "frames_over_3mm_sampled_penetration": 0
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 0.0,
+          "root_displacement_from_first_mm_max": 0.0,
+          "root_step_mm_p50_p95_max": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "previous_fitted__v1__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          8.010904840599915,
+          44.94538026314386
+        ],
+        "base_shift_mm_median_p95_max": [
+          7.87029842171791,
+          31.038294841784257,
+          178.0979668853753
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -10.872825144153108,
+          2.0289132206367615,
+          5.960973696153269
+        ],
+        "base_drift_span_xyz_mm": [
+          158.13328430059974,
+          104.03330222290369,
+          70.79316486791848
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          10.786059184998763,
+          19.16703291763222
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              3.0779968950775487,
+              29.893520941375453
+            ],
+            "sampled_sdf_penetration_mm_max": 4.649835638701916,
+            "frames_over_3mm_sampled_penetration": 82
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              5.978078248218692,
+              57.60703566644753
+            ],
+            "sampled_sdf_penetration_mm_max": 4.831889644265175,
+            "frames_over_3mm_sampled_penetration": 2
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 202.09090965976824,
+          "root_displacement_from_first_mm_max": 192.3177724792516,
+          "root_step_mm_p50_p95_max": [
+            1.0698386742688126,
+            7.128619621377116,
+            28.340954585499887
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          7.212725617439413,
+          22.455593374849975
+        ],
+        "base_shift_mm_median_p95_max": [
+          6.318382353708694,
+          15.814873489785292,
+          20.493338313573325
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -1.5492325457099252,
+          2.0289132206367615,
+          5.427900583084556
+        ],
+        "base_drift_span_xyz_mm": [
+          31.84207363278136,
+          20.948379617196967,
+          14.255070830862024
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          10.403988513539744,
+          17.672975021743746
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              2.864672301355712,
+              7.303239422716633
+            ],
+            "sampled_sdf_penetration_mm_max": 4.642009269446135,
+            "frames_over_3mm_sampled_penetration": 71
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              5.181106671679738,
+              12.376574285990019
+            ],
+            "sampled_sdf_penetration_mm_max": 4.831889644265175,
+            "frames_over_3mm_sampled_penetration": 2
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 40.69347989806913,
+          "root_displacement_from_first_mm_max": 31.019326917836004,
+          "root_step_mm_p50_p95_max": [
+            0.9278236287830934,
+            4.901941141639544,
+            9.432467859714063
+          ]
+        }
+      }
+    },
+    "previous_fitted__v1__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          5.728621789348736,
+          47.36854156253112
+        ],
+        "base_shift_mm_median_p95_max": [
+          6.512400055726733,
+          64.87064639037965,
+          155.52452763145084
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -21.494914898169053,
+          0.6556148264643493,
+          18.854962725498034
+        ],
+        "base_drift_span_xyz_mm": [
+          176.85789862956827,
+          116.35191983783872,
+          79.1758068597147
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          15.507070598073804,
+          62.941575234162656
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              5.196503122938605,
+              36.59360271136968
+            ],
+            "sampled_sdf_penetration_mm_max": 4.649186972528696,
+            "frames_over_3mm_sampled_penetration": 36
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              6.8095901443424856,
+              47.718325370882475
+            ],
+            "sampled_sdf_penetration_mm_max": 6.606126204133034,
+            "frames_over_3mm_sampled_penetration": 52
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 226.02056089989765,
+          "root_displacement_from_first_mm_max": 188.22835527135857,
+          "root_step_mm_p50_p95_max": [
+            1.3320816708516139,
+            11.801071007188611,
+            33.31939426393921
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          5.204528496928792,
+          25.825996087086704
+        ],
+        "base_shift_mm_median_p95_max": [
+          5.763785391620611,
+          57.847041823265265,
+          70.49603326844682
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -10.947077519353552,
+          0.6556148264643493,
+          19.090517483774374
+        ],
+        "base_drift_span_xyz_mm": [
+          109.25210800190875,
+          71.875175555364,
+          48.910022505094005
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          14.130426891256112,
+          52.157939128319256
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              4.673846397484563,
+              16.611950241456512
+            ],
+            "sampled_sdf_penetration_mm_max": 4.641535691916943,
+            "frames_over_3mm_sampled_penetration": 25
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              5.6562389436362395,
+              27.304829723765604
+            ],
+            "sampled_sdf_penetration_mm_max": 6.606126204133034,
+            "frames_over_3mm_sampled_penetration": 49
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 139.62182589202854,
+          "root_displacement_from_first_mm_max": 111.46705552859909,
+          "root_step_mm_p50_p95_max": [
+            1.1900496071557447,
+            7.82082323071234,
+            33.31939426393921
+          ]
+        }
+      }
+    },
+    "previous_fitted__v2__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          17.209641954446997,
+          53.532942631823126
+        ],
+        "base_shift_mm_median_p95_max": [
+          26.777764734757277,
+          40.21342548331461,
+          169.36986563746657
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -6.696453762484364,
+          8.722455609679582,
+          12.07865638878877
+        ],
+        "base_drift_span_xyz_mm": [
+          165.08998944617701,
+          108.61000479432259,
+          73.90754509777676
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          31.046453082556585,
+          40.88434776432539
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              2.541167140779942,
+              24.448412168638804
+            ],
+            "sampled_sdf_penetration_mm_max": 7.653946988284588,
+            "frames_over_3mm_sampled_penetration": 190
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.88382563068109,
+              55.821109282099485
+            ],
+            "sampled_sdf_penetration_mm_max": 6.049418356269598,
+            "frames_over_3mm_sampled_penetration": 28
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 210.98142804318468,
+          "root_displacement_from_first_mm_max": 186.51557905427146,
+          "root_step_mm_p50_p95_max": [
+            1.284971718085935,
+            8.325345798378205,
+            51.26765087227504
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          16.766371157530397,
+          43.50897724275667
+        ],
+        "base_shift_mm_median_p95_max": [
+          25.959953481395704,
+          34.40706051761925,
+          41.61156240571812
+        ],
+        "base_height_mm_p05_p50_p95": [
+          5.991720764612965,
+          9.093864092481756,
+          12.05291574937761
+        ],
+        "base_drift_span_xyz_mm": [
+          27.58136108372307,
+          18.14532649487958,
+          12.34763352394492
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          31.103291327224866,
+          39.353875546932066
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              2.1176454029667284,
+              14.950148916079899
+            ],
+            "sampled_sdf_penetration_mm_max": 7.653946988284588,
+            "frames_over_3mm_sampled_penetration": 179
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.13891505447307,
+              27.207839277751226
+            ],
+            "sampled_sdf_penetration_mm_max": 6.049418356269598,
+            "frames_over_3mm_sampled_penetration": 28
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 35.24838161502086,
+          "root_displacement_from_first_mm_max": 23.3354791497381,
+          "root_step_mm_p50_p95_max": [
+            1.1716797409554136,
+            4.676415497278964,
+            9.221753677103983
+          ]
+        }
+      }
+    },
+    "previous_fitted__v2__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          22.455249186011926,
+          65.73830807268317
+        ],
+        "base_shift_mm_median_p95_max": [
+          40.545739480527146,
+          58.446665793121966,
+          71.28168474672643
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -12.424387888681956,
+          13.693699402975874,
+          20.359225156563458
+        ],
+        "base_drift_span_xyz_mm": [
+          103.81318533787683,
+          68.29699726243335,
+          46.47512367552983
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          47.575850263128835,
+          62.11132078232525
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              3.4739756935930814,
+              24.710696900763303
+            ],
+            "sampled_sdf_penetration_mm_max": 7.983682677149773,
+            "frames_over_3mm_sampled_penetration": 169
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              27.383463754835866,
+              48.996767444305064
+            ],
+            "sampled_sdf_penetration_mm_max": 6.617196369916201,
+            "frames_over_3mm_sampled_penetration": 50
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 132.6710006207724,
+          "root_displacement_from_first_mm_max": 104.3631954770417,
+          "root_step_mm_p50_p95_max": [
+            1.3271390253059119,
+            9.423004502542415,
+            30.0704328863041
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          22.287960938939104,
+          65.09345037957509
+        ],
+        "base_shift_mm_median_p95_max": [
+          40.618203755961474,
+          58.20372887153457,
+          61.389315874045955
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -1.9266549233329366,
+          14.128726566156088,
+          20.388973362865013
+        ],
+        "base_drift_span_xyz_mm": [
+          87.02668822194828,
+          57.25343527325968,
+          38.96013868588169
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          48.44120093447637,
+          62.27383129818615
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              3.0818057909571306,
+              15.42827085785865
+            ],
+            "sampled_sdf_penetration_mm_max": 7.983682677149773,
+            "frames_over_3mm_sampled_penetration": 160
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              26.515412710624943,
+              44.9733417816121
+            ],
+            "sampled_sdf_penetration_mm_max": 6.617196369916201,
+            "frames_over_3mm_sampled_penetration": 47
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 111.21822116853272,
+          "root_displacement_from_first_mm_max": 102.88476745404147,
+          "root_step_mm_p50_p95_max": [
+            1.239896408313904,
+            7.514676917630704,
+            30.0704328863041
+          ]
+        }
+      }
+    },
+    "previous_fitted__v3__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          15.48014221884414,
+          57.69007353210614
+        ],
+        "base_shift_mm_median_p95_max": [
+          24.39996683165109,
+          45.59022457933821,
+          190.21322345640726
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -14.807987512155504,
+          7.983828083332605,
+          11.327695637424991
+        ],
+        "base_drift_span_xyz_mm": [
+          178.06482679819393,
+          117.14593814640233,
+          79.71612489081834
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          27.51852187679929,
+          39.1403761516045
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              1.9011159945060436,
+              36.64450543667243
+            ],
+            "sampled_sdf_penetration_mm_max": 7.252024952322245,
+            "frames_over_3mm_sampled_penetration": 192
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              14.740846063892612,
+              64.44250361077891
+            ],
+            "sampled_sdf_penetration_mm_max": 6.534064654260874,
+            "frames_over_3mm_sampled_penetration": 14
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 227.56298893818405,
+          "root_displacement_from_first_mm_max": 200.76766652827672,
+          "root_step_mm_p50_p95_max": [
+            1.4044264633085177,
+            9.414723240081548,
+            65.27916543806266
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          14.687321535115975,
+          42.557270385369996
+        ],
+        "base_shift_mm_median_p95_max": [
+          23.773735227170764,
+          32.372305990809956,
+          37.34976548177677
+        ],
+        "base_height_mm_p05_p50_p95": [
+          4.912657947734091,
+          8.328024057572899,
+          11.34013399722129
+        ],
+        "base_drift_span_xyz_mm": [
+          34.52731980316002,
+          22.714959168247493,
+          15.457202789932719
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          27.562940334016105,
+          35.175813141339724
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              1.7755051930449697,
+              12.373551850757758
+            ],
+            "sampled_sdf_penetration_mm_max": 7.252024952322245,
+            "frames_over_3mm_sampled_penetration": 181
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              14.30271843662323,
+              26.686663804008106
+            ],
+            "sampled_sdf_penetration_mm_max": 6.534064654260874,
+            "frames_over_3mm_sampled_penetration": 14
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 44.12516629876811,
+          "root_displacement_from_first_mm_max": 32.25262350680137,
+          "root_step_mm_p50_p95_max": [
+            1.211011499488579,
+            5.393826839972331,
+            15.42122778342217
+          ]
+        }
+      }
+    },
+    "previous_fitted__v3__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          16.628955034941644,
+          54.417145975786724
+        ],
+        "base_shift_mm_median_p95_max": [
+          33.54404946452138,
+          56.44004890697471,
+          70.46570270097915
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -15.867785580659467,
+          10.414174333935554,
+          19.483148275163288
+        ],
+        "base_drift_span_xyz_mm": [
+          101.06243998083876,
+          66.48732686740757,
+          45.24366901731707
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          40.92239979715515,
+          52.66600305400899
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              3.1572508700652633,
+              30.1742379000427
+            ],
+            "sampled_sdf_penetration_mm_max": 7.583929225802422,
+            "frames_over_3mm_sampled_penetration": 159
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              19.465907336389154,
+              48.544741341232495
+            ],
+            "sampled_sdf_penetration_mm_max": 6.612686440348625,
+            "frames_over_3mm_sampled_penetration": 53
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 129.1556076792745,
+          "root_displacement_from_first_mm_max": 96.45577404204496,
+          "root_step_mm_p50_p95_max": [
+            1.3443783133851879,
+            10.71263963106848,
+            32.46569961367337
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          15.833069126164983,
+          51.39243309460916
+        ],
+        "base_shift_mm_median_p95_max": [
+          33.61294867408466,
+          55.75698134662648,
+          63.60813743210626
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -4.6632429667289275,
+          11.008844624386079,
+          19.499599362684588
+        ],
+        "base_drift_span_xyz_mm": [
+          95.69649195230912,
+          62.9571573940205,
+          42.84143949848742
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          41.991836546384526,
+          52.65484315196629
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              2.751328135881123,
+              11.347245707549312
+            ],
+            "sampled_sdf_penetration_mm_max": 7.583929225802422,
+            "frames_over_3mm_sampled_penetration": 150
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              17.706059874282637,
+              35.18935860064219
+            ],
+            "sampled_sdf_penetration_mm_max": 6.612686440348625,
+            "frames_over_3mm_sampled_penetration": 49
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 122.2980424104016,
+          "root_displacement_from_first_mm_max": 113.8218210896614,
+          "root_step_mm_p50_p95_max": [
+            1.290551243504603,
+            7.974397808956713,
+            32.46569961367337
+          ]
+        }
+      }
+    },
+    "previous_fitted__v3_default__left": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          15.436851315763871,
+          57.336113238947924
+        ],
+        "base_shift_mm_median_p95_max": [
+          24.67185548379648,
+          51.70835742707427,
+          194.42695639235436
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -16.700698079554762,
+          8.33335523335851,
+          11.557683349791294
+        ],
+        "base_drift_span_xyz_mm": [
+          181.1238755585174,
+          119.1584363096124,
+          81.0856009260907
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          27.781533559627647,
+          43.268278840666625
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              2.077647168245969,
+              39.94198312659346
+            ],
+            "sampled_sdf_penetration_mm_max": 7.465957198292017,
+            "frames_over_3mm_sampled_penetration": 191
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              15.303687580458254,
+              63.59683320899475
+            ],
+            "sampled_sdf_penetration_mm_max": 6.347333546727896,
+            "frames_over_3mm_sampled_penetration": 24
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 231.4723869463364,
+          "root_displacement_from_first_mm_max": 205.76081734234037,
+          "root_step_mm_p50_p95_max": [
+            1.4872341863491132,
+            11.887481382983228,
+            67.93940358593906
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          14.683919786892188,
+          41.68415122117498
+        ],
+        "base_shift_mm_median_p95_max": [
+          24.054818116547253,
+          32.88324661042973,
+          37.045430553982044
+        ],
+        "base_height_mm_p05_p50_p95": [
+          4.9280373177645425,
+          8.426488394057312,
+          11.519118314642371
+        ],
+        "base_drift_span_xyz_mm": [
+          35.11220384434711,
+          23.09974481594518,
+          15.719043885180337
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          27.970605341938658,
+          35.02797891710882
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              1.6493689925097188,
+              14.295498844325842
+            ],
+            "sampled_sdf_penetration_mm_max": 7.465957198292017,
+            "frames_over_3mm_sampled_penetration": 180
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              14.54241580159918,
+              26.15142260585747
+            ],
+            "sampled_sdf_penetration_mm_max": 6.347333546727896,
+            "frames_over_3mm_sampled_penetration": 24
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 44.87263542553519,
+          "root_displacement_from_first_mm_max": 34.742808460118475,
+          "root_step_mm_p50_p95_max": [
+            1.420315630268174,
+            5.213317499380342,
+            17.317876889824692
+          ]
+        }
+      }
+    },
+    "previous_fitted__v3_default__right": {
+      "full": {
+        "valid_frames": 245,
+        "total_frames": 245,
+        "object_reprojection_px_median_p95": [
+          16.23876749086378,
+          52.37273022369246
+        ],
+        "base_shift_mm_median_p95_max": [
+          32.47942679862883,
+          57.14283291933574,
+          69.01312360976925
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -15.743703966360385,
+          10.609787892639691,
+          19.71156665624078
+        ],
+        "base_drift_span_xyz_mm": [
+          101.88358684830024,
+          67.02754596555532,
+          45.61128033852678
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          41.88893468682763,
+          52.777724896615574
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              3.502516183043622,
+              31.899110715370284
+            ],
+            "sampled_sdf_penetration_mm_max": 7.7944304794073105,
+            "frames_over_3mm_sampled_penetration": 160
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              20.934316175103397,
+              48.5803940267722
+            ],
+            "sampled_sdf_penetration_mm_max": 6.615669000893831,
+            "frames_over_3mm_sampled_penetration": 52
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 130.20501557681814,
+          "root_displacement_from_first_mm_max": 96.49734894448459,
+          "root_step_mm_p50_p95_max": [
+            1.4997871039099056,
+            9.85174941255145,
+            35.66351431420249
+          ]
+        }
+      },
+      "interaction": {
+        "valid_frames": 215,
+        "total_frames": 215,
+        "object_reprojection_px_median_p95": [
+          15.629935776037462,
+          49.269125994598504
+        ],
+        "base_shift_mm_median_p95_max": [
+          32.47942679862883,
+          56.970411943538465,
+          62.28671929959029
+        ],
+        "base_height_mm_p05_p50_p95": [
+          -4.869536294916422,
+          11.057431088150645,
+          19.823541607866886
+        ],
+        "base_drift_span_xyz_mm": [
+          96.62027041861491,
+          63.56489614299578,
+          43.25499697031165
+        ],
+        "relative_depth_abs_residual_mm_median_p95": [
+          43.027759581171715,
+          52.705934349526075
+        ],
+        "hands": {
+          "left": {
+            "contact_distance_mm_median_p95": [
+              3.1544880334983922,
+              11.826602465242216
+            ],
+            "sampled_sdf_penetration_mm_max": 7.7944304794073105,
+            "frames_over_3mm_sampled_penetration": 150
+          },
+          "right": {
+            "contact_distance_mm_median_p95": [
+              18.69986351039847,
+              34.14576048515421
+            ],
+            "sampled_sdf_penetration_mm_max": 6.615669000893831,
+            "frames_over_3mm_sampled_penetration": 48
+          }
+        },
+        "temporal_drift": {
+          "root_peak_to_peak_mm": 123.47861126663913,
+          "root_displacement_from_first_mm_max": 111.9174030754063,
+          "root_step_mm_p50_p95_max": [
+            1.3449699617482902,
+            8.580645202524467,
+            35.66351431420249
+          ]
+        }
+      }
+    }
+  },
+  "validation": {
+    "frozen_references": {
+      "selected_right": {
+        "files": 79,
+        "hands_sha256": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b",
+        "manifest_sha256": "c76e8d60d857546c72b7d200f71c74f8451d29c77376577ce34d7e3499764607"
+      },
+      "previous_fitted": {
+        "files": 79,
+        "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b",
+        "manifest_sha256": "aa97cfb6d906e3dfdb3a753aadbfe6fc2fb4ad1771a1d8afe623a3e7134b7aa6"
+      }
+    },
+    "profiles": {
+      "v1": {
+        "frames": 245,
+        "shape": [
+          540,
+          960,
+          3
+        ],
+        "dtype": "float32"
+      },
+      "v2": {
+        "frames": 245,
+        "shape": [
+          540,
+          960,
+          3
+        ],
+        "dtype": "float32",
+        "rgb_sha256_matched": true,
+        "weights_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+        "versions": {
+          "torch": "2.7.0+cu128",
+          "numpy": "2.2.6",
+          "triton": "3.3.0",
+          "flex-gemm": "1.0.0"
+        },
+        "tokens": 2500,
+        "refine_steps": 0,
+        "inference_seconds_p50_p95": [
+          0.04325401999813039,
+          0.04334657059807796
+        ],
+        "peak_gpu_gib": 2.5818934440612793
+      },
+      "v3": {
+        "frames": 245,
+        "shape": [
+          540,
+          960,
+          3
+        ],
+        "dtype": "float32",
+        "rgb_sha256_matched": true,
+        "weights_sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925",
+        "versions": {
+          "torch": "2.7.0+cu128",
+          "numpy": "2.2.6",
+          "triton": "3.5.1",
+          "flex-gemm": "1.0.0"
+        },
+        "tokens": 2500,
+        "refine_steps": 3,
+        "inference_seconds_p50_p95": [
+          0.12242208399402443,
+          0.12380799520178698
+        ],
+        "peak_gpu_gib": 2.745333194732666
+      },
+      "v3_default": {
+        "frames": 245,
+        "shape": [
+          540,
+          960,
+          3
+        ],
+        "dtype": "float32",
+        "rgb_sha256_matched": true,
+        "weights_sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925",
+        "versions": {
+          "torch": "2.7.0+cu128",
+          "numpy": "2.2.6",
+          "triton": "3.5.1",
+          "flex-gemm": "1.0.0"
+        },
+        "tokens": 3600,
+        "refine_steps": 3,
+        "inference_seconds_p50_p95": [
+          0.16046590599580668,
+          0.16267211439553647
+        ],
+        "peak_gpu_gib": 3.041804313659668
+      }
+    },
+    "videos": {
+      "depth_comparison.mp4": {
+        "decoded_frames": 245,
+        "fps": 30.0,
+        "size_hw": [
+          844,
+          1920
+        ],
+        "sha256": "39a6fee25254bb802ed36b972e1817eb579b30cdd24f578f5846c3c565344406"
+      },
+      "left_front.mp4": {
+        "decoded_frames": 245,
+        "fps": 30.0,
+        "size_hw": [
+          844,
+          1280
+        ],
+        "sha256": "75bde49e6e74fcb5ad9ec0c837ca38294bd927e897690e2cea53a75bec6f413c"
+      },
+      "left_overlay.mp4": {
+        "decoded_frames": 245,
+        "fps": 30.0,
+        "size_hw": [
+          844,
+          1280
+        ],
+        "sha256": "30fef1042a5b7f212d90acb782de0ed51a8fc4dc7a5b01a4bf8ab5b09d1fb256"
+      },
+      "right_front.mp4": {
+        "decoded_frames": 245,
+        "fps": 30.0,
+        "size_hw": [
+          844,
+          1280
+        ],
+        "sha256": "36bb2839b2f621149e681c634fcbb6da696fc4768e7091601454b8397025e643"
+      },
+      "right_overlay.mp4": {
+        "decoded_frames": 245,
+        "fps": 30.0,
+        "size_hw": [
+          844,
+          1280
+        ],
+        "sha256": "fac6949bd7444985f4bf48e7713a9b76e5ee135c25c87a406500d6de53972d8a"
+      }
+    },
+    "candidate_count": 16,
+    "baseline_updated": false
+  },
+  "limits": [
+    "Geometry compatibility with frozen reference, not metric depth ground truth.",
+    "Latest selected hands already used MoGe-v1 depth alignment, which favors v1 compatibility.",
+    "TAPIR points partly participated in CAD fitting; held-out manual points are few.",
+    "SDF is finite vertex/face-center sampling, not exact collision-free verification.",
+    "For immutable geometry, baseline contact is unchanged; changed contact scores apply only to uncommitted translation proposals."
+  ],
+  "baseline_selection": "unchanged"
+}

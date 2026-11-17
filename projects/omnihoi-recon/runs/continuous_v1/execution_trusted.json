@@ -1,0 +1,112 @@
+{
+  "requested": "full source interval prototype",
+  "run": "continuous_v1",
+  "variant": "trusted",
+  "folded_visual_prior": true,
+  "stages": {
+    "object": {
+      "returncode": 0,
+      "seconds": 0.5082025200099451,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/object.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/fit_object.py",
+        "--run",
+        "continuous_v1",
+        "--folded-prior"
+      ]
+    },
+    "placement": {
+      "returncode": 0,
+      "seconds": 17.359380904992577,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/placement.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/place_hands.py",
+        "--run",
+        "continuous_v1",
+        "--alignment-only"
+      ]
+    },
+    "trusted_placement": {
+      "returncode": 0,
+      "seconds": 662.9598871429916,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/trusted_placement.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/place_hands_trusted.py",
+        "--run",
+        "continuous_v1"
+      ]
+    },
+    "refinement": {
+      "returncode": 0,
+      "seconds": 267.16529786800675,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/refinement.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/refine_pilot.py",
+        "--run",
+        "continuous_v1",
+        "--initial",
+        "trusted"
+      ]
+    },
+    "comparison": {
+      "returncode": 0,
+      "seconds": 70.8098612909962,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/comparison.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/compare_pilot.py",
+        "--run",
+        "continuous_v1",
+        "--stage",
+        "refined_trusted",
+        "--dense"
+      ]
+    },
+    "evaluation": {
+      "returncode": 0,
+      "seconds": 563.1924671269953,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/evaluation.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/evaluate_pilot.py",
+        "--run",
+        "continuous_v1"
+      ]
+    },
+    "audit": {
+      "returncode": 0,
+      "seconds": 4.591310610994697,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/audit.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/audit_scene.py",
+        "--run",
+        "continuous_v1"
+      ]
+    },
+    "sequence_validation": {
+      "returncode": 0,
+      "seconds": 20.65769933500269,
+      "log": "/home/guagua/omnihoi-recon/runs/continuous_v1/logs/sequence_validation.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/validate_sequence.py",
+        "--run",
+        "continuous_v1"
+      ]
+    }
+  },
+  "complete": true
+}

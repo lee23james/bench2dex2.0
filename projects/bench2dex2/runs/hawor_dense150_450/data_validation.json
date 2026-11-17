@@ -1,0 +1,50 @@
+{
+  "all_schema_and_finite_positive_depth_checks_passed": true,
+  "frame_count": 301,
+  "hand_order": [
+    "left",
+    "right"
+  ],
+  "timestamp_dt_s_min_median_max": [
+    0.033331999999999695,
+    0.03333300000000072,
+    0.033333999999999975
+  ],
+  "timestamp_note": "Original microsecond-quantized video PTS preserved; do not replace with idealized 30fps timestamps.",
+  "bbox_observed_counts": [
+    297,
+    295
+  ],
+  "bbox_interpolated_counts": [
+    4,
+    6
+  ],
+  "identity_ambiguous_frames": 0,
+  "camera_K": [
+    [
+      768.0,
+      0.0,
+      479.5
+    ],
+    [
+      0.0,
+      768.0,
+      269.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "positive_depth_m_minmax": [
+    0.19792354106903076,
+    0.717310905456543
+  ],
+  "not_tested": [
+    "3D absolute scale accuracy",
+    "contact correctness",
+    "occluded surface truth",
+    "physical robot executability"
+  ]
+}

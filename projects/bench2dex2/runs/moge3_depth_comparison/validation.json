@@ -1,0 +1,146 @@
+{
+  "frozen_references": {
+    "selected_right": {
+      "files": 79,
+      "hands_sha256": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b",
+      "manifest_sha256": "c76e8d60d857546c72b7d200f71c74f8451d29c77376577ce34d7e3499764607"
+    },
+    "previous_fitted": {
+      "files": 79,
+      "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b",
+      "manifest_sha256": "aa97cfb6d906e3dfdb3a753aadbfe6fc2fb4ad1771a1d8afe623a3e7134b7aa6"
+    }
+  },
+  "profiles": {
+    "v1": {
+      "frames": 245,
+      "shape": [
+        540,
+        960,
+        3
+      ],
+      "dtype": "float32"
+    },
+    "v2": {
+      "frames": 245,
+      "shape": [
+        540,
+        960,
+        3
+      ],
+      "dtype": "float32",
+      "rgb_sha256_matched": true,
+      "weights_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+      "versions": {
+        "torch": "2.7.0+cu128",
+        "numpy": "2.2.6",
+        "triton": "3.3.0",
+        "flex-gemm": "1.0.0"
+      },
+      "tokens": 2500,
+      "refine_steps": 0,
+      "inference_seconds_p50_p95": [
+        0.04325401999813039,
+        0.04334657059807796
+      ],
+      "peak_gpu_gib": 2.5818934440612793
+    },
+    "v3": {
+      "frames": 245,
+      "shape": [
+        540,
+        960,
+        3
+      ],
+      "dtype": "float32",
+      "rgb_sha256_matched": true,
+      "weights_sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925",
+      "versions": {
+        "torch": "2.7.0+cu128",
+        "numpy": "2.2.6",
+        "triton": "3.5.1",
+        "flex-gemm": "1.0.0"
+      },
+      "tokens": 2500,
+      "refine_steps": 3,
+      "inference_seconds_p50_p95": [
+        0.12242208399402443,
+        0.12380799520178698
+      ],
+      "peak_gpu_gib": 2.745333194732666
+    },
+    "v3_default": {
+      "frames": 245,
+      "shape": [
+        540,
+        960,
+        3
+      ],
+      "dtype": "float32",
+      "rgb_sha256_matched": true,
+      "weights_sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925",
+      "versions": {
+        "torch": "2.7.0+cu128",
+        "numpy": "2.2.6",
+        "triton": "3.5.1",
+        "flex-gemm": "1.0.0"
+      },
+      "tokens": 3600,
+      "refine_steps": 3,
+      "inference_seconds_p50_p95": [
+        0.16046590599580668,
+        0.16267211439553647
+      ],
+      "peak_gpu_gib": 3.041804313659668
+    }
+  },
+  "videos": {
+    "depth_comparison.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "size_hw": [
+        844,
+        1920
+      ],
+      "sha256": "39a6fee25254bb802ed36b972e1817eb579b30cdd24f578f5846c3c565344406"
+    },
+    "left_front.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "size_hw": [
+        844,
+        1280
+      ],
+      "sha256": "75bde49e6e74fcb5ad9ec0c837ca38294bd927e897690e2cea53a75bec6f413c"
+    },
+    "left_overlay.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "size_hw": [
+        844,
+        1280
+      ],
+      "sha256": "30fef1042a5b7f212d90acb782de0ed51a8fc4dc7a5b01a4bf8ab5b09d1fb256"
+    },
+    "right_front.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "size_hw": [
+        844,
+        1280
+      ],
+      "sha256": "36bb2839b2f621149e681c634fcbb6da696fc4768e7091601454b8397025e643"
+    },
+    "right_overlay.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "size_hw": [
+        844,
+        1280
+      ],
+      "sha256": "fac6949bd7444985f4bf48e7713a9b76e5ee135c25c87a406500d6de53972d8a"
+    }
+  },
+  "candidate_count": 16,
+  "baseline_updated": false
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "bench2dex.no_cad_tracking_plan.v1",
+  "status": "research_plan_not_implemented",
+  "date": "2026-11-14",
+  "document": "docs/NO_CAD_REALTIME_TRACKING_PLAN.md",
+  "scope": {
+    "primary_input": "monocular RGB internet video",
+    "new_object_initialization": "offline generated mesh plus part and joint discovery",
+    "online_tracking": "causal object root pose and joint state after initialization",
+    "full_HOI_reconstruction": "offline",
+    "realtime_object_tracking_measured": false
+  },
+  "recommended_components": {
+    "mesh_initialization": "SAM3D Objects, offline only",
+    "parts": "PartField candidates plus visible mask and motion consistency",
+    "joint_identification": "new explicit model selection and shared-scale multi-frame optimization",
+    "online": "M3T articulated region/texture tracking with new hand-mask gating and confidence adapter",
+    "recovery": "async template or RGBTrack-inspired registration, not claimed to be implemented",
+    "reference_offline_reconstruction": "hitcs-zikaiwang/ArtHOI-4D-Reconstruction"
+  },
+  "source_pins": "runs/no_cad_tracking_research/sources/manifest.json",
+  "do_not_use_as_inference_inputs": [
+    "existing phone_stand_v5 design, meshes, pivots or link lengths",
+    "old fitted joint trajectory or CAD camera extrinsics",
+    "old CAD SDF fields",
+    "selected_right hands containing CAD scale alignment",
+    "old CAD-contact-fitted hand meshes as metric anchors",
+    "old post-alignment Fast-SAM3D layouts containing CAD-scaled hand anchors"
+  ],
+  "reusable_inputs": [
+    "original RGB and timestamps",
+    "SAM3 visible masks when source and prompts match",
+    "BootsTAPIR observed 2D tracks for offline mode only",
+    "MoGe camera prediction with explicit version/config",
+    "native hand meshes without CAD-based scale/contact alignment"
+  ],
+  "protocols": [
+    "two-pass asset construction and causal replay, declared future data use",
+    "strict online after prefix or independent initialization clip, no future tracking observations"
+  ],
+  "acceptance": {
+    "target_fps": [
+      20,
+      30
+    ],
+    "fps_status": "design_target_not_measurement",
+    "latency_includes": [
+      "decode",
+      "segmentation_or_features",
+      "joint_tracking",
+      "publication"
+    ],
+    "report": [
+      "p50_p95_latency",
+      "cold_initialization_seconds",
+      "lost_ratio",
+      "relocalization_latency",
+      "heldout_reprojection",
+      "mask_iou_diagnostic",
+      "joint_closure",
+      "visibility",
+      "scale_uncertainty",
+      "manual_correction_time"
+    ],
+    "truth_caution": "Monocular estimates and internal masks are not independent metric3D ground truth."
+  },
+  "milestones": [
+    {
+      "id": "P0",
+      "status": "planned",
+      "deliverable": "generated per-part geometry with reference-frame quality audit; no CAD inputs"
+    },
+    {
+      "id": "P1",
+      "status": "planned",
+      "deliverable": "offline articulated reconstruction with fitted axes and heldout diagnostics"
+    },
+    {
+      "id": "P2",
+      "status": "planned",
+      "deliverable": "official M3T example followed by same generated assets in actual causal timing benchmark"
+    },
+    {
+      "id": "P3",
+      "status": "planned",
+      "deliverable": "joint HOI refinement then simulation asset export and multi-object scale audit"
+    }
+  ]
+}

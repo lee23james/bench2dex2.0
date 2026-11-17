@@ -1,0 +1,216 @@
+{
+  "engine": "Isaac Sim 5.1 / Isaac Lab 2.3.2 PhysX",
+  "joint_names": [
+    "lower_hinge",
+    "upper_hinge",
+    "hook_left_hinge",
+    "hook_right_hinge"
+  ],
+  "body_names": [
+    "base",
+    "arm",
+    "tray",
+    "hook_left",
+    "hook_right"
+  ],
+  "poses": {
+    "folded": {
+      "duration_s": 1.2,
+      "initial_joint_deg": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_joint_deg": [
+        0.5598676800727844,
+        0.3842892050743103,
+        -0.0004704741295427084,
+        7.924495730549097e-05
+      ],
+      "peak_joint_drift_deg": [
+        0.5598676800727844,
+        0.3842892050743103,
+        0.06967858225107193,
+        0.00015226553659886122
+      ],
+      "base_position_m": [
+        -5.431473255157471e-06,
+        1.831151166697964e-06,
+        -0.00017322693020105362
+      ],
+      "link_fk_errors": {
+        "tray": {
+          "position_error_m": 1.5231297544205577e-08,
+          "rotation_error_deg": 4.676310850554341e-06
+        },
+        "hook_left": {
+          "position_error_m": 2.099617415124852e-08,
+          "rotation_error_deg": 1.8070981951380476e-05
+        },
+        "hook_right": {
+          "position_error_m": 1.9636045633317375e-08,
+          "rotation_error_deg": 2.1666346224911465e-05
+        }
+      },
+      "finite": true
+    },
+    "raised": {
+      "duration_s": 1.2,
+      "initial_joint_deg": [
+        60,
+        0,
+        0,
+        0
+      ],
+      "final_joint_deg": [
+        59.96723556518555,
+        0.13397414982318878,
+        0.04840797558426857,
+        0.0004205225268378854
+      ],
+      "peak_joint_drift_deg": [
+        0.03276441618800163,
+        0.13397414982318878,
+        0.04840797558426857,
+        0.0037299818359315395
+      ],
+      "base_position_m": [
+        -8.098781108856201e-06,
+        5.243382474873215e-06,
+        -0.000173232052475214
+      ],
+      "link_fk_errors": {
+        "tray": {
+          "position_error_m": 3.3500854677502807e-08,
+          "rotation_error_deg": 1.9692396034153755e-05
+        },
+        "hook_left": {
+          "position_error_m": 1.853473230842087e-08,
+          "rotation_error_deg": 9.956626120759437e-06
+        },
+        "hook_right": {
+          "position_error_m": 1.0717383231792338e-08,
+          "rotation_error_deg": 9.80911239371097e-06
+        }
+      },
+      "finite": true
+    },
+    "tray_open": {
+      "duration_s": 1.2,
+      "initial_joint_deg": [
+        60,
+        70,
+        0,
+        0
+      ],
+      "final_joint_deg": [
+        59.5733528137207,
+        69.69950866699219,
+        5.5883060667838436e-06,
+        0.5555778741836548
+      ],
+      "peak_joint_drift_deg": [
+        0.42664775252342224,
+        0.30048733949661255,
+        0.00013366957136895508,
+        0.5555778741836548
+      ],
+      "base_position_m": [
+        -1.0862946510314941e-05,
+        3.671582817332819e-06,
+        -0.00017320364713668823
+      ],
+      "link_fk_errors": {
+        "tray": {
+          "position_error_m": 1.4925833039774924e-08,
+          "rotation_error_deg": 3.841032653602867e-05
+        },
+        "hook_left": {
+          "position_error_m": 4.351397576234328e-08,
+          "rotation_error_deg": 2.90283039725545e-05
+        },
+        "hook_right": {
+          "position_error_m": 4.194944934292356e-08,
+          "rotation_error_deg": 3.2104613792938516e-05
+        }
+      },
+      "finite": true
+    },
+    "open": {
+      "duration_s": 1.2,
+      "initial_joint_deg": [
+        60,
+        70,
+        90,
+        90
+      ],
+      "final_joint_deg": [
+        59.50137710571289,
+        70.00894927978516,
+        88.40841674804688,
+        89.87621307373047
+      ],
+      "peak_joint_drift_deg": [
+        0.4986242651939392,
+        0.008954377844929695,
+        1.591577410697937,
+        0.12379034608602524
+      ],
+      "base_position_m": [
+        -1.3329088687896729e-05,
+        3.1284762371797115e-06,
+        -0.00017321249470114708
+      ],
+      "link_fk_errors": {
+        "tray": {
+          "position_error_m": 1.5347954476832947e-08,
+          "rotation_error_deg": 3.372135710336507e-05
+        },
+        "hook_left": {
+          "position_error_m": 4.455718984819694e-08,
+          "rotation_error_deg": 1.983990668017933e-05
+        },
+        "hook_right": {
+          "position_error_m": 3.7169993348634336e-08,
+          "rotation_error_deg": 1.3819533748532954e-05
+        }
+      },
+      "finite": true
+    }
+  },
+  "base": "free; no fixed joint, no per-step root reset",
+  "self_collisions": "enabled; no whole-body-pair exclusions",
+  "friction_source": "Native PhysxJointAxisAPI:angular loaded from USD; no runtime friction overwrite",
+  "loaded_friction_static_dynamic_viscous": [
+    [
+      0.6499999761581421,
+      0.6499999761581421,
+      0.02500000037252903
+    ],
+    [
+      0.18000000715255737,
+      0.18000000715255737,
+      0.02500000037252903
+    ],
+    [
+      0.006000000052154064,
+      0.006000000052154064,
+      0.0005000000237487257
+    ],
+    [
+      0.006000000052154064,
+      0.006000000052154064,
+      0.0005000000237487257
+    ]
+  ],
+  "robot_contact_execution": "not tested",
+  "folded_pose_basis": "user-specified 0 degree horizontal pose; dimensions and fittings partly estimated",
+  "acceptance": {
+    "friction_loaded_from_usd": true,
+    "five_bodies_four_joints": true,
+    "finite_poses": true,
+    "pose_drift_under_5deg": true,
+    "joint_frames_match_analytical_fk": true
+  }
+}

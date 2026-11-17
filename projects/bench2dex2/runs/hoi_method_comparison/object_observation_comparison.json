@@ -1,0 +1,423 @@
+{
+  "results": {
+    "CAD_baseline": {
+      "visible_tapir_error_px_median_p95": [
+        4.568774744325571,
+        18.400736974459956
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        4.27146614076977,
+        18.188008920224988
+      ],
+      "active_base_shift_mm_p50_p95": [
+        0.0,
+        0.0
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 15.589978644070317
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 2.629626290126854
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 3.1823607147014004
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 2.3910236224381767
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 10.775258798818555
+        }
+      ]
+    },
+    "native_left_strict": {
+      "visible_tapir_error_px_median_p95": [
+        38.59276563115006,
+        92.87854608392611
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        37.39535292523581,
+        88.37016138583117
+      ],
+      "active_base_shift_mm_p50_p95": [
+        73.53603672335312,
+        83.66481673907795
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -29.308083055419342,
+        -25.75993536895843,
+        -13.422584038291038
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 34.74825433733358
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 44.82733507002345
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 21.521091346798194
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 30.11482498265398
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 31.931453236759058
+        }
+      ]
+    },
+    "native_left_shared": {
+      "visible_tapir_error_px_median_p95": [
+        37.405046161498454,
+        90.22748120362401
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        36.13500735035461,
+        86.17210884201386
+      ],
+      "active_base_shift_mm_p50_p95": [
+        71.66259132234576,
+        81.6056647138539
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -28.58675477274094,
+        -25.103660777647807,
+        -14.740931267182647
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 33.947605488329444
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 43.83689320701828
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 21.038356997975594
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 29.47112415554863
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 31.446091154817474
+        }
+      ]
+    },
+    "native_right_shared": {
+      "visible_tapir_error_px_median_p95": [
+        12.9715416368958,
+        57.81409313193028
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        11.712191821028487,
+        48.288417499970635
+      ],
+      "active_base_shift_mm_p50_p95": [
+        13.397012056858234,
+        40.520118563091124
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -14.194341738249804,
+        -1.0930919762149744,
+        6.575714655567922
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 19.920575038347817
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 6.235636012436502
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 5.273567898025099
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 3.3972119434319947
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 7.4508472986857965
+        }
+      ]
+    },
+    "current_right_strict": {
+      "visible_tapir_error_px_median_p95": [
+        6.260748097270336,
+        49.05696703133304
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        5.539843023298154,
+        27.95196845000199
+      ],
+      "active_base_shift_mm_p50_p95": [
+        5.809592441290512,
+        61.181052108320124
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -11.701542764480735,
+        -0.608356438798599,
+        20.932706904787793
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 14.03783994273969
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 6.843175203255144
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 3.8146863020424644
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 5.305087797035527
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 13.105408004851656
+        }
+      ]
+    },
+    "current_left_strict": {
+      "visible_tapir_error_px_median_p95": [
+        7.761958942050143,
+        47.38079056077437
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        6.983150062596524,
+        23.234739173721955
+      ],
+      "active_base_shift_mm_p50_p95": [
+        6.534455884438339,
+        16.779004827904085
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -2.829667433774162,
+        1.1169382871765443,
+        5.712205206152674
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 16.96720898309246
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 2.3596424449058464
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 3.629710283394133
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 1.4779183385168517
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 9.499593271649928
+        }
+      ]
+    },
+    "current_left_shared": {
+      "visible_tapir_error_px_median_p95": [
+        8.01090516490938,
+        44.945380164368196
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        7.212725641270126,
+        22.455593050108025
+      ],
+      "active_base_shift_mm_p50_p95": [
+        6.31838262450422,
+        15.814873336878222
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -1.549232653464637,
+        2.0289130488076736,
+        5.427900485907609
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 17.992977242726703
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 3.5688745323038455
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 4.151926159556263
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 1.8432533643137088
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 8.710216368178237
+        }
+      ]
+    },
+    "native_right_strict": {
+      "visible_tapir_error_px_median_p95": [
+        13.048883156117459,
+        62.16550944580604
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        11.855466404760385,
+        52.70108048254558
+      ],
+      "active_base_shift_mm_p50_p95": [
+        15.801475901203569,
+        46.63316693832221
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -16.335764339602207,
+        0.09321431658201873,
+        6.386099332921325
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 19.300146147952823
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 5.376483992413236
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 4.902761329036116
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 2.864173996107125
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 7.829381145811151
+        }
+      ]
+    },
+    "current_right_shared": {
+      "visible_tapir_error_px_median_p95": [
+        5.728621547536305,
+        47.36854169347705
+      ],
+      "active_visible_tapir_error_px_median_p95": [
+        5.20452835561782,
+        25.825996842736167
+      ],
+      "active_base_shift_mm_p50_p95": [
+        5.76378427071467,
+        57.847041839544225
+      ],
+      "active_base_height_mm_p05_p50_p95": [
+        -10.947077810104568,
+        0.6556143769799183,
+        19.090517412327106
+      ],
+      "heldout_manual_features": [
+        {
+          "frame": 170,
+          "feature": "shoulder_neg",
+          "error_px": 13.960851374382509
+        },
+        {
+          "frame": 170,
+          "feature": "shoulder_pos",
+          "error_px": 7.281721361856124
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_neg",
+          "error_px": 3.9501279339731785
+        },
+        {
+          "frame": 170,
+          "feature": "bottom_pos",
+          "error_px": 5.594749355896978
+        },
+        {
+          "frame": 170,
+          "feature": "hook_neg",
+          "error_px": 13.326916974921003
+        }
+      ]
+    }
+  },
+  "limits": [
+    "TAPIR observations participated in original CAD fitting; not held out.",
+    "Independent held-out manual features are few.",
+    "No scoring rule treats the pointmap target as ground truth."
+  ]
+}

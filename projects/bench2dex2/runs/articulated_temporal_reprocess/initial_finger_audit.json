@@ -1,0 +1,76 @@
+{
+  "comparisons": {
+    "old_raw": {
+      "source": "runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+      "frames": 245,
+      "metrics": {
+        "left": {
+          "finger_rotation_step_deg_median_p95_max": [
+            0.4871195948893524,
+            2.406816770097113,
+            71.08238070440792
+          ],
+          "finger_angular_acceleration_deg_per_frame2_median_p95_max": [
+            0.4717344702132437,
+            3.2597997982298725,
+            70.9590040902503
+          ],
+          "finger_steps_over_15deg": 16,
+          "palm_z_sign_changes_frames100_290": 0
+        },
+        "right": {
+          "finger_rotation_step_deg_median_p95_max": [
+            0.5490375441742341,
+            3.620224784397768,
+            36.40656170447867
+          ],
+          "finger_angular_acceleration_deg_per_frame2_median_p95_max": [
+            0.37361624437226887,
+            5.595520010097854,
+            37.57936091258781
+          ],
+          "finger_steps_over_15deg": 11,
+          "palm_z_sign_changes_frames100_290": 1
+        }
+      }
+    },
+    "previous_fit": {
+      "source": "runs/official_components_reprocess/refined_collision/hand_meshes_camera.npz",
+      "frames": 245,
+      "metrics": {
+        "left": {
+          "finger_rotation_step_deg_median_p95_max": [
+            7.871548896968127,
+            21.33016285938584,
+            57.93417674372393
+          ],
+          "finger_angular_acceleration_deg_per_frame2_median_p95_max": [
+            10.590382358425932,
+            33.37795011736738,
+            114.0296595132649
+          ],
+          "finger_steps_over_15deg": 582,
+          "palm_z_sign_changes_frames100_290": 0
+        },
+        "right": {
+          "finger_rotation_step_deg_median_p95_max": [
+            3.1822025602409854,
+            15.707770929434488,
+            139.7724524987324
+          ],
+          "finger_angular_acceleration_deg_per_frame2_median_p95_max": [
+            4.402133362680705,
+            22.478146030764535,
+            213.9796701639004
+          ],
+          "finger_steps_over_15deg": 200,
+          "palm_z_sign_changes_frames100_290": 3
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Motion metrics are not accuracy or contact truth.",
+    "A fast real finger motion can exceed an audit threshold."
+  ]
+}

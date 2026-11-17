@@ -1,0 +1,31 @@
+{
+  "migration_snapshot_date": "2026-11-17",
+  "bench2dex2_basic_tests": {
+    "passed": 22,
+    "subtests_passed": 2,
+    "command": ".venv/bin/python -m pytest -q tests/test_depth_projection.py tests/test_geometry.py tests/test_hand_collision.py tests/test_mesh_scene_config.py tests/test_visible_mask_gate.py tests/test_visible_surfaces.py"
+  },
+  "bench2dex2_contact_tests": {
+    "passed": 5,
+    "command": ".venv-retarget-mj4/bin/python -m unittest discover -s tests -p test_contact_dynamics.py"
+  },
+  "omnihoi_existing_tests": {
+    "passed": 32,
+    "failed": 4,
+    "failed_scope": "tests/test_sam31_outputs.py",
+    "observed_problems": [
+      "SAM3.1 segmentation has empty masks and fails quality gate",
+      "configs/phone_stand_sam31.json is absent"
+    ],
+    "decision": "Preserve as experimental snapshot; do not promote to main or claim successful SAM3.1 reconstruction."
+  },
+  "migration_restore": {
+    "status": "passed",
+    "target": "/home/guagua/migration-20261117/restore-check",
+    "source_files_verified": 1986,
+    "artifacts_verified": 1428,
+    "git_histories_restored": 4,
+    "staged_patch_restored": true,
+    "network_required": false
+  }
+}

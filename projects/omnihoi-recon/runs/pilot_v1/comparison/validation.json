@@ -1,0 +1,31 @@
+{
+  "video": "/home/guagua/omnihoi-recon/runs/pilot_v1/comparison/keyframe_comparison.mp4",
+  "decoded_frames": 270,
+  "fps": 30,
+  "source_frames": [
+    80,
+    120,
+    145,
+    160,
+    200,
+    240,
+    270,
+    300,
+    324
+  ],
+  "dense_reconstruction": false,
+  "keyframe_hold_seconds": 1,
+  "baseline_hashes_unchanged": {
+    "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/hands.npz": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b",
+    "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/object_track.npz": "05766bf27e4f7bc60ed50f78f47e504aed0eabe59b5e0fc1c0e1eac311bbd7fc",
+    "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/hands.npz": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b",
+    "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/object_track.npz": "05766bf27e4f7bc60ed50f78f47e504aed0eabe59b5e0fc1c0e1eac311bbd7fc"
+  },
+  "new_input": "/home/guagua/omnihoi-recon/runs/pilot_v1/refined_dense/hands.npz",
+  "limitations": [
+    "Partial paper-guided pilot; inspect method.json for missing modules.",
+    "Geometric vertex/face-center samples are NOT a continuous collision-free proof.",
+    "Internal/overlapping component surfaces may overcount bone crossings; open decoration is excluded from volume signs, not bone intersections.",
+    "No 3D ground truth; no accuracy improvement percentage is reported."
+  ]
+}

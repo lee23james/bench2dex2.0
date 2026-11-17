@@ -1,0 +1,526 @@
+{
+  "schema": "bench2dex2.view_specific_features.v1",
+  "source_video": "data/raw/phone_stand_oblique.mov",
+  "annotation_source": "Manual visual inspection of decoded original 960x540 frames, 2026-11-12; approximate visible contour/axis correspondences",
+  "camera_K": [
+    [
+      757.166,
+      0,
+      479.5
+    ],
+    [
+      0,
+      757.166,
+      269.5
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "camera_status": "Shared fixedK estimated by MoGe-2; camera-only replacement, not calibration",
+  "features": {
+    "lower": {
+      "body": "base",
+      "local_xyz_m": [
+        0.012,
+        -0.022,
+        0.02
+      ]
+    },
+    "upper": {
+      "body": "arm",
+      "local_xyz_m": [
+        0.11,
+        -0.024,
+        0
+      ]
+    },
+    "shoulder_neg": {
+      "body": "tray",
+      "local_xyz_m": [
+        0.04625,
+        -0.03325,
+        0.0098
+      ]
+    },
+    "shoulder_pos": {
+      "body": "tray",
+      "local_xyz_m": [
+        0.04625,
+        0.03325,
+        0.0098
+      ]
+    },
+    "bottom_neg": {
+      "body": "tray",
+      "local_xyz_m": [
+        0.07625,
+        -0.01525,
+        0.0098
+      ]
+    },
+    "bottom_pos": {
+      "body": "tray",
+      "local_xyz_m": [
+        0.07625,
+        0.01525,
+        0.0098
+      ]
+    },
+    "hook_neg": {
+      "body": "tray",
+      "local_xyz_m": [
+        0.074,
+        -0.0325,
+        0.0048
+      ]
+    }
+  },
+  "calibration": {
+    "initial_frame": 0,
+    "final_frame": 360,
+    "final_q_initial_deg": [
+      70,
+      60
+    ],
+    "base_local_xyz_m": [
+      [
+        0.0025,
+        -0.0325,
+        0.01
+      ],
+      [
+        0.1075,
+        -0.0325,
+        0.01
+      ],
+      [
+        0.1075,
+        0.0325,
+        0.01
+      ],
+      [
+        0.0025,
+        0.0325,
+        0.01
+      ]
+    ],
+    "base_xy_px": [
+      [
+        309,
+        383
+      ],
+      [
+        465,
+        487
+      ],
+      [
+        608,
+        443
+      ],
+      [
+        424,
+        353
+      ]
+    ],
+    "base_weight": 1.5
+  },
+  "keyframes": [
+    {
+      "frame": 0,
+      "points": {
+        "lower": [
+          329,
+          352
+        ],
+        "hook_neg": [
+          359,
+          403
+        ]
+      }
+    },
+    {
+      "frame": 65,
+      "points": {
+        "lower": [
+          329,
+          352
+        ],
+        "hook_neg": [
+          359,
+          403
+        ]
+      }
+    },
+    {
+      "frame": 145,
+      "points": {
+        "shoulder_neg": [
+          388,
+          307
+        ],
+        "shoulder_pos": [
+          548,
+          277
+        ],
+        "bottom_neg": [
+          405,
+          346
+        ],
+        "bottom_pos": [
+          487,
+          331
+        ],
+        "hook_neg": [
+          358,
+          328
+        ]
+      }
+    },
+    {
+      "frame": 150,
+      "points": {
+        "shoulder_neg": [
+          390,
+          243
+        ],
+        "shoulder_pos": [
+          527,
+          235
+        ],
+        "bottom_neg": [
+          401,
+          313
+        ],
+        "bottom_pos": [
+          473,
+          299
+        ],
+        "hook_neg": [
+          352,
+          295
+        ]
+      }
+    },
+    {
+      "frame": 160,
+      "points": {
+        "shoulder_neg": [
+          369,
+          205
+        ],
+        "shoulder_pos": [
+          501,
+          202
+        ],
+        "bottom_neg": [
+          395,
+          284
+        ],
+        "bottom_pos": [
+          464,
+          277
+        ],
+        "hook_neg": [
+          343,
+          269
+        ]
+      }
+    },
+    {
+      "frame": 185,
+      "points": {
+        "shoulder_neg": [
+          369,
+          200
+        ],
+        "shoulder_pos": [
+          502,
+          197
+        ],
+        "bottom_neg": [
+          395,
+          279
+        ],
+        "bottom_pos": [
+          464,
+          272
+        ],
+        "hook_neg": [
+          342,
+          264
+        ]
+      }
+    },
+    {
+      "frame": 200,
+      "points": {
+        "shoulder_neg": [
+          375,
+          200
+        ],
+        "shoulder_pos": [
+          506,
+          198
+        ],
+        "bottom_neg": [
+          400,
+          282
+        ],
+        "bottom_pos": [
+          470,
+          273
+        ],
+        "hook_neg": [
+          349,
+          266
+        ]
+      }
+    },
+    {
+      "frame": 220,
+      "points": {
+        "shoulder_neg": [
+          376,
+          207
+        ],
+        "shoulder_pos": [
+          511,
+          204
+        ],
+        "bottom_neg": [
+          402,
+          287
+        ],
+        "bottom_pos": [
+          474,
+          280
+        ],
+        "hook_neg": [
+          351,
+          270
+        ]
+      }
+    },
+    {
+      "frame": 240,
+      "points": {
+        "shoulder_neg": [
+          431,
+          190
+        ],
+        "shoulder_pos": [
+          576,
+          182
+        ],
+        "bottom_neg": [
+          488,
+          274
+        ],
+        "bottom_pos": [
+          563,
+          269
+        ],
+        "hook_neg": [
+          434,
+          276
+        ]
+      }
+    },
+    {
+      "frame": 270,
+      "points": {
+        "shoulder_neg": [
+          446,
+          172
+        ],
+        "shoulder_pos": [
+          596,
+          160
+        ],
+        "bottom_neg": [
+          522,
+          253
+        ],
+        "bottom_pos": [
+          600,
+          246
+        ],
+        "hook_neg": [
+          468,
+          256
+        ]
+      }
+    },
+    {
+      "frame": 300,
+      "points": {
+        "shoulder_neg": [
+          452,
+          169
+        ],
+        "shoulder_pos": [
+          599,
+          165
+        ],
+        "bottom_neg": [
+          528,
+          251
+        ],
+        "bottom_pos": [
+          606,
+          246
+        ],
+        "hook_neg": [
+          474,
+          253
+        ]
+      }
+    },
+    {
+      "frame": 315,
+      "points": {
+        "shoulder_neg": [
+          450,
+          169
+        ],
+        "shoulder_pos": [
+          597,
+          165
+        ],
+        "bottom_neg": [
+          525,
+          251
+        ],
+        "bottom_pos": [
+          603,
+          247
+        ],
+        "hook_neg": [
+          471,
+          253
+        ]
+      }
+    },
+    {
+      "frame": 360,
+      "points": {
+        "shoulder_neg": [
+          450,
+          171
+        ],
+        "shoulder_pos": [
+          592,
+          168
+        ],
+        "bottom_neg": [
+          519,
+          258
+        ],
+        "bottom_pos": [
+          599,
+          249
+        ],
+        "hook_neg": [
+          459,
+          252
+        ],
+        "lower": [
+          331,
+          350
+        ]
+      }
+    },
+    {
+      "frame": 409,
+      "points": {
+        "shoulder_neg": [
+          450,
+          171
+        ],
+        "shoulder_pos": [
+          592,
+          168
+        ],
+        "bottom_neg": [
+          519,
+          258
+        ],
+        "bottom_pos": [
+          599,
+          249
+        ],
+        "hook_neg": [
+          459,
+          252
+        ],
+        "lower": [
+          331,
+          350
+        ]
+      }
+    }
+  ],
+  "folded_prior_intervals": [
+    {
+      "start_frame": 0,
+      "end_frame": 132,
+      "main_pose_prior_deg": [
+        0,
+        0
+      ],
+      "source": "Visible stationary folded pose; 135 has begun motion"
+    }
+  ],
+  "lk_radius_frames": 15,
+  "review_frames": [
+    0,
+    135,
+    145,
+    150,
+    170,
+    200,
+    230,
+    240,
+    270,
+    300,
+    360
+  ],
+  "heldout_validation_keyframes": [
+    {
+      "frame": 170,
+      "points": {
+        "shoulder_neg": [
+          369,
+          206
+        ],
+        "shoulder_pos": [
+          503,
+          200
+        ],
+        "bottom_neg": [
+          395,
+          283
+        ],
+        "bottom_pos": [
+          464,
+          276
+        ],
+        "hook_neg": [
+          343,
+          270
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Known asset dimensions/corner radii are approximate and folded stacking mismatch remains.",
+    "Camera and base treated as static approximation; independent background audit found small image motion.",
+    "Upper hinge is generally hidden by front tray; angles inferred from tray features, not observed hinge centers.",
+    "Tray top and parts of wrists leave image; unobserved points are not manually fabricated.",
+    "Hooks angles remain NaN, rendered at nominal pose only.",
+    "Manual points include rounded contours rather than exact surveyed landmarks; no true camera calibration or metric hand scale."
+  ]
+}

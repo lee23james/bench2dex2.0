@@ -1,0 +1,17 @@
+{
+  "initial_failure": {
+    "triton": "3.3.0",
+    "error": "FlexGEMM hash kernel CompilationError: dtype has no attribute itemsize"
+  },
+  "isolated_fix": {
+    "triton": "3.5.1",
+    "torch": "2.7.0+cu128",
+    "numpy": "2.2.6",
+    "flex_gemm_commit": "b2fadb29d41846c7981ade6801ffc689fae119cf",
+    "source_math_modified": false,
+    "smoke_source_frame": 200,
+    "actual_refine_steps": 3,
+    "smoke_passed": true
+  },
+  "scope": "Direct eager Torch inference with native Triton sparse kernels; no torch.compile training validation."
+}

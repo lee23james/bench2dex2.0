@@ -1,0 +1,53 @@
+{
+  "backend": "SAM2.1 Hiera tiny (official image predictor)",
+  "not_sam3": true,
+  "temporal_propagation": false,
+  "stride": 15,
+  "frame_count_processed": 41,
+  "source_frame_count": 591,
+  "mask_shape": [
+    41,
+    3,
+    540,
+    960
+  ],
+  "class_order": [
+    "left_hand",
+    "right_hand",
+    "stand"
+  ],
+  "valid_counts": [
+    21,
+    20,
+    41
+  ],
+  "source_repo": "https://github.com/facebookresearch/sam2",
+  "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+  "checkpoint_url": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_tiny.pt",
+  "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "video_sha256": "014bcd7b558a5fa52b29362e92462f6d4a376b5fc6ec73dcf1d925de592eff84",
+  "hands_sha256": "36ca7e401876c1f9d5139d838e7a596ef317c541f6a55e5bb906bc8f92b1e941",
+  "objects_sha256": "839aaa87c90062541c20c0e915b53a99ac997fbc37d744f0b8ae08e26bd7923f",
+  "code_sha256": "291b943f6441e33369326c079de3759d127669da2ded27c1d616656fe2778574",
+  "cuda_peak_allocated_gb": 0.5511674880981445,
+  "elapsed_s": 5.274229049682617,
+  "versions": {
+    "torch": "2.7.0+cu128",
+    "numpy": "1.26.0",
+    "opencv": "4.11.0"
+  },
+  "method": [
+    "Hand positives use all available 21 landmarks plus palm centre; negatives use other hand, forearm-extension points and clear plastic candidates.",
+    "Hand masks are constrained to landmark box +18 px to avoid including forearms.",
+    "Stand positives use known-asset projected arm/tray/base and tracked feature neighbourhoods, selecting nearby low-saturation bright plastic pixels and excluding hand masks.",
+    "Object mask removes estimated hand overlap. Two-hand overlap assigned to nearest palm centroid. Raw SAM masks are also saved."
+  ],
+  "limitations": [
+    "Masks are prompt-dependent estimates, not annotated segmentation ground truth.",
+    "Missing hand detections produce zero mask with valid=false; this does not mean the hand is absent.",
+    "Hand keypoints can be on occluded surfaces; no 3D visibility solver is used.",
+    "White-plastic prompt heuristic is specific to this stand; object may be partially missed under strong occlusion.",
+    "SAM predicted IoU is a model score, not measured mask IoU.",
+    "Sampled image predictions do not imply masks at unprocessed frames."
+  ]
+}

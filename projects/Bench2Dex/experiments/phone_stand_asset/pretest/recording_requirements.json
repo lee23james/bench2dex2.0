@@ -1,0 +1,28 @@
+{
+  "sample_frequency_hz": 120,
+  "each_step": [
+    "time_s",
+    "stage",
+    "left/right robot joint commands, rad, named order",
+    "left/right actual joint angles, rad",
+    "lower/upper relative joint angle, deg",
+    "base world xyz, m, quaternion wxyz",
+    "left and right hand contacts with base, arm and tray; part IDs and force, N"
+  ],
+  "each_run": [
+    "video",
+    "asset ID/version and content hash",
+    "initial two angles",
+    "agreed final two-angle intervals",
+    "stage entry and exit times",
+    "controller/script hash"
+  ],
+  "required_metrics": {
+    "stage2_lower_max_offset_deg": "max abs(lower(t)-lower at stage2 entry), entire stage2",
+    "base_max_planar_slide_mm": "1000*max norm(base_xy(t)-initial_base_xy)",
+    "after_withdrawal_angle_change_deg": "angles at +1s minus angles at hand withdrawal"
+  },
+  "unexecuted_stage_rule": "save null with reason; never replace with 0",
+  "current_contact_coverage": "left/base and right/arm,tray logged; other pair channels absent",
+  "current_video": "robot joint replay, stand shown as final-pose reference"
+}

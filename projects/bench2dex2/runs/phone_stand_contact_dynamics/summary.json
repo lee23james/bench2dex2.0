@@ -1,0 +1,859 @@
+{
+  "schema": "bench2dex.articulated_contact_experiment.v1",
+  "recorded_at_utc": "2026-11-13T15:37:04.557028+00:00",
+  "frozen_manifest_verified_files": 79,
+  "source_sha256": {
+    "scripts/phone_stand_contact.py": "b528e949b53f96133d3479274518838407c2f35f319998879058b1f624e8b284",
+    "scripts/audit_phone_stand_gravity.py": "13ae795efadbce83b8f5bcd9ee93669ff807d7130059c63dbd9745bf286fb67f",
+    "scripts/summarize_contact_dynamics.py": "dda00226789c60094111d92df3948fcf0460fa0344dad7bc448434ce28b635dc",
+    "tests/test_contact_dynamics.py": "c18235f7eade1b256d637b9caf175a07f51e4b46e940c79417f641aac972e51e",
+    "configs/phone_stand_contact.json": "ba5dcca48f978272c0a791fdc113b481afe77fc3dfc03f82ea7a8db8dd060834"
+  },
+  "reference_sha256": {
+    "ik_fingertip_reference.npz": "ed5747ee655080b40764bbc530d0a71503ebf307636e2bfb004dd21964cb8213",
+    "ik_reference.npz": "373712f02cfea18b6227cc934169d96d9172c4825f79b6e092c1a222d16f8b34",
+    "ik_native_comparison_reference.npz": "a4753c393f7b450f43467e7e95920e3d0adf6f3941e7c6177c962d96f322a22f",
+    "ik_hybrid_reference.npz": "3a7a3085df8900c1ff952e54d734f19a55e6877a05f601dc8b3600db4e812c1f",
+    "ik_balanced_reference.npz": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b"
+  },
+  "physics_backend": "native MuJoCo 4.0.1 CPU multithreaded rollout, not original rigid-object Warp optimizer",
+  "stage_success_is_not_full_task_success": true,
+  "causal_ablation": {
+    "identical_control_replay_qpos_max_abs_diff": 0.0,
+    "object_final_collision_on_deg": [
+      74.65279967921138,
+      59.46637479237065
+    ],
+    "object_final_collision_off_deg": [
+      -1.0358183050815084e-05,
+      0.025472635796488542
+    ],
+    "same_ctrl_arrays": true
+  },
+  "experiments": {
+    "v2_upper_nominal": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_upper_nominal",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "mpc": false,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        9.228070271947379,
+        38.04459590800458
+      ],
+      "final_q_deg": [
+        86.46860447477424,
+        15.90872090907379
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 21.082965383479596,
+      "max_penetration_mm": 1.7429235526757432,
+      "max_robot_joint_limit_error_rad": 0.002478201204936581,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 18.50504195399813
+      },
+      "actuator_saturation_fraction_mean": 0.00011428571428571427,
+      "goal_hold_s": 0.0,
+      "safety_pass": true,
+      "task_success": false,
+      "runtime_s": 0.29864244800410233,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_upper_no_contact": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_upper_no_contact",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": true,
+      "mpc": false,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        8.271846985311758,
+        38.6040368240795
+      ],
+      "final_q_deg": [
+        84.5646641065395,
+        14.871301893520611
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 0.0,
+      "max_penetration_mm": 0.0,
+      "max_robot_joint_limit_error_rad": 0.0,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "actuator_saturation_fraction_mean": 2.857142857142857e-05,
+      "goal_hold_s": 0.0,
+      "safety_pass": true,
+      "task_success": false,
+      "runtime_s": 0.29146616799698677,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_fixed_upper_s7": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_fixed_upper_s7",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        2.1257616248440065,
+        3.286220888129269
+      ],
+      "final_q_deg": [
+        75.73635834613256,
+        62.029272501896216
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 40.49719560977489,
+      "max_penetration_mm": 0.9615918066222963,
+      "max_robot_joint_limit_error_rad": 0.004596557208665586,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 159.9986800015873
+      },
+      "actuator_saturation_fraction_mean": 0.012949999999999998,
+      "goal_hold_s": 1.0333333333333332,
+      "safety_pass": true,
+      "task_success": true,
+      "runtime_s": 26.55583706100151,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_fixed_upper_s11": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_fixed_upper_s11",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 0,
+      "seed": 11,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        1.6009551824274812,
+        3.270508284502059
+      ],
+      "final_q_deg": [
+        77.3741057953417,
+        61.04514305455828
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 48.223863361546464,
+      "max_penetration_mm": 1.0422323781585467,
+      "max_robot_joint_limit_error_rad": 0.0037062424628696577,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 158.45456662896268
+      },
+      "actuator_saturation_fraction_mean": 0.01352142857142857,
+      "goal_hold_s": 1.2,
+      "safety_pass": true,
+      "task_success": true,
+      "runtime_s": 27.499238684999,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_fixed_upper_s19": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_fixed_upper_s19",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 0,
+      "seed": 19,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        2.3015161544762974,
+        4.042355171504028
+      ],
+      "final_q_deg": [
+        78.12992160171595,
+        61.27981056980835
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 44.72383718774956,
+      "max_penetration_mm": 1.0398607058912017,
+      "max_robot_joint_limit_error_rad": 0.0056417634696581676,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 152.8964242831759
+      },
+      "actuator_saturation_fraction_mean": 0.013442857142857142,
+      "goal_hold_s": 1.0,
+      "safety_pass": true,
+      "task_success": true,
+      "runtime_s": 34.359452515003795,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_free_upper": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_free_upper",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": true,
+      "right_only": false,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "d2d339130cdc04efa187e707677d17c41866c8dac572d39c582df973dae8ec27",
+      "joint_tracking_rmse_deg": [
+        4.515242521704997,
+        11.632997603093374
+      ],
+      "final_q_deg": [
+        74.68003961556275,
+        64.25957534503517
+      ],
+      "max_base_translation_mm": 51.270282934551815,
+      "max_base_rotation_deg": 81.51696206920501,
+      "peak_hand_object_contact_n": 27.993567582050275,
+      "max_penetration_mm": 1.442142111516254,
+      "max_robot_joint_limit_error_rad": 0.01385446839697165,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 91.32785724243125,
+        "right": 19.539162193451816
+      },
+      "actuator_saturation_fraction_mean": 0.03155714285714285,
+      "goal_hold_s": 0.0,
+      "safety_pass": true,
+      "task_success": false,
+      "runtime_s": 47.329533247000654,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_free_upper_right_only": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_free_upper_right_only",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": true,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "d2d339130cdc04efa187e707677d17c41866c8dac572d39c582df973dae8ec27",
+      "joint_tracking_rmse_deg": [
+        7.593024643542069,
+        44.666330376411636
+      ],
+      "final_q_deg": [
+        83.8330084572824,
+        7.9845513762370075
+      ],
+      "max_base_translation_mm": 46.75429069071174,
+      "max_base_rotation_deg": 62.23336807932219,
+      "peak_hand_object_contact_n": 16.895687495088374,
+      "max_penetration_mm": 0.9615918066188927,
+      "max_robot_joint_limit_error_rad": 0.00011377325457972987,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 3.6356133668593182
+      },
+      "actuator_saturation_fraction_mean": 0.00015714285714285713,
+      "goal_hold_s": 0.0,
+      "safety_pass": true,
+      "task_success": false,
+      "runtime_s": 27.248086469000555,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_free_preload": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_free_preload",
+      "source_frames": [
+        200,
+        324
+      ],
+      "initial_object_q_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "initialization_only": true,
+      "free_base": true,
+      "right_only": false,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "left_preload_m": 0.004,
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "d2d339130cdc04efa187e707677d17c41866c8dac572d39c582df973dae8ec27",
+      "joint_tracking_rmse_deg": [
+        2.2806056127503314,
+        12.222285208047051
+      ],
+      "final_q_deg": [
+        75.23431742436165,
+        46.515860071812
+      ],
+      "max_base_translation_mm": 52.21050121709509,
+      "max_base_rotation_deg": 31.64022022723475,
+      "peak_hand_object_contact_n": 33.75808074056718,
+      "max_penetration_mm": 1.6649983352073472,
+      "max_robot_joint_limit_error_rad": 0.010562108186173822,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 55.89195512138404,
+        "right": 18.181998514702105
+      },
+      "actuator_saturation_fraction_mean": 0.020528571428571424,
+      "goal_hold_s": 0.0,
+      "safety_pass": true,
+      "task_success": false,
+      "runtime_s": 72.6518477379941,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_fixed_full": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_fixed_full",
+      "source_frames": [
+        80,
+        324
+      ],
+      "initial_object_q_rad": [
+        0.0,
+        0.0
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "ik_reference_sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        67.17261584467987,
+        37.54449882568891
+      ],
+      "final_q_deg": [
+        -9.693090384770828e-06,
+        0.14716160393856803
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 33.40891513915061,
+      "max_penetration_mm": 0.7568571379777869,
+      "max_robot_joint_limit_error_rad": 0.00816230690296238,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 22.655927714292048
+      },
+      "actuator_saturation_fraction_mean": 0.0008199708454810495,
+      "goal_hold_s": 0.0,
+      "safety_pass": true,
+      "task_success": false,
+      "runtime_s": 30.029972636999446,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_fixed_hybrid": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_fixed_hybrid",
+      "source_frames": [
+        80,
+        324
+      ],
+      "initial_object_q_rad": [
+        0.0,
+        0.0
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "mpc": true,
+      "mpc_start_index": 120,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "left_preload_m": 0,
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_hybrid_reference.npz",
+      "ik_reference_sha256": "3a7a3085df8900c1ff952e54d734f19a55e6877a05f601dc8b3600db4e812c1f",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        3.4030626294821973,
+        6.794532197509022
+      ],
+      "final_q_deg": [
+        75.85413198172012,
+        61.31780531460208
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 110.08778268088372,
+      "max_penetration_mm": 1.4005852800729695,
+      "max_robot_joint_limit_error_rad": 0.015227635919410232,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 151.24724261422475
+      },
+      "actuator_saturation_fraction_mean": 0.007099125364431487,
+      "goal_hold_s": 2.1666666666666665,
+      "safety_pass": false,
+      "task_success": false,
+      "runtime_s": 38.38467690499965,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_fixed_hybrid_slow": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_fixed_hybrid_slow",
+      "source_frames": [
+        80,
+        324
+      ],
+      "initial_object_q_rad": [
+        0.0,
+        0.0
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "time_scale": 2.0,
+      "mpc": true,
+      "mpc_start_index": 120,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "left_preload_m": 0,
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_hybrid_reference.npz",
+      "ik_reference_sha256": "3a7a3085df8900c1ff952e54d734f19a55e6877a05f601dc8b3600db4e812c1f",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        3.9267117269408844,
+        6.893447498965712
+      ],
+      "final_q_deg": [
+        74.65279967921138,
+        59.46637479237065
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 36.187260790087784,
+      "max_penetration_mm": 1.912347690891175,
+      "max_robot_joint_limit_error_rad": 0.009144202439694438,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 285.888528112387
+      },
+      "actuator_saturation_fraction_mean": 0.01446246355685131,
+      "goal_hold_s": 4.466666666666667,
+      "safety_pass": true,
+      "task_success": true,
+      "runtime_s": 52.8984206669993,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_fixed_hybrid_slow_s11": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_fixed_hybrid_slow_s11",
+      "source_frames": [
+        80,
+        324
+      ],
+      "initial_object_q_rad": [
+        0.0,
+        0.0
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "time_scale": 2.0,
+      "mpc": true,
+      "mpc_start_index": 120,
+      "seed": 11,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "left_preload_m": 0,
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_hybrid_reference.npz",
+      "ik_reference_sha256": "3a7a3085df8900c1ff952e54d734f19a55e6877a05f601dc8b3600db4e812c1f",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        4.15436692134841,
+        6.565376145834357
+      ],
+      "final_q_deg": [
+        79.14558358647126,
+        61.18053049052267
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 50.60033411753396,
+      "max_penetration_mm": 1.1871797286639383,
+      "max_robot_joint_limit_error_rad": 0.02049323632445013,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 319.3344886950145
+      },
+      "actuator_saturation_fraction_mean": 0.01814322157434402,
+      "goal_hold_s": 4.333333333333333,
+      "safety_pass": true,
+      "task_success": true,
+      "runtime_s": 67.67151921999903,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_free_hybrid_slow": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_free_hybrid_slow",
+      "source_frames": [
+        80,
+        324
+      ],
+      "initial_object_q_rad": [
+        0.0,
+        0.0
+      ],
+      "initialization_only": true,
+      "free_base": true,
+      "right_only": false,
+      "hand_contacts_disabled": false,
+      "time_scale": 2.0,
+      "mpc": true,
+      "mpc_start_index": 120,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "left_preload_m": 0,
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_hybrid_reference.npz",
+      "ik_reference_sha256": "3a7a3085df8900c1ff952e54d734f19a55e6877a05f601dc8b3600db4e812c1f",
+      "effective_scene_sha256": "d2d339130cdc04efa187e707677d17c41866c8dac572d39c582df973dae8ec27",
+      "joint_tracking_rmse_deg": [
+        61.83373253617274,
+        33.46724357399555
+      ],
+      "final_q_deg": [
+        26.79980450630131,
+        15.341266504347598
+      ],
+      "max_base_translation_mm": 79.38652812419774,
+      "max_base_rotation_deg": 145.36471122496147,
+      "peak_hand_object_contact_n": 51.35547419174588,
+      "max_penetration_mm": 5.705782698005171,
+      "max_robot_joint_limit_error_rad": 0.01002262736425828,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 76.09643855659264,
+        "right": 221.06774361912338
+      },
+      "actuator_saturation_fraction_mean": 0.009293002915451895,
+      "goal_hold_s": 0.0,
+      "safety_pass": false,
+      "task_success": false,
+      "runtime_s": 88.82471122000425,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_control_replay_on": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_control_replay_on",
+      "source_frames": [
+        80,
+        324
+      ],
+      "initial_object_q_rad": [
+        0.0,
+        0.0
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": false,
+      "time_scale": 2.0,
+      "control_replay": "runs/phone_stand_contact_dynamics/v2_fixed_hybrid_slow/trajectory.npz",
+      "mpc": false,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "left_preload_m": 0,
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_hybrid_reference.npz",
+      "ik_reference_sha256": "3a7a3085df8900c1ff952e54d734f19a55e6877a05f601dc8b3600db4e812c1f",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        3.9267117269408844,
+        6.893447498965712
+      ],
+      "final_q_deg": [
+        74.65279967921138,
+        59.46637479237065
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 36.187260790087784,
+      "max_penetration_mm": 1.912347690891175,
+      "max_robot_joint_limit_error_rad": 0.009144202439694438,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 285.888528112387
+      },
+      "actuator_saturation_fraction_mean": 0.01446246355685131,
+      "goal_hold_s": 4.466666666666667,
+      "safety_pass": true,
+      "task_success": true,
+      "runtime_s": 1.4226393969947821,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    },
+    "v2_control_replay_off": {
+      "schema": "bench2dex.contact_dynamics.v1",
+      "mujoco_version": "4.0.1",
+      "name": "v2_control_replay_off",
+      "source_frames": [
+        80,
+        324
+      ],
+      "initial_object_q_rad": [
+        0.0,
+        0.0
+      ],
+      "initialization_only": true,
+      "free_base": false,
+      "right_only": true,
+      "hand_contacts_disabled": true,
+      "time_scale": 2.0,
+      "control_replay": "runs/phone_stand_contact_dynamics/v2_fixed_hybrid_slow/trajectory.npz",
+      "mpc": false,
+      "mpc_start_index": 0,
+      "seed": 7,
+      "friction_scale": 1,
+      "robot_gravity_feedforward": "disabled",
+      "left_preload_m": 0,
+      "ik_reference": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_hybrid_reference.npz",
+      "ik_reference_sha256": "3a7a3085df8900c1ff952e54d734f19a55e6877a05f601dc8b3600db4e812c1f",
+      "effective_scene_sha256": "009b6d11f130f32ca2a81531d17ccd5d4c1c8c194b28e8cb9f7605e4b276b66c",
+      "joint_tracking_rmse_deg": [
+        67.17247356114262,
+        37.62456892160774
+      ],
+      "final_q_deg": [
+        -1.0358183050815084e-05,
+        0.025472635796488542
+      ],
+      "max_base_translation_mm": 0.0,
+      "max_base_rotation_deg": 0.0,
+      "peak_hand_object_contact_n": 0.0,
+      "max_penetration_mm": 0.0,
+      "max_robot_joint_limit_error_rad": 0.0,
+      "max_actuator_limit_excess": 0.0,
+      "total_hand_normal_impulse_ns": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "actuator_saturation_fraction_mean": 0.010553935860058308,
+      "goal_hold_s": 0.0,
+      "safety_pass": true,
+      "task_success": false,
+      "runtime_s": 0.9446025869983714,
+      "modeling_limits": [
+        "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist.",
+        "Floating wrist stages, not arm motion planning.",
+        "No physical contact ground truth.",
+        "Short segments do not demonstrate the entire task."
+      ]
+    }
+  }
+}

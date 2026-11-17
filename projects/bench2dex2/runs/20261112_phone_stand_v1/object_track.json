@@ -1,0 +1,89 @@
+{
+  "method": "manual keyframe-assisted local LK + pinhole articulated two-axis fit",
+  "status": "uncalibrated geometric prototype; not ground truth or physical trajectory",
+  "frame_count": 591,
+  "timestamp_source": "OpenCV decoder POS_MSEC",
+  "joint_order": [
+    "lower_hinge",
+    "upper_hinge",
+    "hook_left_hinge",
+    "hook_right_hinge"
+  ],
+  "coordinates": {
+    "world": "asset base frame: X base rear->front, Y across width, Z up; m, radians",
+    "base_pose_world": "xyz + xyzw quaternion; fixed identity ASSUMPTION",
+    "camera_T_world": "4x4 world-to-camera transform: p_camera = R @ p_world + t; camera X right Y down Z forward",
+    "camera_K": "fixed pinhole K, assumed fx=fy=1200 px"
+  },
+  "camera_calibration_rms_coordinate_px": 6.520148996998439,
+  "upper_hinge_reprojection_median_px": 3.026691712598293,
+  "upper_hinge_reprojection_p95_px": 7.631575883230008,
+  "frames_with_both_main_joints_point_assisted": 278,
+  "frames_with_inferred_or_partial_main_joints": 313,
+  "main_joint_min_deg": [
+    0.0,
+    0.0
+  ],
+  "main_joint_max_deg": [
+    87.67023516858752,
+    64.39776410551569
+  ],
+  "main_joint_final_deg": [
+    65.41063524878778,
+    61.94333112928878
+  ],
+  "manual_keyframes": 22,
+  "heldout_2d_validation": [
+    {
+      "frame": 250,
+      "point_error_px": {
+        "upper": 5.735018068663208,
+        "tray_top": 6.690025911692872,
+        "hook": 17.4989494590709
+      }
+    },
+    {
+      "frame": 350,
+      "point_error_px": {
+        "upper": 5.6462861792844805,
+        "tray_top": 7.629776397076509,
+        "hook": 16.825439462915906
+      }
+    },
+    {
+      "frame": 410,
+      "point_error_px": {
+        "upper": 0.2445698438403046,
+        "tray_top": 7.285158810909527,
+        "hook": 16.37112032627954
+      }
+    }
+  ],
+  "feature_reprojection_median_px": 9.575246311092661,
+  "temporal_filter": "Gaussian sigma=1.2 frames applied after missing-angle linear interpolation; raw angle estimates also stored",
+  "max_frame_delta_deg": [
+    2.329641836167508,
+    3.00532832546909
+  ],
+  "feature_source_encoding": {
+    "0": "missing",
+    "1": "manual",
+    "2": "local LK with FB rejection"
+  },
+  "valid_definition": "both main joint angles supported by image point tracks and upper-hinge residual <18 px; NOT calibrated 3D validity or collision validity",
+  "inferred_definition": "at least one main joint obtained by interpolation/hold or folded pose prior",
+  "hook_state": "NaN for both hook angles: not observed; nominal rendering pose must be separate",
+  "limitations": [
+    "Known asset dimensions and cap/edge offsets are approximate; visible edge correspondence is imperfect.",
+    "Base is fixed as a reconstruction gauge/assumption; this output cannot measure base slip.",
+    "Hook rotations are not reconstructed. Their q entries remain NaN; rendering may use a separately marked nominal pose.",
+    "Occluded beginning of lift, missing keypoints and gaps are inferred by interpolation and excluded from observation-valid frames.",
+    "Initial folded main-axis zero is a manually identified pose prior, not a measured angle.",
+    "Focal length and static-camera assumptions leave absolute depth and out-of-plane accuracy unvalidated.",
+    "Local LK can track an occluder despite passing forward/backward test; no segmentation used.",
+    "Fitting residual is supplemented by three held-out manual 2D frames; no held-out 3D ground truth validation."
+  ],
+  "video_sha256": "014bcd7b558a5fa52b29362e92462f6d4a376b5fc6ec73dcf1d925de592eff84",
+  "asset_design_sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4",
+  "annotations_sha256": "3b1d1e1ab7c4ca0ac1e65b8e5e24bffc133ec23ad255a1e69514002304e8fc99"
+}

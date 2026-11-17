@@ -1,0 +1,49 @@
+{
+  "cache_source": "/home/guagua/omnihoi-recon/runs/continuous_v1",
+  "copied_inputs": {
+    "inputs.json": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/inputs.json",
+      "sha256": "4647c288b7ca544db8a157931ad46afdfb0302e600e2dfd135fa57037a25ad2b"
+    },
+    "timebase.npz": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/timebase.npz",
+      "sha256": "d829739f2e8ac257e9c4a730165e71a6c1bc4a99f37d210208b57cf0d7be8622"
+    },
+    "camera.json": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/camera.json",
+      "sha256": "288d0ee54e63669dfa43b995075f1b61109dc7af0f7b50d5d84b196a4ad822d3"
+    },
+    "scene_alignment.json": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/scene_alignment.json",
+      "sha256": "eaa7016d86de39814c31fb6871e52b81c5765f523e1a6a63b2c43afdd43f149d"
+    },
+    "initialization/wilor_raw.npz": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/initialization/wilor_raw.npz",
+      "sha256": "cc5403e2a36eb8d2cfc6c5ff5b69ae7e76ad348ca47cc796aa3cece6b29839df"
+    },
+    "initialization/wilor_provenance.json": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/initialization/wilor_provenance.json",
+      "sha256": "c6363d80faf5edcc4b871b445f4ac0a5d4886232e976a2e0f0a23a75e2eb313a"
+    },
+    "initialization/hands_trusted.npz": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/initialization/hands_trusted.npz",
+      "sha256": "76fd863b12603cd572b327528a589d8975a020134d1f5f1143ab8d8173277880"
+    },
+    "initialization/trusted_report.json": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/initialization/trusted_report.json",
+      "sha256": "b21998682b51bc4210daeae03899536ea857516b0eac763b536653c668a88669"
+    },
+    "objects/articulated_initial.npz": {
+      "source": "/home/guagua/omnihoi-recon/runs/continuous_v1/objects/articulated_initial.npz",
+      "sha256": "a705cb76b3c2f7ba007dd7ae303c19e764c0bb1b79fc3ac2883924aff3af6b51"
+    }
+  },
+  "symlinked_read_only_inputs": [
+    "frames",
+    "pointmaps"
+  ],
+  "fresh_MoGe_WiLoR_inference_this_revision": false,
+  "segmentation": "previous SAM3 observations; NOT SAM3.1",
+  "object": "previous articulated CAD fit; NOT SAM3D/FoundationPose",
+  "baseline_promoted": false
+}

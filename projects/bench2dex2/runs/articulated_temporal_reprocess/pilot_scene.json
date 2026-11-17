@@ -1,0 +1,44 @@
+{
+  "video": "data/raw/phone_stand_oblique.mov",
+  "tracker": "outputs/phone_stand_oblique/hands_temporal.npz",
+  "object_track": "runs/articulated_temporal_reprocess/object/object_track.npz",
+  "annotations": "configs/phone_stand_oblique_annotations.json",
+  "asset": "assets/phone_stand_v5",
+  "mano_raw": "runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+  "output_root": "runs/articulated_temporal_reprocess/pilot",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ],
+  "keyframes": [
+    90,
+    120,
+    145,
+    150,
+    170,
+    200,
+    230,
+    240,
+    270,
+    300,
+    315,
+    324
+  ],
+  "validation_frame_range": [
+    95,
+    309
+  ],
+  "camera_mismatch": "error",
+  "table_z_m": 0.0,
+  "asset_sdf": "runs/articulated_temporal_reprocess/pilot/asset_sdf"
+}

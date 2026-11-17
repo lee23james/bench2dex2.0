@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+export OMNIHOI_ROOT=/home/guagua/omnihoi-recon
+export CUDA_HOME=/home/guagua/bench2dex2/.cuda-build
+export PATH="$CUDA_HOME/bin:$PATH"
+export LD_LIBRARY_PATH="$CUDA_HOME/lib:${LD_LIBRARY_PATH:-}"
+export TORCH_EXTENSIONS_DIR="$OMNIHOI_ROOT/.cache/object_torch_extensions"
+export TORCH_CUDA_ARCH_LIST=8.9
+export MAX_JOBS=4
+export CPATH="$CUDA_HOME/targets/x86_64-linux/include:$CUDA_HOME/include:$(find "$OMNIHOI_ROOT/.venv-object/lib/python3.11/site-packages/nvidia" -type d -name include | paste -sd:):${CPATH:-}"
+export LIBRARY_PATH="$CUDA_HOME/targets/x86_64-linux/lib:${LIBRARY_PATH:-}"
+export CPATH="$CUDA_HOME/targets/x86_64-linux/include:$CUDA_HOME/include:$(find "$OMNIHOI_ROOT/.venv-object/lib/python3.11/site-packages/nvidia" -type d -name include | paste -sd:):${CPATH:-}"
+export LIBRARY_PATH="$CUDA_HOME/targets/x86_64-linux/lib:$(find "$OMNIHOI_ROOT/.venv-object/lib/python3.11/site-packages/nvidia" -type d -name lib | paste -sd:):${LIBRARY_PATH:-}"
+export LIDRA_SKIP_INIT=true
+export ATTN_BACKEND=sdpa
+export SPARSE_ATTN_BACKEND=sdpa
+export PYOPENGL_PLATFORM=egl
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=4
+export PYTHONPATH="$OMNIHOI_ROOT/third_party/sam-3d-objects:$OMNIHOI_ROOT/third_party/FoundationPose:$OMNIHOI_ROOT/src:${PYTHONPATH:-}"

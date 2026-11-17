@@ -1,0 +1,77 @@
+{
+  "method": "Regularized MANO pose/translation fitting to tracked 2D keypoints, shared hand shape, temporal acceleration and weak phase-based contact hypotheses",
+  "input": "/home/guagua/bench2dex2/runs/hawor_dense150_450/hand_meshes_camera.npz",
+  "input_sha256": "30200a87d18d805522beb9ef2c63c6dbec1fe881820edbbe6631919a810982e5",
+  "contact_weight": 0.06,
+  "iterations": 250,
+  "elapsed_s": 4.673088788986206,
+  "raw_parameter_mesh_roundtrip_max_error_m": 1.1920928955078125e-07,
+  "shape_consistency_max_geometry_change_m_before_optimization": 0.01958709955215454,
+  "metrics": {
+    "left": {
+      "median_keypoint_disagreement_px_before": 32.752685546875,
+      "median_keypoint_disagreement_px_after": 2.392552137374878,
+      "translation_delta_mm_median": 38.917019963264465,
+      "translation_delta_mm_max": 52.68549919128418,
+      "finger_delta_rotation_deg_p95": 54.30230567535168
+    },
+    "right": {
+      "median_keypoint_disagreement_px_before": 19.78022003173828,
+      "median_keypoint_disagreement_px_after": 3.358034372329712,
+      "translation_delta_mm_median": 38.39339688420296,
+      "translation_delta_mm_max": 83.92594009637833,
+      "finger_delta_rotation_deg_p95": 38.271524868779956
+    }
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "total": 5.413534641265869,
+      "reprojection_loss": 3.9210710525512695,
+      "contact_loss": 12.093724250793457,
+      "contact_weight": 0.0
+    },
+    {
+      "iteration": 50,
+      "total": 1.184821605682373,
+      "reprojection_loss": 1.1220173835754395,
+      "contact_loss": 8.557466506958008,
+      "contact_weight": 0.0
+    },
+    {
+      "iteration": 100,
+      "total": 0.7402509450912476,
+      "reprojection_loss": 0.665126383304596,
+      "contact_loss": 6.414670467376709,
+      "contact_weight": 0.0
+    },
+    {
+      "iteration": 150,
+      "total": 0.700005054473877,
+      "reprojection_loss": 0.5568152666091919,
+      "contact_loss": 0.8160443902015686,
+      "contact_weight": 0.06
+    },
+    {
+      "iteration": 200,
+      "total": 0.6063171625137329,
+      "reprojection_loss": 0.47942039370536804,
+      "contact_loss": 0.4292314946651459,
+      "contact_weight": 0.06
+    },
+    {
+      "iteration": 249,
+      "total": 0.574539065361023,
+      "reprojection_loss": 0.44626399874687195,
+      "contact_loss": 0.36846843361854553,
+      "contact_weight": 0.06
+    }
+  ],
+  "limitations": [
+    "2D landmarks are detector estimates, not manual ground truth.",
+    "Contact phases and contacted fingers are assumptions; nearest sampled asset points only.",
+    "No collision constraint or force/dynamics verification. Penetration must be checked separately.",
+    "Absolute scale, hidden finger poses and camera calibration remain uncertain.",
+    "This is a local adaptation inspired by multi-cue reconstruction, not a full Do As I Do reproduction."
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "source_frames": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324
+  ],
+  "inputs": {
+    "native": {
+      "path": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/hawor/upstream_meshes_camera.npz",
+      "sha256": "c05e09af36f3bd2267ee671dce331774c76e2f24fb43b9c0035cd480e93ecf26"
+    },
+    "native_median": {
+      "path": "/home/guagua/bench2dex2/runs/hoi_method_comparison/native_median_shape.npz",
+      "sha256": "9ecf53759e715390f4e4a0ff8a01b57836f43ecf3816ec5a43cca0cf21342afe"
+    },
+    "adapter": {
+      "path": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/hawor/hand_meshes_camera.npz",
+      "sha256": "f89f067c82e79614599207aa8c77d56644582bf42a6b008c2f6da254a89f7d98"
+    },
+    "first_fit": {
+      "path": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/newhand/refined/hand_meshes_camera.npz",
+      "sha256": "066147b366689652a19866950a9e5499739bb0f8d36437327e23cc3bf86a574e"
+    },
+    "contact_shift": {
+      "path": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/contact_initialized.npz",
+      "sha256": "a605e6c99c54ac99202146f2ffda45102629f9031aaf0b9b292e01a5aed917d6"
+    },
+    "current": {
+      "path": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/hands.npz",
+      "sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b"
+    }
+  },
+  "stage_metrics_relative_to_native": {
+    "native": {
+      "left": {
+        "vertex_from_native_mm_p50_p95_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          1.6996749443881478e-14,
+          5.379216387155422e-14
+        ],
+        "root_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.3433330305482014,
+          2.3834224835444675,
+          40.7520232161745
+        ]
+      },
+      "right": {
+        "vertex_from_native_mm_p50_p95_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          9.813077866773594e-15,
+          2.8609792490763985e-14
+        ],
+        "root_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.4875492808019278,
+          3.1707613367694605,
+          26.60512267981001
+        ]
+      }
+    },
+    "native_median": {
+      "left": {
+        "vertex_from_native_mm_p50_p95_max": [
+          0.9651430547237396,
+          3.5781574964523313,
+          8.316205978393555
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          0.9651448428630829,
+          3.5781574964523313
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          0.9620899410541598,
+          3.5754048177530753
+        ],
+        "root_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.3433330305482014,
+          2.3834224835444675,
+          40.7520232161745
+        ]
+      },
+      "right": {
+        "vertex_from_native_mm_p50_p95_max": [
+          4.002392292022705,
+          14.711142206192013,
+          18.05245590209961
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          4.002395868301392,
+          14.71113767623901
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          3.988624357854243,
+          14.698723890851344
+        ],
+        "root_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.4875492808019278,
+          3.1707613367694605,
+          26.60512267981001
+        ]
+      }
+    },
+    "adapter": {
+      "left": {
+        "vertex_from_native_mm_p50_p95_max": [
+          0.9652060568332672,
+          3.5781870007514947,
+          8.316475868225098
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          0.9652054607868195,
+          3.5781867146491995
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          0.9620368525151947,
+          3.5751801487423998
+        ],
+        "root_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.3433330305482014,
+          2.3834224835444675,
+          40.7520232161745
+        ]
+      },
+      "right": {
+        "vertex_from_native_mm_p50_p95_max": [
+          4.002395868301392,
+          14.711136865615842,
+          18.05244255065918
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          4.002395868301392,
+          14.711140108108518
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          3.988642037224948,
+          14.69870834059185
+        ],
+        "root_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_from_native_deg_p50_p95": [
+          0.0,
+          0.0
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.4875492808019278,
+          3.1707613367694605,
+          26.60512267981001
+        ]
+      }
+    },
+    "first_fit": {
+      "left": {
+        "vertex_from_native_mm_p50_p95_max": [
+          46.10220527648926,
+          68.78360900878904,
+          104.5472183227539
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          57.50999450683594,
+          63.531690216064455
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          23.913952827453613,
+          43.16645469665526
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          10.06976601117262,
+          33.731976103782976
+        ],
+        "root_from_native_deg_p50_p95": [
+          19.83227223463792,
+          20.000000261765205
+        ],
+        "finger_from_native_deg_p50_p95": [
+          18.12878278054801,
+          29.433999306609515
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.8351470272920878,
+          2.584839519212834,
+          5.753338878327785
+        ]
+      },
+      "right": {
+        "vertex_from_native_mm_p50_p95_max": [
+          36.22142791748047,
+          61.4932674407959,
+          96.1282958984375
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          42.182769775390625,
+          60.47913818359375
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          26.23787784576416,
+          49.28071918487547
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          11.348825752544036,
+          32.54124061903112
+        ],
+        "root_from_native_deg_p50_p95": [
+          19.092585084503682,
+          27.414610767098324
+        ],
+        "finger_from_native_deg_p50_p95": [
+          15.935443508601043,
+          33.646043344372636
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.8556104528904903,
+          3.2714790823589013,
+          9.183483101363562
+        ]
+      }
+    },
+    "contact_shift": {
+      "left": {
+        "vertex_from_native_mm_p50_p95_max": [
+          45.36469841003418,
+          68.18380622863769,
+          103.91289520263672
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          56.20219421386719,
+          63.1302749633789
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          23.913957595825195,
+          43.16645679473876
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          10.069771557509133,
+          33.73197894669842
+        ],
+        "root_from_native_deg_p50_p95": [
+          19.83227223463792,
+          20.000000261765205
+        ],
+        "finger_from_native_deg_p50_p95": [
+          18.12878278054801,
+          29.433999306609515
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.8351470272920878,
+          2.584839519212834,
+          5.753338878327785
+        ]
+      },
+      "right": {
+        "vertex_from_native_mm_p50_p95_max": [
+          36.00411605834961,
+          59.92515811920166,
+          94.4993896484375
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          43.98687744140625,
+          60.6349754333496
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          26.23788070678711,
+          49.28072090148924
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          11.34882573192253,
+          32.541240500381555
+        ],
+        "root_from_native_deg_p50_p95": [
+          19.092585084503682,
+          27.414610767098324
+        ],
+        "finger_from_native_deg_p50_p95": [
+          15.935443508601043,
+          33.646043344372636
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.8556104528904903,
+          3.2714790823589013,
+          9.183483101363562
+        ]
+      }
+    },
+    "current": {
+      "left": {
+        "vertex_from_native_mm_p50_p95_max": [
+          47.501220703125,
+          71.81472091674804,
+          111.62709045410156
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          59.39457321166992,
+          65.97909698486328
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          24.41897964477539,
+          44.379369926452625
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          10.621440378490721,
+          35.58647460280878
+        ],
+        "root_from_native_deg_p50_p95": [
+          19.90792717787699,
+          20.00000064715052
+        ],
+        "finger_from_native_deg_p50_p95": [
+          20.980144091819547,
+          36.77415101387548
+        ],
+        "finger_step_deg_p50_p95_max": [
+          1.053184969827241,
+          2.8226346472385644,
+          4.861809270815082
+        ]
+      },
+      "right": {
+        "vertex_from_native_mm_p50_p95_max": [
+          35.7015380859375,
+          58.1203945159912,
+          81.01571655273438
+        ],
+        "wrist_shift_from_native_mm_p50_p95": [
+          47.9779167175293,
+          60.70675430297851
+        ],
+        "wrist_centered_vertex_change_mm_p50_p95": [
+          26.784912109375,
+          47.59302558898924
+        ],
+        "after_rigid_rotation_vertex_change_mm_p50_p95": [
+          11.642533642043631,
+          32.90538496808126
+        ],
+        "root_from_native_deg_p50_p95": [
+          19.643142207246907,
+          27.74839970905894
+        ],
+        "finger_from_native_deg_p50_p95": [
+          18.288050481765193,
+          41.57025668403423
+        ],
+        "finger_step_deg_p50_p95_max": [
+          0.8853016017509479,
+          3.5399841493838253,
+          9.30953427834719
+        ]
+      }
+    }
+  },
+  "interpretation": "Differences measure intervention, not ground-truth errors. SAM3/MediaPipe were already used during fitting."
+}

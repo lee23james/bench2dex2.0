@@ -1,0 +1,19 @@
+{
+  "status": "exploratory phase reference; not an accepted new baseline",
+  "sources": [
+    {
+      "path": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_native_comparison_reference.npz",
+      "sha256": "a4753c393f7b450f43467e7e95920e3d0adf6f3941e7c6177c962d96f322a22f"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/runs/phone_stand_contact_dynamics/ik_balanced_reference.npz",
+      "sha256": "74773bd7206ba207e6bff43ff0612924fe5d1f2b5de10bdd1219b5957c10c20b"
+    }
+  ],
+  "blend_source_frames": [
+    180,
+    200
+  ],
+  "method": "smoothstep between archived pose candidates + robot control velocity projection",
+  "legacy_limit": "First source uses installed Mink1.1 native clearance convention. Physical collision response and safety checks remain enabled; this is not collision-free IK."
+}

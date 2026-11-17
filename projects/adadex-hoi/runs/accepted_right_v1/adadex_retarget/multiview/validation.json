@@ -1,0 +1,221 @@
+{
+  "input_hashes": {
+    "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/robot_geometry.npz": "3b47e5e1f9235a0a38820a42fc45da806e370a2564be44add8e83f46868331e2",
+    "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/retarget.npz": "28f52ecc83dc132c39d46f0f0dcc9ccc2dbe9f7d920330647c79d7931371aabd",
+    "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/hands.npz": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b",
+    "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/object_track.npz": "05766bf27e4f7bc60ed50f78f47e504aed0eabe59b5e0fc1c0e1eac311bbd7fc"
+  },
+  "views": [
+    {
+      "name": "正面",
+      "yaw_deg": 0,
+      "elevation_deg": 0,
+      "camera_world": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.8700000000000001
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.075
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "左斜前方",
+      "yaw_deg": 45,
+      "elevation_deg": 20,
+      "camera_world": [
+        [
+          -0.7071067811865475,
+          -0.24184476264797528,
+          0.6644630243886748,
+          0.6015704195109399
+        ],
+        [
+          0.7071067811865476,
+          -0.24184476264797522,
+          0.6644630243886747,
+          0.5315704195109398
+        ],
+        [
+          0.0,
+          0.9396926207859084,
+          0.3420201433256687,
+          0.348616114660535
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "右斜前方",
+      "yaw_deg": -45,
+      "elevation_deg": 20,
+      "camera_world": [
+        [
+          0.7071067811865475,
+          -0.24184476264797528,
+          0.6644630243886748,
+          0.6015704195109399
+        ],
+        [
+          0.7071067811865476,
+          0.24184476264797522,
+          -0.6644630243886747,
+          -0.5315704195109398
+        ],
+        [
+          -0.0,
+          0.9396926207859084,
+          0.3420201433256687,
+          0.348616114660535
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "侧面",
+      "yaw_deg": 90,
+      "elevation_deg": 0,
+      "camera_world": [
+        [
+          -1.0,
+          0.0,
+          6.938893903907228e-17,
+          0.07000000000000006
+        ],
+        [
+          6.938893903907228e-17,
+          -0.0,
+          1.0,
+          0.8
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.075
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "camera_target_world_m": [
+    0.07,
+    0.0,
+    0.075
+  ],
+  "ortho_width_m": 0.54,
+  "geometry_and_retarget_unchanged": true,
+  "frozen_files_verified": 79,
+  "videos": {
+    "human_four_views.mp4": {
+      "frames": 245,
+      "fps": 30.0,
+      "size": [
+        1280,
+        1080
+      ],
+      "duration_s": 8.166666666666666,
+      "all_frames_decoded": true,
+      "sha256": "5e55a88e2864ab988ef813a63afe08e8c84b254690ff6b30eb89e6ba761d36ef"
+    },
+    "sharpa_four_views.mp4": {
+      "frames": 245,
+      "fps": 30.0,
+      "size": [
+        1280,
+        1080
+      ],
+      "duration_s": 8.166666666666666,
+      "all_frames_decoded": true,
+      "sha256": "86db04c1cb2d398d4a3fe0c532e41c4ffb5f8b9e4c2554de5f94521a7fd465ae"
+    },
+    "front_human_to_sharpa.mp4": {
+      "frames": 245,
+      "fps": 30.0,
+      "size": [
+        1280,
+        540
+      ],
+      "duration_s": 8.166666666666666,
+      "all_frames_decoded": true,
+      "sha256": "b4a710cff549ca160b30a3430dd76079dbbdef08396743e1d4431e1a3bcc9816"
+    },
+    "oblique_left_human_to_sharpa.mp4": {
+      "frames": 245,
+      "fps": 30.0,
+      "size": [
+        1280,
+        540
+      ],
+      "duration_s": 8.166666666666666,
+      "all_frames_decoded": true,
+      "sha256": "b8aa7fb6589976f6e3ff9373beab58650d72533e85214ff6c645cc4d5090029f"
+    },
+    "oblique_right_human_to_sharpa.mp4": {
+      "frames": 245,
+      "fps": 30.0,
+      "size": [
+        1280,
+        540
+      ],
+      "duration_s": 8.166666666666666,
+      "all_frames_decoded": true,
+      "sha256": "a64498d29be985dcca9aff668e55820833961c2ef34c4dd4e11487b912fb1af6"
+    },
+    "side_human_to_sharpa.mp4": {
+      "frames": 245,
+      "fps": 30.0,
+      "size": [
+        1280,
+        540
+      ],
+      "duration_s": 8.166666666666666,
+      "all_frames_decoded": true,
+      "sha256": "50178b0df6d0f3802833debb42adc0f6bcb7eeb5fbb32879781a0cbca21d311c"
+    },
+    "oblique_left_human_to_sharpa_slow.mp4": {
+      "frames": 245,
+      "fps": 10.0,
+      "size": [
+        1280,
+        540
+      ],
+      "duration_s": 24.5,
+      "all_frames_decoded": true,
+      "sha256": "938c5e405dc9675bbc7739402d82797ccd7857da46a38e6b7a14e7495729e503"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source_comparison": "/home/guagua/bench2dex2/runs/hoi_method_comparison/rigid_comparison.mp4",
+  "source_sha256": "e029bcffe4f72928d8d84a317329bf7c07870a6f448a3c96cba64424fd8dfffb",
+  "operation": "crop existing rendered columns, rearrange overlay and 3D, replace review titles; no pose edits",
+  "videos": {
+    "01_native_hawor_mano.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "duration_s": 8.166666666666666,
+      "sha256": "e4521eb43256c4124f35c856c007c8c0d8c6e7c925c26b6b3d8575c447ddfd4c"
+    },
+    "02_current_fitted.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "duration_s": 8.166666666666666,
+      "sha256": "95ed965f133387febf79913a80dc6ad1c886cac1e1837541664ddc39a3f5d974"
+    },
+    "03_locked_fingers.mp4": {
+      "decoded_frames": 245,
+      "fps": 30.0,
+      "duration_s": 8.166666666666666,
+      "sha256": "962f0c151c51e7de3efe8494fc16c1a07c6457032ebf4bd26dd21f3f87cb62ea"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "recorded_at": "2026-11-12T01:30:41.598849+08:00",
+  "focus": "hand identity continuity and monocular contact-depth diagnostic; no retargeting",
+  "source_video_sha256": "014bcd7b558a5fa52b29362e92462f6d4a376b5fc6ec73dcf1d925de592eff84",
+  "identity_method": "Hungarian-like exhaustive assignment of up to two candidates; CV wrist prediction + handedness prior; near-tie frames rejected",
+  "identity_ambiguity_frames_flagged": 0,
+  "active_interval_frames": 295,
+  "active_detected_both_frames": 275,
+  "active_pnp_valid_both_frames": 254,
+  "active_reprojection_median_px": [
+    10.768947636733582,
+    7.239022825598705
+  ],
+  "contact_depth_diagnostic": {
+    "status": "exploratory_contact_prior_diagnostic_not_accepted_reconstruction",
+    "source_bundle": "runs/20261112_temporal_identity/hoi_reference.npz",
+    "stride_frames": 8,
+    "method": "per-frame perspective refit with one global hand-local scale per hand/task phase; minimize fingertip/palm point distance to projected asset-component AABB with scale prior",
+    "limitations": [
+      "Contact phase and landmarks are hypotheses, not measured contact labels.",
+      "AABB is not the mesh surface and can understate distance.",
+      "Monocular reprojection cannot identify depth scale without the contact prior.",
+      "This does not edit the reference bundle or establish correct contact/kinematics."
+    ],
+    "results": [
+      {
+        "contact_hypothesis": "left_support_base",
+        "hand_slot": "left",
+        "asset_component": "base",
+        "frames_used": 24,
+        "hypothesized_interval_s": [
+          4.6,
+          14.3
+        ],
+        "raw_hand_scale": 1.0,
+        "best_shared_scale_under_contact_prior": 1.0459648317182892,
+        "aabb_gap_median_raw_mm": 42.09695033219833,
+        "aabb_gap_median_candidate_mm": 24.157206198828867,
+        "candidate_scale_is_metric_truth": false
+      },
+      {
+        "contact_hypothesis": "right_manipulate_arm",
+        "hand_slot": "right",
+        "asset_component": "arm",
+        "frames_used": 10,
+        "hypothesized_interval_s": [
+          6.3,
+          10.45
+        ],
+        "raw_hand_scale": 1.0,
+        "best_shared_scale_under_contact_prior": 0.9690673475848668,
+        "aabb_gap_median_raw_mm": 20.709470577895726,
+        "aabb_gap_median_candidate_mm": 10.5387519551605,
+        "candidate_scale_is_metric_truth": false
+      },
+      {
+        "contact_hypothesis": "right_adjust_tray",
+        "hand_slot": "right",
+        "asset_component": "tray",
+        "frames_used": 14,
+        "hypothesized_interval_s": [
+          10.5,
+          14.3
+        ],
+        "raw_hand_scale": 1.0,
+        "best_shared_scale_under_contact_prior": 0.9235978700915091,
+        "aabb_gap_median_raw_mm": 56.2412435198459,
+        "aabb_gap_median_candidate_mm": 2.1356143409280715,
+        "candidate_scale_is_metric_truth": false
+      }
+    ]
+  },
+  "files_sha256": {
+    "object_overlay_0500.jpg": "c244a9b8c01790f0fd351c6b2f61960643549b57539b0f9cb3b5055379fbfc03",
+    "object_overlay_0440.jpg": "dcc8aecc1d78c38d602ca3f5e80012d9dc0b251e97f863d133b634ef4a2e0862",
+    "object_overlay_0330.jpg": "21c1c91690020fd3818be1ac5e8682d65388c14df3b3a55b779920c7bc87e6a2",
+    "hoi_reference.json": "7556d0951089814beddce8c71ca882b919d963558b59b0d2f333e7d0283d86ed",
+    "object_track.json": "6d54a3dd2a03e8162ea6d6f3f86e6560379cf06fa25d0078e65616d2c1a74d5d",
+    "object_track.npz": "839aaa87c90062541c20c0e915b53a99ac997fbc37d744f0b8ae08e26bd7923f",
+    "viewer.html": "3ce3890e72106f758dcd35936c30f085fc44f29edd86bfdd8ffb4fc7b115a0b6",
+    "object_overlay_0000.jpg": "e82d4bc6bfcb1e98a5e86a0ac1ee090993d7c3a10f3d8c3038f6484daeb76813",
+    "review.jpg": "30efd9e96cf377453708fdf5309ec6de9691bdca7059711a683d88354fe466f5",
+    "object_overlay.mp4": "8f4ac79353a503184176cead2668675e7a8b94784a7fd2cebd6d44451078ede0",
+    "contact_depth_diagnostic.json": "b90e95f65dda0200223372db0b75797450f9400845943b27830510c1828b9c98",
+    "object_overlay_0210.jpg": "dc63dcb33338fddb1531561ffe165d6525860e6dc734eb8aab269f1c7cbcb7c6",
+    "hoi_reference.npz": "f649ffc6ff3344cde9c1931966c23fe02f493b8f809ecb6aaa4304cebdc70482",
+    "comparison.mp4": "923be4791c10a70c48b64439ebe5f6bafeaeee978a40d81e0a9fd4995f37f429",
+    "object_overlay_0240.jpg": "6d59826c7ac56ae06f49055226ed6375203cdd17ed1d8240a5d72e827e4151d8",
+    "trajectory_diagnostics.png": "a23616686652c157906253a19d1ce514d39cd29d4ae297236f58a46ba41740b5",
+    "identity_review.jpg": "b89624dc137d7473ab3661e50612e5615443a08d83f99e2936b5dbd49dc06aac"
+  },
+  "limitations": [
+    "No camera/hand physical scale calibration.",
+    "Contact stages and landmarks are inferred manually.",
+    "Identity near-tie flag did not trigger; inspect identity_review.jpg.",
+    "Two-stage candidate scales are inconsistent, so no scale correction was adopted.",
+    "No official HaWoR/MANO weights were used."
+  ]
+}

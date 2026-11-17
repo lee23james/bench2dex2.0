@@ -1,0 +1,4002 @@
+[
+  {
+    "source_frame": 200,
+    "sim_time_s": 0.03333333333333333,
+    "target_q_rad": [
+      1.4759472608566284,
+      0.2595992386341095
+    ],
+    "actual_q_rad": [
+      1.4758869396398457,
+      0.20414398306462578
+    ],
+    "error_deg": [
+      -0.0034561511367411147,
+      -3.1773520959507695
+    ],
+    "base_translation_m": 0.0015536004394023893,
+    "base_rotation_deg": 2.627567332270751,
+    "peak_hand_object_contact_n": 16.895687495088374,
+    "max_penetration_mm": 0.9615918066188927,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.3672553868114042
+    },
+    "actuator_saturation_fraction": 0.0017857142857142857,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.7,
+    "max_robot_joint_limit_error_rad": 0.00011377325457972987,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 201,
+    "sim_time_s": 0.06666666666666661,
+    "target_q_rad": [
+      1.4692460298538208,
+      0.25136512517929077
+    ],
+    "actual_q_rad": [
+      1.4759060490684142,
+      0.15444624918868127
+    ],
+    "error_deg": [
+      0.3815909924722329,
+      -5.55304254941373
+    ],
+    "base_translation_m": 0.006379531140490479,
+    "base_rotation_deg": 10.971591253615882,
+    "peak_hand_object_contact_n": 13.388704949875729,
+    "max_penetration_mm": 0.696752727796973,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.24739082537870002
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.1,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 202,
+    "sim_time_s": 0.09999999999999988,
+    "target_q_rad": [
+      1.4623364210128784,
+      0.242249995470047
+    ],
+    "actual_q_rad": [
+      1.475906903012588,
+      0.15444483980360194
+    ],
+    "error_deg": [
+      0.7775313445416114,
+      -5.030864839176507
+    ],
+    "base_translation_m": 0.012225012246173315,
+    "base_rotation_deg": 21.139715712362452,
+    "peak_hand_object_contact_n": 5.254506044914862,
+    "max_penetration_mm": 0.28808983097120594,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.013646984572794094
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 203,
+    "sim_time_s": 0.13333333333333322,
+    "target_q_rad": [
+      1.4554113149642944,
+      0.23278433084487915
+    ],
+    "actual_q_rad": [
+      1.4759010569329036,
+      0.14353523954117442
+    ],
+    "error_deg": [
+      1.173975738113382,
+      -5.113596257080019
+    ],
+    "base_translation_m": 0.017602361757537814,
+    "base_rotation_deg": 30.12253966234997,
+    "peak_hand_object_contact_n": 9.710999302035553,
+    "max_penetration_mm": 0.15098642027645653,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0826910423460875
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 204,
+    "sim_time_s": 0.16666666666666677,
+    "target_q_rad": [
+      1.449130654335022,
+      0.22321465611457825
+    ],
+    "actual_q_rad": [
+      1.475907236793176,
+      0.13947796022595413
+    ],
+    "error_deg": [
+      1.5341851646362632,
+      -4.797759264788635
+    ],
+    "base_translation_m": 0.023612256996323716,
+    "base_rotation_deg": 40.06834548887965,
+    "peak_hand_object_contact_n": 10.78610699509023,
+    "max_penetration_mm": 0.49162848318480035,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.07792955306361882
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.9,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 205,
+    "sim_time_s": 0.20000000000000032,
+    "target_q_rad": [
+      1.443572998046875,
+      0.2141614556312561
+    ],
+    "actual_q_rad": [
+      1.475908987749935,
+      0.13947568217950274
+    ],
+    "error_deg": [
+      1.8527157363638234,
+      -4.279179608455678
+    ],
+    "base_translation_m": 0.029473419029814745,
+    "base_rotation_deg": 50.46462779064546,
+    "peak_hand_object_contact_n": 6.650445883333999,
+    "max_penetration_mm": 0.32088085626135,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.13980835416942725
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.45,
+    "max_robot_joint_limit_error_rad": 0.00010646675501146952,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 206,
+    "sim_time_s": 0.23333333333333386,
+    "target_q_rad": [
+      1.438580870628357,
+      0.20567238330841064
+    ],
+    "actual_q_rad": [
+      1.4683433931517738,
+      0.13947419953963677
+    ],
+    "error_deg": [
+      1.7052669282548367,
+      -3.7928765413821726
+    ],
+    "base_translation_m": 0.03390174966176612,
+    "base_rotation_deg": 59.990124672343654,
+    "peak_hand_object_contact_n": 4.882398320995315,
+    "max_penetration_mm": 0.3055752323999506,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.025227282995055708
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 0.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 207,
+    "sim_time_s": 0.2666666666666671,
+    "target_q_rad": [
+      1.4339247941970825,
+      0.1982378214597702
+    ],
+    "actual_q_rad": [
+      1.46780926234405,
+      0.1394741071283438
+    ],
+    "error_deg": [
+      1.9414370158667076,
+      -3.3669128197031633
+    ],
+    "base_translation_m": 0.033795942019114775,
+    "base_rotation_deg": 62.23336807932219,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.5574713865900537,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 208,
+    "sim_time_s": 0.3000000000000001,
+    "target_q_rad": [
+      1.429489254951477,
+      0.19182325899600983
+    ],
+    "actual_q_rad": [
+      1.467809004365454,
+      0.13947402925973812
+    ],
+    "error_deg": [
+      2.195559913419784,
+      -2.9993899246491162
+    ],
+    "base_translation_m": 0.03345927363520429,
+    "base_rotation_deg": 61.63566314956336,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.06363612247633435,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.15,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 209,
+    "sim_time_s": 0.3333333333333331,
+    "target_q_rad": [
+      1.4253612756729126,
+      0.1866469532251358
+    ],
+    "actual_q_rad": [
+      1.463952333320342,
+      0.13947317037536458
+    ],
+    "error_deg": [
+      2.2111047301437594,
+      -2.7028586609585163
+    ],
+    "base_translation_m": 0.03386038575128898,
+    "base_rotation_deg": 61.261083168517075,
+    "peak_hand_object_contact_n": 3.9623610010632606,
+    "max_penetration_mm": 0.7205462339925884,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.041654219169705305
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 210,
+    "sim_time_s": 0.3666666666666661,
+    "target_q_rad": [
+      1.4218753576278687,
+      0.18279007077217102
+    ],
+    "actual_q_rad": [
+      1.4639539723491943,
+      0.1394727311098467
+    ],
+    "error_deg": [
+      2.4109270312890163,
+      -2.48190074238583
+    ],
+    "base_translation_m": 0.03542038185019943,
+    "base_rotation_deg": 59.12781744026881,
+    "peak_hand_object_contact_n": 7.505781344343241,
+    "max_penetration_mm": 0.25877228670339625,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.04711349606147578
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.75,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 211,
+    "sim_time_s": 0.3999999999999991,
+    "target_q_rad": [
+      1.4193836450576782,
+      0.18044504523277283
+    ],
+    "actual_q_rad": [
+      1.4639551259308552,
+      0.13947197540858855
+    ],
+    "error_deg": [
+      2.553757740681114,
+      -2.347583974620589
+    ],
+    "base_translation_m": 0.03707919654657455,
+    "base_rotation_deg": 56.466139968426056,
+    "peak_hand_object_contact_n": 2.424426748961233,
+    "max_penetration_mm": 0.022489689019378548,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.028850141591867287
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.5,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 212,
+    "sim_time_s": 0.43333333333333207,
+    "target_q_rad": [
+      1.4179797172546387,
+      0.1798027604818344
+    ],
+    "actual_q_rad": [
+      1.4639566373930029,
+      0.13947148684254052
+    ],
+    "error_deg": [
+      2.634283478938309,
+      -2.3108117619187722
+    ],
+    "base_translation_m": 0.03883731147489473,
+    "base_rotation_deg": 53.287016522305336,
+    "peak_hand_object_contact_n": 2.3747742360073016,
+    "max_penetration_mm": 0.08276179886546314,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.038094149002140275
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.6,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 213,
+    "sim_time_s": 0.46666666666666506,
+    "target_q_rad": [
+      1.4176068305969238,
+      0.18108461797237396
+    ],
+    "actual_q_rad": [
+      1.4631168403405217,
+      0.1394710503174763
+    ],
+    "error_deg": [
+      2.6075314839074117,
+      -2.38428179710775
+    ],
+    "base_translation_m": 0.04049330208233883,
+    "base_rotation_deg": 50.18985284070544,
+    "peak_hand_object_contact_n": 3.292146746721136,
+    "max_penetration_mm": 0.20513337691479336,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.005486911244535227
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.05,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 214,
+    "sim_time_s": 0.49999999999999806,
+    "target_q_rad": [
+      1.4180967807769775,
+      0.18449530005455017
+    ],
+    "actual_q_rad": [
+      1.4631161497344518,
+      0.13947093034278774
+    ],
+    "error_deg": [
+      2.5794198376055486,
+      -2.5797063597206424
+    ],
+    "base_translation_m": 0.040742792670273954,
+    "base_rotation_deg": 49.77264997080505,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.3715588003787339,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.65,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 215,
+    "sim_time_s": 0.5333333333333321,
+    "target_q_rad": [
+      1.4191843271255493,
+      0.19021901488304138
+    ],
+    "actual_q_rad": [
+      1.4631158554486128,
+      0.13947067425122928
+    ],
+    "error_deg": [
+      2.5170911604709754,
+      -2.907665735495103
+    ],
+    "base_translation_m": 0.04074289349359535,
+    "base_rotation_deg": 49.75906553697628,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.31590765183487324,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.8,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 216,
+    "sim_time_s": 0.5666666666666662,
+    "target_q_rad": [
+      1.4206002950668335,
+      0.19838587939739227
+    ],
+    "actual_q_rad": [
+      1.4631154792307395,
+      0.13947050027909116
+    ],
+    "error_deg": [
+      2.4359406178132463,
+      -3.3756025718918345
+    ],
+    "base_translation_m": 0.040744635581532934,
+    "base_rotation_deg": 49.75334855170814,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.18859388519307077,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.1,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 217,
+    "sim_time_s": 0.6000000000000003,
+    "target_q_rad": [
+      1.4219977855682373,
+      0.20911018550395966
+    ],
+    "actual_q_rad": [
+      1.4631165387094622,
+      0.13946922327748906
+    ],
+    "error_deg": [
+      2.3559310138324845,
+      -3.9901332168067536
+    ],
+    "base_translation_m": 0.04087656794318847,
+    "base_rotation_deg": 49.47313623252575,
+    "peak_hand_object_contact_n": 3.3928065084748997,
+    "max_penetration_mm": 0.43842993875954295,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.048232110147186744
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 218,
+    "sim_time_s": 0.6333333333333344,
+    "target_q_rad": [
+      1.4229305982589722,
+      0.22248736023902893
+    ],
+    "actual_q_rad": [
+      1.4631182194549226,
+      0.13946722879946602
+    ],
+    "error_deg": [
+      2.3025810831984495,
+      -4.75670314610831
+    ],
+    "base_translation_m": 0.04101966141059401,
+    "base_rotation_deg": 49.00089187276106,
+    "peak_hand_object_contact_n": 2.419064863412491,
+    "max_penetration_mm": 0.2706584249135627,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.053247036227045685
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.5,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 219,
+    "sim_time_s": 0.6666666666666685,
+    "target_q_rad": [
+      1.4230023622512817,
+      0.23861338198184967
+    ],
+    "actual_q_rad": [
+      1.4631202135025496,
+      0.13946595264492978
+    ],
+    "error_deg": [
+      2.298583559831278,
+      -5.680729250577072
+    ],
+    "base_translation_m": 0.0414939013302435,
+    "base_rotation_deg": 48.09169783648796,
+    "peak_hand_object_contact_n": 3.1935406915329527,
+    "max_penetration_mm": 0.26765519594377457,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.061481370715271405
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 220,
+    "sim_time_s": 0.7000000000000026,
+    "target_q_rad": [
+      1.4219541549682617,
+      0.2575395405292511
+    ],
+    "actual_q_rad": [
+      1.463120839072043,
+      0.1394654809450171
+    ],
+    "error_deg": [
+      2.3586772556949596,
+      -6.765145284152816
+    ],
+    "base_translation_m": 0.04228524048990243,
+    "base_rotation_deg": 46.687023349524694,
+    "peak_hand_object_contact_n": 2.0434576701825695,
+    "max_penetration_mm": 0.3154010737423741,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.021172093702275383
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.6,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 221,
+    "sim_time_s": 0.7333333333333367,
+    "target_q_rad": [
+      1.4196993112564087,
+      0.279246985912323
+    ],
+    "actual_q_rad": [
+      1.4631206294116121,
+      0.1394651862654922
+    ],
+    "error_deg": [
+      2.4878582711879353,
+      -8.008907172506666
+    ],
+    "base_translation_m": 0.042296922722538585,
+    "base_rotation_deg": 46.670320486338376,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.1225810579405487,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.35,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 222,
+    "sim_time_s": 0.7666666666666708,
+    "target_q_rad": [
+      1.4162952899932861,
+      0.30361542105674744
+    ],
+    "actual_q_rad": [
+      1.4631207663073023,
+      0.13946488130893528
+    ],
+    "error_deg": [
+      2.6829021664829265,
+      -9.405133132344101
+    ],
+    "base_translation_m": 0.04230729039872738,
+    "base_rotation_deg": 46.6489826042102,
+    "peak_hand_object_contact_n": 4.508125885080775,
+    "max_penetration_mm": 0.17215496476030712,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.018357387974226865
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 223,
+    "sim_time_s": 0.8000000000000049,
+    "target_q_rad": [
+      1.4118763208389282,
+      0.33038684725761414
+    ],
+    "actual_q_rad": [
+      1.4631224609565983,
+      0.13946410993722402
+    ],
+    "error_deg": [
+      2.936187545078545,
+      -10.939067061543206
+    ],
+    "base_translation_m": 0.04296315696074483,
+    "base_rotation_deg": 45.511577395074745,
+    "peak_hand_object_contact_n": 5.457973738051809,
+    "max_penetration_mm": 0.13520003358809435,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.04850010103025999
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.75,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 224,
+    "sim_time_s": 0.833333333333339,
+    "target_q_rad": [
+      1.406746745109558,
+      0.35923755168914795
+    ],
+    "actual_q_rad": [
+      1.4631233033862499,
+      0.13946352322713398
+    ],
+    "error_deg": [
+      3.230138852727767,
+      -12.592124277461432
+    ],
+    "base_translation_m": 0.044049162171372454,
+    "base_rotation_deg": 43.68559103942024,
+    "peak_hand_object_contact_n": 4.72706411785318,
+    "max_penetration_mm": 0.0652847079416338,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.026738946221839237
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 225,
+    "sim_time_s": 0.8666666666666731,
+    "target_q_rad": [
+      1.4010467529296875,
+      0.38986936211586
+    ],
+    "actual_q_rad": [
+      1.46312301439586,
+      0.13946323208408942
+    ],
+    "error_deg": [
+      3.5567077899622688,
+      -14.347214415024549
+    ],
+    "base_translation_m": 0.04406419650167624,
+    "base_rotation_deg": 43.66954470205088,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.08137157314973514,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.4,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 226,
+    "sim_time_s": 0.9000000000000072,
+    "target_q_rad": [
+      1.395160436630249,
+      0.42194822430610657
+    ],
+    "actual_q_rad": [
+      1.4631229461634156,
+      0.13946285115455492
+    ],
+    "error_deg": [
+      3.8939649613680705,
+      -16.185219655762086
+    ],
+    "base_translation_m": 0.04406433044054717,
+    "base_rotation_deg": 43.66982365848438,
+    "peak_hand_object_contact_n": 1.128102315952636,
+    "max_penetration_mm": 0.059476265947080914,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.00855889361560816
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.1,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 227,
+    "sim_time_s": 0.9333333333333413,
+    "target_q_rad": [
+      1.3887845277786255,
+      0.4551296532154083
+    ],
+    "actual_q_rad": [
+      1.4631235167567598,
+      0.13946186322156434
+    ],
+    "error_deg": [
+      4.259310321716639,
+      -18.08643209486926
+    ],
+    "base_translation_m": 0.04406455500512087,
+    "base_rotation_deg": 43.649476255910166,
+    "peak_hand_object_contact_n": 3.06352467692413,
+    "max_penetration_mm": 0.26621552503915125,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.027365722290298294
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.35,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 228,
+    "sim_time_s": 0.9666666666666754,
+    "target_q_rad": [
+      1.382422924041748,
+      0.48905518651008606
+    ],
+    "actual_q_rad": [
+      1.4631251340323859,
+      0.13946007295012366
+    ],
+    "error_deg": [
+      4.6238960298420535,
+      -20.030324545382584
+    ],
+    "base_translation_m": 0.04407418210427997,
+    "base_rotation_deg": 43.61697973522452,
+    "peak_hand_object_contact_n": 2.8158409891297955,
+    "max_penetration_mm": 0.09208494034200314,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0573255354626828
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.15,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 229,
+    "sim_time_s": 1.0000000000000095,
+    "target_q_rad": [
+      1.3757151365280151,
+      0.5233562588691711
+    ],
+    "actual_q_rad": [
+      1.4631270120518671,
+      0.1394579283332887
+    ],
+    "error_deg": [
+      5.008331546839621,
+      -21.995754101824318
+    ],
+    "base_translation_m": 0.04432647204725691,
+    "base_rotation_deg": 43.034292154131464,
+    "peak_hand_object_contact_n": 6.6843917608085315,
+    "max_penetration_mm": 0.36773777734925955,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.06443126450360047
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 230,
+    "sim_time_s": 1.0333333333333437,
+    "target_q_rad": [
+      1.3691542148590088,
+      0.5576995015144348
+    ],
+    "actual_q_rad": [
+      1.463128813919852,
+      0.13945482969382786
+    ],
+    "error_deg": [
+      5.384347907620382,
+      -23.963654499154973
+    ],
+    "base_translation_m": 0.045042369277244525,
+    "base_rotation_deg": 41.6416983826989,
+    "peak_hand_object_contact_n": 4.480672062774596,
+    "max_penetration_mm": 0.12000098378851537,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.07056218167550513
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.7,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 231,
+    "sim_time_s": 1.0666666666666778,
+    "target_q_rad": [
+      1.3624526262283325,
+      0.5917896628379822
+    ],
+    "actual_q_rad": [
+      1.4631306515553826,
+      0.13945194545220038
+    ],
+    "error_deg": [
+      5.768425940951178,
+      -25.917042120786697
+    ],
+    "base_translation_m": 0.04514248327645553,
+    "base_rotation_deg": 41.241773362692385,
+    "peak_hand_object_contact_n": 4.830533928163716,
+    "max_penetration_mm": 0.1687772937826234,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.06553447062083859
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 232,
+    "sim_time_s": 1.1000000000000119,
+    "target_q_rad": [
+      1.3561660051345825,
+      0.6254128813743591
+    ],
+    "actual_q_rad": [
+      1.463131635486833,
+      0.13945094453633175
+    ],
+    "error_deg": [
+      6.128679172140403,
+      -27.84356798482205
+    ],
+    "base_translation_m": 0.04517126446683931,
+    "base_rotation_deg": 41.19870086246599,
+    "peak_hand_object_contact_n": 1.6582234714786925,
+    "max_penetration_mm": 0.27845407106919484,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.03444702531272728
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.1,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 233,
+    "sim_time_s": 1.133333333333346,
+    "target_q_rad": [
+      1.3500252962112427,
+      0.6584434509277344
+    ],
+    "actual_q_rad": [
+      1.4631333513571487,
+      0.1394471577712399
+    ],
+    "error_deg": [
+      6.48061418879339,
+      -29.73629718080154
+    ],
+    "base_translation_m": 0.04519175411765765,
+    "base_rotation_deg": 41.18520943580098,
+    "peak_hand_object_contact_n": 4.186796951264062,
+    "max_penetration_mm": 0.36320397074844896,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.07577285406582175
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.5,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 234,
+    "sim_time_s": 1.16666666666668,
+    "target_q_rad": [
+      1.3444836139678955,
+      0.6908157467842102
+    ],
+    "actual_q_rad": [
+      1.4631336591430317,
+      0.13944608915353995
+    ],
+    "error_deg": [
+      6.798146827571862,
+      -31.59115433381057
+    ],
+    "base_translation_m": 0.04519730013193366,
+    "base_rotation_deg": 41.17801644653302,
+    "peak_hand_object_contact_n": 4.867202868008067,
+    "max_penetration_mm": 0.11130827355330421,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.020844799077562825
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.5,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 235,
+    "sim_time_s": 1.2000000000000142,
+    "target_q_rad": [
+      1.339581847190857,
+      0.7224491834640503
+    ],
+    "actual_q_rad": [
+      1.463133341716333,
+      0.13944586866619993
+    ],
+    "error_deg": [
+      7.078979188843475,
+      -33.40362938005376
+    ],
+    "base_translation_m": 0.04519591637843163,
+    "base_rotation_deg": 41.17791670827148,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.006678531274381672,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 236,
+    "sim_time_s": 1.2333333333333483,
+    "target_q_rad": [
+      1.3354135751724243,
+      0.7532471418380737
+    ],
+    "actual_q_rad": [
+      1.4631330208224005,
+      0.13944564954796299
+    ],
+    "error_deg": [
+      7.3177851974941355,
+      -35.168234967055085
+    ],
+    "base_translation_m": 0.04519456774481995,
+    "base_rotation_deg": 41.177797608506104,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.08792355892678697,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.25,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 237,
+    "sim_time_s": 1.2666666666666824,
+    "target_q_rad": [
+      1.331907033920288,
+      0.7830994129180908
+    ],
+    "actual_q_rad": [
+      1.4631326999873124,
+      0.13944543038869847
+    ],
+    "error_deg": [
+      7.518676829433596,
+      -36.8786566657214
+    ],
+    "base_translation_m": 0.04519321956063038,
+    "base_rotation_deg": 41.17767842415393,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.16353175162062833,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.15,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 238,
+    "sim_time_s": 1.3000000000000165,
+    "target_q_rad": [
+      1.3289448022842407,
+      0.811886727809906
+    ],
+    "actual_q_rad": [
+      1.4631323791473154,
+      0.13944521123062975
+    ],
+    "error_deg": [
+      7.688381817341515,
+      -38.52806086936891
+    ],
+    "base_translation_m": 0.04519187144463923,
+    "base_rotation_deg": 41.177559050779095,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.246861114037494,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.05,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 239,
+    "sim_time_s": 1.3333333333333506,
+    "target_q_rad": [
+      1.3262073993682861,
+      0.8394826650619507
+    ],
+    "actual_q_rad": [
+      1.463133936360281,
+      0.1394435189368206
+    ],
+    "error_deg": [
+      7.845312672983255,
+      -40.10928856691187
+    ],
+    "base_translation_m": 0.045216145789634815,
+    "base_rotation_deg": 41.11338511341609,
+    "peak_hand_object_contact_n": 3.1714632679888233,
+    "max_penetration_mm": 0.16208102128589286,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0564667211482495
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 240,
+    "sim_time_s": 1.3666666666666847,
+    "target_q_rad": [
+      1.3233903646469116,
+      0.865750789642334
+    ],
+    "actual_q_rad": [
+      1.4631357201810606,
+      0.13944201038219606
+    ],
+    "error_deg": [
+      8.0068190786619,
+      -41.61442767490484
+    ],
+    "base_translation_m": 0.045205836763859884,
+    "base_rotation_deg": 40.95219767761293,
+    "peak_hand_object_contact_n": 3.2881712044513143,
+    "max_penetration_mm": 0.13715849625210547,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.054727500864811124
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.35,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 241,
+    "sim_time_s": 1.4000000000000188,
+    "target_q_rad": [
+      1.3202369213104248,
+      0.8905693292617798
+    ],
+    "actual_q_rad": [
+      1.463135631658607,
+      0.13944164751103902
+    ],
+    "error_deg": [
+      8.187493000813266,
+      -43.03644603976311
+    ],
+    "base_translation_m": 0.04519801938330866,
+    "base_rotation_deg": 40.93124009020294,
+    "peak_hand_object_contact_n": 2.825379098369692,
+    "max_penetration_mm": 0.429134804486319,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.007728202989902421
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.9,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 242,
+    "sim_time_s": 1.4333333333333529,
+    "target_q_rad": [
+      1.3168160915374756,
+      0.9138352870941162
+    ],
+    "actual_q_rad": [
+      1.4631355920107771,
+      0.13944116033423615
+    ],
+    "error_deg": [
+      8.38348983758263,
+      -44.36951514306001
+    ],
+    "base_translation_m": 0.04519822881935372,
+    "base_rotation_deg": 40.9276042680185,
+    "peak_hand_object_contact_n": 2.0033608335164526,
+    "max_penetration_mm": 0.25832224110064816,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.008665323256307679
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.75,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 243,
+    "sim_time_s": 1.466666666666687,
+    "target_q_rad": [
+      1.3130617141723633,
+      0.9354668259620667
+    ],
+    "actual_q_rad": [
+      1.4631352714075168,
+      0.13944094101465088
+    ],
+    "error_deg": [
+      8.598581446089295,
+      -45.60892359065337
+    ],
+    "base_translation_m": 0.045196880164474464,
+    "base_rotation_deg": 40.92748432980889,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.45042644235244145,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 244,
+    "sim_time_s": 1.500000000000021,
+    "target_q_rad": [
+      1.3090931177139282,
+      0.9554920792579651
+    ],
+    "actual_q_rad": [
+      1.4631349508337135,
+      0.13944072167721638
+    ],
+    "error_deg": [
+      8.825946906222239,
+      -46.756298655298075
+    ],
+    "base_translation_m": 0.04519553173380056,
+    "base_rotation_deg": 40.927364233811296,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.19839209084616777,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 245,
+    "sim_time_s": 1.5333333333333552,
+    "target_q_rad": [
+      1.3049260377883911,
+      0.9738621711730957
+    ],
+    "actual_q_rad": [
+      1.463135851233452,
+      0.1394395213874386
+    ],
+    "error_deg": [
+      9.064754587954097,
+      -47.80889616284092
+    ],
+    "base_translation_m": 0.045205757980863535,
+    "base_rotation_deg": 40.90553356307326,
+    "peak_hand_object_contact_n": 2.7286300437326982,
+    "max_penetration_mm": 0.29711113962663327,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.03625408026245158
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 246,
+    "sim_time_s": 1.5666666666666893,
+    "target_q_rad": [
+      1.3009568452835083,
+      0.9907198548316956
+    ],
+    "actual_q_rad": [
+      1.4631365484567715,
+      0.1394379152998798
+    ],
+    "error_deg": [
+      9.292212514512428,
+      -48.774862310884
+    ],
+    "base_translation_m": 0.045225529527050515,
+    "base_rotation_deg": 40.865990294268435,
+    "peak_hand_object_contact_n": 3.2784606426400105,
+    "max_penetration_mm": 0.34200738005219466,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.037659099227408815
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.2,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 247,
+    "sim_time_s": 1.6000000000000234,
+    "target_q_rad": [
+      1.2974492311477661,
+      1.0061112642288208
+    ],
+    "actual_q_rad": [
+      1.4631371074319108,
+      0.1394372580386531
+    ],
+    "error_deg": [
+      9.493216027567218,
+      -49.65676276839159
+    ],
+    "base_translation_m": 0.04522862851259145,
+    "base_rotation_deg": 40.863021069648035,
+    "peak_hand_object_contact_n": 1.2372688836014099,
+    "max_penetration_mm": 0.13829507643423922,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.021764694165669413
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 248,
+    "sim_time_s": 1.6333333333333575,
+    "target_q_rad": [
+      1.2948822975158691,
+      1.0201483964920044
+    ],
+    "actual_q_rad": [
+      1.4631378542050204,
+      0.1394363475207147
+    ],
+    "error_deg": [
+      9.640333277912534,
+      -50.46108337237397
+    ],
+    "base_translation_m": 0.0452321373697466,
+    "base_rotation_deg": 40.86085460557505,
+    "peak_hand_object_contact_n": 1.406867585631174,
+    "max_penetration_mm": 0.18977420091879307,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.028518208006844497
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.25,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 249,
+    "sim_time_s": 1.6666666666666916,
+    "target_q_rad": [
+      1.2932544946670532,
+      1.0328490734100342
+    ],
+    "actual_q_rad": [
+      1.4631396841927362,
+      0.13943349233377747
+    ],
+    "error_deg": [
+      9.733704361601735,
+      -51.18894214689753
+    ],
+    "base_translation_m": 0.04526317222980374,
+    "base_rotation_deg": 40.82262449206269,
+    "peak_hand_object_contact_n": 3.175862892173361,
+    "max_penetration_mm": 0.21926851908130388,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0759054993263133
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.65,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 250,
+    "sim_time_s": 1.7000000000000257,
+    "target_q_rad": [
+      1.2921754121780396,
+      1.0440762042999268
+    ],
+    "actual_q_rad": [
+      1.4631414705281363,
+      0.1394300999835013
+    ],
+    "error_deg": [
+      9.795633583447907,
+      -51.832403730282785
+    ],
+    "base_translation_m": 0.04529608664478684,
+    "base_rotation_deg": 40.781510072713424,
+    "peak_hand_object_contact_n": 4.180970516333505,
+    "max_penetration_mm": 0.2958900216838145,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.07204136838051589
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.7,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 251,
+    "sim_time_s": 1.7333333333333598,
+    "target_q_rad": [
+      1.2914453744888306,
+      1.0538194179534912
+    ],
+    "actual_q_rad": [
+      1.4631418671757939,
+      0.13942826624381502
+    ],
+    "error_deg": [
+      9.837484388161801,
+      -52.390753817071015
+    ],
+    "base_translation_m": 0.04530354983869404,
+    "base_rotation_deg": 40.77605590469669,
+    "peak_hand_object_contact_n": 3.7368098946937867,
+    "max_penetration_mm": 0.10274611104122128,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.03664540532174385
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 252,
+    "sim_time_s": 1.766666666666694,
+    "target_q_rad": [
+      1.2912129163742065,
+      1.0618597269058228
+    ],
+    "actual_q_rad": [
+      1.4631434168866377,
+      0.13942692994795508
+    ],
+    "error_deg": [
+      9.850892048934146,
+      -52.851506150133815
+    ],
+    "base_translation_m": 0.045444475437265805,
+    "base_rotation_deg": 40.52575684361306,
+    "peak_hand_object_contact_n": 4.862980519994874,
+    "max_penetration_mm": 0.05280182574112641,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.04946123536444812
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.7,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 253,
+    "sim_time_s": 1.800000000000028,
+    "target_q_rad": [
+      1.291563630104065,
+      1.068302035331726
+    ],
+    "actual_q_rad": [
+      1.4631431516035711,
+      0.13942666042787308
+    ],
+    "error_deg": [
+      9.830782432795873,
+      -53.220638675622844
+    ],
+    "base_translation_m": 0.045452679672635485,
+    "base_rotation_deg": 40.50909137661013,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.020517293437224016,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.75,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 254,
+    "sim_time_s": 1.8333333333333621,
+    "target_q_rad": [
+      1.2926075458526611,
+      1.073061227798462
+    ],
+    "actual_q_rad": [
+      1.463142830942774,
+      0.13942644095579024
+    ],
+    "error_deg": [
+      9.770952093723746,
+      -53.49333289268133
+    ],
+    "base_translation_m": 0.04545124402607273,
+    "base_rotation_deg": 40.50902260842498,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.005593897141649949,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 255,
+    "sim_time_s": 1.8666666666666962,
+    "target_q_rad": [
+      1.2942379713058472,
+      1.0764027833938599
+    ],
+    "actual_q_rad": [
+      1.463143407171268,
+      0.13942426984998424
+    ],
+    "error_deg": [
+      9.677568611906214,
+      -53.68491432050552
+    ],
+    "base_translation_m": 0.04545713270881573,
+    "base_rotation_deg": 40.50227703983256,
+    "peak_hand_object_contact_n": 2.926081522153689,
+    "max_penetration_mm": 0.17485443836415174,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.036859642572845734
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.9,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 256,
+    "sim_time_s": 1.9000000000000303,
+    "target_q_rad": [
+      1.2962393760681152,
+      1.0783861875534058
+    ],
+    "actual_q_rad": [
+      1.4631437937780831,
+      0.13942323340182813
+    ],
+    "error_deg": [
+      9.562918716869712,
+      -53.798614392021214
+    ],
+    "base_translation_m": 0.0454602406131552,
+    "base_rotation_deg": 40.50001715244417,
+    "peak_hand_object_contact_n": 0.8301119182537922,
+    "max_penetration_mm": 0.06527037846546738,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0187115333489437
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 257,
+    "sim_time_s": 1.9333333333333644,
+    "target_q_rad": [
+      1.2984741926193237,
+      1.079330325126648
+    ],
+    "actual_q_rad": [
+      1.46314401873392,
+      0.1394221213705536
+    ],
+    "error_deg": [
+      9.434886049519513,
+      -53.85277320494644
+    ],
+    "base_translation_m": 0.04546303508653898,
+    "base_rotation_deg": 40.49859407002099,
+    "peak_hand_object_contact_n": 2.3361179065493074,
+    "max_penetration_mm": 0.1784259818623131,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.017993820304920062
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.4,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 258,
+    "sim_time_s": 1.9666666666666985,
+    "target_q_rad": [
+      1.3008902072906494,
+      1.0794137716293335
+    ],
+    "actual_q_rad": [
+      1.4631443008199496,
+      0.13942143587958353
+    ],
+    "error_deg": [
+      9.296474767949821,
+      -53.857593613104925
+    ],
+    "base_translation_m": 0.04546381606038631,
+    "base_rotation_deg": 40.49833334295484,
+    "peak_hand_object_contact_n": 0.9007961641579721,
+    "max_penetration_mm": 0.23886193617609663,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.015056257540637615
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.45,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 259,
+    "sim_time_s": 2.0000000000000324,
+    "target_q_rad": [
+      1.3033719062805176,
+      1.0790772438049316
+    ],
+    "actual_q_rad": [
+      1.463145874158337,
+      0.13941987077080495
+    ],
+    "error_deg": [
+      9.154374035457836,
+      -53.83840166320547
+    ],
+    "base_translation_m": 0.045476546651213985,
+    "base_rotation_deg": 40.492740693722226,
+    "peak_hand_object_contact_n": 1.8046791825499857,
+    "max_penetration_mm": 0.1664275024298289,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.04785489701875525
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.05,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 260,
+    "sim_time_s": 2.033333333333362,
+    "target_q_rad": [
+      1.305863380432129,
+      1.0781887769699097
+    ],
+    "actual_q_rad": [
+      1.4631463909201217,
+      0.13941883131508936
+    ],
+    "error_deg": [
+      9.011652690073847,
+      -53.787555819746856
+    ],
+    "base_translation_m": 0.045485797279396,
+    "base_rotation_deg": 40.494559874204896,
+    "peak_hand_object_contact_n": 1.9421553899559407,
+    "max_penetration_mm": 0.08747358728190997,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.023062560166968386
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 261,
+    "sim_time_s": 2.0666666666666917,
+    "target_q_rad": [
+      1.308248519897461,
+      1.0775851011276245
+    ],
+    "actual_q_rad": [
+      1.4631480981533882,
+      0.1394168556701027
+    ],
+    "error_deg": [
+      8.87509208242105,
+      -53.753080937909466
+    ],
+    "base_translation_m": 0.045511775772140294,
+    "base_rotation_deg": 40.47278294575777,
+    "peak_hand_object_contact_n": 2.54443264174493,
+    "max_penetration_mm": 0.3422310503858007,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.05559675860037977
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 262,
+    "sim_time_s": 2.1000000000000214,
+    "target_q_rad": [
+      1.3102678060531616,
+      1.076351284980774
+    ],
+    "actual_q_rad": [
+      1.4631498684448083,
+      0.13941460406382253
+    ],
+    "error_deg": [
+      8.759496938297085,
+      -53.68251748753681
+    ],
+    "base_translation_m": 0.04564853190406851,
+    "base_rotation_deg": 40.262371948282755,
+    "peak_hand_object_contact_n": 2.0392026315316762,
+    "max_penetration_mm": 0.0686169104967202,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.05934422502362905
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 263,
+    "sim_time_s": 2.133333333333351,
+    "target_q_rad": [
+      1.3118330240249634,
+      1.0756230354309082
+    ],
+    "actual_q_rad": [
+      1.4631510818111388,
+      0.13941279352974226
+    ],
+    "error_deg": [
+      8.669886075264559,
+      -53.64089559785867
+    ],
+    "base_translation_m": 0.045872601680665225,
+    "base_rotation_deg": 39.89648118773717,
+    "peak_hand_object_contact_n": 1.7564839510764494,
+    "max_penetration_mm": 0.13420520987921566,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.04353132394409739
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.6,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 264,
+    "sim_time_s": 2.1666666666666807,
+    "target_q_rad": [
+      1.3128635883331299,
+      1.0744575262069702
+    ],
+    "actual_q_rad": [
+      1.463150936884937,
+      0.13941217838996783
+    ],
+    "error_deg": [
+      8.610830786230087,
+      -53.574152083256344
+    ],
+    "base_translation_m": 0.04587246837416807,
+    "base_rotation_deg": 39.89623603427354,
+    "peak_hand_object_contact_n": 0.9977121687652477,
+    "max_penetration_mm": 0.15840077896387988,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.006681178224871033
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 265,
+    "sim_time_s": 2.2000000000000104,
+    "target_q_rad": [
+      1.3135017156600952,
+      1.0739823579788208
+    ],
+    "actual_q_rad": [
+      1.4631507348244173,
+      0.13941182795317633
+    ],
+    "error_deg": [
+      8.574257206388028,
+      -53.54694702777381
+    ],
+    "base_translation_m": 0.045871493014244216,
+    "base_rotation_deg": 39.895985814987625,
+    "peak_hand_object_contact_n": 0.3394626966077041,
+    "max_penetration_mm": 0.012614004905270836,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.003554392508551926
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.4,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 266,
+    "sim_time_s": 2.23333333333334,
+    "target_q_rad": [
+      1.3137328624725342,
+      1.073122501373291
+    ],
+    "actual_q_rad": [
+      1.4631510266264278,
+      0.13941107425349664
+    ],
+    "error_deg": [
+      8.561030188611031,
+      -53.49772405710117
+    ],
+    "base_translation_m": 0.045872255657117715,
+    "base_rotation_deg": 39.895522784905694,
+    "peak_hand_object_contact_n": 1.2444529604755123,
+    "max_penetration_mm": 0.05804497689210382,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.016767172050817927
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 267,
+    "sim_time_s": 2.2666666666666697,
+    "target_q_rad": [
+      1.31385338306427,
+      1.073195457458496
+    ],
+    "actual_q_rad": [
+      1.4631512663475643,
+      0.1394104725972026
+    ],
+    "error_deg": [
+      8.554138602369528,
+      -53.50193860523959
+    ],
+    "base_translation_m": 0.04587276396750968,
+    "base_rotation_deg": 39.895204437609344,
+    "peak_hand_object_contact_n": 0.792032399551633,
+    "max_penetration_mm": 0.049547360577675836,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.014251064765951813
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.7,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 268,
+    "sim_time_s": 2.2999999999999994,
+    "target_q_rad": [
+      1.313995122909546,
+      1.0731858015060425
+    ],
+    "actual_q_rad": [
+      1.4631513363347157,
+      0.1394099711448391
+    ],
+    "error_deg": [
+      8.546021517414779,
+      -53.50141409102087
+    ],
+    "base_translation_m": 0.04587270020249731,
+    "base_rotation_deg": 39.89495278165906,
+    "peak_hand_object_contact_n": 0.511923690073566,
+    "max_penetration_mm": 0.028729666342972027,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.010148984366817297
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.8,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 269,
+    "sim_time_s": 2.333333333333329,
+    "target_q_rad": [
+      1.314353346824646,
+      1.0738588571548462
+    ],
+    "actual_q_rad": [
+      1.4631531403628997,
+      0.13940677371088459
+    ],
+    "error_deg": [
+      8.525600162159954,
+      -53.54016053854563
+    ],
+    "base_translation_m": 0.045889759103651576,
+    "base_rotation_deg": 39.91401030390342,
+    "peak_hand_object_contact_n": 2.8817039308150987,
+    "max_penetration_mm": 0.11641401418677633,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.07335382390674328
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.15,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 270,
+    "sim_time_s": 2.3666666666666587,
+    "target_q_rad": [
+      1.314805030822754,
+      1.0747714042663574
+    ],
+    "actual_q_rad": [
+      1.4631550028627318,
+      0.13940311697694785
+    ],
+    "error_deg": [
+      8.499827288774501,
+      -53.59265515206345
+    ],
+    "base_translation_m": 0.04590377898919988,
+    "base_rotation_deg": 40.00264701483675,
+    "peak_hand_object_contact_n": 3.4661346677333325,
+    "max_penetration_mm": 0.28458701877603476,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.07593748428006336
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.05,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 271,
+    "sim_time_s": 2.3999999999999884,
+    "target_q_rad": [
+      1.3151535987854004,
+      1.0760557651519775
+    ],
+    "actual_q_rad": [
+      1.4631570322464102,
+      0.13939905187498375
+    ],
+    "error_deg": [
+      8.479972090761171,
+      -53.66647652336701
+    ],
+    "base_translation_m": 0.04594388635234811,
+    "base_rotation_deg": 40.22181369513964,
+    "peak_hand_object_contact_n": 3.7174116488343794,
+    "max_penetration_mm": 0.31878088752649353,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.08506612313537633
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 272,
+    "sim_time_s": 2.433333333333318,
+    "target_q_rad": [
+      1.3153315782546997,
+      1.0774993896484375
+    ],
+    "actual_q_rad": [
+      1.4631587138686917,
+      0.139396119559669
+    ],
+    "error_deg": [
+      8.469870968189802,
+      -53.74935812350759
+    ],
+    "base_translation_m": 0.04603792833780125,
+    "base_rotation_deg": 40.570990946853065,
+    "peak_hand_object_contact_n": 3.174921061210837,
+    "max_penetration_mm": 0.1828005668555975,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.05781941263064918
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 273,
+    "sim_time_s": 2.4666666666666477,
+    "target_q_rad": [
+      1.3153201341629028,
+      1.0792367458343506
+    ],
+    "actual_q_rad": [
+      1.4631600409843688,
+      0.1393936046780215
+    ],
+    "error_deg": [
+      8.470602704477349,
+      -53.84904539257574
+    ],
+    "base_translation_m": 0.04633630112132221,
+    "base_rotation_deg": 41.100884744258536,
+    "peak_hand_object_contact_n": 3.1316405018675963,
+    "max_penetration_mm": 0.11163469802126513,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.05668799806489469
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 274,
+    "sim_time_s": 2.4999999999999774,
+    "target_q_rad": [
+      1.3151817321777344,
+      1.080988883972168
+    ],
+    "actual_q_rad": [
+      1.4631597241207512,
+      0.1393933680944547
+    ],
+    "error_deg": [
+      8.478514399155767,
+      -53.94944906823647
+    ],
+    "base_translation_m": 0.04633642549355717,
+    "base_rotation_deg": 41.098532058398305,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.05772593641242027,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.15,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 275,
+    "sim_time_s": 2.533333333333307,
+    "target_q_rad": [
+      1.314955472946167,
+      1.0830049514770508
+    ],
+    "actual_q_rad": [
+      1.463159403172318,
+      0.13939314893149327
+    ],
+    "error_deg": [
+      8.491459709209789,
+      -54.06497378459244
+    ],
+    "base_translation_m": 0.04633499554653405,
+    "base_rotation_deg": 41.09849464146675,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.005593240833197052,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 276,
+    "sim_time_s": 2.5666666666666367,
+    "target_q_rad": [
+      1.3147344589233398,
+      1.0848658084869385
+    ],
+    "actual_q_rad": [
+      1.4631590821330718,
+      0.13939292993272293
+    ],
+    "error_deg": [
+      8.504104485737122,
+      -54.17160558524159
+    ],
+    "base_translation_m": 0.04633364990507328,
+    "base_rotation_deg": 41.09837169896913,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0033592666688220946,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 277,
+    "sim_time_s": 2.5999999999999663,
+    "target_q_rad": [
+      1.31436288356781,
+      1.0868343114852905
+    ],
+    "actual_q_rad": [
+      1.463159551821162,
+      0.13939188767962324
+    ],
+    "error_deg": [
+      8.525421096525308,
+      -54.28445221570981
+    ],
+    "base_translation_m": 0.04633577862643462,
+    "base_rotation_deg": 41.097965529264286,
+    "peak_hand_object_contact_n": 1.3695885559447718,
+    "max_penetration_mm": 0.22090339796766895,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.024673344545655757
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.6,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 278,
+    "sim_time_s": 2.633333333333296,
+    "target_q_rad": [
+      1.3139344453811646,
+      1.0884268283843994
+    ],
+    "actual_q_rad": [
+      1.4631597370223346,
+      0.13939074551892672
+    ],
+    "error_deg": [
+      8.549979407647886,
+      -54.37576215381945
+    ],
+    "base_translation_m": 0.04633768341088926,
+    "base_rotation_deg": 41.09799235597852,
+    "peak_hand_object_contact_n": 1.611165705833942,
+    "max_penetration_mm": 0.06124711746180456,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.018196998792236026
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 279,
+    "sim_time_s": 2.6666666666666257,
+    "target_q_rad": [
+      1.3135004043579102,
+      1.0898319482803345
+    ],
+    "actual_q_rad": [
+      1.4631600454441192,
+      0.1393891833887324
+    ],
+    "error_deg": [
+      8.574865797682467,
+      -54.45635909703357
+    ],
+    "base_translation_m": 0.0463404719246209,
+    "base_rotation_deg": 41.098059547294206,
+    "peak_hand_object_contact_n": 1.842918566213708,
+    "max_penetration_mm": 0.05786689266404094,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.02391188290525376
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.25,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 280,
+    "sim_time_s": 2.6999999999999553,
+    "target_q_rad": [
+      1.313025712966919,
+      1.0907126665115356
+    ],
+    "actual_q_rad": [
+      1.4631597286509592,
+      0.1393889573675643
+    ],
+    "error_deg": [
+      8.602045460046416,
+      -54.50683348468064
+    ],
+    "base_translation_m": 0.04633914518795574,
+    "base_rotation_deg": 41.09794221082088,
+    "peak_hand_object_contact_n": 0.08378034808383113,
+    "max_penetration_mm": 0.0033353393678898363,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.00013963391347305188
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.05,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 281,
+    "sim_time_s": 2.733333333333285,
+    "target_q_rad": [
+      1.312581181526184,
+      1.0911624431610107
+    ],
+    "actual_q_rad": [
+      1.4631594079475567,
+      0.1393887381786638
+    ],
+    "error_deg": [
+      8.627496860509954,
+      -54.53261634701801
+    ],
+    "base_translation_m": 0.04633780209905518,
+    "base_rotation_deg": 41.097822836309525,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.002927597567542982,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 282,
+    "sim_time_s": 2.7666666666666146,
+    "target_q_rad": [
+      1.3122498989105225,
+      1.0910810232162476
+    ],
+    "actual_q_rad": [
+      1.4631590872469764,
+      0.13938851898836507
+    ],
+    "error_deg": [
+      8.646459581423679,
+      -54.52796388649392
+    ],
+    "base_translation_m": 0.04633645904863431,
+    "base_rotation_deg": 41.09770346182449,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.00292697145367303,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 283,
+    "sim_time_s": 2.7999999999999443,
+    "target_q_rad": [
+      1.3122177124023438,
+      1.090622067451477
+    ],
+    "actual_q_rad": [
+      1.4631587665489976,
+      0.13938829979692044
+    ],
+    "error_deg": [
+      8.648285357858898,
+      -54.501680216934055
+    ],
+    "base_translation_m": 0.04633511607072594,
+    "base_rotation_deg": 41.097584256260284,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.002926960227946085,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 284,
+    "sim_time_s": 2.833333333333274,
+    "target_q_rad": [
+      1.3124269247055054,
+      1.0898059606552124
+    ],
+    "actual_q_rad": [
+      1.463159032886821,
+      0.13938722738988008
+    ],
+    "error_deg": [
+      8.636313635898729,
+      -54.45498218627348
+    ],
+    "base_translation_m": 0.04634636752248887,
+    "base_rotation_deg": 41.07738386959551,
+    "peak_hand_object_contact_n": 3.073941154151709,
+    "max_penetration_mm": 0.08652074280519634,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.022913181524882465
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 285,
+    "sim_time_s": 2.8666666666666036,
+    "target_q_rad": [
+      1.3129520416259766,
+      1.0886563062667847
+    ],
+    "actual_q_rad": [
+      1.463160566873318,
+      0.13938432536099296
+    ],
+    "error_deg": [
+      8.60631454355694,
+      -54.38927811592513
+    ],
+    "base_translation_m": 0.04645109771885973,
+    "base_rotation_deg": 40.863817467910955,
+    "peak_hand_object_contact_n": 7.094795578273411,
+    "max_penetration_mm": 0.10707625359505143,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.056964286404311386
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 286,
+    "sim_time_s": 2.8999999999999333,
+    "target_q_rad": [
+      1.3138251304626465,
+      1.087143063545227
+    ],
+    "actual_q_rad": [
+      1.4631615300321328,
+      0.13938155598100826
+    ],
+    "error_deg": [
+      8.55634542301085,
+      -54.302734368385984
+    ],
+    "base_translation_m": 0.046459548493605646,
+    "base_rotation_deg": 40.85429811021914,
+    "peak_hand_object_contact_n": 4.543048171956668,
+    "max_penetration_mm": 0.06018766187863584,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.05012602840602565
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.9,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 287,
+    "sim_time_s": 2.933333333333263,
+    "target_q_rad": [
+      1.3148971796035767,
+      1.0852406024932861
+    ],
+    "actual_q_rad": [
+      1.463161492450705,
+      0.13938064580842977
+    ],
+    "error_deg": [
+      8.494919378547726,
+      -54.193783528469126
+    ],
+    "base_translation_m": 0.04646093330191022,
+    "base_rotation_deg": 40.852046588446136,
+    "peak_hand_object_contact_n": 1.8377624581674405,
+    "max_penetration_mm": 0.0612060577877549,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.011147459507931601
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.15,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 288,
+    "sim_time_s": 2.9666666666665926,
+    "target_q_rad": [
+      1.315929889678955,
+      1.0829342603683472
+    ],
+    "actual_q_rad": [
+      1.463162710950961,
+      0.13937718515975425
+    ],
+    "error_deg": [
+      8.435819264689911,
+      -54.06183813916037
+    ],
+    "base_translation_m": 0.046481838357885455,
+    "base_rotation_deg": 40.81586375319709,
+    "peak_hand_object_contact_n": 3.0790700650875844,
+    "max_penetration_mm": 0.04142241403013239,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.06050391368012596
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.2,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 289,
+    "sim_time_s": 2.9999999999999223,
+    "target_q_rad": [
+      1.3167498111724854,
+      1.0802443027496338
+    ],
+    "actual_q_rad": [
+      1.4631629087945266,
+      0.1393759098980047
+    ],
+    "error_deg": [
+      8.388852559179872,
+      -53.907787987655055
+    ],
+    "base_translation_m": 0.046485822353599576,
+    "base_rotation_deg": 40.80066040221649,
+    "peak_hand_object_contact_n": 3.924828466835235,
+    "max_penetration_mm": 0.08635614365159766,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.016601897942948522
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 290,
+    "sim_time_s": 3.033333333333252,
+    "target_q_rad": [
+      1.3173433542251587,
+      1.0772277116775513
+    ],
+    "actual_q_rad": [
+      1.4631625915360271,
+      0.13937568933890504
+    ],
+    "error_deg": [
+      8.354826869729346,
+      -53.73496268781343
+    ],
+    "base_translation_m": 0.04648441704754652,
+    "base_rotation_deg": 40.80058416875323,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.006434329484917255,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.05,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 291,
+    "sim_time_s": 3.0666666666665816,
+    "target_q_rad": [
+      1.3174033164978027,
+      1.0739904642105103
+    ],
+    "actual_q_rad": [
+      1.4631622710382042,
+      0.13937547001331727
+    ],
+    "error_deg": [
+      8.35137292140423,
+      -53.549494637143084
+    ],
+    "base_translation_m": 0.04648307335942128,
+    "base_rotation_deg": 40.80046318657799,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0030685308451405824,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 292,
+    "sim_time_s": 3.0999999999999113,
+    "target_q_rad": [
+      1.3172687292099,
+      1.0706409215927124
+    ],
+    "actual_q_rad": [
+      1.463161950651346,
+      0.1393752506180234
+    ],
+    "error_deg": [
+      8.359065848162391,
+      -53.35759255226845
+    ],
+    "base_translation_m": 0.046481730561098056,
+    "base_rotation_deg": 40.800342701252575,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029275815209579142,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 293,
+    "sim_time_s": 3.133333333333241,
+    "target_q_rad": [
+      1.3167365789413452,
+      1.0672712326049805
+    ],
+    "actual_q_rad": [
+      1.4631616302805035,
+      0.13937503121692252
+    ],
+    "error_deg": [
+      8.389537456720173,
+      -53.1645361657568
+    ],
+    "base_translation_m": 0.046480387764618034,
+    "base_rotation_deg": 40.8002224556994,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.002927150334734903,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 294,
+    "sim_time_s": 3.1666666666665706,
+    "target_q_rad": [
+      1.316333293914795,
+      1.0639662742614746
+    ],
+    "actual_q_rad": [
+      1.4631613098940877,
+      0.1393748118218973
+    ],
+    "error_deg": [
+      8.412625629892885,
+      -52.97518857161636
+    ],
+    "base_translation_m": 0.046479045010921184,
+    "base_rotation_deg": 40.80010196956155,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029271401063447194,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 295,
+    "sim_time_s": 3.1999999999999003,
+    "target_q_rad": [
+      1.3159877061843872,
+      1.0608386993408203
+    ],
+    "actual_q_rad": [
+      1.4631626514321532,
+      0.1393736891115606
+    ],
+    "error_deg": [
+      8.432503212765962,
+      -52.79605605511581
+    ],
+    "base_translation_m": 0.046651226064861176,
+    "base_rotation_deg": 40.52266119329327,
+    "peak_hand_object_contact_n": 2.5074546042439465,
+    "max_penetration_mm": 0.483083912231291,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.04207592251859924
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.15,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 296,
+    "sim_time_s": 3.23333333333323,
+    "target_q_rad": [
+      1.3161953687667847,
+      1.0580127239227295
+    ],
+    "actual_q_rad": [
+      1.4631632478191923,
+      0.13937294315044363
+    ],
+    "error_deg": [
+      8.420639193692097,
+      -52.63418233107517
+    ],
+    "base_translation_m": 0.04673697577575259,
+    "base_rotation_deg": 40.38822413344609,
+    "peak_hand_object_contact_n": 1.7388333406373198,
+    "max_penetration_mm": 0.19783286568128033,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.025818794223537188
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.9,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 297,
+    "sim_time_s": 3.2666666666665596,
+    "target_q_rad": [
+      1.3166450262069702,
+      1.0555745363235474
+    ],
+    "actual_q_rad": [
+      1.463164019478441,
+      0.13937213832342052
+    ],
+    "error_deg": [
+      8.394919932960981,
+      -52.49453058517256
+    ],
+    "base_translation_m": 0.04674595279945007,
+    "base_rotation_deg": 40.380575548220875,
+    "peak_hand_object_contact_n": 1.7800024325470456,
+    "max_penetration_mm": 0.04894718578821546,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.028735144385511967
+    },
+    "actuator_saturation_fraction": 0.0017857142857142857,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.2,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 298,
+    "sim_time_s": 3.2999999999998892,
+    "target_q_rad": [
+      1.3174171447753906,
+      1.0536189079284668
+    ],
+    "actual_q_rad": [
+      1.4631637011608398,
+      0.13937190555437073
+    ],
+    "error_deg": [
+      8.350662559451719,
+      -52.38249466852266
+    ],
+    "base_translation_m": 0.04674518214812793,
+    "base_rotation_deg": 40.380081335613596,
+    "peak_hand_object_contact_n": 0.21414670267271022,
+    "max_penetration_mm": 0.05277321024655009,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0003569111711211837
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.55,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 299,
+    "sim_time_s": 3.333333333333219,
+    "target_q_rad": [
+      1.3180326223373413,
+      1.0521587133407593
+    ],
+    "actual_q_rad": [
+      1.4631636837736708,
+      0.1393715499236661
+    ],
+    "error_deg": [
+      8.315397296555538,
+      -52.298852057517614
+    ],
+    "base_translation_m": 0.04674471006899203,
+    "base_rotation_deg": 40.37997596679702,
+    "peak_hand_object_contact_n": 1.4349434512445438,
+    "max_penetration_mm": 0.06756398674350426,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.00824177790764504
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.25,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 300,
+    "sim_time_s": 3.3666666666665486,
+    "target_q_rad": [
+      1.318598985671997,
+      1.051241397857666
+    ],
+    "actual_q_rad": [
+      1.4631633828092554,
+      0.1393713096452828
+    ],
+    "error_deg": [
+      8.282929823818023,
+      -52.24630751879164
+    ],
+    "base_translation_m": 0.046743825563440124,
+    "base_rotation_deg": 40.38036071124446,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.04059109292905115,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 301,
+    "sim_time_s": 3.3999999999998782,
+    "target_q_rad": [
+      1.318857192993164,
+      1.050792932510376
+    ],
+    "actual_q_rad": [
+      1.4631651872540958,
+      0.1393682708777832
+    ],
+    "error_deg": [
+      8.268239021149496,
+      -52.22078645568669
+    ],
+    "base_translation_m": 0.04675429069071174,
+    "base_rotation_deg": 40.489465915253625,
+    "peak_hand_object_contact_n": 5.768492541296066,
+    "max_penetration_mm": 0.31563576573225177,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.07875840150001924
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.45,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 302,
+    "sim_time_s": 3.433333333333208,
+    "target_q_rad": [
+      1.318874478340149,
+      1.0507675409317017
+    ],
+    "actual_q_rad": [
+      1.4631668110371945,
+      0.13936540606039424
+    ],
+    "error_deg": [
+      8.26734167963824,
+      -52.21949576733895
+    ],
+    "base_translation_m": 0.046748699346580935,
+    "base_rotation_deg": 40.80801976530641,
+    "peak_hand_object_contact_n": 3.2094312226330195,
+    "max_penetration_mm": 0.08897421376506849,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.057030565213138255
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 1.7,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 303,
+    "sim_time_s": 3.4666666666665376,
+    "target_q_rad": [
+      1.3184870481491089,
+      1.0510225296020508
+    ],
+    "actual_q_rad": [
+      1.4631687995015186,
+      0.13936139694037403
+    ],
+    "error_deg": [
+      8.289653725054265,
+      -52.23433524763033
+    ],
+    "base_translation_m": 0.04672638461403827,
+    "base_rotation_deg": 41.02611608278367,
+    "peak_hand_object_contact_n": 4.818300274451662,
+    "max_penetration_mm": 0.11410113016735099,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.08758109249675984
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 2.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 304,
+    "sim_time_s": 3.499999999999867,
+    "target_q_rad": [
+      1.3177891969680786,
+      1.0515186786651611
+    ],
+    "actual_q_rad": [
+      1.4631684314398283,
+      0.13936109543658817
+    ],
+    "error_deg": [
+      8.329616564074069,
+      -52.262779769850354
+    ],
+    "base_translation_m": 0.046725990551074764,
+    "base_rotation_deg": 41.02786121741922,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.039006087038631794,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 3.95,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 305,
+    "sim_time_s": 3.533333333333197,
+    "target_q_rad": [
+      1.3167426586151123,
+      1.0521252155303955
+    ],
+    "actual_q_rad": [
+      1.4631681110588046,
+      0.13936087597397082
+    ],
+    "error_deg": [
+      8.389560438317115,
+      -52.29754434662911
+    ],
+    "base_translation_m": 0.04672465721590035,
+    "base_rotation_deg": 41.02775428112803,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.004355359711734515,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 306,
+    "sim_time_s": 3.5666666666665265,
+    "target_q_rad": [
+      1.3155606985092163,
+      1.052815556526184
+    ],
+    "actual_q_rad": [
+      1.4631677904414684,
+      0.13936065675606857
+    ],
+    "error_deg": [
+      8.457263393917588,
+      -52.33711053237325
+    ],
+    "base_translation_m": 0.046723318245062,
+    "base_rotation_deg": 41.02763459802877,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029332094845704176,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 307,
+    "sim_time_s": 3.599999999999856,
+    "target_q_rad": [
+      1.3145160675048828,
+      1.0535095930099487
+    ],
+    "actual_q_rad": [
+      1.4631674698350496,
+      0.1393604375316367
+    ],
+    "error_deg": [
+      8.51709797221973,
+      -52.37688845435577
+    ],
+    "base_translation_m": 0.046721979399241484,
+    "base_rotation_deg": 41.02751508837959,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.3004580675541827,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.5,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 308,
+    "sim_time_s": 3.633333333333186,
+    "target_q_rad": [
+      1.3140870332717896,
+      1.0542070865631104
+    ],
+    "actual_q_rad": [
+      1.4631671492252278,
+      0.13936021830928685
+    ],
+    "error_deg": [
+      8.541661453452946,
+      -52.416864451704946
+    ],
+    "base_translation_m": 0.046720640520117145,
+    "base_rotation_deg": 41.02739540647855,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.6538416740029399,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 6.2,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 309,
+    "sim_time_s": 3.6666666666665155,
+    "target_q_rad": [
+      1.3143061399459839,
+      1.0548521280288696
+    ],
+    "actual_q_rad": [
+      1.4631668286059656,
+      0.13935999909116567
+    ],
+    "error_deg": [
+      8.529089195627906,
+      -52.45383516557702
+    ],
+    "base_translation_m": 0.04671930166149729,
+    "base_rotation_deg": 41.02727572611917,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.4112674433105383,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0017857142857142857,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.85,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 310,
+    "sim_time_s": 3.699999999999845,
+    "target_q_rad": [
+      1.3153023719787598,
+      1.0554320812225342
+    ],
+    "actual_q_rad": [
+      1.4631665079962848,
+      0.13935977986909054
+    ],
+    "error_deg": [
+      8.471990935152528,
+      -52.48707659638881
+    ],
+    "base_translation_m": 0.04671796284031992,
+    "base_rotation_deg": 41.027156096361196,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.3197771983504448,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 5.3,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 311,
+    "sim_time_s": 3.733333333333175,
+    "target_q_rad": [
+      1.3165013790130615,
+      1.0559179782867432
+    ],
+    "actual_q_rad": [
+      1.463166187385973,
+      0.13935956064793684
+    ],
+    "error_deg": [
+      8.403274522862802,
+      -52.51492900789267
+    ],
+    "base_translation_m": 0.04671662401993592,
+    "base_rotation_deg": 41.0270364137515,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.14912323552485235,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.25,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 312,
+    "sim_time_s": 3.7666666666665045,
+    "target_q_rad": [
+      1.3178164958953857,
+      1.056423544883728
+    ],
+    "actual_q_rad": [
+      1.4631658667834329,
+      0.1393593414244624
+    ],
+    "error_deg": [
+      8.327905506766774,
+      -52.54390840074255
+    ],
+    "base_translation_m": 0.04671528522957301,
+    "base_rotation_deg": 41.02691709027082,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.019595572479038856,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.1,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 313,
+    "sim_time_s": 3.799999999999834,
+    "target_q_rad": [
+      1.3190230131149292,
+      1.056995153427124
+    ],
+    "actual_q_rad": [
+      1.4631655461724877,
+      0.1393591222042219
+    ],
+    "error_deg": [
+      8.258758792523054,
+      -52.57667171820733
+    ],
+    "base_translation_m": 0.04671394644717446,
+    "base_rotation_deg": 41.02679740489175,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029269394228150294,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 314,
+    "sim_time_s": 3.833333333333164,
+    "target_q_rad": [
+      1.3199543952941895,
+      1.0579931735992432
+    ],
+    "actual_q_rad": [
+      1.4631652255643617,
+      0.13935890298272346
+    ],
+    "error_deg": [
+      8.205376155045244,
+      -52.633866622405314
+    ],
+    "base_translation_m": 0.046712607737694756,
+    "base_rotation_deg": 41.026677892304264,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029269390669946216,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 315,
+    "sim_time_s": 3.8666666666664935,
+    "target_q_rad": [
+      1.3206119537353516,
+      1.0592340230941772
+    ],
+    "actual_q_rad": [
+      1.463164904952765,
+      0.13935868376335148
+    ],
+    "error_deg": [
+      8.167682461892104,
+      -52.704974621820774
+    ],
+    "base_translation_m": 0.04671126899453644,
+    "base_rotation_deg": 41.026558207462905,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029269383553668163,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 316,
+    "sim_time_s": 3.899999999999823,
+    "target_q_rad": [
+      1.3204072713851929,
+      1.061403751373291
+    ],
+    "actual_q_rad": [
+      1.4631645843317274,
+      0.1393584645482085
+    ],
+    "error_deg": [
+      8.179391526464732,
+      -52.82930345500668
+    ],
+    "base_translation_m": 0.04670993027188999,
+    "base_rotation_deg": 41.0264385241634,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029269379995628883,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0017857142857142857,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 317,
+    "sim_time_s": 3.933333333333153,
+    "target_q_rad": [
+      1.3194586038589478,
+      1.0641191005706787
+    ],
+    "actual_q_rad": [
+      1.4631642637202709,
+      0.13935824532911156
+    ],
+    "error_deg": [
+      8.233727802196373,
+      -52.98489406425027
+    ],
+    "base_translation_m": 0.04670859158667931,
+    "base_rotation_deg": 41.02631889146523,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029269376437502867,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0017857142857142857,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 318,
+    "sim_time_s": 3.9666666666664825,
+    "target_q_rad": [
+      1.3171932697296143,
+      1.0680058002471924
+    ],
+    "actual_q_rad": [
+      1.4631639431081835,
+      0.13935802611093617
+    ],
+    "error_deg": [
+      8.363503517274662,
+      -53.20759811222561
+    ],
+    "base_translation_m": 0.046707252902293266,
+    "base_rotation_deg": 41.0261992059157,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.0029269369321112057,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0017857142857142857,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 319,
+    "sim_time_s": 3.999999999999812,
+    "target_q_rad": [
+      1.313575029373169,
+      1.0728254318237305
+    ],
+    "actual_q_rad": [
+      1.463163622503868,
+      0.13935780689043994
+    ],
+    "error_deg": [
+      8.570795049688714,
+      -53.48375522077844
+    ],
+    "base_translation_m": 0.04670591424793184,
+    "base_rotation_deg": 41.026079879487845,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.002926936576301206,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0008928571428571428,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 320,
+    "sim_time_s": 4.03333333333315,
+    "target_q_rad": [
+      1.3083183765411377,
+      1.0788798332214355
+    ],
+    "actual_q_rad": [
+      1.4631633018911474,
+      0.13935758767317769
+    ],
+    "error_deg": [
+      8.871960701573848,
+      -53.83065942856898
+    ],
+    "base_translation_m": 0.0467045756015561,
+    "base_rotation_deg": 41.025960191168735,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.00292693586466386,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 321,
+    "sim_time_s": 4.066666666666489,
+    "target_q_rad": [
+      1.3011854887008667,
+      1.086105227470398
+    ],
+    "actual_q_rad": [
+      1.463162981281246,
+      0.1393573684546575
+    ],
+    "error_deg": [
+      9.280626700967334,
+      -54.24465658464861
+    ],
+    "base_translation_m": 0.046703237028059286,
+    "base_rotation_deg": 41.0258406756392,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.002926935508838248,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 322,
+    "sim_time_s": 4.099999999999827,
+    "target_q_rad": [
+      1.2925384044647217,
+      1.0945589542388916
+    ],
+    "actual_q_rad": [
+      1.463162660667874,
+      0.13935714923826378
+    ],
+    "error_deg": [
+      9.776049762999486,
+      -54.729032009814226
+    ],
+    "base_translation_m": 0.0467018984209472,
+    "base_rotation_deg": 41.02572098785785,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.002926934797230392,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 323,
+    "sim_time_s": 4.133333333333166,
+    "target_q_rad": [
+      1.2820194959640503,
+      1.1042108535766602
+    ],
+    "actual_q_rad": [
+      1.4631623400450615,
+      0.13935693002609903
+    ],
+    "error_deg": [
+      10.378720454838268,
+      -55.282057666085336
+    ],
+    "base_translation_m": 0.046700559834358044,
+    "base_rotation_deg": 41.02560130161845,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.002926934441419525,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.0,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  },
+  {
+    "source_frame": 324,
+    "sim_time_s": 4.166666666666504,
+    "target_q_rad": [
+      1.2704614400863647,
+      1.1144381761550903
+    ],
+    "actual_q_rad": [
+      1.46316201943183,
+      0.1393567108099803
+    ],
+    "error_deg": [
+      11.040929906221002,
+      -55.86805264570665
+    ],
+    "base_translation_m": 0.046699221285197975,
+    "base_rotation_deg": 41.02548166597972,
+    "peak_hand_object_contact_n": 0.0,
+    "max_penetration_mm": 0.10365804998385166,
+    "hand_normal_impulse_ns": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "actuator_saturation_fraction": 0.0,
+    "object_actuator_torque_nm": [
+      0.0,
+      0.0
+    ],
+    "contact_pairs_per_substep_mean": 4.1,
+    "max_robot_joint_limit_error_rad": 0.0,
+    "max_actuator_limit_excess": 0.0
+  }
+]

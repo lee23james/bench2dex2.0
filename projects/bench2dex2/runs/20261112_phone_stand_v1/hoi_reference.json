@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1.0",
+  "status": "provisional_monocular_reference_requires_review",
+  "robot_executable": false,
+  "physics_validated": false,
+  "accepted_for_retargeting": false,
+  "frames": 591,
+  "duration_s": 19.666667,
+  "hand_slot_order": [
+    "left",
+    "right"
+  ],
+  "joint_order": [
+    "lower_hinge",
+    "upper_hinge",
+    "hook_left_hinge",
+    "hook_right_hinge"
+  ],
+  "coordinate_convention": "asset world: metres, z up; quaternion xyzw; radians; camera_T_world maps WORLD TO CAMERA, OpenCV axes",
+  "wrist_orientation_convention": "x=index MCP to pinky MCP; y=orthogonalized wrist to middle MCP; z=cross(x,y)",
+  "hand_backend": "mediapipe_local_pnp",
+  "hand_world_method": "MediaPipe hand-local metric prior + SQPnP/LM with estimated shared camera + inverse camera extrinsic",
+  "hand_scale_calibrated": false,
+  "contact_force_measured": false,
+  "phase_names": [
+    "rest",
+    "approach_and_grasp",
+    "raise_lower",
+    "transition",
+    "adjust_upper",
+    "withdraw",
+    "released"
+  ],
+  "phase_boundaries_s": [
+    0,
+    4.5,
+    6.3,
+    8.6,
+    10.5,
+    14.3,
+    15.6,
+    19.667667
+  ],
+  "phase_source": "manual approximate review; not contact measurement",
+  "hand_valid_frames_by_slot": [
+    274,
+    288
+  ],
+  "identity_ambiguous_frames_rejected": 15,
+  "active_interval_s": [
+    4.5,
+    14.3
+  ],
+  "active_both_hands_fraction": 0.8745762711864407,
+  "hand_reprojection_median_px_by_slot": [
+    10.7926831465009,
+    6.978074961927268
+  ],
+  "object_observed_frame_count": 278,
+  "object_inferred_frame_count": 313,
+  "limitations": [
+    "Hand depth and scale are monocular model estimates, not calibrated ground truth.",
+    "Missing hand detections remain NaN; no invented occluded hand trajectories.",
+    "Low reprojection error does not prove correct depth or hand-object contact.",
+    "Object motion includes labeled manually initialized/interpolated estimates; consult object_track.json.",
+    "Hooks are not visually recovered; consult per-joint observation flags in object_track.npz."
+  ],
+  "inputs": {
+    "/home/guagua/bench2dex2/outputs/phone_stand_side/hands.npz": "5bc1530a274d18f65c0f00bcf1a69c75bfc7b6cf1a29f7db44e7f44c8181bf83",
+    "/home/guagua/bench2dex2/runs/20261112_phone_stand_v1/object_track.npz": "839aaa87c90062541c20c0e915b53a99ac997fbc37d744f0b8ae08e26bd7923f",
+    "/home/guagua/bench2dex2/data/raw/phone_stand_side.qt": "014bcd7b558a5fa52b29362e92462f6d4a376b5fc6ec73dcf1d925de592eff84",
+    "/home/guagua/bench2dex2/assets/phone_stand_v5/design.json": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4"
+  }
+}

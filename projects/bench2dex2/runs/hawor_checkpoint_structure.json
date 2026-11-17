@@ -1,0 +1,120 @@
+{
+  "checkpoint": "weights/hawor/hawor.ckpt",
+  "loading": "weights_only=True, mmap=True, opaque inert OmegaConf metadata placeholders",
+  "checkpoint_keys": [
+    "epoch",
+    "global_step",
+    "pytorch-lightning_version",
+    "state_dict",
+    "loops",
+    "callbacks",
+    "optimizer_states",
+    "lr_schedulers",
+    "MixedPrecision",
+    "hparams_name",
+    "hyper_parameters"
+  ],
+  "state_dict_tensor_count": 671,
+  "mano_buffers": {
+    "mano.shapedirs": {
+      "shape": [
+        778,
+        3,
+        10
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.faces_tensor": {
+      "shape": [
+        1538,
+        3
+      ],
+      "dtype": "torch.int64",
+      "finite": true
+    },
+    "mano.v_template": {
+      "shape": [
+        778,
+        3
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.J_regressor": {
+      "shape": [
+        16,
+        778
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.posedirs": {
+      "shape": [
+        135,
+        2334
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.parents": {
+      "shape": [
+        16
+      ],
+      "dtype": "torch.int64",
+      "finite": true
+    },
+    "mano.lbs_weights": {
+      "shape": [
+        778,
+        16
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.hand_components": {
+      "shape": [
+        6,
+        45
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.hand_mean": {
+      "shape": [
+        45
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.pose_mean": {
+      "shape": [
+        48
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "mano.extra_joints_idxs": {
+      "shape": [
+        5
+      ],
+      "dtype": "torch.int64",
+      "finite": true
+    },
+    "mano.joint_map": {
+      "shape": [
+        21
+      ],
+      "dtype": "torch.int64",
+      "finite": true
+    },
+    "mano.vertex_joint_selector.extra_joints_idxs": {
+      "shape": [
+        5
+      ],
+      "dtype": "torch.int64",
+      "finite": true
+    }
+  },
+  "all_requested_buffers_present": true
+}

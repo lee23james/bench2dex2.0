@@ -1,0 +1,45 @@
+{
+  "source_frames": [
+    80,
+    324
+  ],
+  "fps": 30,
+  "references": [
+    {
+      "name": "native",
+      "hands": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/hawor/upstream_meshes_camera.npz",
+      "hands_sha256": "c05e09af36f3bd2267ee671dce331774c76e2f24fb43b9c0035cd480e93ecf26",
+      "manifest": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/manifest.json",
+      "description": "Exact original native HaWoR/MANO geometry underlying user-linked video; manifest protects shared CAD snapshot"
+    }
+  ],
+  "primary_reference": "native",
+  "object_track": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/object_track.npz",
+  "images": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+  "models": {
+    "v2": {
+      "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v2/pointmaps",
+      "num_tokens": 2500
+    },
+    "v3_default": {
+      "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3_default/pointmaps",
+      "num_tokens": 3600,
+      "refine_steps": 3
+    }
+  },
+  "main_camera": "Frozen K for projection/raycast; native model K recorded, not applied to hand/CAD",
+  "primary_interval": [
+    95,
+    309
+  ],
+  "sampling_rays": 2000,
+  "rng": "source_frame*2 + hand_side; same rays on common valid support across models",
+  "candidate_scope": "Only whole-object translation along existing camera translation ray; no angle, shape, scale, hand or camera update",
+  "metric_limits": [
+    "Frozen native reconstruction is not metric ground truth.",
+    "Native finger pose and shape remain unchanged. Depth models only affect separate whole-object translation proposals.",
+    "Same left anchor and shared original camera for both branches; v2 uses2500 tokens, v3 default3600 tokens and actual3 sparse refinement steps.",
+    "TAPIR observations also participated in original CAD fitting."
+  ],
+  "video_anchor": "left"
+}

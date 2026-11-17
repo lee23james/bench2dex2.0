@@ -1,0 +1,207 @@
+{
+  "measured_m": {
+    "base": [
+      0.11,
+      0.07,
+      0.01
+    ],
+    "tray": [
+      0.1,
+      0.07,
+      0.01
+    ],
+    "axis_distance": 0.19,
+    "lower_pivot_height": 0.02
+  },
+  "parameters": {
+    "base_corner_radius": 0.01,
+    "pivot_x": 0.012,
+    "arm_width": 0.024,
+    "arm_thickness": 0.014,
+    "sleeve_fraction": 0.58,
+    "inner_width": 0.018,
+    "inner_thickness": 0.01,
+    "hinge_radius": 0.0085,
+    "lower_hinge_width": 0.044,
+    "upper_hinge_width": 0.048,
+    "tray_hinge_from_top": 0.022,
+    "tray_hinge_offset": 0.018,
+    "tray_neck_width": 0.034,
+    "tray_neck_length": 0.03,
+    "tray_corner_radius": 0.007,
+    "hook_width": 0.014,
+    "hook_projection": 0.016,
+    "hook_lip": 0.01,
+    "arm_corner_radius": 0.004,
+    "inner_corner_radius": 0.003,
+    "sleeve_collar_length": 0.004,
+    "collar_overhang": 0.0006,
+    "hinge_endcap_radius": 0.0085,
+    "hinge_endcap_thickness": 0.003,
+    "tray_edge_bevel": 0.0003,
+    "pad_inset": 0.002,
+    "pad_thickness": 0.0008,
+    "pad_diamond_pitch": 0.003,
+    "pad_relief": 0.0002,
+    "hook_section_thickness": 0.0025,
+    "hook_curve_radius": 0.0065,
+    "hook_center_spacing": 0.05,
+    "hook_pivot_radius": 0.006,
+    "hook_pivot_cap_thickness": 0.001
+  },
+  "mass_kg": {
+    "base": 0.32,
+    "arm": 0.08,
+    "tray": 0.075
+  },
+  "joint_physics": {
+    "lower_friction_nm": 0.65,
+    "upper_friction_nm": 0.18,
+    "damping_nm_s": 0.025
+  },
+  "poses_deg": {
+    "folded": [
+      0,
+      0
+    ],
+    "raised": [
+      60,
+      0
+    ],
+    "open": [
+      60,
+      110
+    ]
+  },
+  "assumptions": [
+    "Appearance evidence comprises upper_hinge_closeup.jpg, lower_hinge_closeup.jpg, rear_view.jpg, front_view.jpg, side_view.jpg, and folded_view.jpg. The seventh image is a previous generated preview and is used only to identify modeling errors.",
+    "All lengths are in meters. sleeve_fraction is dimensionless. Every value under parameters is an estimated construction dimension or retained unmeasured placement, not a newly measured quantity. Only measured_m contains user-confirmed measurements.",
+    "Base coordinates remain X=0 at the rear edge, X=0.11 at the front edge, Y=0 on the centerline, and tabletop Z=0. The lower pivot remains at [0.012,0,0.02].",
+    "Use exactly three rigid bodies: base, fixed-length telescoping arm assembly, and tray assembly. Connect them with exactly two passive revolute joints about parallel Y axes. Telescope extension and both hook orientations remain fixed at v1; visible hook pivots do not introduce joints.",
+    "Pose arrays remain [alpha,q]. Apply lower rotation Ry(-alpha) and upper relative rotation Ry(q), retaining alpha limits of 0..100 degrees and q limits of 0..170 degrees. The upper pivot remains at arm-local [0.19,0,0] for both visual and collision geometry.",
+    "The measured base dimensions describe its plate envelope, excluding raised hinge cheeks. The measured tray dimensions describe the continuous T-shaped plate envelope, including its inset pad, but excluding rear hinge hardware and projecting hooks.",
+    "Construct the base as a white rounded rectangular shell within the exact measured envelope. Use the specified plan-view corner radius and an estimated 0.002 edge-rounding radius contained within that envelope. Include only a restrained perimeter seam with estimated depth 0.0002.",
+    "Construct two white lower hinge cheeks integrated into the rear base mounting region. Their XZ silhouettes have curved crowns centered on the lower pivot and smooth transitions to the base top, rather than rectangular pillar tops. Fit cheeks, central knuckle, and covers inside lower_hinge_width, with estimated 0.0003 running gaps at moving interfaces.",
+    "Construct the white outer sleeve as a rounded-rectangle extrusion along arm-local X from 0 to 0.1102, with its root blended into the lower hinge knuckle. arm_width measures Y and arm_thickness measures Z. Keep broad gently rounded faces rather than a circular tube or sharp rectangular beam.",
+    "Construct the narrower inner member as a rounded-rectangle extrusion from arm-local X=0.0902 to X=0.19, providing 0.02 overlap with the sleeve. Its visible finish is pale off-white or very light neutral gray, slightly distinguishable from the white sleeve; the photos do not establish exposed metallic construction. Do not use a dark gray bar or a bright chrome finish.",
+    "Place the sleeve collar over X=0.1062..0.1102. collar_overhang is the radial expansion on each side of the sleeve cross-section, producing a collar envelope of 0.0252 by 0.0152. Round the collar transition and include an estimated 0.0002 seam. The sleeve, collar, and inner member remain one rigid assembly.",
+    "Hinge widths are complete axial envelopes along Y, including end covers. Use segmented coaxial knuckles with smooth white domed end covers. hinge_endcap_thickness is included within each hinge width, not added outside it. Keep exposed hinge-pin recesses subtle and use estimated 0.0003 running gaps.",
+    "The tray plate midplane remains at tray-local Z=0.018, with its exact 0.01 thickness bounded by Z=0.013 and Z=0.023. Tray-local X points from the hinge toward the bottom hooks, and local Z points frontward. This offset rotates with the tray and preserves the specified folded stacking convention.",
+    "Construct one continuous solid T silhouette: the broad upper portion spans X=-0.022..0.048 and Y=-0.035..0.035; the central neck continues to X=0.078 with Y=-0.017..0.017. Use the specified upper corner radius, estimated 0.003 concave shoulder fillets, and estimated 0.002 neck-end corner radii. Blend the shoulders without detached struts, slots, or a gap between the upper portion and neck.",
+    "Apply tray_edge_bevel within the measured plate envelope. Preserve the full 0.1 by 0.07 by 0.01 dimensions instead of thinning the entire plate to imitate its apparent photographic edge thickness.",
+    "Create one continuous light-to-medium neutral gray insert following the T silhouette, including the shoulders and full central neck. Offset its boundary inward by pad_inset to leave a narrow continuous white rim. Avoid a separate rectangular pad that stops above the neck.",
+    "Recess the pad backing into the plate: backing bottom Z=0.022, backing thickness 0.0008, and nominal pad surface Z=0.0228. Embossed diamond crests reach Z=0.023, preserving the measured tray thickness. Form a shallow crossed diagonal diamond lattice with local-X and local-Y repeat pitch 0.003, estimated ridge width 0.0003, and relief 0.0002. Clip the lattice cleanly to the inset T boundary.",
+    "Place the upper barrel coaxially at the upper pivot, spanning Y=-0.024..0.024 behind the broad upper pad and centered over the neck. Join the tray-side knuckles to the rear plate using short blended white mounting webs. Blend the arm-side knuckle into a rounded white terminal socket around the inner member. Avoid a detached-looking cylinder or square mounting blocks.",
+    "Place two individual fixed hooks with Y centers at -0.025 and 0.025. Each hook occupies a total width of 0.014, including its lateral cap details. Attach each to the corresponding side of the lower neck with a short rounded support near tray-local X=0.073. Preserve the open central space between the hooks.",
+    "Construct each hook from a smooth J-shaped XZ profile extruded along Y. hook_projection is the complete forward reach from the white tray front plane, so maximum local Z is 0.039. hook_lip is the return toward negative local X. hook_curve_radius is the nominal internal radius of the rounded cup bend, with hook_section_thickness measured normal to the profile. Blend the root, seat, and return continuously; do not approximate the visible profile with three square blocks.",
+    "Each hook has a circular root centered approximately at tray-local [0.073,+/-0.025,0.023], with its axis along Y. hook_pivot_radius describes the white root housing. Place a recessed metallic screw-head disc of estimated radius 0.0033 on the outward side, within the hook's overall width. Use a shallow slot of estimated depth 0.0002. These details are fixed visual geometry.",
+    "Line each hook's inward-facing cup and return with a light gray contact surface of estimated thickness 0.0003, recessed into the white profile so it does not consume the intended opening. Keep an unobstructed frontward phone-edge throat of at least 0.01 between the tray contact surface and the inner return, subject to mesh verification.",
+    "Structural radii, collar steps, and cap thicknesses define the component shapes. Cosmetic embossing, seams, screw slots, and contact-surface relief remain below 0.0004. Use an estimated 0.0003 clearance between separate moving hinge surfaces; do not create visible gaps between surfaces intended to form one continuous molded part.",
+    "Create simplified graspable collision compounds using rounded boxes or convex pieces for the base, sleeve, inner member, T plate, neck, and supports; cylinders for hinge regions; and separate convex segments following each hook root, curved seat, and lip. Do not span either hook opening or the T shoulder recesses with a single convex hull. Omit diamond relief and screw slots from collision geometry.",
+    "Enable nonadjacent self-contact and exclude only intentional mating interfaces. All visual and collision components use the same pivot positions and fixed arm length.",
+    "The existing masses and joint physics are retained without empirical recalibration. Retain provisional centers of mass at base X=0.055, arm-local X=0.085, and tray-local [0.028,0,0.020]; these remain analysis assumptions rather than values inferred from the corrected meshes.",
+    "The prior provisional payload remains a centered 0.25 kg phone with center of mass at tray-local [0.020,0,0.035]. This is an inherited analysis assumption, not a measured phone or a validated capacity.",
+    "Retain static holding thresholds and opposing sliding friction at the two joints, with the stated viscous damping applied to both. Appearance corrections do not establish new friction, damping, mass, or load-capacity measurements."
+  ],
+  "validation_checks": [
+    "Verify measured_m exactly matches the confirmed base [0.11,0.07,0.01], tray [0.1,0.07,0.01], axis_distance 0.19, and lower_pivot_height 0.02.",
+    "Verify mass_kg, joint_physics, and poses_deg remain identical to the previous design, and that the mechanism contains exactly two revolute joints with fixed telescope and hooks.",
+    "Verify the visual and collision upper pivots remain at arm-local [0.19,0,0]; sleeve overlap, end sockets, and collars must not shorten the exposed assembly by moving its endpoints.",
+    "Analytical open-pose check: at [60,110], the upper pivot remains approximately [0.107,0,0.18454] meters, and the tray orientation is Ry(50 degrees).",
+    "Analytical folded check: at [0,0], the upper pivot remains at world X=0.202 and the plate bottom reaches world X=0.280. The plate therefore extends 0.170 beyond the base front before any additional hook envelope.",
+    "Nominal folded clearance away from mounting interfaces: plate back Z relative to the arm axis is 0.013, giving 0.006 clearance above the sleeve, 0.0054 above the collar, and 0.0045 above the nominal hinge radius. These are envelope calculations, not completed mesh-contact tests.",
+    "Compare the arm against rear_view.jpg and upper_hinge_closeup.jpg: white rounded outer sleeve, smaller pale inner member, shallow collar, and rounded upper socket must remain distinguishable.",
+    "Compare the lower assembly against lower_hinge_closeup.jpg: rounded base edges and curved rear hinge cheeks must replace pillar-like supports while preserving the lower pivot height.",
+    "Compare the tray against front_view.jpg: one continuous T outline, rounded top corners, shoulder fillets, narrow solid neck, narrow white perimeter, and gray diamond insert extending down the neck.",
+    "Compare the upper hinge against upper_hinge_closeup.jpg and rear_view.jpg: the barrel crosses behind the upper pad, is centered above the neck, and terminates in smoothly rounded covers inside its specified width.",
+    "Compare the hooks against upper_hinge_closeup.jpg, side_view.jpg, and folded_view.jpg: two separate curved cups with circular roots, metallic screw details, gray inner surfaces, and genuinely open phone-edge throats.",
+    "Verify each hook throat remains at least 0.01 after adding its liner and collision pieces. Verify the gap between hooks remains open and neither hook is represented by a solid bounding box.",
+    "Verify pad crests remain inside Z=0.023, the pad follows the complete T silhouette, and all cosmetic relief remains below 0.0004.",
+    "Mesh review remains pending: inspect all three specified poses and sweep joint travel for unintended contact, tabletop interference, and insufficient clearances. No generated mesh, collision simulation, or hardware test has been performed as part of this specification.",
+    "Physical validation remains pending: measure actual masses, centers of mass, breakaway torque, sliding torque, and loaded tipping behavior before treating inherited physics estimates as calibrated."
+  ],
+  "warnings": [
+    "Unresolved visual proportion mismatch: the six actual source photos show a more compact stand than the confirmed 0.19-meter pivot-to-pivot distance produces with the confirmed base and tray sizes. Preserve 0.19 exactly; do not resolve the mismatch through joint relocation, rescaling, hidden geometry, visual-only shortening, or telescope motion.",
+    "The fixed 0.19-meter arm necessarily protrudes substantially in the specified folded pose. folded_view.jpg also shows a different apparent plate stacking and longitudinal arrangement; it cannot override the preserved q=[0,0] convention, which places the tray above the arm.",
+    "All added geometry dimensions and revised unmeasured dimensions are estimated from perspective photographs. Cross-section depths, internal hook curvature, pad pitch, and cap dimensions are especially uncertain.",
+    "The source photos suggest a thinner-looking tray edge, but the confirmed 0.01-meter tray thickness remains unchanged. Edge finishing can soften its appearance without removing this dimensional constraint.",
+    "The inner member appears pale off-white or light gray. Its underlying material and exact reflectance cannot be established from these images; a metallic-looking dark inner bar is not supported.",
+    "Mass, joint friction, damping, and payload capacity remain uncalibrated. Corrected visible geometry does not validate the previous analytical stability estimates.",
+    "Opening angle q remains measured from the specified folded configuration. Photographic poses and the informal 50-degree interior angle do not redefine the joint convention.",
+    "Joint holding friction does not prevent whole-stand tipping under off-center loads."
+  ],
+  "appearance_corrections": [
+    {
+      "feature": "Outer sleeve and telescoping inner member",
+      "observed_in": [
+        "rear_view.jpg",
+        "side_view.jpg",
+        "upper_hinge_closeup.jpg",
+        "folded_view.jpg"
+      ],
+      "change": "Use a broad white sleeve and a narrower pale off-white inner member, both with rounded-rectangle cross-sections. Add a restrained stepped collar and rounded upper socket. Widths, depths, radii, and sleeve fraction are estimated; preserve the full confirmed axis distance.",
+      "confidence": "High for the stepped silhouette and pale colors; medium for cross-section proportions; low for exact dimensions and material identification."
+    },
+    {
+      "feature": "Base perimeter and rear hinge cheeks",
+      "observed_in": [
+        "lower_hinge_closeup.jpg",
+        "rear_view.jpg",
+        "side_view.jpg",
+        "folded_view.jpg"
+      ],
+      "change": "Round the base perimeter and replace block-like lower supports with paired cheeks having curved crowns and blended feet. Keep the measured base envelope and lower pivot height. Cheek shape, width, and edge radii are estimated.",
+      "confidence": "High for rounded edges and curved cheek silhouettes; medium for estimated radii and axial widths."
+    },
+    {
+      "feature": "Continuous T-shaped tray",
+      "observed_in": [
+        "front_view.jpg",
+        "rear_view.jpg",
+        "upper_hinge_closeup.jpg"
+      ],
+      "change": "Create one continuous plate with rounded upper corners, filleted shoulders, and a solid narrow central neck. Remove the preview's disconnected-looking lower strut construction. Preserve the measured plate envelope; neck width and fillet dimensions are estimated.",
+      "confidence": "High for topology and overall silhouette; medium for exact shoulder and neck dimensions."
+    },
+    {
+      "feature": "Full-face gray diamond insert and white rim",
+      "observed_in": [
+        "front_view.jpg"
+      ],
+      "change": "Extend a single gray insert over the upper face and down the neck, bounded by a narrow continuous white rim. Add actual shallow embossed diamond geometry with estimated 0.003 pitch and 0.0002 relief, recessed to preserve the measured thickness.",
+      "confidence": "High for coverage, color relationship, and diamond pattern; medium for rim width; low for exact pitch and relief."
+    },
+    {
+      "feature": "Upper transverse hinge and end covers",
+      "observed_in": [
+        "upper_hinge_closeup.jpg",
+        "rear_view.jpg",
+        "side_view.jpg"
+      ],
+      "change": "Use a transverse white barrel behind the upper pad, centered above the neck, with integrated rear mounting webs, a rounded arm socket, and smooth domed end covers. Barrel and cover dimensions are estimated.",
+      "confidence": "High for placement and rounded construction; medium for barrel width and cap dimensions."
+    },
+    {
+      "feature": "Individual curved phone hooks",
+      "observed_in": [
+        "upper_hinge_closeup.jpg",
+        "side_view.jpg",
+        "front_view.jpg",
+        "folded_view.jpg"
+      ],
+      "change": "Replace square bracket geometry with two compact, separate extruded J profiles positioned beside the lower neck. Give each a rounded cup, short returning lip, gray inner contact surface, circular root housing, and recessed metallic screw-head disc. Preserve usable openings and fixed hook orientations. Dimensions and clearances are estimated.",
+      "confidence": "High for separate curved cups and circular root details; medium for spacing and projection; low for exact internal curvature and phone clearance."
+    },
+    {
+      "feature": "Overall proportions and folded appearance",
+      "observed_in": [
+        "front_view.jpg",
+        "rear_view.jpg",
+        "side_view.jpg",
+        "folded_view.jpg"
+      ],
+      "change": "Correct local shapes without shortening the fixed arm or altering the joint convention. Retain the confirmed measurements and record the remaining compactness and folded-stacking discrepancies as unresolved.",
+      "confidence": "High that the photographic appearance differs; insufficient evidence to reconcile the discrepancy without changing confirmed constraints."
+    }
+  ]
+}

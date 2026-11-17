@@ -1,0 +1,116 @@
+{
+  "01_native": {
+    "label": "原生 HaWoR / MANO",
+    "summary": {
+      "left": {
+        "frames": 245,
+        "triangle_intersection_frames": 214,
+        "frames_with_dense_inside_gt_1mm": 214,
+        "frames_with_dense_inside_gt_3mm": 213,
+        "maximum_sampled_depth_mm": 4.99966282676209,
+        "frame_max_depth_mm_median": 4.971045286592703,
+        "worst_source_frame": 263,
+        "worst_part": "base_0",
+        "max_vertices_inside_gt_1mm": 34,
+        "max_sampled_hand_area_inside_gt_1mm_percent": 1.661870910498475,
+        "minimum_surface_gap_mm_median": 0.0,
+        "maximum_surface_gap_mm": 79.47599114431388,
+        "maximum_below_assumed_table_mm": 39.697138587376
+      },
+      "right": {
+        "frames": 245,
+        "triangle_intersection_frames": 130,
+        "frames_with_dense_inside_gt_1mm": 97,
+        "frames_with_dense_inside_gt_3mm": 84,
+        "maximum_sampled_depth_mm": 7.326438459237111,
+        "frame_max_depth_mm_median": 0.45832622498153014,
+        "worst_source_frame": 139,
+        "worst_part": "arm_5",
+        "max_vertices_inside_gt_1mm": 65,
+        "max_sampled_hand_area_inside_gt_1mm_percent": 2.162823236869418,
+        "minimum_surface_gap_mm_median": 0.0,
+        "maximum_surface_gap_mm": 110.99101581035568,
+        "maximum_below_assumed_table_mm": 0.6854144906230375
+      }
+    },
+    "frames_any_hand_gt_1mm": 214,
+    "frames_any_hand_gt_3mm": 213,
+    "left_right_surface_intersection_frames": 0
+  },
+  "02_current_fitted": {
+    "label": "当前拟合版",
+    "summary": {
+      "left": {
+        "frames": 245,
+        "triangle_intersection_frames": 1,
+        "frames_with_dense_inside_gt_1mm": 0,
+        "frames_with_dense_inside_gt_3mm": 0,
+        "maximum_sampled_depth_mm": 0.0,
+        "frame_max_depth_mm_median": 0.0,
+        "worst_source_frame": 80,
+        "worst_part": null,
+        "max_vertices_inside_gt_1mm": 0,
+        "max_sampled_hand_area_inside_gt_1mm_percent": 0.0,
+        "minimum_surface_gap_mm_median": 1.1379994668272586,
+        "maximum_surface_gap_mm": 76.83314875210075,
+        "maximum_below_assumed_table_mm": 2.5499485405069273
+      },
+      "right": {
+        "frames": 245,
+        "triangle_intersection_frames": 7,
+        "frames_with_dense_inside_gt_1mm": 1,
+        "frames_with_dense_inside_gt_3mm": 0,
+        "maximum_sampled_depth_mm": 1.0415687137388034,
+        "frame_max_depth_mm_median": 0.0,
+        "worst_source_frame": 142,
+        "worst_part": "tray_9",
+        "max_vertices_inside_gt_1mm": 0,
+        "max_sampled_hand_area_inside_gt_1mm_percent": 0.04474432594290618,
+        "minimum_surface_gap_mm_median": 1.3530718287181163,
+        "maximum_surface_gap_mm": 120.88022179743051,
+        "maximum_below_assumed_table_mm": 0.0
+      }
+    },
+    "frames_any_hand_gt_1mm": 1,
+    "frames_any_hand_gt_3mm": 0,
+    "left_right_surface_intersection_frames": 0
+  },
+  "03_selected_frozen": {
+    "label": "刚冻结版 · WiLoR / Dyn",
+    "summary": {
+      "left": {
+        "frames": 245,
+        "triangle_intersection_frames": 119,
+        "frames_with_dense_inside_gt_1mm": 106,
+        "frames_with_dense_inside_gt_3mm": 71,
+        "maximum_sampled_depth_mm": 6.9547300176763756,
+        "frame_max_depth_mm_median": 0.0,
+        "worst_source_frame": 136,
+        "worst_part": "arm_0",
+        "max_vertices_inside_gt_1mm": 22,
+        "max_sampled_hand_area_inside_gt_1mm_percent": 0.6881772504508088,
+        "minimum_surface_gap_mm_median": 0.5498287385895653,
+        "maximum_surface_gap_mm": 61.02972551008075,
+        "maximum_below_assumed_table_mm": 13.71419461610679
+      },
+      "right": {
+        "frames": 245,
+        "triangle_intersection_frames": 90,
+        "frames_with_dense_inside_gt_1mm": 64,
+        "frames_with_dense_inside_gt_3mm": 38,
+        "maximum_sampled_depth_mm": 7.259637327001847,
+        "frame_max_depth_mm_median": 0.0,
+        "worst_source_frame": 148,
+        "worst_part": "arm_5",
+        "max_vertices_inside_gt_1mm": 37,
+        "max_sampled_hand_area_inside_gt_1mm_percent": 1.4220127191429008,
+        "minimum_surface_gap_mm_median": 1.5053714073025095,
+        "maximum_surface_gap_mm": 54.12522505885173,
+        "maximum_below_assumed_table_mm": 2.9986035662967483
+      }
+    },
+    "frames_any_hand_gt_1mm": 127,
+    "frames_any_hand_gt_3mm": 92,
+    "left_right_surface_intersection_frames": 0
+  }
+}

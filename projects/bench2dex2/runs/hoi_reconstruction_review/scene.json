@@ -1,0 +1,46 @@
+{
+  "video": "runs/phone_stand_task_v1/snapshot/source.mov",
+  "tracker": "outputs/phone_stand_oblique/hands_temporal.npz",
+  "object_track": "runs/phone_stand_task_v1/snapshot/object_track.npz",
+  "annotations": "runs/phone_stand_task_v1/snapshot/annotations.json",
+  "asset": "runs/phone_stand_task_v1/snapshot/asset",
+  "mano_raw": "runs/phone_stand_task_v1/snapshot/hands.npz",
+  "output_root": "runs/hoi_reconstruction_review",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ],
+  "keyframes": [
+    80,
+    100,
+    122,
+    140,
+    150,
+    170,
+    200,
+    226,
+    250,
+    270,
+    300,
+    309,
+    324
+  ],
+  "validation_frame_range": [
+    95,
+    309
+  ],
+  "camera_mismatch": "error",
+  "table_z_m": 0.0,
+  "asset_sdf": "runs/articulated_temporal_reprocess/final/asset_sdf",
+  "render_output": "runs/hoi_reconstruction_review/four_panel"
+}

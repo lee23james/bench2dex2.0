@@ -1,0 +1,356 @@
+===== 1. ENV CONFIG =====
+"""Environment configurations for SuperMimic representations."""
+
+from __future__ import annotations
+
+from typing import cast
+
+import mjlab.envs.mdp as mdp
+import torch
+from mjlab.envs import ManagerBasedRlEnv, ManagerBasedRlEnvCfg
+from mjlab.managers import ObservationGroupCfg, ObservationTermCfg
+from mjlab.managers.scene_entity_config import SceneEntityCfg
+from mjlab.tasks.tracking.config.g1.env_cfgs import unitree_g1_flat_tracking_env_cfg
+from mjlab.tasks.tracking.mdp.commands import MotionCommand
+from mjlab.utils.noise import UniformNoiseCfg as Unoise
+
+from supermimic.representations import (
+  PROPRIO_NOISE_HALF_WIDTHS,
+  assemble_anchor_window,
+  motion_anchor_window,
+  motion_goal_window,
+)
+
+_DEFAULT_ASSET_CFG = SceneEntityCfg("robot")
+
+
+def _make_asset_obs_fn(attr_name: str, *, subtract_origins: bool = False):
+  """Factory for observation terms that read a single asset data attribute."""
+
+  def fn(
+    env: ManagerBasedRlEnv, asset_cfg: SceneEntityCfg = _DEFAULT_ASSET_CFG
+  ) -> torch.Tensor:
+    asset = env.scene[asset_cfg.name]
+    val = getattr(asset.data, attr_name)
+    return val - env.scene.env_origins if subtract_origins else val
+
+  return fn
+
+
+root_pos = _make_asset_obs_fn("root_link_pos_w", subtract_origins=True)
+root_ori = _make_asset_obs_fn("root_link_quat_w")
+root_lin_vel = _make_asset_obs_fn("root_link_lin_vel_w")
+root_ang_vel = _make_asset_obs_fn("root_link_ang_vel_w")
+joint_pos = _make_asset_obs_fn("joint_pos")
+joint_vel = _make_asset_obs_fn("joint_vel")
+
+
+# ---------------------------------------------------------------------------
+# Maximal coordinate observation terms
+# ---------------------------------------------------------------------------
+
+
+def _make_body_obs_fn(attr_name: str, *, subtract_origins: bool = False):
+  """Factory for observation terms that read a MotionCommand body attribute."""
+
+  def fn(env: ManagerBasedRlEnv, command_name: str = "motion") -> torch.Tensor:
+    command = cast(MotionCommand, env.command_manager.get_term(command_name))
+    val = getattr(command, attr_name)
+    if subtract_origins:
+      val = val - env.scene.env_origins.unsqueeze(1)
+    return val.reshape(env.num_envs, -1)
+
+  return fn
+
+
+body_pos_w = _make_body_obs_fn("robot_body_pos_w", subtract_origins=True)
+body_quat_w = _make_body_obs_fn("robot_body_quat_w")
+body_lin_vel_w = _make_body_obs_fn("robot_body_lin_vel_w")
+body_ang_vel_w = _make_body_obs_fn("robot_body_ang_vel_w")
+
+
+def motion_command_window(
+  env: ManagerBasedRlEnv, command_name: str = "motion"
+) -> torch.Tensor:
+  """Goal command: joint targets over a future window of reference frames."""
+  command = cast(MotionCommand, env.command_manager.get_term(command_name))
+  return motion_goal_window(command.motion, command.time_steps)
+
+
+def _motion_anchor_rel(
+  env: ManagerBasedRlEnv, command_name: str
+) -> tuple[torch.Tensor, torch.Tensor]:
+  """Windowed motion anchor as ``(rel_pos, rel_ori)`` in the robot root frame.
+
+  ``env_origins`` is added so the motion anchor shares ``robot_anchor_pos_w``'s
+  world frame before the relative transform.
+  """
+  command = cast(MotionCommand, env.command_manager.get_term(command_name))
+  target_pos, target_quat = motion_anchor_window(command.motion, command.time_steps)
+  target_pos = target_pos + env.scene.env_origins[:, None, :]
+  return assemble_anchor_window(
+    command.robot_anchor_pos_w, command.robot_anchor_quat_w, target_pos, target_quat
+  )
+
+
+def motion_anchor_pos_b(
+  env: ManagerBasedRlEnv, command_name: str = "motion"
+) -> torch.Tensor:
+  """Windowed anchor translation relative to the robot root (world-model only)."""
+  return _motion_anchor_rel(env, command_name)[0]
+
+
+def motion_anchor_ori_b(
+  env: ManagerBasedRlEnv, command_name: str = "motion"
+) -> torch.Tensor:
+  """Windowed anchor orientation (rot6d) relative to the robot root."""
+  return _motion_anchor_rel(env, command_name)[1]
+
+
+# ---------------------------------------------------------------------------
+# Configuration factories
+# ---------------------------------------------------------------------------
+
+
+def _add_term(terms: dict[str, ObservationTermCfg], name: str, func, **params) -> None:
+  """Insert a proprio term keyed by ``name``; noise pulled from the shared spec."""
+  half = PROPRIO_NOISE_HALF_WIDTHS[name]
+  kwargs: dict = {"func": func}
+  if params:
+    kwargs["params"] = params
+  if half > 0:
+    kwargs["noise"] = Unoise(n_min=-half, n_max=half)
+  terms[name] = ObservationTermCfg(**kwargs)
+
+
+def _sensor_actor_group() -> ObservationGroupCfg:
+  """Sensor-only proprio for the actor — what the deployed robot reads.
+
+  Layout: ``[projected_gravity(3), base_ang_vel(3), joint_pos_rel(N),
+  joint_vel(N), actions(A)]``. Motion targets live in the ``goal`` group.
+  ``enable_corruption=False``: noise is owned by
+  ``representations.proprio_noise_bounds`` so train and BPTT rollout
+  share one noise spec.
+  """
+  terms: dict[str, ObservationTermCfg] = {}
+  _add_term(terms, "projected_gravity", mdp.projected_gravity)
+  _add_term(terms, "base_ang_vel", mdp.builtin_sensor, sensor_name="robot/imu_ang_vel")
+  _add_term(terms, "joint_pos", mdp.joint_pos_rel, biased=True)
+  _add_term(terms, "joint_vel", mdp.joint_vel_rel)
+  _add_term(terms, "actions", mdp.last_action)
+  return ObservationGroupCfg(
+    terms=terms, concatenate_terms=True, enable_corruption=False
+  )
+
+
+def _goal_obs_group() -> ObservationGroupCfg:
+  """Goal group, layout ``[command, rel_pos, rel_ori]`` matching wm_goal.
+
+  ``motion_anchor_pos_b`` (rel_pos) is world-model only; the deployed actor drops
+  it by name (see the exporter), so pos and ori stay separate terms.
+  """
+  return ObservationGroupCfg(
+    terms={
+      "command": ObservationTermCfg(func=motion_command_window),
+      "motion_anchor_pos_b": ObservationTermCfg(func=motion_anchor_pos_b),
+      "motion_anchor_ori_b": ObservationTermCfg(func=motion_anchor_ori_b),
+    },
+    concatenate_terms=True,
+    enable_corruption=False,
+  )
+
+
+def gencoord_env_cfg(play: bool = False) -> ManagerBasedRlEnvCfg:
+  """Create generalized-coordinate world model environment configuration based on G1 tracking."""
+  cfg = unitree_g1_flat_tracking_env_cfg(play=play)
+
+  cfg.commands["motion"].anchor_body_name = "pelvis"
+
+  cfg.observations["actor"] = _sensor_actor_group()
+
+  # Add full state observation group
+  cfg.observations["full_state"] = ObservationGroupCfg(
+    terms={
+      "root_pos": ObservationTermCfg(func=root_pos),
+      "root_ori": ObservationTermCfg(func=root_ori),
+      "joint_pos": ObservationTermCfg(func=joint_pos),
+      "root_lin_vel": ObservationTermCfg(func=root_lin_vel),
+      "root_ang_vel": ObservationTermCfg(func=root_ang_vel),
+      "joint_vel": ObservationTermCfg(func=joint_vel),
+    },
+    concatenate_terms=True,
+    enable_corruption=False,
+  )
+
+  # Add goal observation group
+  cfg.observations["goal"] = _goal_obs_group()
+
+  cfg.events = {
+    name: term
+    for name, term in cfg.events.items()
+    if name in {"foot_friction", "base_com", "encoder_bias"}
+  }
+
+  cfg.rewards.pop("self_collisions", None)
+  cfg.rewards["joint_limit"].weight = -2.0
+  # cfg.rewards.pop("motion_global_root_pos", None)
+  # cfg.rewards.pop("motion_global_root_ori", None)
+
+  cfg.terminations.pop("ee_body_pos", None)
+
+  return cfg
+
+
+def maxcoord_env_cfg(play: bool = False) -> ManagerBasedRlEnvCfg:
+  """Create maximal-coordinate world model environment configuration.
+
+  Extends the base gencoord_env_cfg by replacing the full_state and goal
+  observation groups with per-body maximal coordinate versions.
+  """
+  cfg = gencoord_env_cfg(play=play)
+
+  # Override full state: per-body maximal coordinates
+  # Layout: [body_pos(B*3), body_quat(B*4), body_lin_vel(B*3), body_ang_vel(B*3)]
+  cfg.observations["full_state"] = ObservationGroupCfg(
+    terms={
+      "body_pos_w": ObservationTermCfg(
+        func=body_pos_w,
+        params={"command_name": "motion"},
+      ),
+      "body_quat_w": ObservationTermCfg(
+        func=body_quat_w,
+        params={"command_name": "motion"},
+      ),
+      "body_lin_vel_w": ObservationTermCfg(
+        func=body_lin_vel_w,
+        params={"command_name": "motion"},
+      ),
+      "body_ang_vel_w": ObservationTermCfg(
+        func=body_ang_vel_w,
+        params={"command_name": "motion"},
+      ),
+    },
+    concatenate_terms=True,
+    enable_corruption=False,
+  )
+
+  cfg.observations["goal"] = _goal_obs_group()
+
+  return cfg
+===== 2. ENV CREATION =====
+"""Shared utilities for training scripts."""
+
+from __future__ import annotations
+
+import torch
+import wandb
+from mjlab.envs import ManagerBasedRlEnv, ManagerBasedRlEnvCfg
+from mjlab.rl import RslRlVecEnvWrapper
+from mjlab.utils.torch import configure_torch_backends
+
+from supermimic.utils.wandb_artifacts import download_artifact_cached
+
+
+def download_registry_motions(registry_name: str | None) -> str | list[str] | None:
+  """Download motion files from W&B registry artifacts.
+
+  Supports comma-separated registry names for multi-motion.
+  Returns a single path string if one motion, a list if multiple, or None.
+  """
+  if not registry_name:
+    return None
+
+  names = [n.strip() for n in registry_name.split(",")]
+  api = wandb.Api()
+
+  paths = []
+  for name in names:
+    if ":" not in name:
+      name = name + ":latest"
+    artifact = api.artifact(name)
+    paths.append(str(download_artifact_cached(artifact) / "motion.npz"))
+
+  print(f"[INFO] Loaded {len(paths)} motion(s)")
+  return paths if len(paths) > 1 else paths[0]
+
+
+def setup_device(device: str | None = None) -> str:
+  """Configure torch backends and resolve device."""
+  configure_torch_backends()
+  return device or ("cuda:0" if torch.cuda.is_available() else "cpu")
+
+
+def create_env(
+  env_cfg: ManagerBasedRlEnvCfg, num_envs: int, device: str
+) -> RslRlVecEnvWrapper:
+  """Set ``env_cfg.scene.num_envs`` and build a wrapped RL environment."""
+  env_cfg.scene.num_envs = num_envs
+  env = ManagerBasedRlEnv(cfg=env_cfg, device=device)
+  return RslRlVecEnvWrapper(env)
+===== 3. MOTION COMMAND SOURCE =====
+grep: .venv/lib/python3.13/site-packages/mjlab: No such file or directory
+===== 4. MOTION RESET AND TIME INTERFACE =====
+grep: .venv/lib/python3.13/site-packages/mjlab/tasks/tracking: No such file or directory
+===== 5. TERMINATION CONFIG =====
+src/supermimic/tasks/env_cfgs.py-79-def _motion_anchor_rel(
+src/supermimic/tasks/env_cfgs.py-80-  env: ManagerBasedRlEnv, command_name: str
+src/supermimic/tasks/env_cfgs.py-81-) -> tuple[torch.Tensor, torch.Tensor]:
+src/supermimic/tasks/env_cfgs.py-82-  """Windowed motion anchor as ``(rel_pos, rel_ori)`` in the robot root frame.
+src/supermimic/tasks/env_cfgs.py-83-
+src/supermimic/tasks/env_cfgs.py:84:  ``env_origins`` is added so the motion anchor shares ``robot_anchor_pos_w``'s
+src/supermimic/tasks/env_cfgs.py-85-  world frame before the relative transform.
+src/supermimic/tasks/env_cfgs.py-86-  """
+src/supermimic/tasks/env_cfgs.py-87-  command = cast(MotionCommand, env.command_manager.get_term(command_name))
+src/supermimic/tasks/env_cfgs.py-88-  target_pos, target_quat = motion_anchor_window(command.motion, command.time_steps)
+src/supermimic/tasks/env_cfgs.py-89-  target_pos = target_pos + env.scene.env_origins[:, None, :]
+src/supermimic/tasks/env_cfgs.py-90-  return assemble_anchor_window(
+src/supermimic/tasks/env_cfgs.py:91:    command.robot_anchor_pos_w, command.robot_anchor_quat_w, target_pos, target_quat
+src/supermimic/tasks/env_cfgs.py-92-  )
+src/supermimic/tasks/env_cfgs.py-93-
+src/supermimic/tasks/env_cfgs.py-94-
+src/supermimic/tasks/env_cfgs.py:95:def motion_anchor_pos_b(
+src/supermimic/tasks/env_cfgs.py-96-  env: ManagerBasedRlEnv, command_name: str = "motion"
+src/supermimic/tasks/env_cfgs.py-97-) -> torch.Tensor:
+src/supermimic/tasks/env_cfgs.py-98-  """Windowed anchor translation relative to the robot root (world-model only)."""
+src/supermimic/tasks/env_cfgs.py-99-  return _motion_anchor_rel(env, command_name)[0]
+src/supermimic/tasks/env_cfgs.py-100-
+src/supermimic/tasks/env_cfgs.py-101-
+src/supermimic/tasks/env_cfgs.py:102:def motion_anchor_ori_b(
+src/supermimic/tasks/env_cfgs.py-103-  env: ManagerBasedRlEnv, command_name: str = "motion"
+src/supermimic/tasks/env_cfgs.py-104-) -> torch.Tensor:
+src/supermimic/tasks/env_cfgs.py-105-  """Windowed anchor orientation (rot6d) relative to the robot root."""
+src/supermimic/tasks/env_cfgs.py-106-  return _motion_anchor_rel(env, command_name)[1]
+src/supermimic/tasks/env_cfgs.py-107-
+src/supermimic/tasks/env_cfgs.py-108-
+src/supermimic/tasks/env_cfgs.py-109-# ---------------------------------------------------------------------------
+src/supermimic/tasks/env_cfgs.py-110-# Configuration factories
+src/supermimic/tasks/env_cfgs.py-111-# ---------------------------------------------------------------------------
+src/supermimic/tasks/env_cfgs.py-112-
+src/supermimic/tasks/env_cfgs.py-113-
+src/supermimic/tasks/env_cfgs.py-114-def _add_term(terms: dict[str, ObservationTermCfg], name: str, func, **params) -> None:
+--
+src/supermimic/tasks/env_cfgs.py-143-
+src/supermimic/tasks/env_cfgs.py-144-
+src/supermimic/tasks/env_cfgs.py-145-def _goal_obs_group() -> ObservationGroupCfg:
+src/supermimic/tasks/env_cfgs.py-146-  """Goal group, layout ``[command, rel_pos, rel_ori]`` matching wm_goal.
+src/supermimic/tasks/env_cfgs.py-147-
+src/supermimic/tasks/env_cfgs.py:148:  ``motion_anchor_pos_b`` (rel_pos) is world-model only; the deployed actor drops
+src/supermimic/tasks/env_cfgs.py-149-  it by name (see the exporter), so pos and ori stay separate terms.
+src/supermimic/tasks/env_cfgs.py-150-  """
+src/supermimic/tasks/env_cfgs.py-151-  return ObservationGroupCfg(
+src/supermimic/tasks/env_cfgs.py-152-    terms={
+src/supermimic/tasks/env_cfgs.py-153-      "command": ObservationTermCfg(func=motion_command_window),
+src/supermimic/tasks/env_cfgs.py:154:      "motion_anchor_pos_b": ObservationTermCfg(func=motion_anchor_pos_b),
+src/supermimic/tasks/env_cfgs.py:155:      "motion_anchor_ori_b": ObservationTermCfg(func=motion_anchor_ori_b),
+src/supermimic/tasks/env_cfgs.py-156-    },
+src/supermimic/tasks/env_cfgs.py-157-    concatenate_terms=True,
+src/supermimic/tasks/env_cfgs.py-158-    enable_corruption=False,
+src/supermimic/tasks/env_cfgs.py-159-  )
+src/supermimic/tasks/env_cfgs.py-160-
+src/supermimic/tasks/env_cfgs.py-161-
+src/supermimic/tasks/env_cfgs.py-162-def gencoord_env_cfg(play: bool = False) -> ManagerBasedRlEnvCfg:
+src/supermimic/tasks/env_cfgs.py-163-  """Create generalized-coordinate world model environment configuration based on G1 tracking."""
+src/supermimic/tasks/env_cfgs.py-164-  cfg = unitree_g1_flat_tracking_env_cfg(play=play)
+src/supermimic/tasks/env_cfgs.py-165-
+src/supermimic/tasks/env_cfgs.py-166-  cfg.commands["motion"].anchor_body_name = "pelvis"
+src/supermimic/tasks/env_cfgs.py-167-

@@ -1,0 +1,141 @@
+{
+  "python": "3.11.17 (main, Oct 21 2026, 17:46:53) [Clang 23.1.3 ]",
+  "python_executable": "/home/guagua/omnihoi-recon/.venv-object/bin/python",
+  "versions": {
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "numpy": "1.26.4",
+    "pytorch3d": "0.7.9",
+    "nvdiffrast": "0.4.0",
+    "kaolin": "0.18.0",
+    "utils3d": "0.0.2",
+    "moge": "3.0.0"
+  },
+  "CUDA_toolkit_for_build": "/home/guagua/bench2dex2/.cuda-build",
+  "read_only_Boost_Eigen_native_toolkit": "/home/guagua/adadex-hoi/.native",
+  "old_venv_imported": false,
+  "extensions": {
+    "pytorch3d": "/home/guagua/omnihoi-recon/.venv-object/lib/python3.11/site-packages/pytorch3d/_C.cpython-311-x86_64-linux-gnu.so",
+    "FoundationPose_common": "/home/guagua/omnihoi-recon/.venv-object/lib/python3.11/site-packages/common.cpython-311-x86_64-linux-gnu.so",
+    "FoundationPose_mycpp": [
+      "/home/guagua/omnihoi-recon/third_party/FoundationPose/mycpp/build/mycpp.cpython-311-x86_64-linux-gnu.so"
+    ]
+  },
+  "source_adaptations": {
+    "mycpp/CMakeLists.txt": {
+      "snapshot_source_sha256": "53aee630d869187ba47addf86142e211361774096d2543e4017460937884fb8f",
+      "current_sha256": "46a5fee6e9d4440907ce49b3de5894d1dc07ea336b4d15abc3c3fb8f58aaf797"
+    },
+    "bundlesdf/mycuda/setup.py": {
+      "snapshot_source_sha256": "2f8cadb97ceaa0e0202d918c606afc7185384f7dcae7f24e09577d1abdc3a347",
+      "current_sha256": "90b1ebfea24c826a2820cff3b359d72a8584f37cf295fe6df34170a42f38c794"
+    },
+    "bundlesdf/mycuda/common.cu": {
+      "snapshot_source_sha256": "8ac9153b22e5526e7252f36e7e27849dd632da903e01c1d8a3610b1c0922259d",
+      "current_sha256": "a21fc16fd9a5d377faae72e672e382307a97c29b715291bfe465cf13101c70b7"
+    },
+    "estimater.py": {
+      "snapshot_source_sha256": "73a40474d11ab9d9dc873e101b5eef370c0bd78f2874ab1b5148dac402496ad0",
+      "current_sha256": "85b46dd365ab2fb598ff04bad80bf2eeaae8265896a16551a432d0327e2e4681"
+    }
+  },
+  "weight_files": {
+    "/home/guagua/adadex-hoi/weights/dinov2/dinov2_vitl14_reg4_pretrain.pth": {
+      "bytes": 1217607321,
+      "sha256": "36e4deffbaef061a2576705b0c36f93621e2ae20bf6274694821b0b492551b51"
+    },
+    "/home/guagua/adadex-hoi/weights/foundationpose/2023-10-28-18-33-37/config.yml": {
+      "bytes": 708,
+      "sha256": "28a6ba94a33230ee5fc3c51939486281578b0972542bd9e38ca6123e75605686"
+    },
+    "/home/guagua/adadex-hoi/weights/foundationpose/2023-10-28-18-33-37/model_best.pth": {
+      "bytes": 68220109,
+      "sha256": "774700586ddc435d408fc01c9809c43e151232936369dfbea0f0f964ba471d60"
+    },
+    "/home/guagua/adadex-hoi/weights/foundationpose/2024-01-11-20-02-45/config.yml": {
+      "bytes": 778,
+      "sha256": "a79db4de3b95885dd5ae86833b37b8698a75dad81e87d1086cd50b2fcd8dda3f"
+    },
+    "/home/guagua/adadex-hoi/weights/foundationpose/2024-01-11-20-02-45/model_best.pth": {
+      "bytes": 190229389,
+      "sha256": "81924d384bf5c26c646ee4783104982ae3d1e049c181c36641b6a7aeae494c26"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/pipeline.yaml": {
+      "bytes": 3548,
+      "sha256": "53c3d226b21df85c0bb3d16e6e4fa63abde0d6167525765eb929d02bfa9d358c"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_decoder_gs.ckpt": {
+      "bytes": 171476155,
+      "sha256": "f8077c36a06eaf890dd93cda1937411f793dea1eb80b3dd9329f2038ba84a111"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_decoder_gs.yaml": {
+      "bytes": 576,
+      "sha256": "53f054e02a0c185f0a6885d30bb6ca0ec92efe0a98148688e7f05f7c26afe670"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_decoder_gs_4.ckpt": {
+      "bytes": 170269801,
+      "sha256": "731a0eceaa47945b52aa27f650d695b2aea9cc70945751e5609e5cb5b49f0186"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_decoder_gs_4.yaml": {
+      "bytes": 575,
+      "sha256": "3d1dfd4c56cdac56f30e0cf5eb310d4df973fe25c60ac0a462c86ca4e3bf8b48"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_decoder_mesh.ckpt": {
+      "bytes": 363726862,
+      "sha256": "85907b37b67d8ce5b099a96629bdcfbd873eb407dee6b3aa9a75deb15038db33"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_decoder_mesh.pt": {
+      "bytes": 363728714,
+      "sha256": "93333fcd57a3e36ded0b3bca6969e05ce2b35142029dadab514f41df46d2f985"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_decoder_mesh.yaml": {
+      "bytes": 300,
+      "sha256": "8f46952764aa985c50109a56f0b4f07625cdb06457aaded74957d26f3520c69e"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_encoder.ckpt": {
+      "bytes": 173263986,
+      "sha256": "6485623145535f42c8afa4cbb68ab9953e54e2f0c1cb1eaf95dcb41051e10181"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_encoder.yaml": {
+      "bytes": 268,
+      "sha256": "ca80da7f1395a2acef9c6cea30ec3ccc89321ef890c644860f316a4ef1e8ebdb"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_generator.ckpt": {
+      "bytes": 4906537684,
+      "sha256": "91529bde8e7daa12d09618a66c319e3a5a6398db6b23b958cedcb1c3f28faabb"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/slat_generator.yaml": {
+      "bytes": 1986,
+      "sha256": "53029fadff6fe34a0344381a16d64d65d0567d603484952712e8969319559c4e"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/ss_decoder.ckpt": {
+      "bytes": 147609242,
+      "sha256": "6dac1cd7b7fda5a38e0614fadae441f1794f80e39ea2981f1ac8aff0a7e99340"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/ss_decoder.yaml": {
+      "bytes": 244,
+      "sha256": "baacff269b664f84f7aa1896ebd66128065f6568cdb88d419d5c3d2ccb4193ae"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/ss_encoder.ckpt": {
+      "bytes": 119085402,
+      "sha256": "dcc47810ac568b11fe6e4821ea1c8d6b960dfbda3e5f68e94c19f44b3bf9e83b"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/ss_encoder.safetensors": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/ss_encoder.yaml": {
+      "bytes": 231,
+      "sha256": "d3df5e18b2cbe87697d319adce0fe7e4fb6266809ad9d2f8c502761739bc4a06"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/ss_generator.ckpt": {
+      "bytes": 6690136964,
+      "sha256": "225f40479e4cff4f39d6fa14c55be3abad1475bf55b61af3bec1e19ed2f6c146"
+    },
+    "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf/ss_generator.yaml": {
+      "bytes": 5076,
+      "sha256": "3c265448bca7c057f94e3ef56adea3a895a10bcd9f15f992a41dd03fa35412cd"
+    }
+  },
+  "note": "Hashes record local licensed inputs actually used; HF revision fields in generation report are references, not proof every local file matches upstream."
+}

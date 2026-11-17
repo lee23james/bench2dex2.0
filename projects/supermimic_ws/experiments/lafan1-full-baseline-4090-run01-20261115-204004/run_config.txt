@@ -1,0 +1,21 @@
+Run: lafan1-full-baseline-4090-run01-20261115-204004
+Task: SuperMimic-GenCoord-G1
+Dataset: Full LAFAN1
+Motion clips: 40
+Motion duration: 2.45 hours
+GPU: RTX 4090
+Environments: 1024
+WM horizon: 8
+WM batch size: 512
+WM batches: 10
+Policy horizon: 32
+Policy batch size: 1024
+Policy batches: 1
+Replay ratio: 16
+Update-to-data ratio: 0.4
+Learning rate: 0.0002
+Sampling mode: return
+Maximum iterations: 320000
+Checkpoint interval: 4000
+SwanLab: local
+WandB: offline

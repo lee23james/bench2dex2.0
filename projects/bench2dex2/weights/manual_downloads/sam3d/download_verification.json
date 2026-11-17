@@ -1,0 +1,200 @@
+{
+  "source": "https://modelscope.cn/models/facebook/sam-3d-objects",
+  "total_bytes": 13167432538,
+  "files": {
+    ".gitattributes": {
+      "bytes": 2799,
+      "sha256": "f2023df2f37bd9e16c113f8b77d5f146b3fe671a646069f4b29270133d28dc9a",
+      "upstream_public_id_match": false,
+      "revision": "b7f2543810586d96ce6185e549f4d695e51560a8"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "bytes": 3536,
+      "sha256": "497945844fa2b1c2153e9d41d821a5a8a8d8df5b789fb6b083a0f07486cc8803",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "CONTRIBUTING.md": {
+      "bytes": 1447,
+      "sha256": "02d739f62296e9ff3281be92039121aad03962a4745b08a441e1820354446a4b",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "LICENSE": {
+      "bytes": 8204,
+      "sha256": "b3a5a0e2d973ab80e6610ccf1cffc40756050d0ace3cd4fec879b3ec290b2e9b",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "README.md": {
+      "bytes": 7714,
+      "sha256": "b4d2bf9db7760876dce3412a34f1dbd8345e21500fd00dbc7b2aa954bbacf014",
+      "upstream_public_id_match": false,
+      "revision": "f0bc59cafc993166c015bbef9b15e633ad393a44"
+    },
+    "checkpoints/pipeline.yaml": {
+      "bytes": 3548,
+      "sha256": "53c3d226b21df85c0bb3d16e6e4fa63abde0d6167525765eb929d02bfa9d358c",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_decoder_gs.ckpt": {
+      "bytes": 171476155,
+      "sha256": "f8077c36a06eaf890dd93cda1937411f793dea1eb80b3dd9329f2038ba84a111",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_decoder_gs.yaml": {
+      "bytes": 576,
+      "sha256": "53f054e02a0c185f0a6885d30bb6ca0ec92efe0a98148688e7f05f7c26afe670",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_decoder_gs_4.ckpt": {
+      "bytes": 170269801,
+      "sha256": "731a0eceaa47945b52aa27f650d695b2aea9cc70945751e5609e5cb5b49f0186",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_decoder_gs_4.yaml": {
+      "bytes": 575,
+      "sha256": "3d1dfd4c56cdac56f30e0cf5eb310d4df973fe25c60ac0a462c86ca4e3bf8b48",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_decoder_mesh.ckpt": {
+      "bytes": 363726862,
+      "sha256": "85907b37b67d8ce5b099a96629bdcfbd873eb407dee6b3aa9a75deb15038db33",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_decoder_mesh.pt": {
+      "bytes": 363728714,
+      "sha256": "93333fcd57a3e36ded0b3bca6969e05ce2b35142029dadab514f41df46d2f985",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_decoder_mesh.yaml": {
+      "bytes": 300,
+      "sha256": "8f46952764aa985c50109a56f0b4f07625cdb06457aaded74957d26f3520c69e",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_encoder.ckpt": {
+      "bytes": 173263986,
+      "sha256": "6485623145535f42c8afa4cbb68ab9953e54e2f0c1cb1eaf95dcb41051e10181",
+      "upstream_public_id_match": true,
+      "revision": "b7f2543810586d96ce6185e549f4d695e51560a8"
+    },
+    "checkpoints/slat_encoder.yaml": {
+      "bytes": 268,
+      "sha256": "ca80da7f1395a2acef9c6cea30ec3ccc89321ef890c644860f316a4ef1e8ebdb",
+      "upstream_public_id_match": false,
+      "revision": "b7f2543810586d96ce6185e549f4d695e51560a8"
+    },
+    "checkpoints/slat_generator.ckpt": {
+      "bytes": 4906537684,
+      "sha256": "91529bde8e7daa12d09618a66c319e3a5a6398db6b23b958cedcb1c3f28faabb",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/slat_generator.yaml": {
+      "bytes": 1986,
+      "sha256": "53029fadff6fe34a0344381a16d64d65d0567d603484952712e8969319559c4e",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/ss_decoder.ckpt": {
+      "bytes": 147609242,
+      "sha256": "6dac1cd7b7fda5a38e0614fadae441f1794f80e39ea2981f1ac8aff0a7e99340",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/ss_decoder.yaml": {
+      "bytes": 244,
+      "sha256": "baacff269b664f84f7aa1896ebd66128065f6568cdb88d419d5c3d2ccb4193ae",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/ss_encoder.ckpt": {
+      "bytes": 119085402,
+      "sha256": "dcc47810ac568b11fe6e4821ea1c8d6b960dfbda3e5f68e94c19f44b3bf9e83b",
+      "upstream_public_id_match": true,
+      "revision": "b7f2543810586d96ce6185e549f4d695e51560a8"
+    },
+    "checkpoints/ss_encoder.safetensors": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/ss_encoder.yaml": {
+      "bytes": 231,
+      "sha256": "d3df5e18b2cbe87697d319adce0fe7e4fb6266809ad9d2f8c502761739bc4a06",
+      "upstream_public_id_match": false,
+      "revision": "b7f2543810586d96ce6185e549f4d695e51560a8"
+    },
+    "checkpoints/ss_generator.ckpt": {
+      "bytes": 6690136964,
+      "sha256": "225f40479e4cff4f39d6fa14c55be3abad1475bf55b61af3bec1e19ed2f6c146",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "checkpoints/ss_generator.yaml": {
+      "bytes": 5076,
+      "sha256": "3c265448bca7c057f94e3ef56adea3a895a10bcd9f15f992a41dd03fa35412cd",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "configuration.json": {
+      "bytes": 64,
+      "sha256": "625c81a3527ce4f7a739854b431f380a987dc4af5e07e099b568e50e2e3b248c",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "doc/arch.png": {
+      "bytes": 276423,
+      "sha256": "59468933f3e24dfe37d286db290d8af1c5d027cd3f105f9f05049ec83a42152f",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "doc/arrow.png": {
+      "bytes": 10468,
+      "sha256": "cb0f611db14ad38f9ee1c9bf036e8520912eb91893b4669c38a21e133b06a9d7",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "doc/intro.png": {
+      "bytes": 782621,
+      "sha256": "f0dc7f15c24357a15a988623ed22b366393af7205b1ca6b5d3e15a84f7bfbfa3",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "doc/kidsroom.png": {
+      "bytes": 24154851,
+      "sha256": "72785412200dcb9f5c6bc4eaa3018172293f67836627708e6bce78150109af15",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "doc/kidsroom_transparent.gif": {
+      "bytes": 7769835,
+      "sha256": "9b40aa1bf732c91c87dc68ebbe29be67117822dba29f74896bacfbf5e453a678",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "doc/teddy-3d.gif": {
+      "bytes": 28323562,
+      "sha256": "09ef5d3f5c4eff3954653a9d36cbbd1f3ffb46e22b3f87f32251649903d95f83",
+      "upstream_public_id_match": true,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    },
+    "doc/teddy.png": {
+      "bytes": 243400,
+      "sha256": "8ef6ae920908be815f168ec9fd68bdc501f3c00d62d1744075386b4a2a86df00",
+      "upstream_public_id_match": false,
+      "revision": "64ec50f24a12eb631aceff750993d162d751dc25"
+    }
+  },
+  "zero_byte_upstream_placeholder": "checkpoints/ss_encoder.safetensors",
+  "inference_status": "not run; downloaded and hashed only"
+}

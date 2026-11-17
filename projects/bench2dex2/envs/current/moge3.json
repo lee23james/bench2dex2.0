@@ -1,0 +1,26 @@
+{
+  "initial_failure": {
+    "triton": "3.3.0",
+    "error": "FlexGEMM hash kernel CompilationError: dtype has no attribute itemsize"
+  },
+  "isolated_fix": {
+    "triton": "3.5.1",
+    "torch": "2.7.0+cu128",
+    "numpy": "2.2.6",
+    "flex_gemm_commit": "b2fadb29d41846c7981ade6801ffc689fae119cf",
+    "source_math_modified": false,
+    "smoke_source_frame": 200,
+    "actual_refine_steps": 3,
+    "smoke_passed": true
+  },
+  "scope": "Direct eager Torch inference with native Triton sparse kernels; no torch.compile training validation.",
+  "environment": ".venv-moge3",
+  "python": "3.11.18",
+  "opencv": "4.11.0",
+  "moge_commit": "74fbce054ebed49800de42d0ad0e83495065719a",
+  "utils3d_commit": "62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+  "reproduction": "docs/MOGE3_DEPTH_COMPARISON.md",
+  "dependencies_inherited_from": ".venv through benchvision.pth",
+  "separate_numpy_required": "New sparse MoGe3 path uses NumPy2; existing project vision dependencies remain NumPy<2",
+  "flex_gemm_autotune_mode": "never"
+}

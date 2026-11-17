@@ -1,0 +1,74 @@
+{
+  "method": "Assistant visual inspection of contact_review_sheet.jpg; coarse visible relations only",
+  "reviewed_frames": [
+    {
+      "source_frame": 80,
+      "left": "approaching or near base",
+      "right": "approaching, visibly separated"
+    },
+    {
+      "source_frame": 94,
+      "left": "apparent base support",
+      "right": "apparent folded upper-assembly touch; exact link ambiguous"
+    },
+    {
+      "source_frame": 125,
+      "left": "apparent base support",
+      "right": "apparent folded upper-assembly contact"
+    },
+    {
+      "source_frame": 145,
+      "left": "apparent base support",
+      "right": "apparent tray edge grasp, opening"
+    },
+    {
+      "source_frame": 170,
+      "left": "apparent base support",
+      "right": "apparent upper tray grasp"
+    },
+    {
+      "source_frame": 200,
+      "left": "apparent base support",
+      "right": "apparent upper tray grasp"
+    },
+    {
+      "source_frame": 240,
+      "left": "apparent base support",
+      "right": "apparent tray grasp, adjustment"
+    },
+    {
+      "source_frame": 280,
+      "left": "apparent base support",
+      "right": "apparent tray grasp"
+    },
+    {
+      "source_frame": 298,
+      "left": "apparent base support",
+      "right": "apparent tray grasp"
+    },
+    {
+      "source_frame": 309,
+      "left": "withdrawing or near base",
+      "right": "releasing/withdrawing near tray"
+    },
+    {
+      "source_frame": 315,
+      "left": "withdrawn from base",
+      "right": "withdrawn from tray"
+    },
+    {
+      "source_frame": 324,
+      "left": "out of action area",
+      "right": "visibly separated"
+    }
+  ],
+  "limitations": [
+    "Not dense video annotation.",
+    "Subpixel gaps, occluded contact fingers and forces cannot be certified visually."
+  ],
+  "candidate_corrections": [
+    "Do not label frame80 left-base proximity as confirmed touch.",
+    "Early right-arm vs folded-tray proximity is ambiguous.",
+    "After frame315 use release/withdrawal labels; later joint variation is a trajectory review flag."
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "requested_model": "gpt-6-astra",
+  "returned_model": "gpt-6-astra",
+  "response_id": "resp_06ace1554397ee88016af3472e4a0887d0b8bd9aaa488c1c60",
+  "provider": "https://backend.intelalloc.com/v1",
+  "image_inputs": {
+    "USER SIDE PHOTO": {
+      "path": "/home/guagua/.codex/attachments/94fa6f3f-8e82-48e4-98b3-7cc5685e134a/codex-clipboard-54d35687-0da4-4f2d-858a-4b1c459d7404.jpg",
+      "sha256": "f5f05670dbe1321c4cd64e9811bfd08e60aad9686d017a7ee620eef75bdd763e",
+      "archived_input": "inputs/1_codex-clipboard-54d35687-0da4-4f2d-858a-4b1c459d7404.jpg"
+    },
+    "USER HOOK CROP": {
+      "path": "/tmp/phone_stand_hook_review/user_hook_detail.png",
+      "sha256": "cce512376c1aabb5b53e97f792a66f9f3595585215c5fcfbcabece7571722a35",
+      "archived_input": "inputs/2_user_hook_detail.png"
+    },
+    "ACTUAL UPPER HINGE AND HOOK DETAIL": {
+      "path": "/home/guagua/Bench2Dex/experiments/phone_stand_asset/reference/source_photos/upper_hinge_closeup.jpg",
+      "sha256": "a761d74d2f2fe792c96da2203cadc19499900f5f2dd6d25d0b2876af09505210",
+      "archived_input": "inputs/3_upper_hinge_closeup.jpg"
+    },
+    "ACTUAL FULLY FOLDED PHOTO": {
+      "path": "/home/guagua/Bench2Dex/experiments/phone_stand_asset/reference/source_photos/folded_view.jpg",
+      "sha256": "9dec8401e6d4498bf9f859e568c32b509f22e463b198681e5119698e13136c7e",
+      "archived_input": "inputs/4_folded_view.jpg"
+    },
+    "CURRENT V4 OPEN MODEL": {
+      "path": "/home/guagua/Bench2Dex/experiments/phone_stand_asset/generated/preview_open.png",
+      "sha256": "aa6bfa5d6edc2a8d476eb3b5ace842b0515d00ed990ba1cd6ee0f2440c5fd674",
+      "archived_input": "inputs/5_preview_open.png"
+    },
+    "CURRENT V4 OPEN SIDE MODEL": {
+      "path": "/home/guagua/Bench2Dex/experiments/phone_stand_asset/generated/preview_open_side.png",
+      "sha256": "c7db5fc0abec27238319f155362bbdbab3d6d0de24377df6b6d0f6fbc90ce9d3",
+      "archived_input": "inputs/6_preview_open_side.png"
+    },
+    "CURRENT V4 FOLDED SIDE MODEL": {
+      "path": "/home/guagua/Bench2Dex/experiments/phone_stand_asset/generated/preview_folded_side.png",
+      "sha256": "75a1716998ed73d65c538ca79f93cbb3bf47dafe488e0513b73620a73766c625",
+      "archived_input": "inputs/7_preview_folded_side.png"
+    }
+  },
+  "source_code_sent": false,
+  "full_design_file_sent": false,
+  "usage": {
+    "input_tokens": 14282,
+    "input_tokens_details": {
+      "cached_tokens": 2659,
+      "cache_write_tokens": 0
+    },
+    "output_tokens": 1583,
+    "output_tokens_details": {
+      "reasoning_tokens": 40
+    },
+    "total_tokens": 15865,
+    "attribution": {
+      "items": {
+        "msg_06ace1554397ee88016af3472e4b5c87d080ebf0fb40f410c2": {
+          "input_tokens": 10166,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 683,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 3,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 1837,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 5,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 502,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 11,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 1837,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 8,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 1837,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 5,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 1141,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 6,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 1141,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 8,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            },
+            {
+              "input_tokens": 1142,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_06ace1554397ee88016af3473195b087d0969d2bd66666ea6b": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 1543,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1543
+            }
+          ]
+        },
+        "rs_06ace1554397ee88016af347316ad487d09c3ccf7606ddeea7": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 40
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 4114,
+          "cached_tokens": 3968,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "status": "completed"
+}

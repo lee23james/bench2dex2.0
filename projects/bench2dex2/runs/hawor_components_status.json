@@ -1,0 +1,108 @@
+{
+  "schema_version": "bench2dex2.hawor-components.v1",
+  "checked_at": "2026-11-12T02:57:34+08:00",
+  "timezone": "Asia/Shanghai",
+  "download_requested": true,
+  "official_artifact_total_bytes": 3739670083,
+  "components": [
+    {
+      "name": "hawor.ckpt",
+      "source_url": "https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/checkpoints/hawor.ckpt",
+      "metadata_url": "https://huggingface.co/ThunderVVV/HaWoR/raw/main/hawor/checkpoints/hawor.ckpt",
+      "http_status": 200,
+      "head_size_bytes": 3267481572,
+      "expected_sha256": "4d1cc43853c190d6f2c10d9b6295c73109f0faf9ef41ac817a2b31d94b4823f2",
+      "expected_size_bytes": 3267481572,
+      "metadata_kind": "official_git_lfs_pointer",
+      "status": "downloaded_official_sha256_verified",
+      "path": "/home/guagua/bench2dex2/weights/hawor/hawor.ckpt",
+      "sha256": "4d1cc43853c190d6f2c10d9b6295c73109f0faf9ef41ac817a2b31d94b4823f2",
+      "size_bytes": 3267481572,
+      "elapsed_seconds": 323.278,
+      "upstream_link_status": "linked_to_verified_artifact",
+      "upstream_path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/checkpoints/hawor.ckpt"
+    },
+    {
+      "name": "infiller.pt",
+      "source_url": "https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/checkpoints/infiller.pt",
+      "metadata_url": "https://huggingface.co/ThunderVVV/HaWoR/raw/main/hawor/checkpoints/infiller.pt",
+      "http_status": 200,
+      "head_size_bytes": 418603497,
+      "expected_sha256": "30715e7e72e91d4e164bb762c7ea613dcff5448dbda5fabf40b4054e408cc5c2",
+      "expected_size_bytes": 418603497,
+      "metadata_kind": "official_git_lfs_pointer",
+      "status": "downloaded_official_sha256_verified",
+      "path": "/home/guagua/bench2dex2/weights/hawor/infiller.pt",
+      "sha256": "30715e7e72e91d4e164bb762c7ea613dcff5448dbda5fabf40b4054e408cc5c2",
+      "size_bytes": 418603497,
+      "elapsed_seconds": 42.842,
+      "upstream_link_status": "linked_to_verified_artifact",
+      "upstream_path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/checkpoints/infiller.pt"
+    },
+    {
+      "name": "model_config.yaml",
+      "source_url": "https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/model_config.yaml",
+      "metadata_url": "https://huggingface.co/ThunderVVV/HaWoR/raw/main/hawor/model_config.yaml",
+      "http_status": 200,
+      "head_size_bytes": 2743,
+      "expected_sha256": "edfe12dc14ce371d698da722b59acfed5b4a38a7f8f5116cbc1fce459a07dd2d",
+      "expected_size_bytes": 2743,
+      "metadata_kind": "official_raw_config_content",
+      "status": "downloaded_official_sha256_verified",
+      "path": "/home/guagua/bench2dex2/weights/hawor/model_config.yaml",
+      "sha256": "edfe12dc14ce371d698da722b59acfed5b4a38a7f8f5116cbc1fce459a07dd2d",
+      "size_bytes": 2743,
+      "elapsed_seconds": 0.898,
+      "upstream_link_status": "linked_to_verified_artifact",
+      "upstream_path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/model_config.yaml"
+    },
+    {
+      "name": "detector.pt",
+      "source_url": "https://huggingface.co/spaces/rolpotamias/WiLoR/resolve/main/pretrained_models/detector.pt",
+      "metadata_url": "https://huggingface.co/spaces/rolpotamias/WiLoR/raw/main/pretrained_models/detector.pt",
+      "http_status": 200,
+      "head_size_bytes": 53582271,
+      "expected_sha256": "5ef3df44e42d2db52d4ffe91f83a22ce9925e2acc9abebf453f2c5d22e380033",
+      "expected_size_bytes": 53582271,
+      "metadata_kind": "official_git_lfs_pointer",
+      "status": "downloaded_official_sha256_verified",
+      "path": "/home/guagua/bench2dex2/weights/hawor/detector.pt",
+      "sha256": "5ef3df44e42d2db52d4ffe91f83a22ce9925e2acc9abebf453f2c5d22e380033",
+      "size_bytes": 53582271,
+      "elapsed_seconds": 11.245,
+      "upstream_link_status": "linked_to_verified_artifact",
+      "upstream_path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/external/detector.pt"
+    }
+  ],
+  "mano": {
+    "searched_roots": [
+      "/home/guagua"
+    ],
+    "skipped_directory_names": [
+      ".codex",
+      ".git",
+      ".gnupg",
+      ".ssh",
+      "node_modules"
+    ],
+    "candidates": [],
+    "unreadable_paths": [
+      {
+        "path": "/home/guagua/Documents/Kit/shared/screenshots",
+        "error_type": "PermissionError"
+      }
+    ],
+    "status": "no_local_models_found_in_scope",
+    "account_or_credentials_inspected": false,
+    "download_attempted": false,
+    "official_acquisition_url": "https://mano.is.tue.mpg.de/",
+    "official_license_url": "https://mano.is.tue.mpg.de/license.html"
+  },
+  "official_readme_url": "https://github.com/malik-group/HaWoR/blob/main/README.md",
+  "runtime_inference_verified": false,
+  "limitations": [
+    "No MANO model or account was downloaded/accessed.",
+    "No model checkpoint was deserialized by this setup helper.",
+    "Weights verified against official source metadata do not establish inference success."
+  ]
+}

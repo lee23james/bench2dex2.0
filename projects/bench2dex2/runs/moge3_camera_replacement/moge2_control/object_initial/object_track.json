@@ -1,0 +1,96 @@
+{
+  "method": "View-specific known-asset features + local bidirectional LK + constrained 2-axis fitting",
+  "frames": 410,
+  "camera_K": [
+    [
+      757.166,
+      0.0,
+      479.5
+    ],
+    [
+      0.0,
+      757.166,
+      269.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_T_world": [
+    [
+      0.648342320593464,
+      0.7550324550459014,
+      0.09786841755562209,
+      -0.05039922459543181
+    ],
+    [
+      0.2116934792242885,
+      -0.05529926150996303,
+      -0.975770394370709,
+      0.048678276435432044
+    ],
+    [
+      -0.7313262652068491,
+      0.6533513476712296,
+      -0.19568829887039718,
+      0.32203738933803555
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "calibration_coordinate_rms_px": 6.697835614244857,
+  "point_assisted_both_joints": 239,
+  "inferred_or_prior_frames": 171,
+  "feature_names": [
+    "lower",
+    "upper",
+    "shoulder_neg",
+    "shoulder_pos",
+    "bottom_neg",
+    "bottom_pos",
+    "hook_neg"
+  ],
+  "feature_reprojection_median_px": 6.6141714382918595,
+  "joint_angle_ranges_deg": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      85.38583247677863,
+      66.08453657759541
+    ]
+  ],
+  "heldout_validation": [
+    {
+      "frame": 170,
+      "errors_px": {
+        "shoulder_neg": 15.27638421896192,
+        "shoulder_pos": 3.520848950036447,
+        "bottom_neg": 2.251522412943697,
+        "bottom_pos": 4.342900156184759,
+        "hook_neg": 10.692642077345502
+      }
+    }
+  ],
+  "source_video_sha256": "86044594d8dc5bc8f5821dacc3c4914cfdae81238775085253b7f1ca5cebb491",
+  "annotation_sha256": "2a14ab66737fde47efdc97b148adcec829c70667f8c831a9ee40f9c8f2cf30ec",
+  "code_sha256": "edc4767816d2d8f293dd91b28b2ffbf270b5ae290d61cc17513dd9ae4587775d",
+  "limitations": [
+    "Known asset dimensions/corner radii are approximate and folded stacking mismatch remains.",
+    "Camera and base treated as static approximation; independent background audit found small image motion.",
+    "Upper hinge is generally hidden by front tray; angles inferred from tray features, not observed hinge centers.",
+    "Tray top and parts of wrists leave image; unobserved points are not manually fabricated.",
+    "Hooks angles remain NaN, rendered at nominal pose only.",
+    "Manual points include rounded contours rather than exact surveyed landmarks; no true camera calibration or metric hand scale.",
+    "Point-assisted means model-supported 2D fit, not directly measured joint angles or 3D truth.",
+    "Forward/backward LK can track an occluder; no claim of dense learned point tracking.",
+    "Occluded upper hinge position is inferred from visible tray features and known geometry."
+  ]
+}

@@ -1,0 +1,4827 @@
+{
+  "sample_frames": 81,
+  "interval": "189..429 step3",
+  "summary": {
+    "raw": {
+      "left": {
+        "hypothesis_contact_distance_mm_median": 33.89864476776108,
+        "max_component_penetration_mm": 7.757303494684025,
+        "sampled_frames_with_gt_3mm_penetration": 81,
+        "max_below_assumed_table_mm": 18.862311990724898
+      },
+      "right": {
+        "hypothesis_contact_distance_mm_median": 36.47314334389224,
+        "max_component_penetration_mm": 3.60112975663147,
+        "sampled_frames_with_gt_3mm_penetration": 2,
+        "max_below_assumed_table_mm": 0.0
+      }
+    },
+    "fitted": {
+      "left": {
+        "hypothesis_contact_distance_mm_median": 1.8518989113705846,
+        "max_component_penetration_mm": 6.952607648384941,
+        "sampled_frames_with_gt_3mm_penetration": 79,
+        "max_below_assumed_table_mm": 24.812743762370275
+      },
+      "right": {
+        "hypothesis_contact_distance_mm_median": 8.127334352967893,
+        "max_component_penetration_mm": 6.148337581649892,
+        "sampled_frames_with_gt_3mm_penetration": 7,
+        "max_below_assumed_table_mm": 0.0
+      }
+    }
+  },
+  "records": [
+    {
+      "frame_index": 189,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            42.35755576345269,
+            41.528163751910775,
+            36.85095046125563,
+            43.8288268587536,
+            21.738506453250157
+          ],
+          "hypothesis_contact_mm": 21.738506453250157,
+          "vertices_inside_closed_asset_parts_gt_1mm": 31,
+          "max_component_penetration_mm": 6.940981662367584,
+          "max_below_assumed_table_mm": 3.738279715256393
+        },
+        "right": {
+          "tip_distances_mm": [
+            68.61584359247131,
+            60.53270331708753,
+            64.46346843061293,
+            83.72398207778492,
+            102.1740378269344
+          ],
+          "hypothesis_contact_mm": 64.57427345477943,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.763957270123946,
+            31.749498452754917,
+            26.89533027122575,
+            4.65116943680885,
+            0.23335213277111064
+          ],
+          "hypothesis_contact_mm": 0.23335213277111064,
+          "vertices_inside_closed_asset_parts_gt_1mm": 62,
+          "max_component_penetration_mm": 4.994524948639088,
+          "max_below_assumed_table_mm": 14.231761194143267
+        },
+        "right": {
+          "tip_distances_mm": [
+            45.5040887404085,
+            21.650614908770656,
+            52.95514630604431,
+            79.10743329549194,
+            95.75953672595482
+          ],
+          "hypothesis_contact_mm": 33.57735182458958,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 192,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            42.89671531090044,
+            43.17545235221148,
+            39.06085260290868,
+            46.273517929151,
+            24.478961719083117
+          ],
+          "hypothesis_contact_mm": 24.478961719083117,
+          "vertices_inside_closed_asset_parts_gt_1mm": 38,
+          "max_component_penetration_mm": 7.251063347292098,
+          "max_below_assumed_table_mm": 5.9117673441744785
+        },
+        "right": {
+          "tip_distances_mm": [
+            50.749451659528056,
+            33.471016883383214,
+            38.29469896015285,
+            57.98757158693333,
+            76.5833937847809
+          ],
+          "hypothesis_contact_mm": 42.11023427145563,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.76199398851745,
+            33.870372954550746,
+            29.334611445764423,
+            7.665241109042048,
+            0.019508738486997895
+          ],
+          "hypothesis_contact_mm": 0.019508738486997895,
+          "vertices_inside_closed_asset_parts_gt_1mm": 46,
+          "max_component_penetration_mm": 4.914140768793919,
+          "max_below_assumed_table_mm": 15.888188362295718
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.950731090415502,
+            3.541041894864111,
+            34.94709790571013,
+            57.35673438565885,
+            71.85181896054718
+          ],
+          "hypothesis_contact_mm": 5.745886492639807,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.45086046829853244,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 195,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            47.541030100864205,
+            51.4251540165653,
+            46.902512576452715,
+            53.49991254159249,
+            32.15902567050584
+          ],
+          "hypothesis_contact_mm": 32.15902567050584,
+          "vertices_inside_closed_asset_parts_gt_1mm": 38,
+          "max_component_penetration_mm": 7.356430215442928,
+          "max_below_assumed_table_mm": 5.726122130061212
+        },
+        "right": {
+          "tip_distances_mm": [
+            39.761589670459045,
+            10.484913132849414,
+            14.310399499761047,
+            34.71326833732387,
+            53.36526396402629
+          ],
+          "hypothesis_contact_mm": 25.12325140165423,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.9462958175744755,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            29.227948740862043,
+            32.32035542327146,
+            27.913565696410554,
+            6.700521371608382,
+            0.4341365123142218
+          ],
+          "hypothesis_contact_mm": 0.4341365123142218,
+          "vertices_inside_closed_asset_parts_gt_1mm": 57,
+          "max_component_penetration_mm": 4.837326630468765,
+          "max_below_assumed_table_mm": 16.04383816679579
+        },
+        "right": {
+          "tip_distances_mm": [
+            27.047036036061893,
+            0.9532444672294902,
+            26.66117776158703,
+            49.06189135510632,
+            56.19714315140621
+          ],
+          "hypothesis_contact_mm": 14.000140251645691,
+          "vertices_inside_closed_asset_parts_gt_1mm": 21,
+          "max_component_penetration_mm": 6.148337581649892,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 198,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            47.62748629594992,
+            55.28446554870278,
+            50.16099373645121,
+            54.797146010544424,
+            34.492019799068814
+          ],
+          "hypothesis_contact_mm": 34.492019799068814,
+          "vertices_inside_closed_asset_parts_gt_1mm": 34,
+          "max_component_penetration_mm": 6.338502182542677,
+          "max_below_assumed_table_mm": 8.552151983490075
+        },
+        "right": {
+          "tip_distances_mm": [
+            35.583972775095305,
+            6.501881571738009,
+            11.386765372899225,
+            29.47750145660632,
+            50.52521074017543
+          ],
+          "hypothesis_contact_mm": 21.042927173416658,
+          "vertices_inside_closed_asset_parts_gt_1mm": 9,
+          "max_component_penetration_mm": 3.0332449145448495,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            29.930056439618316,
+            29.39063023745774,
+            25.798922810458716,
+            5.851253709772553,
+            0.04137845188947294
+          ],
+          "hypothesis_contact_mm": 0.04137845188947294,
+          "vertices_inside_closed_asset_parts_gt_1mm": 74,
+          "max_component_penetration_mm": 6.161421359560462,
+          "max_below_assumed_table_mm": 18.451877444702543
+        },
+        "right": {
+          "tip_distances_mm": [
+            27.30675245699775,
+            0.11796290536870367,
+            25.74606170549799,
+            47.90194823313821,
+            52.92604036930119
+          ],
+          "hypothesis_contact_mm": 13.712357681183226,
+          "vertices_inside_closed_asset_parts_gt_1mm": 21,
+          "max_component_penetration_mm": 5.758010688154652,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 201,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            45.46165336079135,
+            49.63136405467207,
+            45.771840948183325,
+            50.83320355148475,
+            30.25640967934496
+          ],
+          "hypothesis_contact_mm": 30.25640967934496,
+          "vertices_inside_closed_asset_parts_gt_1mm": 36,
+          "max_component_penetration_mm": 5.936651074709603,
+          "max_below_assumed_table_mm": 9.097942915230472
+        },
+        "right": {
+          "tip_distances_mm": [
+            37.42322573201591,
+            12.158138232292364,
+            18.445999442310477,
+            35.696557586444214,
+            56.71350374517376
+          ],
+          "hypothesis_contact_mm": 24.790681982154137,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.626396520354492,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.98341136804388,
+            28.628514462426317,
+            26.042800593168916,
+            6.113533250235614,
+            0.4840473345692921
+          ],
+          "hypothesis_contact_mm": 0.4840473345692921,
+          "vertices_inside_closed_asset_parts_gt_1mm": 80,
+          "max_component_penetration_mm": 5.872772666938548,
+          "max_below_assumed_table_mm": 18.467432043829334
+        },
+        "right": {
+          "tip_distances_mm": [
+            27.721615648669285,
+            0.06839880389820452,
+            27.82769955588396,
+            50.71071938092665,
+            56.740018060801
+          ],
+          "hypothesis_contact_mm": 13.895007226283747,
+          "vertices_inside_closed_asset_parts_gt_1mm": 16,
+          "max_component_penetration_mm": 5.207855648229689,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 204,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            48.762346624757,
+            53.716998633157644,
+            50.450122926578366,
+            56.44663364029307,
+            35.78407844831806
+          ],
+          "hypothesis_contact_mm": 35.78407844831806,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 5.360080898346203,
+          "max_below_assumed_table_mm": 8.649022149766594
+        },
+        "right": {
+          "tip_distances_mm": [
+            37.46341284891518,
+            14.850427339663486,
+            21.197218499067027,
+            37.51962607757718,
+            58.419639353064866
+          ],
+          "hypothesis_contact_mm": 26.156920094289333,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.461736063294186,
+            31.35327998482928,
+            26.955791680780703,
+            6.0692304141503515,
+            2.0094248119881852
+          ],
+          "hypothesis_contact_mm": 2.0094248119881852,
+          "vertices_inside_closed_asset_parts_gt_1mm": 69,
+          "max_component_penetration_mm": 6.826636468266154,
+          "max_below_assumed_table_mm": 18.32302680561419
+        },
+        "right": {
+          "tip_distances_mm": [
+            25.483035162174023,
+            0.012587049124328953,
+            36.50963899009685,
+            57.793607710071534,
+            64.93925720574019
+          ],
+          "hypothesis_contact_mm": 12.747811105649175,
+          "vertices_inside_closed_asset_parts_gt_1mm": 15,
+          "max_component_penetration_mm": 4.7538684935837265,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 207,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            49.89777104361274,
+            56.45380271130904,
+            55.10615769313274,
+            61.26163294283635,
+            39.02420226836097
+          ],
+          "hypothesis_contact_mm": 39.02420226836097,
+          "vertices_inside_closed_asset_parts_gt_1mm": 26,
+          "max_component_penetration_mm": 5.5467979057092585,
+          "max_below_assumed_table_mm": 7.743790243491477
+        },
+        "right": {
+          "tip_distances_mm": [
+            44.71822020817325,
+            28.228066479611233,
+            35.65442810369908,
+            50.279532936770714,
+            70.42346398495525
+          ],
+          "hypothesis_contact_mm": 36.47314334389224,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            34.019979279185314,
+            32.36837067031209,
+            27.587001367887378,
+            7.19394425337617,
+            4.394067094373585
+          ],
+          "hypothesis_contact_mm": 4.394067094373585,
+          "vertices_inside_closed_asset_parts_gt_1mm": 62,
+          "max_component_penetration_mm": 5.8965214102591625,
+          "max_below_assumed_table_mm": 16.82423451542393
+        },
+        "right": {
+          "tip_distances_mm": [
+            10.380709308156133,
+            3.0754615146794992,
+            43.41035675921304,
+            62.4071861996794,
+            71.58843686307077
+          ],
+          "hypothesis_contact_mm": 6.728085411417816,
+          "vertices_inside_closed_asset_parts_gt_1mm": 3,
+          "max_component_penetration_mm": 1.6819849761016354,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 210,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            54.256260355739464,
+            62.138805731080076,
+            62.5069300463504,
+            70.13719278884754,
+            48.82904235445566
+          ],
+          "hypothesis_contact_mm": 48.82904235445566,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 5.428759944504433,
+          "max_below_assumed_table_mm": 6.322792291344554
+        },
+        "right": {
+          "tip_distances_mm": [
+            38.810440470973056,
+            25.662181173186234,
+            33.485860179611365,
+            46.74149196234126,
+            66.28249764506407
+          ],
+          "hypothesis_contact_mm": 32.236310822079645,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            30.636850128102427,
+            38.43953162460374,
+            33.16194789815845,
+            11.752508847960115,
+            5.31017524385326
+          ],
+          "hypothesis_contact_mm": 5.31017524385326,
+          "vertices_inside_closed_asset_parts_gt_1mm": 48,
+          "max_component_penetration_mm": 6.707155996536421,
+          "max_below_assumed_table_mm": 13.173532196182641
+        },
+        "right": {
+          "tip_distances_mm": [
+            0.3167004248662245,
+            6.330282570541674,
+            40.175066473727,
+            47.397637172582456,
+            74.88529829423133
+          ],
+          "hypothesis_contact_mm": 3.3234914977039494,
+          "vertices_inside_closed_asset_parts_gt_1mm": 10,
+          "max_component_penetration_mm": 3.6509559404949283,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 213,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            54.81188946035173,
+            63.743641360708466,
+            67.11181705559262,
+            74.98053366564591,
+            51.45751730520576
+          ],
+          "hypothesis_contact_mm": 51.45751730520576,
+          "vertices_inside_closed_asset_parts_gt_1mm": 28,
+          "max_component_penetration_mm": 5.788869059876188,
+          "max_below_assumed_table_mm": 6.374854646390441
+        },
+        "right": {
+          "tip_distances_mm": [
+            60.04726162881383,
+            55.99152813411666,
+            64.02884036108743,
+            75.96380353976991,
+            94.59888058090259
+          ],
+          "hypothesis_contact_mm": 58.019394881465246,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.258449159189052,
+            42.51347916471438,
+            37.05896933263551,
+            16.504159144005108,
+            5.018920523199942
+          ],
+          "hypothesis_contact_mm": 5.018920523199942,
+          "vertices_inside_closed_asset_parts_gt_1mm": 45,
+          "max_component_penetration_mm": 5.852297818879132,
+          "max_below_assumed_table_mm": 11.880638653778808
+        },
+        "right": {
+          "tip_distances_mm": [
+            0.5930567984754651,
+            5.615955772181245,
+            27.895964918782177,
+            29.51216114816487,
+            76.44553508771622
+          ],
+          "hypothesis_contact_mm": 3.104506285328355,
+          "vertices_inside_closed_asset_parts_gt_1mm": 13,
+          "max_component_penetration_mm": 4.841568678816951,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 216,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            54.33869435494848,
+            64.8432130207541,
+            67.54185151848684,
+            73.35784031929693,
+            46.41869955996787
+          ],
+          "hypothesis_contact_mm": 46.41869955996787,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 5.906532975101364,
+          "max_below_assumed_table_mm": 6.187170457619199
+        },
+        "right": {
+          "tip_distances_mm": [
+            36.84081947365591,
+            28.33594636461914,
+            34.28627833735655,
+            44.48153980097708,
+            63.682713284671344
+          ],
+          "hypothesis_contact_mm": 32.58838291913753,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.81171912164784,
+            45.979342496862216,
+            38.92110590781081,
+            16.974491544235324,
+            5.170028598673232
+          ],
+          "hypothesis_contact_mm": 5.170028598673232,
+          "vertices_inside_closed_asset_parts_gt_1mm": 45,
+          "max_component_penetration_mm": 6.012465233197345,
+          "max_below_assumed_table_mm": 10.452087026762674
+        },
+        "right": {
+          "tip_distances_mm": [
+            18.350245435229937,
+            5.221648017093016,
+            22.274607025893488,
+            26.483291927254964,
+            72.77705741997649
+          ],
+          "hypothesis_contact_mm": 11.785946726161477,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.3287498929528463,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 219,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            52.821644124891435,
+            59.37154159207302,
+            61.48713103833228,
+            68.86693594116285,
+            43.050049329331344
+          ],
+          "hypothesis_contact_mm": 43.050049329331344,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 4.965069473871284,
+          "max_below_assumed_table_mm": 5.486110752291412
+        },
+        "right": {
+          "tip_distances_mm": [
+            43.20865153986357,
+            35.90928926334393,
+            41.04111875029489,
+            49.89623708165448,
+            69.51626541161447
+          ],
+          "hypothesis_contact_mm": 39.55897040160375,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.935282023888576,
+            46.43866311012947,
+            39.4363090907565,
+            17.254717936758517,
+            6.096175071296149
+          ],
+          "hypothesis_contact_mm": 6.096175071296149,
+          "vertices_inside_closed_asset_parts_gt_1mm": 39,
+          "max_component_penetration_mm": 6.666191363692388,
+          "max_below_assumed_table_mm": 11.731591484484715
+        },
+        "right": {
+          "tip_distances_mm": [
+            14.340336785150804,
+            2.261335734711152,
+            39.31364706642389,
+            32.012269084352305,
+            74.1031278783096
+          ],
+          "hypothesis_contact_mm": 8.300836259930978,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.8515196376780707,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 222,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            57.50879294085276,
+            64.89830712724208,
+            67.6981993414418,
+            75.43061933687765,
+            49.55078084996444
+          ],
+          "hypothesis_contact_mm": 49.55078084996444,
+          "vertices_inside_closed_asset_parts_gt_1mm": 29,
+          "max_component_penetration_mm": 6.5000500258427705,
+          "max_below_assumed_table_mm": 6.540404494126795
+        },
+        "right": {
+          "tip_distances_mm": [
+            28.008939893228796,
+            18.350684556926137,
+            23.663667651964875,
+            32.37305491497344,
+            52.04086700440257
+          ],
+          "hypothesis_contact_mm": 23.179812225077466,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.10812144148666,
+            42.562696218107,
+            34.95017023464496,
+            13.456355639736673,
+            6.427758878217393
+          ],
+          "hypothesis_contact_mm": 6.427758878217393,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 5.121955943337808,
+          "max_below_assumed_table_mm": 11.551125253000519
+        },
+        "right": {
+          "tip_distances_mm": [
+            17.28937097215947,
+            3.729333446456685,
+            41.404553462666605,
+            28.484101146965866,
+            75.8128083839441
+          ],
+          "hypothesis_contact_mm": 10.50935220930808,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.5639185655382514,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 225,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            52.94283480192819,
+            58.572078074784315,
+            61.297623236964306,
+            68.81299109769415,
+            42.8952428518688
+          ],
+          "hypothesis_contact_mm": 42.8952428518688,
+          "vertices_inside_closed_asset_parts_gt_1mm": 20,
+          "max_component_penetration_mm": 6.032881667803464,
+          "max_below_assumed_table_mm": 4.753682568070003
+        },
+        "right": {
+          "tip_distances_mm": [
+            20.475112137489287,
+            9.944333091566923,
+            15.879109152123947,
+            25.14247208786527,
+            43.676097972527785
+          ],
+          "hypothesis_contact_mm": 15.209722614528106,
+          "vertices_inside_closed_asset_parts_gt_1mm": 4,
+          "max_component_penetration_mm": 1.8880897011486626,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.328234931327653,
+            35.58741520649475,
+            28.239821667827478,
+            4.296366386135546,
+            8.50202926498887
+          ],
+          "hypothesis_contact_mm": 4.296366386135546,
+          "vertices_inside_closed_asset_parts_gt_1mm": 49,
+          "max_component_penetration_mm": 6.537622024542017,
+          "max_below_assumed_table_mm": 10.550566793402979
+        },
+        "right": {
+          "tip_distances_mm": [
+            17.621349569268258,
+            1.951516393163736,
+            28.63372404178037,
+            25.872819917169263,
+            76.57337903153754
+          ],
+          "hypothesis_contact_mm": 9.786432981215997,
+          "vertices_inside_closed_asset_parts_gt_1mm": 4,
+          "max_component_penetration_mm": 2.0251387404225483,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 228,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            53.4937738692556,
+            60.777591117526875,
+            62.25504508661265,
+            68.91590162438492,
+            43.33082554776759
+          ],
+          "hypothesis_contact_mm": 43.33082554776759,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 6.400635060089444,
+          "max_below_assumed_table_mm": 3.872574217488128
+        },
+        "right": {
+          "tip_distances_mm": [
+            19.0908183518097,
+            3.9391713866193396,
+            10.711086619992054,
+            18.579256825228782,
+            37.02805406531544
+          ],
+          "hypothesis_contact_mm": 11.514994869214519,
+          "vertices_inside_closed_asset_parts_gt_1mm": 8,
+          "max_component_penetration_mm": 3.60112975663147,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            29.13223427526152,
+            32.712901236908216,
+            23.78043731695178,
+            1.295691444776873,
+            10.781895077103307
+          ],
+          "hypothesis_contact_mm": 1.295691444776873,
+          "vertices_inside_closed_asset_parts_gt_1mm": 45,
+          "max_component_penetration_mm": 6.576498689868523,
+          "max_below_assumed_table_mm": 9.872279193075927
+        },
+        "right": {
+          "tip_distances_mm": [
+            19.86974858422988,
+            3.9695940729088073,
+            23.361008539420375,
+            36.37165825160112,
+            72.37978175777498
+          ],
+          "hypothesis_contact_mm": 11.919671328569345,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.13076011962639777,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 231,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            58.435267753544174,
+            71.52682836574377,
+            72.19116914870862,
+            78.54769404115649,
+            53.633590770796474
+          ],
+          "hypothesis_contact_mm": 53.633590770796474,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 4.999067265240311,
+          "max_below_assumed_table_mm": 5.7090889001269876
+        },
+        "right": {
+          "tip_distances_mm": [
+            38.42445392485426,
+            30.134529509669168,
+            36.728655861889834,
+            44.03858441696493,
+            63.28752569743755
+          ],
+          "hypothesis_contact_mm": 34.27949171726172,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.088906359056644,
+            31.628302044759735,
+            23.965245114258373,
+            1.8705491745488692,
+            11.735972735658766
+          ],
+          "hypothesis_contact_mm": 1.8705491745488692,
+          "vertices_inside_closed_asset_parts_gt_1mm": 46,
+          "max_component_penetration_mm": 5.911786373460296,
+          "max_below_assumed_table_mm": 10.297358890608052
+        },
+        "right": {
+          "tip_distances_mm": [
+            18.052112855733526,
+            3.4582320277786143,
+            26.24405082222799,
+            38.34011386458821,
+            61.89810233925146
+          ],
+          "hypothesis_contact_mm": 10.75517244175607,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 234,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            54.25860808978944,
+            60.96356721017378,
+            63.02338684271569,
+            71.91174857144166,
+            47.84722049546752
+          ],
+          "hypothesis_contact_mm": 47.84722049546752,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 6.859308514870394,
+          "max_below_assumed_table_mm": 5.334814142208794
+        },
+        "right": {
+          "tip_distances_mm": [
+            41.024124142322044,
+            30.32544358914784,
+            36.97226598252075,
+            43.324821514544986,
+            62.21173065684254
+          ],
+          "hypothesis_contact_mm": 35.674783865734945,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            29.175030470751295,
+            34.73315793840347,
+            27.020800483646987,
+            2.689091079724875,
+            10.3790478832832
+          ],
+          "hypothesis_contact_mm": 2.689091079724875,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 6.952607648384941,
+          "max_below_assumed_table_mm": 10.677804918837714
+        },
+        "right": {
+          "tip_distances_mm": [
+            16.942212770871258,
+            3.985360863288093,
+            27.78665614003955,
+            35.818519331671666,
+            54.66042522085879
+          ],
+          "hypothesis_contact_mm": 10.463786817079676,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.35940998228500465,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 237,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            51.57530303930702,
+            57.37269863351489,
+            58.614235114260694,
+            67.70400638988379,
+            42.82911527566991
+          ],
+          "hypothesis_contact_mm": 42.82911527566991,
+          "vertices_inside_closed_asset_parts_gt_1mm": 21,
+          "max_component_penetration_mm": 5.1005017940200785,
+          "max_below_assumed_table_mm": 6.60378063636885
+        },
+        "right": {
+          "tip_distances_mm": [
+            37.343335371240165,
+            23.99698946010435,
+            30.96088384647929,
+            37.294004110827515,
+            55.80847482444911
+          ],
+          "hypothesis_contact_mm": 30.67016241567226,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.05682638981332,
+            38.6723434670038,
+            33.09158397407046,
+            11.148620026312537,
+            7.99829397335694
+          ],
+          "hypothesis_contact_mm": 7.99829397335694,
+          "vertices_inside_closed_asset_parts_gt_1mm": 23,
+          "max_component_penetration_mm": 6.89195062739789,
+          "max_below_assumed_table_mm": 10.671841594264292
+        },
+        "right": {
+          "tip_distances_mm": [
+            15.565973564111786,
+            4.720902979966552,
+            26.324485274924516,
+            39.27866193444028,
+            53.25433330106829
+          ],
+          "hypothesis_contact_mm": 10.143438272039168,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.4487177342515187,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 240,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            54.844978950034566,
+            63.94994269997282,
+            65.56507268717036,
+            74.34867072421615,
+            49.94234824669683
+          ],
+          "hypothesis_contact_mm": 49.94234824669683,
+          "vertices_inside_closed_asset_parts_gt_1mm": 25,
+          "max_component_penetration_mm": 6.285293218506912,
+          "max_below_assumed_table_mm": 7.165618703602328
+        },
+        "right": {
+          "tip_distances_mm": [
+            47.74248981213757,
+            37.65180733484455,
+            44.58444093306682,
+            51.24254321355016,
+            69.77330245198671
+          ],
+          "hypothesis_contact_mm": 42.69714857349106,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            29.271998496823247,
+            43.414730396670436,
+            37.278061231338654,
+            16.66918111485738,
+            8.769064153912158
+          ],
+          "hypothesis_contact_mm": 8.769064153912158,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 4.650958189116136,
+          "max_below_assumed_table_mm": 11.365914315542833
+        },
+        "right": {
+          "tip_distances_mm": [
+            17.045927111605973,
+            3.591058801673836,
+            23.779935167665183,
+            36.038371574005936,
+            49.61626669618666
+          ],
+          "hypothesis_contact_mm": 10.318492956639904,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.46441832944157463,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 243,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            51.435651483728364,
+            60.80722309983934,
+            62.7496820329438,
+            71.02942749656019,
+            46.41236812610427
+          ],
+          "hypothesis_contact_mm": 46.41236812610427,
+          "vertices_inside_closed_asset_parts_gt_1mm": 21,
+          "max_component_penetration_mm": 4.822727035566123,
+          "max_below_assumed_table_mm": 5.533421854998472
+        },
+        "right": {
+          "tip_distances_mm": [
+            37.362063970471254,
+            22.747430343060522,
+            29.885914760138867,
+            37.031004011432984,
+            55.460451918185505
+          ],
+          "hypothesis_contact_mm": 30.054747156765888,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.314635553675046,
+            43.367476561806576,
+            37.34689624734783,
+            17.398115856872725,
+            8.386274799525946
+          ],
+          "hypothesis_contact_mm": 8.386274799525946,
+          "vertices_inside_closed_asset_parts_gt_1mm": 23,
+          "max_component_penetration_mm": 4.64420748987876,
+          "max_below_assumed_table_mm": 13.76243703174962
+        },
+        "right": {
+          "tip_distances_mm": [
+            16.45503720425295,
+            4.580127926802091,
+            26.597564818769666,
+            37.73635727208646,
+            49.610697638546156
+          ],
+          "hypothesis_contact_mm": 10.51758256552752,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.4489402439226781,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 246,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            52.07213717822831,
+            67.41512604062056,
+            67.69743879594978,
+            72.11194547837566,
+            45.83940515765464
+          ],
+          "hypothesis_contact_mm": 45.83940515765464,
+          "vertices_inside_closed_asset_parts_gt_1mm": 21,
+          "max_component_penetration_mm": 4.842382792609405,
+          "max_below_assumed_table_mm": 8.656980645761813
+        },
+        "right": {
+          "tip_distances_mm": [
+            48.1594240628986,
+            36.62997207123155,
+            42.89511721161798,
+            50.963386701687,
+            69.72145920636854
+          ],
+          "hypothesis_contact_mm": 42.39469806706508,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.638645403639927,
+            40.58025269565973,
+            36.17936942968753,
+            16.3850203632923,
+            8.093803188764769
+          ],
+          "hypothesis_contact_mm": 8.093803188764769,
+          "vertices_inside_closed_asset_parts_gt_1mm": 23,
+          "max_component_penetration_mm": 4.558541745590124,
+          "max_below_assumed_table_mm": 13.158336235416277
+        },
+        "right": {
+          "tip_distances_mm": [
+            15.283006521421678,
+            3.0414858845521806,
+            24.97238369699065,
+            36.63303335577501,
+            50.04069076807581
+          ],
+          "hypothesis_contact_mm": 9.16224620298693,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.44439056110971353,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 249,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            46.13663876472482,
+            58.03925058319204,
+            58.30581989971998,
+            63.168115803523705,
+            38.23992981939963
+          ],
+          "hypothesis_contact_mm": 38.23992981939963,
+          "vertices_inside_closed_asset_parts_gt_1mm": 23,
+          "max_component_penetration_mm": 5.701450828528289,
+          "max_below_assumed_table_mm": 8.065802488929574
+        },
+        "right": {
+          "tip_distances_mm": [
+            45.55434757689458,
+            33.572407358002074,
+            39.84690250517841,
+            47.45505923623629,
+            66.14405013763734
+          ],
+          "hypothesis_contact_mm": 39.563377467448326,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            24.940400591377013,
+            34.66327830227362,
+            29.119918337056678,
+            7.735536584535891,
+            8.545803351636845
+          ],
+          "hypothesis_contact_mm": 7.735536584535891,
+          "vertices_inside_closed_asset_parts_gt_1mm": 38,
+          "max_component_penetration_mm": 5.706956152313208,
+          "max_below_assumed_table_mm": 13.242520627110649
+        },
+        "right": {
+          "tip_distances_mm": [
+            14.809464585081706,
+            3.3201843935807314,
+            25.34147684531486,
+            37.69234468517321,
+            49.84818201794308
+          ],
+          "hypothesis_contact_mm": 9.064824489331219,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.44258857508351895,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 252,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            49.04915217342481,
+            60.47920987931788,
+            59.41662004697831,
+            65.17966671599673,
+            41.69377857445452
+          ],
+          "hypothesis_contact_mm": 41.69377857445452,
+          "vertices_inside_closed_asset_parts_gt_1mm": 27,
+          "max_component_penetration_mm": 6.765928295866819,
+          "max_below_assumed_table_mm": 7.193408184041891
+        },
+        "right": {
+          "tip_distances_mm": [
+            46.64154061263507,
+            35.114262571368094,
+            40.761095004754814,
+            48.236440920190454,
+            67.05009765459288
+          ],
+          "hypothesis_contact_mm": 40.87790159200158,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.163898484109932,
+            29.957371663938304,
+            25.049807114712312,
+            1.8518989113705846,
+            10.243061750676576
+          ],
+          "hypothesis_contact_mm": 1.8518989113705846,
+          "vertices_inside_closed_asset_parts_gt_1mm": 51,
+          "max_component_penetration_mm": 6.23018043568771,
+          "max_below_assumed_table_mm": 13.523292803807028
+        },
+        "right": {
+          "tip_distances_mm": [
+            15.739073114279998,
+            2.907248505244958,
+            26.705856351035354,
+            37.67233154909921,
+            50.03385438140359
+          ],
+          "hypothesis_contact_mm": 9.323160809762477,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.727688140909987,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 255,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            50.414362058958105,
+            63.621116953399586,
+            63.05149471871431,
+            68.44093749337921,
+            43.885242964496825
+          ],
+          "hypothesis_contact_mm": 43.885242964496825,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 5.477954907514035,
+          "max_below_assumed_table_mm": 8.81058588341288
+        },
+        "right": {
+          "tip_distances_mm": [
+            36.69789861599683,
+            24.199676812905345,
+            30.15892230823207,
+            38.164776246763864,
+            56.847539516626476
+          ],
+          "hypothesis_contact_mm": 30.448787714451086,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.153219421309533,
+            33.34211596416879,
+            27.275064470437698,
+            3.885615528979365,
+            10.19634137499607
+          ],
+          "hypothesis_contact_mm": 3.885615528979365,
+          "vertices_inside_closed_asset_parts_gt_1mm": 42,
+          "max_component_penetration_mm": 5.592981996397655,
+          "max_below_assumed_table_mm": 11.092111975700314
+        },
+        "right": {
+          "tip_distances_mm": [
+            14.152554363239984,
+            2.9550551757739445,
+            23.05215326757482,
+            37.175019650294566,
+            48.41690561064373
+          ],
+          "hypothesis_contact_mm": 8.553804769506964,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.7004520290825621,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 258,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            49.703313884482434,
+            63.52521023594751,
+            62.93372246757982,
+            67.75128598168946,
+            43.11768303678313
+          ],
+          "hypothesis_contact_mm": 43.11768303678313,
+          "vertices_inside_closed_asset_parts_gt_1mm": 26,
+          "max_component_penetration_mm": 6.366013486258301,
+          "max_below_assumed_table_mm": 7.668803927279158
+        },
+        "right": {
+          "tip_distances_mm": [
+            35.85831551431212,
+            24.432255379352423,
+            30.030039832983405,
+            38.522119860146475,
+            56.70285872295659
+          ],
+          "hypothesis_contact_mm": 30.14528544683227,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.037446930248663,
+            38.3359341924049,
+            30.683401824947882,
+            10.285572655431473,
+            7.737581325009915
+          ],
+          "hypothesis_contact_mm": 7.737581325009915,
+          "vertices_inside_closed_asset_parts_gt_1mm": 29,
+          "max_component_penetration_mm": 6.2786696460701235,
+          "max_below_assumed_table_mm": 7.950775703802135
+        },
+        "right": {
+          "tip_distances_mm": [
+            15.15191953099828,
+            3.133296437518293,
+            22.4058757274289,
+            35.305652728778675,
+            45.86792463902542
+          ],
+          "hypothesis_contact_mm": 9.142607984258287,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.19484846633161795,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 261,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            48.06860515209736,
+            60.78129221415119,
+            60.52397555830207,
+            65.00322514670626,
+            39.27025333938175
+          ],
+          "hypothesis_contact_mm": 39.27025333938175,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 4.792173472526989,
+          "max_below_assumed_table_mm": 7.6275558156997105
+        },
+        "right": {
+          "tip_distances_mm": [
+            39.3939779232159,
+            29.625897094733347,
+            35.04640782279613,
+            43.51736158470965,
+            61.64113083195254
+          ],
+          "hypothesis_contact_mm": 34.50993750897462,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.204169143550185,
+            37.85478862414111,
+            30.84252488951458,
+            10.517993243641097,
+            7.260867517103819
+          ],
+          "hypothesis_contact_mm": 7.260867517103819,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 5.249216787115958,
+          "max_below_assumed_table_mm": 6.709834551845748
+        },
+        "right": {
+          "tip_distances_mm": [
+            14.905265610190648,
+            3.114803776614964,
+            24.295885523270954,
+            35.58379172498643,
+            44.53827413530299
+          ],
+          "hypothesis_contact_mm": 9.010034693402806,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.6004332430356348,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 264,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            44.410797921114835,
+            56.52942639846481,
+            54.91583605005426,
+            59.207402517802606,
+            33.89864476776108
+          ],
+          "hypothesis_contact_mm": 33.89864476776108,
+          "vertices_inside_closed_asset_parts_gt_1mm": 25,
+          "max_component_penetration_mm": 6.127752880773095,
+          "max_below_assumed_table_mm": 7.452509002554134
+        },
+        "right": {
+          "tip_distances_mm": [
+            33.375431602409435,
+            17.525035625929494,
+            22.438239372937133,
+            30.072326070919623,
+            47.49300980294119
+          ],
+          "hypothesis_contact_mm": 25.450233614169463,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.90721790203567,
+            33.92547923467883,
+            26.7106394971899,
+            6.840163295855443,
+            6.491373174525529
+          ],
+          "hypothesis_contact_mm": 6.491373174525529,
+          "vertices_inside_closed_asset_parts_gt_1mm": 29,
+          "max_component_penetration_mm": 6.568439798194343,
+          "max_below_assumed_table_mm": 4.672867196414465
+        },
+        "right": {
+          "tip_distances_mm": [
+            13.547707772993375,
+            3.172870877061977,
+            30.371990134185328,
+            34.891767971855835,
+            44.045570040132496
+          ],
+          "hypothesis_contact_mm": 8.360289325027676,
+          "vertices_inside_closed_asset_parts_gt_1mm": 1,
+          "max_component_penetration_mm": 1.076303518254019,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 267,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            44.85807706732929,
+            55.48285910834739,
+            53.522340811925524,
+            58.9957182080921,
+            34.27097644816127
+          ],
+          "hypothesis_contact_mm": 34.27097644816127,
+          "vertices_inside_closed_asset_parts_gt_1mm": 29,
+          "max_component_penetration_mm": 6.7964036050866055,
+          "max_below_assumed_table_mm": 7.038780971621083
+        },
+        "right": {
+          "tip_distances_mm": [
+            36.66204054698868,
+            22.523572897842072,
+            26.975220295761478,
+            34.02640100191487,
+            52.10075756396427
+          ],
+          "hypothesis_contact_mm": 29.592806722415375,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.005374512469178,
+            30.532136318366852,
+            23.322152288904803,
+            2.2772608833528993,
+            9.693540090381937
+          ],
+          "hypothesis_contact_mm": 2.2772608833528993,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 5.543006323077079,
+          "max_below_assumed_table_mm": 4.872025225377774
+        },
+        "right": {
+          "tip_distances_mm": [
+            13.359436600032288,
+            3.5853059897016415,
+            33.092732830588005,
+            35.75719640489939,
+            44.209702981062065
+          ],
+          "hypothesis_contact_mm": 8.472371294866965,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.7930024719083835,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 270,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            45.100606557518226,
+            56.82664576108563,
+            55.047751950283576,
+            60.982356348270706,
+            36.51996370935099
+          ],
+          "hypothesis_contact_mm": 36.51996370935099,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 5.780493666004627,
+          "max_below_assumed_table_mm": 8.22449128252925
+        },
+        "right": {
+          "tip_distances_mm": [
+            40.67188309827874,
+            28.57174263275571,
+            32.87968269137123,
+            40.27651691845368,
+            58.63902672798273
+          ],
+          "hypothesis_contact_mm": 34.62181286551723,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.63296584481056,
+            27.841859730203943,
+            19.736192441060037,
+            0.7330492462943616,
+            9.672451847506387
+          ],
+          "hypothesis_contact_mm": 0.7330492462943616,
+          "vertices_inside_closed_asset_parts_gt_1mm": 41,
+          "max_component_penetration_mm": 6.938594760498135,
+          "max_below_assumed_table_mm": 5.193317635644346
+        },
+        "right": {
+          "tip_distances_mm": [
+            13.240413895339238,
+            3.5257714584950373,
+            28.92164497299759,
+            37.00102356411988,
+            43.98760372086006
+          ],
+          "hypothesis_contact_mm": 8.383092676917137,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.7157341493597487,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 273,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            43.54311885720277,
+            55.448979347280186,
+            52.84025413634489,
+            58.766297639743925,
+            33.50529034394437
+          ],
+          "hypothesis_contact_mm": 33.50529034394437,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 6.892943151597401,
+          "max_below_assumed_table_mm": 6.618702489243872
+        },
+        "right": {
+          "tip_distances_mm": [
+            31.32319496200441,
+            17.077533635084986,
+            22.950639142226485,
+            30.020805002678447,
+            46.7689346284251
+          ],
+          "hypothesis_contact_mm": 24.2003642985447,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.093416350177915,
+            26.450872444520027,
+            18.405925353711318,
+            0.24230569004587074,
+            6.582576047625179
+          ],
+          "hypothesis_contact_mm": 0.24230569004587074,
+          "vertices_inside_closed_asset_parts_gt_1mm": 52,
+          "max_component_penetration_mm": 6.352079094876979,
+          "max_below_assumed_table_mm": 4.573986301202121
+        },
+        "right": {
+          "tip_distances_mm": [
+            11.820466633870112,
+            4.434202072065674,
+            29.246138983688745,
+            37.08478109796524,
+            44.13159631896838
+          ],
+          "hypothesis_contact_mm": 8.127334352967893,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.23355972712888276,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 276,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            44.78864052551696,
+            57.965910165732836,
+            55.62030047254198,
+            60.79588727607098,
+            35.732349528687095
+          ],
+          "hypothesis_contact_mm": 35.732349528687095,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 5.209432395867938,
+          "max_below_assumed_table_mm": 6.558999484197997
+        },
+        "right": {
+          "tip_distances_mm": [
+            33.769827493903115,
+            20.362305720110047,
+            26.17520994052484,
+            33.373625990482076,
+            50.360521103435964
+          ],
+          "hypothesis_contact_mm": 27.066066607006583,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.752390995061994,
+            27.72660272866749,
+            19.544055073689023,
+            0.11032055509399886,
+            9.317691957873249
+          ],
+          "hypothesis_contact_mm": 0.11032055509399886,
+          "vertices_inside_closed_asset_parts_gt_1mm": 46,
+          "max_component_penetration_mm": 6.446523019754507,
+          "max_below_assumed_table_mm": 3.8278368366436304
+        },
+        "right": {
+          "tip_distances_mm": [
+            12.215203760232152,
+            4.976353698059702,
+            34.59016150867334,
+            38.006762501670316,
+            45.405174201973125
+          ],
+          "hypothesis_contact_mm": 8.595778729145927,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.46750895621880917,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 279,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            47.302082116419676,
+            61.19043830607959,
+            58.324871203418404,
+            63.00196734002562,
+            37.557777266578086
+          ],
+          "hypothesis_contact_mm": 37.557777266578086,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 4.8898354384280704,
+          "max_below_assumed_table_mm": 7.800878317788112
+        },
+        "right": {
+          "tip_distances_mm": [
+            35.809514111488014,
+            19.026091155346258,
+            25.877039430468432,
+            33.45480293280757,
+            51.110564179084776
+          ],
+          "hypothesis_contact_mm": 27.417802633417136,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.28888889539184,
+            28.751960661838783,
+            20.11396829688276,
+            0.5022431491142965,
+            12.198216588424714
+          ],
+          "hypothesis_contact_mm": 0.5022431491142965,
+          "vertices_inside_closed_asset_parts_gt_1mm": 42,
+          "max_component_penetration_mm": 6.40409400291546,
+          "max_below_assumed_table_mm": 6.151344193191383
+        },
+        "right": {
+          "tip_distances_mm": [
+            13.306138796783108,
+            5.605716352869,
+            41.96090447631656,
+            41.774233148543225,
+            47.851301937228904
+          ],
+          "hypothesis_contact_mm": 9.455927574826054,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.41898105642567857,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 282,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            45.56060875383585,
+            55.668954383559395,
+            53.569959578055716,
+            59.75196267651239,
+            35.59419969630225
+          ],
+          "hypothesis_contact_mm": 35.59419969630225,
+          "vertices_inside_closed_asset_parts_gt_1mm": 23,
+          "max_component_penetration_mm": 5.632926024723599,
+          "max_below_assumed_table_mm": 6.884831565522539
+        },
+        "right": {
+          "tip_distances_mm": [
+            40.95746885341794,
+            25.173543320274597,
+            31.825390905333776,
+            39.594414339996064,
+            57.37484454841004
+          ],
+          "hypothesis_contact_mm": 33.06550608684628,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.7859541800021,
+            29.47570863030436,
+            20.73901277395088,
+            0.5170485933044557,
+            12.315476377536765
+          ],
+          "hypothesis_contact_mm": 0.5170485933044557,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 6.444043181667786,
+          "max_below_assumed_table_mm": 6.334754152886591
+        },
+        "right": {
+          "tip_distances_mm": [
+            14.103307049259845,
+            6.330339405951562,
+            44.07844814969753,
+            45.221707255568546,
+            48.17626722680053
+          ],
+          "hypothesis_contact_mm": 10.216823227605703,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.4933924229130987,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 285,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            45.48442683183722,
+            54.84330563169151,
+            53.160439366279654,
+            59.798658606912554,
+            38.01838608546851
+          ],
+          "hypothesis_contact_mm": 38.01838608546851,
+          "vertices_inside_closed_asset_parts_gt_1mm": 25,
+          "max_component_penetration_mm": 6.376048210878671,
+          "max_below_assumed_table_mm": 5.783359135937138
+        },
+        "right": {
+          "tip_distances_mm": [
+            50.79892860907939,
+            34.799474151063485,
+            41.432294792174446,
+            48.769882483087365,
+            67.23554233193768
+          ],
+          "hypothesis_contact_mm": 42.799201380071445,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.94597138288653,
+            27.927515319571075,
+            21.033295757634235,
+            0.9148598548106947,
+            14.262570297614177
+          ],
+          "hypothesis_contact_mm": 0.9148598548106947,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 5.679999111203003,
+          "max_below_assumed_table_mm": 8.054031720885549
+        },
+        "right": {
+          "tip_distances_mm": [
+            14.11014638392477,
+            8.505335351286387,
+            37.635321324778275,
+            40.31360685890116,
+            47.30844723942089
+          ],
+          "hypothesis_contact_mm": 11.307740867605578,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.4561156943530193,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 288,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            42.82268666308559,
+            54.72952408528659,
+            54.300803518553785,
+            60.57449114353343,
+            39.77486288939628
+          ],
+          "hypothesis_contact_mm": 39.77486288939628,
+          "vertices_inside_closed_asset_parts_gt_1mm": 27,
+          "max_component_penetration_mm": 6.569165698803292,
+          "max_below_assumed_table_mm": 7.8280451120789625
+        },
+        "right": {
+          "tip_distances_mm": [
+            35.5426836114106,
+            16.69685381982531,
+            15.142420497801416,
+            17.989820582646768,
+            35.03030040699409
+          ],
+          "hypothesis_contact_mm": 26.119768715617955,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.09848874155857,
+            27.691906526029037,
+            21.08347531429035,
+            0.2845848308019522,
+            16.573100998301673
+          ],
+          "hypothesis_contact_mm": 0.2845848308019522,
+          "vertices_inside_closed_asset_parts_gt_1mm": 43,
+          "max_component_penetration_mm": 6.073363813195669,
+          "max_below_assumed_table_mm": 11.794158637920187
+        },
+        "right": {
+          "tip_distances_mm": [
+            16.722042098628478,
+            18.026584925120336,
+            23.521180478828324,
+            35.723542324977565,
+            44.05874342975792
+          ],
+          "hypothesis_contact_mm": 17.374313511874405,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.3202977117048756,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 291,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            39.91496656061506,
+            51.201300370010124,
+            50.55949356580545,
+            57.20462328984972,
+            38.2483545598649
+          ],
+          "hypothesis_contact_mm": 38.2483545598649,
+          "vertices_inside_closed_asset_parts_gt_1mm": 23,
+          "max_component_penetration_mm": 6.439854537961794,
+          "max_below_assumed_table_mm": 5.778054659999602
+        },
+        "right": {
+          "tip_distances_mm": [
+            34.81716072069096,
+            16.070054125883296,
+            10.207675709872207,
+            11.933857588184456,
+            30.309803082668406
+          ],
+          "hypothesis_contact_mm": 25.443607423287126,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            24.58079696414238,
+            27.164915203478703,
+            20.672422210256517,
+            0.09479747032448048,
+            16.121079359376832
+          ],
+          "hypothesis_contact_mm": 0.09479747032448048,
+          "vertices_inside_closed_asset_parts_gt_1mm": 46,
+          "max_component_penetration_mm": 6.934144066777251,
+          "max_below_assumed_table_mm": 12.606832707159871
+        },
+        "right": {
+          "tip_distances_mm": [
+            21.875791448537324,
+            8.524687191300128,
+            17.705285323682258,
+            32.235867212472485,
+            38.55911727089828
+          ],
+          "hypothesis_contact_mm": 15.200239319918726,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 294,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            36.099927195048124,
+            50.02103186735022,
+            48.17657264510593,
+            53.85904579251859,
+            35.13834755188244
+          ],
+          "hypothesis_contact_mm": 35.13834755188244,
+          "vertices_inside_closed_asset_parts_gt_1mm": 20,
+          "max_component_penetration_mm": 5.21039239027757,
+          "max_below_assumed_table_mm": 5.600307968973511
+        },
+        "right": {
+          "tip_distances_mm": [
+            50.84519121776028,
+            28.411190747088856,
+            28.54009409280121,
+            35.79868275485689,
+            55.79569113672948
+          ],
+          "hypothesis_contact_mm": 39.62819098242456,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.407012423775036,
+            25.847271384440972,
+            21.26106737395361,
+            1.0865937804880754,
+            17.123634912933483
+          ],
+          "hypothesis_contact_mm": 1.0865937804880754,
+          "vertices_inside_closed_asset_parts_gt_1mm": 47,
+          "max_component_penetration_mm": 6.286038583606466,
+          "max_below_assumed_table_mm": 15.907041935594405
+        },
+        "right": {
+          "tip_distances_mm": [
+            22.92778389485719,
+            0.8553128896056927,
+            8.03633703331666,
+            23.389534783397,
+            33.355366042353474
+          ],
+          "hypothesis_contact_mm": 11.89154839223144,
+          "vertices_inside_closed_asset_parts_gt_1mm": 1,
+          "max_component_penetration_mm": 2.162193209019856,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 297,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            32.4217602042301,
+            43.63584965442402,
+            42.401963800986785,
+            49.391990589115046,
+            35.03601656769467
+          ],
+          "hypothesis_contact_mm": 32.4217602042301,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 5.804126838036354,
+          "max_below_assumed_table_mm": 6.852650894563786
+        },
+        "right": {
+          "tip_distances_mm": [
+            44.051592822752106,
+            23.116630180562286,
+            19.63817538150944,
+            27.7741643557528,
+            44.22093608917371
+          ],
+          "hypothesis_contact_mm": 33.5841115016572,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.864951272616977,
+            24.92639722077059,
+            21.392987451492434,
+            1.69347956417268,
+            16.948255750837227
+          ],
+          "hypothesis_contact_mm": 1.69347956417268,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 6.463842748197834,
+          "max_below_assumed_table_mm": 15.66151424201309
+        },
+        "right": {
+          "tip_distances_mm": [
+            17.2500177857304,
+            1.2428803203502832,
+            9.033648425573256,
+            21.56951372714966,
+            31.89223387790077
+          ],
+          "hypothesis_contact_mm": 9.246449053040342,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.18830581714640968,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 300,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            33.90349884322853,
+            46.80194955383846,
+            44.42418838965172,
+            52.711347826173075,
+            36.830864505769306
+          ],
+          "hypothesis_contact_mm": 33.90349884322853,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 5.5931861160370735,
+          "max_below_assumed_table_mm": 8.404122182023174
+        },
+        "right": {
+          "tip_distances_mm": [
+            44.18304698371044,
+            23.768496715952313,
+            22.083998550305505,
+            27.80389924788194,
+            44.695122155306954
+          ],
+          "hypothesis_contact_mm": 33.97577184983138,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.430009304368944,
+            26.794798919368898,
+            22.11236954462177,
+            1.4622091233094603,
+            15.723590892066166
+          ],
+          "hypothesis_contact_mm": 1.4622091233094603,
+          "vertices_inside_closed_asset_parts_gt_1mm": 49,
+          "max_component_penetration_mm": 6.629122992434464,
+          "max_below_assumed_table_mm": 17.24011368346051
+        },
+        "right": {
+          "tip_distances_mm": [
+            12.406569689789647,
+            2.0591946640173417,
+            5.885690001692782,
+            20.272817871838882,
+            32.54826297850007
+          ],
+          "hypothesis_contact_mm": 7.232882176903494,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 303,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            34.69341757724162,
+            50.463500073262864,
+            49.496592739446875,
+            57.43226020276337,
+            38.02015790392854
+          ],
+          "hypothesis_contact_mm": 34.69341757724162,
+          "vertices_inside_closed_asset_parts_gt_1mm": 26,
+          "max_component_penetration_mm": 5.056547440946976,
+          "max_below_assumed_table_mm": 10.05256103801494
+        },
+        "right": {
+          "tip_distances_mm": [
+            45.61144496263209,
+            18.044019169149305,
+            15.527843600894906,
+            22.20283908474346,
+            37.129783775293305
+          ],
+          "hypothesis_contact_mm": 31.8277320658907,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.35394499777537075,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            25.930995870530126,
+            27.948182001059934,
+            22.972665973409708,
+            1.185169892682315,
+            14.52338816556653
+          ],
+          "hypothesis_contact_mm": 1.185169892682315,
+          "vertices_inside_closed_asset_parts_gt_1mm": 47,
+          "max_component_penetration_mm": 6.400018865322839,
+          "max_below_assumed_table_mm": 16.053669642004166
+        },
+        "right": {
+          "tip_distances_mm": [
+            16.223134811230942,
+            2.3117789163829867,
+            3.6721494426356758,
+            17.8173878690401,
+            31.00214664849424
+          ],
+          "hypothesis_contact_mm": 9.267456863806963,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 306,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            30.840351682005508,
+            46.50403760464076,
+            45.623929428007926,
+            52.58714480160531,
+            35.642157348659396
+          ],
+          "hypothesis_contact_mm": 30.840351682005508,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 6.331251812844715,
+          "max_below_assumed_table_mm": 7.737189939994893
+        },
+        "right": {
+          "tip_distances_mm": [
+            46.84234063431821,
+            17.317172269062766,
+            13.552525167926163,
+            20.35678167270794,
+            35.41663944352284
+          ],
+          "hypothesis_contact_mm": 32.07975645169049,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.34978878117990525,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.721888905029516,
+            28.254301975235137,
+            22.74531225748101,
+            0.8024021970535106,
+            14.975196964038453
+          ],
+          "hypothesis_contact_mm": 0.8024021970535106,
+          "vertices_inside_closed_asset_parts_gt_1mm": 48,
+          "max_component_penetration_mm": 6.844247981669973,
+          "max_below_assumed_table_mm": 15.5306068660193
+        },
+        "right": {
+          "tip_distances_mm": [
+            16.79300474439511,
+            3.547769894016133,
+            1.8433522876431978,
+            15.959132844644195,
+            28.824254367166404
+          ],
+          "hypothesis_contact_mm": 10.17038731920562,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.5225256639194561,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 309,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            32.464708438546495,
+            47.637984754689775,
+            47.95450024550665,
+            54.17109809709168,
+            34.72887264978899
+          ],
+          "hypothesis_contact_mm": 32.464708438546495,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 5.4771508085319445,
+          "max_below_assumed_table_mm": 7.391110056741396
+        },
+        "right": {
+          "tip_distances_mm": [
+            40.99989753532322,
+            12.965855870920382,
+            9.112003067440593,
+            16.573127341559907,
+            30.705390417931728
+          ],
+          "hypothesis_contact_mm": 26.982876703121804,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.4191580938414255,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.38444785886007,
+            26.09850527784108,
+            20.855653097541083,
+            0.6231412874509441,
+            15.772558872652345
+          ],
+          "hypothesis_contact_mm": 0.6231412874509441,
+          "vertices_inside_closed_asset_parts_gt_1mm": 46,
+          "max_component_penetration_mm": 6.836605440864541,
+          "max_below_assumed_table_mm": 15.539593148048509
+        },
+        "right": {
+          "tip_distances_mm": [
+            14.93491001836977,
+            4.717870170754851,
+            0.11825281038922231,
+            15.914951246001525,
+            28.474500200014145
+          ],
+          "hypothesis_contact_mm": 9.82639009456231,
+          "vertices_inside_closed_asset_parts_gt_1mm": 1,
+          "max_component_penetration_mm": 1.0295654917954489,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 312,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            39.55282937215999,
+            58.32607371769819,
+            59.086109087044036,
+            62.45326731227302,
+            35.895784232002455
+          ],
+          "hypothesis_contact_mm": 35.895784232002455,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 5.000204995660291,
+          "max_below_assumed_table_mm": 8.552960309155422
+        },
+        "right": {
+          "tip_distances_mm": [
+            45.199959637459806,
+            18.07467481925575,
+            15.222163688991385,
+            22.92382684681408,
+            40.07743131102054
+          ],
+          "hypothesis_contact_mm": 31.637317228357777,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.1344816110509,
+            27.403679861559873,
+            21.013343230516053,
+            1.4851557458306475,
+            12.827665243958602
+          ],
+          "hypothesis_contact_mm": 1.4851557458306475,
+          "vertices_inside_closed_asset_parts_gt_1mm": 42,
+          "max_component_penetration_mm": 6.45129883891804,
+          "max_below_assumed_table_mm": 11.840564772791689
+        },
+        "right": {
+          "tip_distances_mm": [
+            13.44833255090644,
+            8.060026553751197,
+            0.05994941531551037,
+            20.670654283157617,
+            31.171730926019404
+          ],
+          "hypothesis_contact_mm": 10.754179552328818,
+          "vertices_inside_closed_asset_parts_gt_1mm": 2,
+          "max_component_penetration_mm": 3.1628971710424905,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 315,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            35.66258370743088,
+            49.58548588873349,
+            47.903388865904304,
+            53.23108439296058,
+            28.190270979789066
+          ],
+          "hypothesis_contact_mm": 28.190270979789066,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 5.9216435069148465,
+          "max_below_assumed_table_mm": 7.0250811291075745
+        },
+        "right": {
+          "tip_distances_mm": [
+            24.692902097150682,
+            13.269022621557985,
+            8.137838579669898,
+            4.988410959482706,
+            21.970084521794774
+          ],
+          "hypothesis_contact_mm": 18.980962359354336,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.773953006123662,
+            31.101547502446344,
+            24.946292302864713,
+            5.121740645062158,
+            10.107560370357191
+          ],
+          "hypothesis_contact_mm": 5.121740645062158,
+          "vertices_inside_closed_asset_parts_gt_1mm": 35,
+          "max_component_penetration_mm": 6.771543605411951,
+          "max_below_assumed_table_mm": 9.513159709570035
+        },
+        "right": {
+          "tip_distances_mm": [
+            1.3775399789817286,
+            7.341446929295894,
+            9.585825731321282,
+            19.042818348671176,
+            24.342386610669642
+          ],
+          "hypothesis_contact_mm": 4.3594934541388115,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.44616696667307326,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 318,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            40.64605211173682,
+            56.71069038134127,
+            55.296312552677826,
+            60.31437326640025,
+            31.548647322113933
+          ],
+          "hypothesis_contact_mm": 31.548647322113933,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 4.917706243153275,
+          "max_below_assumed_table_mm": 9.070900581332308
+        },
+        "right": {
+          "tip_distances_mm": [
+            24.867247439187576,
+            13.429711158413792,
+            8.891494096364989,
+            6.110354102951538,
+            23.924428729857887
+          ],
+          "hypothesis_contact_mm": 19.148479298800684,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            25.350707345103828,
+            37.77694212514705,
+            32.806323616617085,
+            15.54589275858529,
+            3.9309856784709885
+          ],
+          "hypothesis_contact_mm": 3.9309856784709885,
+          "vertices_inside_closed_asset_parts_gt_1mm": 43,
+          "max_component_penetration_mm": 6.601010642143251,
+          "max_below_assumed_table_mm": 9.159359768315264
+        },
+        "right": {
+          "tip_distances_mm": [
+            0.005954527267577308,
+            8.024213579648391,
+            8.7196412238398,
+            22.64742743438793,
+            33.61216797631057
+          ],
+          "hypothesis_contact_mm": 4.015084053457984,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.3108437384996124,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 321,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            38.84900810860995,
+            56.67669672039253,
+            53.803772282255736,
+            57.25653270894466,
+            28.792620631237025
+          ],
+          "hypothesis_contact_mm": 28.792620631237025,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 5.0253070702159715,
+          "max_below_assumed_table_mm": 8.388642610465707
+        },
+        "right": {
+          "tip_distances_mm": [
+            29.42836575332334,
+            14.920075768312833,
+            10.988087984186153,
+            12.853734312831698,
+            32.53439255011188
+          ],
+          "hypothesis_contact_mm": 22.174220760818088,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            23.837136982533657,
+            38.188852595487916,
+            32.816988584107015,
+            16.41440312050492,
+            6.429044479253909
+          ],
+          "hypothesis_contact_mm": 6.429044479253909,
+          "vertices_inside_closed_asset_parts_gt_1mm": 39,
+          "max_component_penetration_mm": 6.448876466866411,
+          "max_below_assumed_table_mm": 10.989374716269623
+        },
+        "right": {
+          "tip_distances_mm": [
+            0.664749451236403,
+            6.829192556760187,
+            10.525362531504207,
+            24.641086285498368,
+            35.778716898453474
+          ],
+          "hypothesis_contact_mm": 3.7469710039982953,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.025561012931756957,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 324,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            45.02650069887,
+            63.656955489512946,
+            61.01432234816804,
+            64.19117509581658,
+            34.7338116914022
+          ],
+          "hypothesis_contact_mm": 34.7338116914022,
+          "vertices_inside_closed_asset_parts_gt_1mm": 22,
+          "max_component_penetration_mm": 4.467020281184351,
+          "max_below_assumed_table_mm": 8.879469384837579
+        },
+        "right": {
+          "tip_distances_mm": [
+            32.66265962314727,
+            13.529085654549299,
+            11.919515625328154,
+            16.07145962640419,
+            36.96260350068496
+          ],
+          "hypothesis_contact_mm": 23.095872638848288,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            23.25004140479052,
+            30.624494388175954,
+            22.84340837832146,
+            6.3819912721622245,
+            0.5938472447192918
+          ],
+          "hypothesis_contact_mm": 0.5938472447192918,
+          "vertices_inside_closed_asset_parts_gt_1mm": 73,
+          "max_component_penetration_mm": 6.8971404570217825,
+          "max_below_assumed_table_mm": 11.689749224688406
+        },
+        "right": {
+          "tip_distances_mm": [
+            0.46079553254213657,
+            8.088157437505474,
+            13.096184056874787,
+            21.324891468051497,
+            33.40472238372528
+          ],
+          "hypothesis_contact_mm": 4.274476485023806,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.4392011343140382,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 327,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            40.75840452772993,
+            42.989925729459834,
+            30.92260884453978,
+            37.89371548103517,
+            27.45507024591142
+          ],
+          "hypothesis_contact_mm": 27.45507024591142,
+          "vertices_inside_closed_asset_parts_gt_1mm": 18,
+          "max_component_penetration_mm": 6.503359329473018,
+          "max_below_assumed_table_mm": 5.397735122957409
+        },
+        "right": {
+          "tip_distances_mm": [
+            37.025371571388426,
+            16.246180112086716,
+            17.619614019619956,
+            25.28514908944394,
+            48.02452648997098
+          ],
+          "hypothesis_contact_mm": 26.63577584173757,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            23.941922842125525,
+            27.013440713649175,
+            17.726536911262617,
+            0.13910582602798532,
+            11.231105377201064
+          ],
+          "hypothesis_contact_mm": 0.13910582602798532,
+          "vertices_inside_closed_asset_parts_gt_1mm": 42,
+          "max_component_penetration_mm": 6.729828550211314,
+          "max_below_assumed_table_mm": 13.789507894165261
+        },
+        "right": {
+          "tip_distances_mm": [
+            2.183835614029639,
+            3.8337221022527284,
+            10.83116640967204,
+            16.502107980196335,
+            32.23153705797133
+          ],
+          "hypothesis_contact_mm": 3.008778858141184,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.3827911271070031,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 330,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            40.46130608918269,
+            34.68604760269051,
+            21.730374848181373,
+            30.192586877504,
+            32.40901933800662
+          ],
+          "hypothesis_contact_mm": 21.730374848181373,
+          "vertices_inside_closed_asset_parts_gt_1mm": 18,
+          "max_component_penetration_mm": 5.44575426864288,
+          "max_below_assumed_table_mm": 3.8434429809463824
+        },
+        "right": {
+          "tip_distances_mm": [
+            56.102417930383496,
+            34.38469897106849,
+            37.08784914609676,
+            46.36495262515428,
+            70.41305352791903
+          ],
+          "hypothesis_contact_mm": 45.243558450725985,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.19825754219864,
+            26.334480667083007,
+            18.294698812175398,
+            1.5551104176261232,
+            17.2618700552153
+          ],
+          "hypothesis_contact_mm": 1.5551104176261232,
+          "vertices_inside_closed_asset_parts_gt_1mm": 47,
+          "max_component_penetration_mm": 6.861958135974252,
+          "max_below_assumed_table_mm": 13.867786288998762
+        },
+        "right": {
+          "tip_distances_mm": [
+            2.9584152491858746,
+            5.465423235512436,
+            11.6417118424565,
+            17.627208855409343,
+            33.828817683050005
+          ],
+          "hypothesis_contact_mm": 4.211919242349155,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.09377168728434303,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 333,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            44.222332025589374,
+            39.923990296492796,
+            27.516075660352598,
+            36.810091019356385,
+            34.964666089318165
+          ],
+          "hypothesis_contact_mm": 27.516075660352598,
+          "vertices_inside_closed_asset_parts_gt_1mm": 27,
+          "max_component_penetration_mm": 6.7463316797785655,
+          "max_below_assumed_table_mm": 5.001866051398421
+        },
+        "right": {
+          "tip_distances_mm": [
+            26.7960397103162,
+            6.584712570111574,
+            9.014527404414142,
+            15.544645023409997,
+            38.89017791361736
+          ],
+          "hypothesis_contact_mm": 16.69037614021389,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.55665259860192,
+            27.258508792175366,
+            18.768269842350723,
+            0.6480983308128068,
+            15.521043411795551
+          ],
+          "hypothesis_contact_mm": 0.6480983308128068,
+          "vertices_inside_closed_asset_parts_gt_1mm": 42,
+          "max_component_penetration_mm": 6.697005961949132,
+          "max_below_assumed_table_mm": 15.94595766277812
+        },
+        "right": {
+          "tip_distances_mm": [
+            4.5693911144002195,
+            7.060109654867904,
+            15.173787161504153,
+            21.3228022428229,
+            34.9789085097399
+          ],
+          "hypothesis_contact_mm": 5.814750384634062,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 336,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            41.70730077449091,
+            38.68023754879803,
+            27.998658536661686,
+            36.735629223780414,
+            32.965923503195555
+          ],
+          "hypothesis_contact_mm": 27.998658536661686,
+          "vertices_inside_closed_asset_parts_gt_1mm": 26,
+          "max_component_penetration_mm": 5.341442220357151,
+          "max_below_assumed_table_mm": 5.994022362770885
+        },
+        "right": {
+          "tip_distances_mm": [
+            45.166548379428576,
+            21.82749356270198,
+            26.214170074608784,
+            37.194390399692374,
+            60.471276143830835
+          ],
+          "hypothesis_contact_mm": 33.49702097106528,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.96446279879159,
+            26.624500759804594,
+            18.896615900917347,
+            0.7755303247566341,
+            17.053234414928806
+          ],
+          "hypothesis_contact_mm": 0.7755303247566341,
+          "vertices_inside_closed_asset_parts_gt_1mm": 48,
+          "max_component_penetration_mm": 6.566861434876145,
+          "max_below_assumed_table_mm": 18.43377010757273
+        },
+        "right": {
+          "tip_distances_mm": [
+            2.9742761348467988,
+            6.215665013997553,
+            12.428101236600682,
+            17.21274983306336,
+            36.75482767989422
+          ],
+          "hypothesis_contact_mm": 4.594970574422176,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.5002467196503996,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 339,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            43.15326784890822,
+            45.573868578399015,
+            36.565354073685185,
+            45.174316724504344,
+            35.75014974403385
+          ],
+          "hypothesis_contact_mm": 35.75014974403385,
+          "vertices_inside_closed_asset_parts_gt_1mm": 30,
+          "max_component_penetration_mm": 6.911266096291502,
+          "max_below_assumed_table_mm": 6.327465696026547
+        },
+        "right": {
+          "tip_distances_mm": [
+            44.31144222809533,
+            21.333577340824995,
+            27.122202424298802,
+            38.686223892717095,
+            61.38636744919205
+          ],
+          "hypothesis_contact_mm": 32.822509784460166,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            28.369680059126487,
+            27.958246444885695,
+            20.955274836201294,
+            0.6702883329403404,
+            16.258295124126768
+          ],
+          "hypothesis_contact_mm": 0.6702883329403404,
+          "vertices_inside_closed_asset_parts_gt_1mm": 49,
+          "max_component_penetration_mm": 6.743061208067925,
+          "max_below_assumed_table_mm": 19.846366997501168
+        },
+        "right": {
+          "tip_distances_mm": [
+            3.1060132491122108,
+            7.150999657262376,
+            14.729361787445699,
+            23.89581406402107,
+            42.22920464276896
+          ],
+          "hypothesis_contact_mm": 5.128506453187293,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.31030021187935725,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 342,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            41.48232560627316,
+            46.55866211877365,
+            37.425935015652676,
+            45.224812349264205,
+            32.77339386777818
+          ],
+          "hypothesis_contact_mm": 32.77339386777818,
+          "vertices_inside_closed_asset_parts_gt_1mm": 33,
+          "max_component_penetration_mm": 6.225769418648568,
+          "max_below_assumed_table_mm": 7.286902286864308
+        },
+        "right": {
+          "tip_distances_mm": [
+            49.10019305828198,
+            25.696407660236247,
+            31.05353706409508,
+            43.2696578279386,
+            64.86764088899328
+          ],
+          "hypothesis_contact_mm": 37.39830035925912,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.961732116728786,
+            26.46086431901313,
+            19.53601042413727,
+            0.1511942972429777,
+            16.7194688238059
+          ],
+          "hypothesis_contact_mm": 0.1511942972429777,
+          "vertices_inside_closed_asset_parts_gt_1mm": 50,
+          "max_component_penetration_mm": 6.755105184277136,
+          "max_below_assumed_table_mm": 19.181577190586633
+        },
+        "right": {
+          "tip_distances_mm": [
+            5.181101489708085,
+            4.870173151150455,
+            11.964796027456918,
+            32.23696753638413,
+            44.942360002236775
+          ],
+          "hypothesis_contact_mm": 5.0256373204292695,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.30367891640999384,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 345,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            38.72002417940835,
+            38.53270396050381,
+            30.58917470656615,
+            39.15915671684123,
+            34.91771783061563
+          ],
+          "hypothesis_contact_mm": 30.58917470656615,
+          "vertices_inside_closed_asset_parts_gt_1mm": 29,
+          "max_component_penetration_mm": 6.90547219811202,
+          "max_below_assumed_table_mm": 6.084991646932034
+        },
+        "right": {
+          "tip_distances_mm": [
+            45.73322209159276,
+            21.46431432712609,
+            26.46505528106695,
+            37.444350566173,
+            59.984805572464325
+          ],
+          "hypothesis_contact_mm": 33.59876820935942,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.982477224375863,
+            23.08303725025346,
+            16.365108941626275,
+            0.9462115356314218,
+            16.66577274445054
+          ],
+          "hypothesis_contact_mm": 0.9462115356314218,
+          "vertices_inside_closed_asset_parts_gt_1mm": 50,
+          "max_component_penetration_mm": 6.306733816204424,
+          "max_below_assumed_table_mm": 19.520947294418473
+        },
+        "right": {
+          "tip_distances_mm": [
+            6.474193165511577,
+            5.621313234743608,
+            15.835201094386006,
+            34.78426923568995,
+            45.49533051501981
+          ],
+          "hypothesis_contact_mm": 6.047753200127593,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 348,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            39.38392039596243,
+            36.36358103225984,
+            27.28464603144117,
+            36.61949539295429,
+            35.71589354944709
+          ],
+          "hypothesis_contact_mm": 27.28464603144117,
+          "vertices_inside_closed_asset_parts_gt_1mm": 30,
+          "max_component_penetration_mm": 6.8928045093699355,
+          "max_below_assumed_table_mm": 6.24805308007996
+        },
+        "right": {
+          "tip_distances_mm": [
+            67.85483987939718,
+            44.342948719961456,
+            47.65126827665371,
+            59.34571577734939,
+            81.99739756155314
+          ],
+          "hypothesis_contact_mm": 56.09889429967932,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            27.885002524195816,
+            22.645879328333827,
+            15.171331676505654,
+            2.4115347592702148,
+            16.77266453563076
+          ],
+          "hypothesis_contact_mm": 2.4115347592702148,
+          "vertices_inside_closed_asset_parts_gt_1mm": 49,
+          "max_component_penetration_mm": 6.713534804676363,
+          "max_below_assumed_table_mm": 20.572067697587766
+        },
+        "right": {
+          "tip_distances_mm": [
+            9.467278985296494,
+            4.696131941595337,
+            12.679685600453995,
+            29.92816039095251,
+            40.733969257610426
+          ],
+          "hypothesis_contact_mm": 7.081705463445915,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 351,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            38.60361471843076,
+            35.70653336270402,
+            26.170949747669173,
+            35.623907668037084,
+            36.38083340671225
+          ],
+          "hypothesis_contact_mm": 26.170949747669173,
+          "vertices_inside_closed_asset_parts_gt_1mm": 28,
+          "max_component_penetration_mm": 6.829962832425819,
+          "max_below_assumed_table_mm": 6.483868234915424
+        },
+        "right": {
+          "tip_distances_mm": [
+            53.46391762491697,
+            30.172931790115292,
+            33.95784692086474,
+            45.29778707869496,
+            67.94277866673211
+          ],
+          "hypothesis_contact_mm": 41.81842470751613,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.070696755645898,
+            24.228391077402698,
+            16.823479734359687,
+            2.1489877833092037,
+            16.79767620662229
+          ],
+          "hypothesis_contact_mm": 2.1489877833092037,
+          "vertices_inside_closed_asset_parts_gt_1mm": 50,
+          "max_component_penetration_mm": 6.394779880699502,
+          "max_below_assumed_table_mm": 19.2653887303884
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.780212168127134,
+            4.900152447059618,
+            14.636255738458763,
+            24.77125414672996,
+            38.22348713750958
+          ],
+          "hypothesis_contact_mm": 6.840182307593376,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 354,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            36.16723218005474,
+            34.52984541889432,
+            23.98657402731591,
+            32.74944140791856,
+            34.654868267740824
+          ],
+          "hypothesis_contact_mm": 23.98657402731591,
+          "vertices_inside_closed_asset_parts_gt_1mm": 18,
+          "max_component_penetration_mm": 6.821802436541209,
+          "max_below_assumed_table_mm": 5.544795487488208
+        },
+        "right": {
+          "tip_distances_mm": [
+            66.37320463907436,
+            43.422620290727224,
+            46.47618541033812,
+            58.111674624615155,
+            80.19656969202246
+          ],
+          "hypothesis_contact_mm": 54.89791246490079,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            24.620748574818375,
+            24.211767035235233,
+            17.35242072365237,
+            1.6608040027684237,
+            16.404511927901215
+          ],
+          "hypothesis_contact_mm": 1.6608040027684237,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 6.318973663725318,
+          "max_below_assumed_table_mm": 19.054040645921617
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.5314879359427245,
+            3.3000178800038587,
+            12.661396687594332,
+            25.9821213731113,
+            39.330383635831495
+          ],
+          "hypothesis_contact_mm": 5.415752907973292,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 357,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            34.65636118082417,
+            34.32452829981362,
+            23.697033283207364,
+            32.37224730051122,
+            33.89597600152951
+          ],
+          "hypothesis_contact_mm": 23.697033283207364,
+          "vertices_inside_closed_asset_parts_gt_1mm": 18,
+          "max_component_penetration_mm": 6.387410523188181,
+          "max_below_assumed_table_mm": 5.6198778665797615
+        },
+        "right": {
+          "tip_distances_mm": [
+            72.59322942552073,
+            49.903020707259586,
+            53.21771405148393,
+            64.57169827179138,
+            87.03583376170927
+          ],
+          "hypothesis_contact_mm": 61.24812506639016,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            24.37229940413834,
+            21.418688202256316,
+            13.804805290960422,
+            3.0800790109273097,
+            16.52262234137321
+          ],
+          "hypothesis_contact_mm": 3.0800790109273097,
+          "vertices_inside_closed_asset_parts_gt_1mm": 38,
+          "max_component_penetration_mm": 5.933088756439809,
+          "max_below_assumed_table_mm": 19.19074242948822
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.176501693562399,
+            4.01176099303644,
+            11.389132261503283,
+            26.053869810025684,
+            39.837209591674124
+          ],
+          "hypothesis_contact_mm": 6.094131343299419,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 360,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            34.11678779609605,
+            33.374184562028,
+            21.32921868810375,
+            29.343397340686312,
+            37.51671092004771
+          ],
+          "hypothesis_contact_mm": 21.32921868810375,
+          "vertices_inside_closed_asset_parts_gt_1mm": 19,
+          "max_component_penetration_mm": 6.681825937929043,
+          "max_below_assumed_table_mm": 3.681914966878752
+        },
+        "right": {
+          "tip_distances_mm": [
+            65.17342468325197,
+            41.504847412071015,
+            44.933487304078305,
+            55.668441212788025,
+            77.34595672621369
+          ],
+          "hypothesis_contact_mm": 53.33913604766149,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            26.903261055236573,
+            17.145458820976327,
+            9.767354576023992,
+            1.6784366394316175,
+            19.10264113891658
+          ],
+          "hypothesis_contact_mm": 1.6784366394316175,
+          "vertices_inside_closed_asset_parts_gt_1mm": 46,
+          "max_component_penetration_mm": 6.624836710719652,
+          "max_below_assumed_table_mm": 20.457417266326285
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.023155218122227,
+            5.627167843165692,
+            10.63435476083822,
+            25.523757625641288,
+            39.961596891890174
+          ],
+          "hypothesis_contact_mm": 6.82516153064396,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 363,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            32.9946390458095,
+            31.426062943971893,
+            20.321652070028964,
+            28.498734856777876,
+            38.039548515148795
+          ],
+          "hypothesis_contact_mm": 20.321652070028964,
+          "vertices_inside_closed_asset_parts_gt_1mm": 21,
+          "max_component_penetration_mm": 6.447025995733669,
+          "max_below_assumed_table_mm": 4.447966979844342
+        },
+        "right": {
+          "tip_distances_mm": [
+            68.44632612251215,
+            45.392544675165354,
+            48.24020208572748,
+            59.11924103895683,
+            81.39906789925928
+          ],
+          "hypothesis_contact_mm": 56.91943539883874,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            25.814357149223667,
+            14.963158387251404,
+            9.049904204735745,
+            0.2375985223901457,
+            18.215325224266337
+          ],
+          "hypothesis_contact_mm": 0.2375985223901457,
+          "vertices_inside_closed_asset_parts_gt_1mm": 45,
+          "max_component_penetration_mm": 6.519046120918966,
+          "max_below_assumed_table_mm": 21.13760063698815
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.906049767138089,
+            4.253935010223244,
+            8.992751527675305,
+            23.48188902695206,
+            44.78859133358586
+          ],
+          "hypothesis_contact_mm": 6.079992388680667,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 366,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            33.48451038094143,
+            35.380817940997204,
+            25.99162573970349,
+            32.93719058232875,
+            39.312941910380005
+          ],
+          "hypothesis_contact_mm": 25.99162573970349,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 6.947684050121406,
+          "max_below_assumed_table_mm": 6.93064228682147
+        },
+        "right": {
+          "tip_distances_mm": [
+            61.139512566301335,
+            36.996729578026574,
+            40.344134721821625,
+            51.000312338050676,
+            73.35528235915581
+          ],
+          "hypothesis_contact_mm": 49.068121072163954,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            25.57281810871674,
+            12.096535009632133,
+            7.719497300686253,
+            1.3298857465009963,
+            19.32670342959705
+          ],
+          "hypothesis_contact_mm": 1.3298857465009963,
+          "vertices_inside_closed_asset_parts_gt_1mm": 52,
+          "max_component_penetration_mm": 6.162665129634753,
+          "max_below_assumed_table_mm": 20.704039566070836
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.25283481644885,
+            4.435301212065267,
+            8.889719877429043,
+            22.716967124809344,
+            53.75948129170155
+          ],
+          "hypothesis_contact_mm": 5.844068014257058,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0800437911066601,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 369,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            32.95771420914927,
+            39.474041354160654,
+            31.588780452171235,
+            37.06185907168614,
+            40.9417901415744
+          ],
+          "hypothesis_contact_mm": 31.588780452171235,
+          "vertices_inside_closed_asset_parts_gt_1mm": 33,
+          "max_component_penetration_mm": 6.858577976608543,
+          "max_below_assumed_table_mm": 9.091723534324123
+        },
+        "right": {
+          "tip_distances_mm": [
+            76.02423452137678,
+            54.081419505303835,
+            57.17264912353615,
+            67.98051346770374,
+            89.94980774202494
+          ],
+          "hypothesis_contact_mm": 65.0528270133403,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            22.038411886236613,
+            10.549301390148264,
+            7.365553039049537,
+            4.185457665763775,
+            21.63896998221421
+          ],
+          "hypothesis_contact_mm": 4.185457665763775,
+          "vertices_inside_closed_asset_parts_gt_1mm": 48,
+          "max_component_penetration_mm": 6.012773397826679,
+          "max_below_assumed_table_mm": 21.29753260253335
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.531909609324659,
+            0.6998948649373603,
+            10.56072027986719,
+            25.70939366485636,
+            53.41292620920376
+          ],
+          "hypothesis_contact_mm": 4.115902237131009,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.12640457180785017,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 372,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            35.45783722743674,
+            42.12353849891133,
+            35.6343474887356,
+            41.11508094541286,
+            41.30155355694681
+          ],
+          "hypothesis_contact_mm": 35.45783722743674,
+          "vertices_inside_closed_asset_parts_gt_1mm": 34,
+          "max_component_penetration_mm": 6.821586804237553,
+          "max_below_assumed_table_mm": 8.191496036463242
+        },
+        "right": {
+          "tip_distances_mm": [
+            80.11881875967728,
+            57.00225283158226,
+            60.22957766803585,
+            70.74011285871443,
+            92.92170540517057
+          ],
+          "hypothesis_contact_mm": 68.56053579562978,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            22.97220445020157,
+            12.909931756602528,
+            8.36881030746243,
+            3.2906292116258937,
+            20.976327794263177
+          ],
+          "hypothesis_contact_mm": 3.2906292116258937,
+          "vertices_inside_closed_asset_parts_gt_1mm": 51,
+          "max_component_penetration_mm": 5.187886585035321,
+          "max_below_assumed_table_mm": 19.334197275325398
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.816237752724135,
+            1.2300202021972417,
+            6.298793628818073,
+            23.62922206757399,
+            43.67219887866905
+          ],
+          "hypothesis_contact_mm": 4.523128977460688,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 375,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            35.61062210676865,
+            44.22394290632003,
+            36.36022234804924,
+            40.73669259234054,
+            38.4111444159771
+          ],
+          "hypothesis_contact_mm": 35.61062210676865,
+          "vertices_inside_closed_asset_parts_gt_1mm": 35,
+          "max_component_penetration_mm": 6.903994832545048,
+          "max_below_assumed_table_mm": 9.98270138233856
+        },
+        "right": {
+          "tip_distances_mm": [
+            95.71699207273633,
+            72.08725404993892,
+            74.66011330286061,
+            84.17218675335508,
+            105.57725362024122
+          ],
+          "hypothesis_contact_mm": 83.90212306133762,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            21.99742109433034,
+            11.70971962423793,
+            7.499639251120287,
+            3.109776087706538,
+            20.939323436655904
+          ],
+          "hypothesis_contact_mm": 3.109776087706538,
+          "vertices_inside_closed_asset_parts_gt_1mm": 53,
+          "max_component_penetration_mm": 6.417199028760684,
+          "max_below_assumed_table_mm": 20.39353224186066
+        },
+        "right": {
+          "tip_distances_mm": [
+            9.29169451735253,
+            0.7480620808387345,
+            7.319677403914362,
+            22.291856047516244,
+            37.734385535741616
+          ],
+          "hypothesis_contact_mm": 5.019878299095632,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 378,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            32.46485209931314,
+            38.491149049737274,
+            31.132503926211918,
+            35.91553977016413,
+            37.646113395848275
+          ],
+          "hypothesis_contact_mm": 31.132503926211918,
+          "vertices_inside_closed_asset_parts_gt_1mm": 26,
+          "max_component_penetration_mm": 6.518036807534836,
+          "max_below_assumed_table_mm": 9.52167382150776
+        },
+        "right": {
+          "tip_distances_mm": [
+            86.94860984143837,
+            63.687275867577334,
+            65.96557024002709,
+            75.72215775161109,
+            98.25105728133946
+          ],
+          "hypothesis_contact_mm": 75.31794285450785,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            22.278157961218557,
+            13.331039321077599,
+            8.721237508186825,
+            2.006958358388045,
+            20.595252954351867
+          ],
+          "hypothesis_contact_mm": 2.006958358388045,
+          "vertices_inside_closed_asset_parts_gt_1mm": 47,
+          "max_component_penetration_mm": 5.731049015090121,
+          "max_below_assumed_table_mm": 20.773914646485633
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.08101123325208,
+            2.302716995762205,
+            8.561477739982717,
+            22.092497931649355,
+            39.23110375259232
+          ],
+          "hypothesis_contact_mm": 5.191864114507142,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 381,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            34.17208581683225,
+            44.00625126280214,
+            36.912279606351376,
+            41.6691135933035,
+            39.862531948761934
+          ],
+          "hypothesis_contact_mm": 34.17208581683225,
+          "vertices_inside_closed_asset_parts_gt_1mm": 36,
+          "max_component_penetration_mm": 6.832696596210193,
+          "max_below_assumed_table_mm": 10.657571859875898
+        },
+        "right": {
+          "tip_distances_mm": [
+            76.88767377836021,
+            53.44217874394853,
+            55.91264720298659,
+            65.69688549494447,
+            87.91698006187791
+          ],
+          "hypothesis_contact_mm": 65.16492626115438,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            22.30676260919088,
+            10.711055687789596,
+            7.54035811653494,
+            4.310842924731518,
+            20.398345674911514
+          ],
+          "hypothesis_contact_mm": 4.310842924731518,
+          "vertices_inside_closed_asset_parts_gt_1mm": 50,
+          "max_component_penetration_mm": 5.4498637698153125,
+          "max_below_assumed_table_mm": 21.175251799253253
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.168219504677023,
+            1.2625513342257413,
+            7.678135422331887,
+            19.143326526125076,
+            46.453217753424354
+          ],
+          "hypothesis_contact_mm": 4.215385419451382,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 384,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            39.62625589259846,
+            53.70755800879454,
+            45.42676172459578,
+            50.27691296631547,
+            36.24373122403161
+          ],
+          "hypothesis_contact_mm": 36.24373122403161,
+          "vertices_inside_closed_asset_parts_gt_1mm": 31,
+          "max_component_penetration_mm": 6.623333900820874,
+          "max_below_assumed_table_mm": 11.46582229835183
+        },
+        "right": {
+          "tip_distances_mm": [
+            75.21625898695156,
+            51.03106673678756,
+            54.154316617337884,
+            64.14884344035153,
+            85.8163127764541
+          ],
+          "hypothesis_contact_mm": 63.12366286186956,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            22.77169894838643,
+            13.093935554935756,
+            7.001408108882413,
+            6.6864680783889066,
+            10.902135044993223
+          ],
+          "hypothesis_contact_mm": 6.6864680783889066,
+          "vertices_inside_closed_asset_parts_gt_1mm": 48,
+          "max_component_penetration_mm": 5.4092550255109115,
+          "max_below_assumed_table_mm": 21.549179063753574
+        },
+        "right": {
+          "tip_distances_mm": [
+            5.087470304165735,
+            2.5949270260231287,
+            7.412610664701592,
+            14.608604343936342,
+            55.20709623233238
+          ],
+          "hypothesis_contact_mm": 3.8411986650944323,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.4075380564508523,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 387,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            30.8247913351089,
+            44.76736101320841,
+            36.02019286425447,
+            40.265935229302215,
+            25.966355558965873
+          ],
+          "hypothesis_contact_mm": 25.966355558965873,
+          "vertices_inside_closed_asset_parts_gt_1mm": 23,
+          "max_component_penetration_mm": 6.563120004385601,
+          "max_below_assumed_table_mm": 12.469728519348106
+        },
+        "right": {
+          "tip_distances_mm": [
+            78.00843818040082,
+            53.39974603515446,
+            56.664038229165776,
+            66.29680269160461,
+            87.12704904992948
+          ],
+          "hypothesis_contact_mm": 65.70409210777764,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            19.549382136259016,
+            13.087724448884991,
+            6.822184787530924,
+            12.598810497206454,
+            3.9411503175244857
+          ],
+          "hypothesis_contact_mm": 3.9411503175244857,
+          "vertices_inside_closed_asset_parts_gt_1mm": 57,
+          "max_component_penetration_mm": 6.442417080808249,
+          "max_below_assumed_table_mm": 24.812743762370275
+        },
+        "right": {
+          "tip_distances_mm": [
+            5.022599784983999,
+            3.3774202061624394,
+            9.65236369483686,
+            15.402734599940786,
+            55.1450324683305
+          ],
+          "hypothesis_contact_mm": 4.200009995573219,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.5010563169598895,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 390,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            33.5671451838148,
+            55.75475245347953,
+            47.160646218897504,
+            50.3750344677909,
+            26.79173331155425
+          ],
+          "hypothesis_contact_mm": 26.79173331155425,
+          "vertices_inside_closed_asset_parts_gt_1mm": 28,
+          "max_component_penetration_mm": 7.423819844932583,
+          "max_below_assumed_table_mm": 11.829102463580973
+        },
+        "right": {
+          "tip_distances_mm": [
+            97.1470292780343,
+            68.15699263243923,
+            74.28547527254567,
+            83.08140185786381,
+            105.67951089701903
+          ],
+          "hypothesis_contact_mm": 82.65201095523676,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            20.110812978545137,
+            13.54334307919259,
+            8.788129652854773,
+            11.09965166452309,
+            4.4676383799595705
+          ],
+          "hypothesis_contact_mm": 4.4676383799595705,
+          "vertices_inside_closed_asset_parts_gt_1mm": 59,
+          "max_component_penetration_mm": 6.236854874588571,
+          "max_below_assumed_table_mm": 22.88504870755048
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.213497800414052,
+            3.0909279602515762,
+            9.022404843671982,
+            14.990706733643304,
+            50.33602646546208
+          ],
+          "hypothesis_contact_mm": 5.152212880332814,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 393,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            31.028059478767243,
+            54.27396351119204,
+            46.852630118588294,
+            48.1057606914266,
+            22.72684140732192
+          ],
+          "hypothesis_contact_mm": 22.72684140732192,
+          "vertices_inside_closed_asset_parts_gt_1mm": 31,
+          "max_component_penetration_mm": 6.674583362533838,
+          "max_below_assumed_table_mm": 11.468778703668066
+        },
+        "right": {
+          "tip_distances_mm": [
+            95.11760570314232,
+            65.18977470203859,
+            70.39973217245843,
+            78.538256492313,
+            102.21787992420329
+          ],
+          "hypothesis_contact_mm": 80.15369020259044,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            20.416624406533256,
+            14.43895512382734,
+            10.449288576674371,
+            10.403558432566001,
+            4.2778280056747
+          ],
+          "hypothesis_contact_mm": 4.2778280056747,
+          "vertices_inside_closed_asset_parts_gt_1mm": 53,
+          "max_component_penetration_mm": 6.879102330498776,
+          "max_below_assumed_table_mm": 20.9830209091669
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.11824086135601,
+            3.5766040394485223,
+            8.452489209789707,
+            15.008234110548687,
+            51.025186112766924
+          ],
+          "hypothesis_contact_mm": 5.847422450402267,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 396,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            39.42691118077763,
+            65.83659156587186,
+            58.983783528223945,
+            58.19506797412937,
+            29.842307032742045
+          ],
+          "hypothesis_contact_mm": 29.842307032742045,
+          "vertices_inside_closed_asset_parts_gt_1mm": 37,
+          "max_component_penetration_mm": 4.689742001600601,
+          "max_below_assumed_table_mm": 16.03113589193139
+        },
+        "right": {
+          "tip_distances_mm": [
+            98.57083331013622,
+            68.80258818964279,
+            73.51588277698139,
+            81.75879886759469,
+            105.5596321165096
+          ],
+          "hypothesis_contact_mm": 83.68671074988951,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            19.723521193921744,
+            17.42593871919908,
+            13.904721718758848,
+            11.51912216396306,
+            2.0858807825659453
+          ],
+          "hypothesis_contact_mm": 2.0858807825659453,
+          "vertices_inside_closed_asset_parts_gt_1mm": 61,
+          "max_component_penetration_mm": 6.3617541562022835,
+          "max_below_assumed_table_mm": 21.513352384406076
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.280355674506756,
+            2.5766162273276985,
+            8.206743745762155,
+            15.500557705961857,
+            55.595394136807
+          ],
+          "hypothesis_contact_mm": 4.928485950917228,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 399,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            43.131503755298624,
+            72.34569539631426,
+            66.56324128113928,
+            63.71576040358262,
+            34.40656040570662
+          ],
+          "hypothesis_contact_mm": 34.40656040570662,
+          "vertices_inside_closed_asset_parts_gt_1mm": 32,
+          "max_component_penetration_mm": 4.885985314273002,
+          "max_below_assumed_table_mm": 17.955668330565707
+        },
+        "right": {
+          "tip_distances_mm": [
+            91.86337065381338,
+            61.74735524444248,
+            66.6872982618543,
+            75.17500838025275,
+            98.84463474889068
+          ],
+          "hypothesis_contact_mm": 76.80536294912793,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            20.543987524115533,
+            19.826999740348977,
+            16.73389279230304,
+            11.924929948474414,
+            1.2656105927154246
+          ],
+          "hypothesis_contact_mm": 1.2656105927154246,
+          "vertices_inside_closed_asset_parts_gt_1mm": 76,
+          "max_component_penetration_mm": 6.8778233800255295,
+          "max_below_assumed_table_mm": 19.817606938485472
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.158358929967196,
+            2.393614443271765,
+            9.18635207566266,
+            14.817959625217496,
+            56.89758961591795
+          ],
+          "hypothesis_contact_mm": 5.275986686619481,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 402,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            38.63881082375375,
+            69.49488984431791,
+            63.75112136190047,
+            59.81117226740618,
+            30.061247518529278
+          ],
+          "hypothesis_contact_mm": 30.061247518529278,
+          "vertices_inside_closed_asset_parts_gt_1mm": 38,
+          "max_component_penetration_mm": 4.759330882966882,
+          "max_below_assumed_table_mm": 18.830519955329127
+        },
+        "right": {
+          "tip_distances_mm": [
+            96.68639199658493,
+            66.8180442268759,
+            71.71047256827316,
+            80.44272772579738,
+            103.41248403117977
+          ],
+          "hypothesis_contact_mm": 81.75221811173041,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            19.051684839929408,
+            20.59533543360655,
+            17.62736871935689,
+            11.827025034535437,
+            1.294620956923599
+          ],
+          "hypothesis_contact_mm": 1.294620956923599,
+          "vertices_inside_closed_asset_parts_gt_1mm": 76,
+          "max_component_penetration_mm": 6.804416911956606,
+          "max_below_assumed_table_mm": 21.112966989283972
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.465105849787226,
+            1.1607818232490934,
+            9.502444593411372,
+            14.674081873779398,
+            56.33152160782205
+          ],
+          "hypothesis_contact_mm": 4.312943836518159,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.04934683072236797,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 405,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            31.290404083992147,
+            61.71863037962263,
+            56.492586411047874,
+            52.71869221502071,
+            23.149167938844716
+          ],
+          "hypothesis_contact_mm": 23.149167938844716,
+          "vertices_inside_closed_asset_parts_gt_1mm": 41,
+          "max_component_penetration_mm": 4.96561859491455,
+          "max_below_assumed_table_mm": 16.62466403337806
+        },
+        "right": {
+          "tip_distances_mm": [
+            93.79186927972806,
+            63.683679291388465,
+            68.9691749611405,
+            77.64281531251294,
+            100.81891542705473
+          ],
+          "hypothesis_contact_mm": 78.73777428555826,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            18.447912814139304,
+            20.663613192043666,
+            17.262150445819703,
+            13.09884122664896,
+            2.3032493892506665
+          ],
+          "hypothesis_contact_mm": 2.3032493892506665,
+          "vertices_inside_closed_asset_parts_gt_1mm": 70,
+          "max_component_penetration_mm": 6.22415352363193,
+          "max_below_assumed_table_mm": 21.911174905444003
+        },
+        "right": {
+          "tip_distances_mm": [
+            7.865538046932694,
+            1.5417206958633904,
+            8.259919025581103,
+            13.493897139299216,
+            56.4283384985379
+          ],
+          "hypothesis_contact_mm": 4.703629371398042,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 408,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            34.01459482805315,
+            61.02633266945608,
+            55.15957441176315,
+            53.9918314321466,
+            26.155358679204287
+          ],
+          "hypothesis_contact_mm": 26.155358679204287,
+          "vertices_inside_closed_asset_parts_gt_1mm": 40,
+          "max_component_penetration_mm": 4.7939060114477305,
+          "max_below_assumed_table_mm": 18.34976058384305
+        },
+        "right": {
+          "tip_distances_mm": [
+            103.9424387536786,
+            70.87297755563095,
+            76.75610495756536,
+            86.10840343478253,
+            108.8694956905248
+          ],
+          "hypothesis_contact_mm": 87.40770815465477,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            18.853840156927316,
+            17.68865355656897,
+            14.516565620611008,
+            12.810520805307332,
+            1.8093561787263863
+          ],
+          "hypothesis_contact_mm": 1.8093561787263863,
+          "vertices_inside_closed_asset_parts_gt_1mm": 68,
+          "max_component_penetration_mm": 5.979371439763279,
+          "max_below_assumed_table_mm": 20.816971917014428
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.79341360186295,
+            2.0436552339322587,
+            9.053759033323512,
+            14.209390482059884,
+            56.103408971501985
+          ],
+          "hypothesis_contact_mm": 5.418534417897605,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 411,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            25.293385148897535,
+            48.510984216566015,
+            42.11526422996465,
+            42.42156550122141,
+            16.745157413469784
+          ],
+          "hypothesis_contact_mm": 16.745157413469784,
+          "vertices_inside_closed_asset_parts_gt_1mm": 44,
+          "max_component_penetration_mm": 4.892534919625951,
+          "max_below_assumed_table_mm": 18.862311990724898
+        },
+        "right": {
+          "tip_distances_mm": [
+            97.22785565858602,
+            63.167390156517676,
+            68.02845887428042,
+            77.62064518744835,
+            100.66047514738732
+          ],
+          "hypothesis_contact_mm": 80.19762290755185,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            19.154277049333395,
+            12.397529188282443,
+            9.02136291470457,
+            12.150705829053656,
+            1.6664885719850286
+          ],
+          "hypothesis_contact_mm": 1.6664885719850286,
+          "vertices_inside_closed_asset_parts_gt_1mm": 61,
+          "max_component_penetration_mm": 4.661700049817686,
+          "max_below_assumed_table_mm": 23.231166613925033
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.65139884319849,
+            3.198497114893452,
+            10.442274053617814,
+            16.065992228780765,
+            54.847444320878196
+          ],
+          "hypothesis_contact_mm": 5.924947979045971,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 414,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            18.141969740470167,
+            39.07394492484534,
+            31.685967212353074,
+            32.78050640574596,
+            14.021303106251946
+          ],
+          "hypothesis_contact_mm": 14.021303106251946,
+          "vertices_inside_closed_asset_parts_gt_1mm": 29,
+          "max_component_penetration_mm": 6.467622721011268,
+          "max_below_assumed_table_mm": 15.157100261385962
+        },
+        "right": {
+          "tip_distances_mm": [
+            93.93923894949867,
+            58.234919750427615,
+            63.56673378617414,
+            73.25729928113387,
+            95.98826817897019
+          ],
+          "hypothesis_contact_mm": 76.08707934996315,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            20.506320179787597,
+            6.318217355393464,
+            3.6925120083549525,
+            11.585806777214131,
+            2.763173288225133
+          ],
+          "hypothesis_contact_mm": 2.763173288225133,
+          "vertices_inside_closed_asset_parts_gt_1mm": 58,
+          "max_component_penetration_mm": 4.9559169217687895,
+          "max_below_assumed_table_mm": 23.50756828280172
+        },
+        "right": {
+          "tip_distances_mm": [
+            8.524633618313217,
+            2.35409890736262,
+            10.413951520400568,
+            16.069942786872975,
+            52.48416588737407
+          ],
+          "hypothesis_contact_mm": 5.439366262837918,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 417,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            15.240072068398012,
+            35.39477978286228,
+            26.196536625438778,
+            27.68292803450657,
+            12.096520392253542
+          ],
+          "hypothesis_contact_mm": 12.096520392253542,
+          "vertices_inside_closed_asset_parts_gt_1mm": 24,
+          "max_component_penetration_mm": 7.757303494684025,
+          "max_below_assumed_table_mm": 12.767060172789947
+        },
+        "right": {
+          "tip_distances_mm": [
+            92.57289650428748,
+            52.47507307899178,
+            58.41854495418387,
+            68.64424184849872,
+            91.11326090677386
+          ],
+          "hypothesis_contact_mm": 72.52398479163963,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            23.506321817188933,
+            6.486169262230537,
+            0.2985540748235385,
+            9.530697365198318,
+            2.4340984948006916
+          ],
+          "hypothesis_contact_mm": 0.2985540748235385,
+          "vertices_inside_closed_asset_parts_gt_1mm": 52,
+          "max_component_penetration_mm": 4.9962323165712625,
+          "max_below_assumed_table_mm": 22.156230926493674
+        },
+        "right": {
+          "tip_distances_mm": [
+            9.570814696459994,
+            3.807836103602278,
+            10.910197117331949,
+            15.575437968517917,
+            47.56346983568387
+          ],
+          "hypothesis_contact_mm": 6.689325400031136,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 420,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            12.29693721412564,
+            24.091122457188533,
+            13.760891541146215,
+            16.817478792246433,
+            11.344580384422434
+          ],
+          "hypothesis_contact_mm": 11.344580384422434,
+          "vertices_inside_closed_asset_parts_gt_1mm": 18,
+          "max_component_penetration_mm": 5.918057988840729,
+          "max_below_assumed_table_mm": 4.020080252876382
+        },
+        "right": {
+          "tip_distances_mm": [
+            80.43377706354207,
+            33.89436801490005,
+            41.61475252504469,
+            51.43761693032819,
+            74.09949861275483
+          ],
+          "hypothesis_contact_mm": 57.16407253922107,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            29.611824190849298,
+            7.369998582517472,
+            3.7094087666298976,
+            5.317917972078585,
+            0.7042126652455499
+          ],
+          "hypothesis_contact_mm": 0.7042126652455499,
+          "vertices_inside_closed_asset_parts_gt_1mm": 57,
+          "max_component_penetration_mm": 4.949167265287247,
+          "max_below_assumed_table_mm": 15.458037520905036
+        },
+        "right": {
+          "tip_distances_mm": [
+            20.503294587178086,
+            5.092001615159375,
+            4.1593871207264295,
+            15.370540653197121,
+            41.837536963331935
+          ],
+          "hypothesis_contact_mm": 12.797648101168729,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 423,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            11.974462902834953,
+            26.061295938336464,
+            19.601886357164613,
+            24.221507499551322,
+            14.206950899546989
+          ],
+          "hypothesis_contact_mm": 11.974462902834953,
+          "vertices_inside_closed_asset_parts_gt_1mm": 17,
+          "max_component_penetration_mm": 6.610546849802067,
+          "max_below_assumed_table_mm": 4.730139670892974
+        },
+        "right": {
+          "tip_distances_mm": [
+            75.71322700053094,
+            31.172562584364183,
+            46.239665505291846,
+            57.16393691723934,
+            75.70357399739078
+          ],
+          "hypothesis_contact_mm": 53.442894792447554,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            34.99929978829716,
+            12.124619571863121,
+            1.071272456065953,
+            1.1289354092526496,
+            8.893647035983767
+          ],
+          "hypothesis_contact_mm": 1.071272456065953,
+          "vertices_inside_closed_asset_parts_gt_1mm": 37,
+          "max_component_penetration_mm": 4.84680391363384,
+          "max_below_assumed_table_mm": 9.885574446969525
+        },
+        "right": {
+          "tip_distances_mm": [
+            25.67256131510455,
+            9.07497572777962,
+            16.07700428553531,
+            26.312728127090068,
+            45.62339255099922
+          ],
+          "hypothesis_contact_mm": 17.373768521442084,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 426,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            12.34729278634719,
+            6.704647727917718,
+            3.861921531031224,
+            2.14123323341767,
+            17.277291877881588
+          ],
+          "hypothesis_contact_mm": 2.14123323341767,
+          "vertices_inside_closed_asset_parts_gt_1mm": 42,
+          "max_component_penetration_mm": 5.807963118914828,
+          "max_below_assumed_table_mm": 5.27041270148651
+        },
+        "right": {
+          "tip_distances_mm": [
+            122.11433080167542,
+            75.47522407436523,
+            89.73067096294639,
+            100.06512278694031,
+            116.96184809914736
+          ],
+          "hypothesis_contact_mm": 98.79477743802033,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            32.3374832503497,
+            10.899259142163741,
+            6.3180658674481105,
+            3.39876107096879,
+            42.37556307541028
+          ],
+          "hypothesis_contact_mm": 3.39876107096879,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        },
+        "right": {
+          "tip_distances_mm": [
+            33.99295236011297,
+            1.5556310326049942,
+            18.84543012486032,
+            30.946028639963693,
+            46.412210014654704
+          ],
+          "hypothesis_contact_mm": 17.774291696358986,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    },
+    {
+      "frame_index": 429,
+      "raw": {
+        "left": {
+          "tip_distances_mm": [
+            19.772384044493467,
+            1.3426040886225366,
+            0.3495274955433755,
+            1.6603807823306824,
+            28.51290788724659
+          ],
+          "hypothesis_contact_mm": 0.3495274955433755,
+          "vertices_inside_closed_asset_parts_gt_1mm": 30,
+          "max_component_penetration_mm": 4.95824036370445,
+          "max_below_assumed_table_mm": 1.7366921127668773
+        },
+        "right": {
+          "tip_distances_mm": [
+            157.89546578277537,
+            108.81566831242291,
+            121.93235866549807,
+            130.60641811276142,
+            144.1614488961008
+          ],
+          "hypothesis_contact_mm": 133.35556704759915,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "fitted": {
+        "left": {
+          "tip_distances_mm": [
+            29.36254334748823,
+            25.78714883330275,
+            38.63549033665083,
+            54.258799650224894,
+            86.66321751145286
+          ],
+          "hypothesis_contact_mm": 25.78714883330275,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        },
+        "right": {
+          "tip_distances_mm": [
+            46.178748254747475,
+            32.08924320082741,
+            46.887062073890796,
+            56.75803667324734,
+            77.25100510354432
+          ],
+          "hypothesis_contact_mm": 39.13399572778744,
+          "vertices_inside_closed_asset_parts_gt_1mm": 0,
+          "max_component_penetration_mm": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      }
+    }
+  ],
+  "inside_test": "Triangle ray containment in each closed visual mesh part after vertex welding; maximum depth in any component, not exact union SDF",
+  "closed_parts": 34,
+  "excluded_open_parts": [
+    "tray_5"
+  ],
+  "contact_metric": "Left nearest of five MANO tip vertices to base; right mean thumb/index tip vertex distance to arm/tray under phase hypothesis; exact nearest triangle surface",
+  "limitations": [
+    "Partial collision audit on sampled frames only.",
+    "Current camera/object/hand scale estimates are not independently calibrated.",
+    "No self-collision or hand-hand collision test.",
+    "Distances do not validate true physical contact or forces."
+  ]
+}

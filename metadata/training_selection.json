@@ -1,0 +1,20 @@
+{
+  "latest": "supermimic_ws/supermimic/logs/SuperMimic-GenCoord-G1/2026-11-15_20-40-12/checkpoints/iteration_00319999",
+  "best_evaluated": "supermimic_ws/supermimic/logs/SuperMimic-GenCoord-G1/2026-11-15_20-40-12/checkpoints/iteration_00048000",
+  "best_evaluation": {
+    "checkpoint_iteration": "48000",
+    "completed_iterations": "48001",
+    "num_motions": "40",
+    "success_count": "38",
+    "failure_count": "2",
+    "success_rate": "0.95",
+    "failure_rate": "0.050000000000000044",
+    "mean_normalized_return": "0.8386451138397693",
+    "median_normalized_return": "0.8500797577395405",
+    "mean_episode_return": "925.744376026126",
+    "mean_episode_steps": "10862.125",
+    "evaluation_seconds": "115.13674283027649"
+  },
+  "evaluation_partial": true,
+  "note": "Checkpoint files contain inference actor/critic/world model; optimizer/RNG resume state is not saved by this runner."
+}

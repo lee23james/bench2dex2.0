@@ -1,0 +1,130 @@
+{
+  "mujoco": "4.0.1",
+  "official_solve_ik_sha256": "cbf0775ce30db1b3d630adff52c5c9113bb6e21430dd63aed994d1510a228b7b",
+  "official_solve_ik_modified": false,
+  "method": "Official wrist+fingertip Mink IK, default costs/initialization, original Sharpa bimanual robot",
+  "simulation_scope": "Kinematic reference replay with frozen articulated-object transforms; physical MPC not executed",
+  "branches": {
+    "moge3": {
+      "inputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/upstream_meshes_camera.npz": "4acb6550bd0dbc99a405972007e02b620e26710e6dfcc3fcb4ea417314dcdacf",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_final/object_track.npz": "e9b579bcc292e42b2a92b61025a40c01c1d58d98ebbbc50b2ac4dc9a263abfeb",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/design.json": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/mechanism.py": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_11.stl": "a0d0afac7514b20883b698334a53f3fb672577be883119ce76a49271e7df3751",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_4.stl": "019f44ad5d35fbe8c85a5663d01a915ce0ec71d04b3675a0ee40c53b350138ca",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_8.stl": "333d190fbe2b5eb914c42267f5a2376b9210ed1fa0515e61b8934204bf6176f3",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_left_3.stl": "db80f622599a65d5d3170b154a28e1aac32100ed1fa1cb758f3a9e72b7d3e708",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_right_0.stl": "55f0eeb8c25916527729fe77634e4149803e21f823f2f3de0daf7f9d14be3784",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_10.stl": "03141b88ef8b1d09982365c942061d04a34f87ceacafad4c986758ded616caf7",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/arm_1.stl": "0b7f737a0c281feea70077a69cfee97593a1761a80c7b134cb7566f7a0bc38f6",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_left_1.stl": "61db10b0d577a0d124a4d7bcda6cab6a59d034b222ae446942b61fb68fcd2e7a",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_1.stl": "6d2b388e60743ed017530b5cea875bbc1cc0b9c6069567a3ad2daa97fca0985f",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_14.stl": "48dc019a8b6ad49bd97c3bc48954fcbf41d652d48ff6d0013a9a54d865adcfde",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/base_0.stl": "021e1a02e855c28a78e573bccfe270c8f61f3fbc8b4686e3ebe1083222b0c2e8",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/arm_0.stl": "83684994aaa4b2d1da6299d3962933dc278648e7259d417aa2300ba41def410f",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_right_5.stl": "378bcf16d5051d6f1f955424489cb3dfc2554d81a28e6a86dbbcedb13b9cde47",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/base_2.stl": "c65875e8395abe8ff80ba2f5fee6d6988fef81c39d1c06f70b655b3398a9bd93",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_9.stl": "44ed37e341a98a6e5b74827514abbe64b071ec15d9468c947cb5ffb504475fc1",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_left_0.stl": "55f0eeb8c25916527729fe77634e4149803e21f823f2f3de0daf7f9d14be3784",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/arm_3.stl": "535f92a288c7a2d874fb136a2b189b13597bc27e8c78912b22e62bda1c69dc9a",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_right_2.stl": "52dac2fd6fd875fea3ec903b04b820c9a35fa258c1a53668ee4ff95cb0c899e3",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/base_4.stl": "0b1da50794d1bbf96aa10db9936953ea4ecae720e93a436c37b5f8284f0f4307",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_15.stl": "47188d685fae46b474ef4351b89e08dd60a821f236d39a68fb492946a1485e7d",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_6.stl": "299a5627d5883e613bba6fb6c55dd226deeda997bd792def3cec3958353d355d",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/base_3.stl": "ea34166cb697e80b1e39d694fe275039d43b237ac86e0253aa4498404c0e516f",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_right_3.stl": "db80f622599a65d5d3170b154a28e1aac32100ed1fa1cb758f3a9e72b7d3e708",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_13.stl": "267879bdc23d3c678219c843eac310c6b472859b3ec1532ad67c9d40ce3a5f90",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/arm_5.stl": "d3dbb4d4bd6c6e6a6633791113243c58fe75f2bcd086a8ac69a0a0fcffdce8fc",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_2.stl": "ce04591a2f53e1ff4c55990e0b4b59957fc250691969624c6efc3b2eb4c29436",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_5.stl": "b773dfdcbf103cb3ccfc4ee693e0e06567bcec5e0fbf3a922369fdb738d092ab",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_right_4.stl": "cffc63676665415c7d93dfdfd9d215ed9c955cd8ba033ba62ad3485a5a3198d3",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_left_6.stl": "ad65a44e1fe6b71be022b0ba49b3f8ae5d68f61ec4886d149ecef07b1def29f1",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/arm_2.stl": "53f1091cca2b91ea2ebf306b5634849968c4a775a428555403872dd6d5d3150e",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/arm_4.stl": "b06447260539e5c84be1f879896a3bfe9d78be8b0e68ab6f456101fb1cf3f47f",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_right_1.stl": "61db10b0d577a0d124a4d7bcda6cab6a59d034b222ae446942b61fb68fcd2e7a",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_0.stl": "85d8b651d0ac0b31cc47b4b24cac6d4c16bc2f9cfacf3909952531fe19661f29",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_3.stl": "ce119d4028fc99b933c41f888067fcf6d009fe45511ca48ac5cb65ce6f622204",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_right_6.stl": "ad65a44e1fe6b71be022b0ba49b3f8ae5d68f61ec4886d149ecef07b1def29f1",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_left_5.stl": "59786da3e61f89d3c4947fe0a7921007c64dc92a8079488175a9a21725b6d273",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_left_2.stl": "52dac2fd6fd875fea3ec903b04b820c9a35fa258c1a53668ee4ff95cb0c899e3",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/hook_left_4.stl": "9291d470403ab475180c462bfd124f72008722914f90b1b33baffa1842d726f4",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_7.stl": "ae2e5d2270ec56efecddec2701ea29b5dd22a6bb2970214dc254d720a32cb09d",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/tray_12.stl": "925d550eb7cbb9512d487e6b09df90931da7fbc128bff8e7e6116f80c3362bd2",
+        "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/asset/generated/meshes/base_1.stl": "805200c6293b2ccbcfc73618468bc83af5beece83e43d5d6a7a5ba5f0fd8f1a7"
+      },
+      "frames": 245,
+      "frequency": 30,
+      "tip_error_mm_median_p95_by_hand": [
+        [
+          0.03113685090650168,
+          0.01738690594643053
+        ],
+        [
+          0.10658177668906448,
+          0.0516637063032973
+        ]
+      ],
+      "palm_error_mm_median_p95_by_hand": [
+        [
+          21.076206262122767,
+          34.36045090102202
+        ],
+        [
+          27.897904068071885,
+          41.82043458134035
+        ]
+      ],
+      "max_joint_limit_violation": 5.421010810222187e-26
+    },
+    "astra": {
+      "inputs": {
+        "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/hawor/upstream_meshes_camera.npz": "c05e09af36f3bd2267ee671dce331774c76e2f24fb43b9c0035cd480e93ecf26",
+        "/home/guagua/bench2dex2/runs/asset_source_ablation/astra/trajectory.npz": "c584361ef5995bc2f74c6b6e2a2e92e434bdf78e52f94c7a437090efcce05b2f",
+        "/home/guagua/bench2dex2/runs/asset_source_ablation/astra/stand.blend": "77f77ba4c66595b78c99d947a6a3255a6599d7b45f529c6fd652cc9df77653ea",
+        "/home/guagua/bench2dex2/runs/asset_source_ablation/astra/response.txt": "0565bc82a140587ef375f344fad414331e55e364a1122aff174f7071621408fc",
+        "/home/guagua/bench2dex2/runs/asset_source_ablation/astra/ref_base.ply": "6347fddd58e53479004bc107596852de78dd1dc8f5ba17a7e9bcb680d8e8d921",
+        "/home/guagua/bench2dex2/runs/asset_source_ablation/astra/ref_arm.ply": "506bea17f8b5fa1bc2538efd75e10f6336497b52f286ae69dcfb4162bd9ffc79",
+        "/home/guagua/bench2dex2/runs/asset_source_ablation/astra/ref_tray.ply": "ec63d42efabbfec1e76f060133810788f9f26e29c377de0346c31eb4114b48ee"
+      },
+      "frames": 245,
+      "frequency": 30,
+      "tip_error_mm_median_p95_by_hand": [
+        [
+          0.031113878496262144,
+          0.017405619795457523
+        ],
+        [
+          0.10586981014179161,
+          0.05165411898396681
+        ]
+      ],
+      "palm_error_mm_median_p95_by_hand": [
+        [
+          20.98233963651776,
+          34.24275309424453
+        ],
+        [
+          27.739770324414746,
+          41.73565360132445
+        ]
+      ],
+      "max_joint_limit_violation": 8.131516454148593e-25
+    }
+  },
+  "adapter_and_robot_hashes": {
+    "/home/guagua/bench2dex2/scripts/retarget_frozen/render.py": "deb223e34cb624cdf72e24183b79edd9a01e89a021781e9ae9d0c0392aef2fa2",
+    "/home/guagua/bench2dex2/scripts/retarget_frozen/run.py": "be3a85fd70996fed02e092007e745c3c4e99358af17c6bf5ca7d79ec8c30ada1",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/retargeting/retargeting/pipeline/process_dataset.py": "d4e58ff8857e51b5d6fe2e32e7033f77147a02098ecf40c3344a8671632ee4b6",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/retargeting/retargeting/assets/robots/sharpa/left.xml": "695ca71e4cda5816549a6e889aebcfbde9fc80a5e60b4938d1964c491e4e0b8e",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/retargeting/retargeting/assets/robots/sharpa/bimanual.xml": "f4728a2459e3a20bb8e954939f45441c201832f046edb50cc7378661a9a0aeda",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/retargeting/retargeting/assets/robots/sharpa/right.xml": "a46ce6adb37d4c025a41c0c9db881be927cd18bb5183a79b1ca189307ece39cc"
+  },
+  "environment": {
+    "mujoco": "4.0.1",
+    "mink": "1.1.0",
+    "PyOpenGL": "3.1.10",
+    "pyrender": "0.1.45",
+    "av": "19.0.2"
+  }
+}

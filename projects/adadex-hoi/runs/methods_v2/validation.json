@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-14",
+  "status": "completed_requested_videos",
+  "source_frames": [
+    80,
+    324
+  ],
+  "videos": {
+    "object_replacement": {
+      "path": "/home/guagua/adadex-hoi/runs/methods_v2/videos/do_as_i_do_sam3d_fastsam3d_vs_previous.mp4",
+      "frames": 245,
+      "fps": 30.0,
+      "duration_s": 8.166666666666666,
+      "width": 1280,
+      "height": 844,
+      "all_frames_decoded": true,
+      "timestamps_strictly_increasing": true,
+      "sha256": "7d5b6282f5fb88af675735f30a57a6f88d7bb3610d490bbf7dd0cbde292c7021"
+    },
+    "adadex_standalone": {
+      "path": "/home/guagua/adadex-hoi/runs/methods_v2/videos/adadex_reconstruction.mp4",
+      "frames": 245,
+      "fps": 30.0,
+      "duration_s": 8.166666666666666,
+      "width": 1280,
+      "height": 844,
+      "all_frames_decoded": true,
+      "timestamps_strictly_increasing": true,
+      "sha256": "f062547c50b7f0d4158d583f2dc7b21ef19b156bbfb89cc54b8d6596c29a2cb2"
+    }
+  },
+  "fastsam3d": {
+    "real_predictions": 244,
+    "initial_SAM3D_pose": 1,
+    "pose_samples_per_prediction": 3,
+    "euler_steps": 25,
+    "frame_time_s_mean": 10.58715542449565,
+    "frame_time_s_total": 2583.265923576939,
+    "shape_mesh": "actual full generated SAM3D mesh",
+    "rendering_proxy_faces": 60000,
+    "render_proxy_validation": {
+      "positive_cached_MoGe_intrinsics": [
+        [
+          0.8351764678955078,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.4847581386566162,
+          0.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "binned_renderer_exact_binary_equivalence": true,
+      "proxy_vs_full_silhouette_iou": 0.9903052064631956,
+      "measurements": [
+        {
+          "name": "naive_full",
+          "faces": 382900,
+          "pixels": 38726,
+          "reference_mask_iou": 0.7037916684181764
+        },
+        {
+          "name": "binned_full",
+          "faces": 382900,
+          "pixels": 38726,
+          "reference_mask_iou": 0.7037916684181764
+        },
+        {
+          "name": "binned_proxy",
+          "faces": 60000,
+          "pixels": 38876,
+          "reference_mask_iou": 0.7058329307483879
+        }
+      ],
+      "scope": "Reference-frame regression for renderer optimization; decimation is a documented rendering approximation."
+    },
+    "old_object_mesh_or_trajectory_used_for_new_branch": false,
+    "old_hand_fit_retained_for_controlled_object_replacement": true
+  },
+  "adadex": {
+    "real_object_pose_frames": 245,
+    "real_hand_frames": 245,
+    "old_CAD_or_object_motion_used": false,
+    "input_is_monocular_RGB_adaptation": true,
+    "whole_object_rigid": true,
+    "official_author_code_not_available": true,
+    "paper_method_scope": "HOI reconstruction only; original WiLoR/Dyn root stage adapter + fixed-pose 3-step translation alignment + SAM3D and FoundationPose++/Kalman + first-frame GeoCalib/RANSAC"
+  },
+  "geometry_checks": {
+    "hand_pose_shape_orientation_fixed_during_depth": true,
+    "maximum_ray_update_m": 0.10000001156124004,
+    "world_transform_consistent_for_both_hands_and_object": true,
+    "poses_finite_and_rotations_orthogonal": true
+  },
+  "frozen_baseline": {
+    "checked": 79,
+    "mismatches": []
+  },
+  "object_mask_iou_median": {
+    "previous": 0.7236262490002029,
+    "fastsam3d": 0.5661898208647986,
+    "adadex": 0.2297524998618861
+  },
+  "metrics_caution": "Observation agreement, not independent 3D accuracy. Masks and geometry sources participate in these methods.",
+  "remaining_limitations": [
+    "The phone stand is articulated, while these direct whole-object methods assume one rigid mesh. Unfolding failures are shown without CAD replacement.",
+    "Depth and intrinsics are monocular estimates, not sensor calibration.",
+    "Fast full clip uses 3 candidates rather than official driver25; separate25-candidate pilot retained.",
+    "AdaDex authors code is not public; this is a documented paper-guided RGB implementation and stage1 adapter, not bitwise official reproduction."
+  ]
+}

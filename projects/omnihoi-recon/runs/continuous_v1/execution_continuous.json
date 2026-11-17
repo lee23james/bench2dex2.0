@@ -1,0 +1,48 @@
+{
+  "prepare_input.py": {
+    "returncode": 0,
+    "seconds": 2.656557057998725,
+    "command": [
+      "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+      "-u",
+      "/home/guagua/omnihoi-recon/scripts/prepare_input.py",
+      "--run",
+      "continuous_v1"
+    ]
+  },
+  "infer_moge.py": {
+    "returncode": 0,
+    "seconds": 153.15543564599648,
+    "command": [
+      "/home/guagua/omnihoi-recon/.venv-moge3/bin/python",
+      "-u",
+      "/home/guagua/omnihoi-recon/scripts/infer_moge.py",
+      "--run",
+      "continuous_v1",
+      "--all"
+    ]
+  },
+  "infer_wilor.py": {
+    "returncode": 0,
+    "seconds": 22.26447853501304,
+    "command": [
+      "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+      "-u",
+      "/home/guagua/omnihoi-recon/scripts/infer_wilor.py",
+      "--run",
+      "continuous_v1",
+      "--all"
+    ]
+  },
+  "fit_object.py": {
+    "returncode": 0,
+    "seconds": 0.5120121610088972,
+    "command": [
+      "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+      "-u",
+      "/home/guagua/omnihoi-recon/scripts/fit_object.py",
+      "--run",
+      "continuous_v1"
+    ]
+  }
+}

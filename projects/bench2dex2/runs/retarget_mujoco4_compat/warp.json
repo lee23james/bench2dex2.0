@@ -1,0 +1,36 @@
+{
+  "stage": "warp",
+  "mujoco": "4.0.1",
+  "cases": [
+    {
+      "case": "pendulum",
+      "steps": 20,
+      "worlds": 4,
+      "max_cpu_gpu_qpos_difference": 4.1977704451356956e-08,
+      "finite": true
+    },
+    {
+      "case": "implicit_weld",
+      "steps": 10,
+      "worlds": 4,
+      "max_cpu_gpu_qpos_difference": 2.089110420766538e-08,
+      "finite": true
+    },
+    {
+      "case": "official_sharpa_whisk",
+      "steps": 5,
+      "worlds": 4,
+      "max_cpu_gpu_qpos_difference": 0.002217909290302557,
+      "finite": true
+    },
+    {
+      "case": "official_sharpa_sparse",
+      "steps": 5,
+      "worlds": 4,
+      "max_cpu_gpu_qpos_difference": 0.0022181030053981254,
+      "finite": true
+    }
+  ],
+  "status": "passed",
+  "elapsed_s": 9.602612770999258
+}

@@ -1,0 +1,76 @@
+{
+  "scope": "15-frame rigid whole-object test only; no hinge motion or full-video success claimed",
+  "estimator": "FoundationPose core vendored in FoundationPose-plus-plus, original register/track_one",
+  "2d_tracking": "shared SAM3 masks, Cutie/Qwen/amodal modules not run",
+  "kalman_filter": false,
+  "mesh": "actual SAM3D frame80, simplified to20k faces",
+  "depth": "monocular MoGe-2 interpolated; not sensor RGB-D",
+  "frame_range": [
+    80,
+    94
+  ],
+  "fps": 30,
+  "seconds": 2.209818124771118,
+  "metrics": [
+    {
+      "frame": 80,
+      "mask_iou": 0.9325223726222063
+    },
+    {
+      "frame": 81,
+      "mask_iou": 0.9339637509850276
+    },
+    {
+      "frame": 82,
+      "mask_iou": 0.9365284974093264
+    },
+    {
+      "frame": 83,
+      "mask_iou": 0.9339531458553874
+    },
+    {
+      "frame": 84,
+      "mask_iou": 0.9263475136200301
+    },
+    {
+      "frame": 85,
+      "mask_iou": 0.9169603472821901
+    },
+    {
+      "frame": 86,
+      "mask_iou": 0.9053527866391443
+    },
+    {
+      "frame": 87,
+      "mask_iou": 0.8943957390648567
+    },
+    {
+      "frame": 88,
+      "mask_iou": 0.8590484342677794
+    },
+    {
+      "frame": 89,
+      "mask_iou": 0.834157528846843
+    },
+    {
+      "frame": 90,
+      "mask_iou": 0.8110144927536231
+    },
+    {
+      "frame": 91,
+      "mask_iou": 0.8121534923132793
+    },
+    {
+      "frame": 92,
+      "mask_iou": 0.7956957975861567
+    },
+    {
+      "frame": 93,
+      "mask_iou": 0.7665774750668937
+    },
+    {
+      "frame": 94,
+      "mask_iou": 0.707669202073543
+    }
+  ]
+}

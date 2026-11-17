@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-11-12T10:54:59+08:00",
+  "source_video": "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov",
+  "source_sha256": "86044594d8dc5bc8f5821dacc3c4914cfdae81238775085253b7f1ca5cebb491",
+  "side_video_synchronized": false,
+  "hand_tracker": "/home/guagua/bench2dex2/outputs/phone_stand_oblique/hands_temporal.npz",
+  "manual_active_range": [
+    85,
+    309
+  ],
+  "continuous_hawor_range": [
+    80,
+    324
+  ],
+  "depth_frames": 138,
+  "depth_dir": "/home/guagua/bench2dex2/runs/oblique_reconstruction/depth",
+  "common_camera_K": [
+    [
+      757.166015625,
+      0.0,
+      479.5
+    ],
+    [
+      0.0,
+      757.166015625,
+      269.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hawor_output": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+  "stage_status": "frontend_complete_raw_geometry_requires_refinement_and_validation",
+  "inspection": "hand_review/identity_contact_sheet.jpg",
+  "visibility_note": "Both hands detected across primary interval, but cropped/occluded landmarks are model estimates; masks are inside-image checks, not occlusion ground truth.",
+  "side_asset_retention": "hand_review/side_retention_check.json",
+  "scripts_changed": [
+    "src/bench2dex2/retrack_hands.py"
+  ],
+  "reproduce_commands": [
+    "PYTHONPATH=src .venv/bin/python -m bench2dex2.retrack_hands --video data/raw/phone_stand_oblique.mov --model weights/hand_landmarker.task --output outputs/phone_stand_oblique/hands_temporal.npz --active-first-frame 85 --active-last-frame 309",
+    "PYTHONPATH=src .venv/bin/python -m bench2dex2.depth_inference --video data/raw/phone_stand_oblique.mov --outdir runs/oblique_reconstruction/depth --stride 3 --max-gpu-gib 16 --resume",
+    ".venv-hawor/bin/python scripts/infer_hawor_mesh.py --video data/raw/phone_stand_oblique.mov --tracker outputs/phone_stand_oblique/hands_temporal.npz --depth-dir runs/oblique_reconstruction/depth --first 80 --last 324 --focal-px 757.166 --output runs/oblique_reconstruction/hawor_raw"
+  ]
+}

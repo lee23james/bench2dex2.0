@@ -1,0 +1,13 @@
+diff --git a/reconstruction/scripts/run_sam3_video.py b/reconstruction/scripts/run_sam3_video.py
+index 20e1adc..4d84073 100644
+--- a/reconstruction/scripts/run_sam3_video.py
++++ b/reconstruction/scripts/run_sam3_video.py
+@@ -255,7 +255,7 @@ def main():
+ 
+     # Build predictor
+     print("Loading SAM3 model...")
+-    predictor = build_sam3_video_predictor()
++    predictor = build_sam3_video_predictor(checkpoint_path=args.checkpoint)
+ 
+     # Start session
+     print(f"Starting session on: {args.video}")

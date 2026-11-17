@@ -1,0 +1,3630 @@
+{
+  "source_hands": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+  "source_hands_sha256": "a72d59c07cc1739e8229c7a40bdecfb17e43e28320b424f3273745b1a9501905",
+  "source_object": "/home/guagua/bench2dex2/runs/oblique_reconstruction/object/object_track.npz",
+  "source_object_sha256": "860249befd6664e8cdc9a8eff64013d947b166d5a911e7af4ff03baedbe190ba",
+  "label": "Raw HaWoR estimate / oblique input",
+  "frames": [
+    {
+      "frame_index": 80,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 44.27179718017578,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 19.94415855407715,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 83,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 36.80016326904297,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 24.397645950317383,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 86,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 33.869144439697266,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            109.69835573765093,
+            52.83127200110212,
+            73.04316680407514,
+            91.31286042167822,
+            105.77751574084647
+          ],
+          "minimum_selected_joint_distance_mm": 52.83127200110212
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 25.221694946289062,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 89,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.815242767333984,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            107.00912171301218,
+            47.675375107596636,
+            62.723446852726575,
+            79.73686173239821,
+            93.11981813455485
+          ],
+          "minimum_selected_joint_distance_mm": 47.675375107596636
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 22.04808807373047,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 90,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 22.82583236694336,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            105.68049462861052,
+            46.48217823140574,
+            59.68844961894656,
+            75.8505452562622,
+            89.05880357749174
+          ],
+          "minimum_selected_joint_distance_mm": 46.48217823140574
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 21.070770263671875,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 92,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 28.901763916015625,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            104.89071685534162,
+            45.049666520752425,
+            58.68181613302926,
+            75.38559113067701,
+            88.67948084005032
+          ],
+          "minimum_selected_joint_distance_mm": 45.049666520752425
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 20.033550262451172,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 95,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 21.42429542541504,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            103.61814530142831,
+            45.659691085401306,
+            60.07192138490342,
+            77.20212095965861,
+            89.86262353354685
+          ],
+          "minimum_selected_joint_distance_mm": 45.659691085401306
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 16.594223022460938,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            7.901374629384063,
+            8.972434750803489
+          ],
+          "minimum_selected_joint_distance_mm": 7.901374629384063
+        }
+      }
+    },
+    {
+      "frame_index": 98,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 28.013362884521484,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            100.77321781563431,
+            47.18881579422419,
+            58.77821840519267,
+            73.52000552029035,
+            84.39834849239847
+          ],
+          "minimum_selected_joint_distance_mm": 47.18881579422419
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 18.887754440307617,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            7.203997219767901,
+            11.216073007786719
+          ],
+          "minimum_selected_joint_distance_mm": 7.203997219767901
+        }
+      }
+    },
+    {
+      "frame_index": 101,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 19.023611068725586,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            100.59958274772517,
+            49.0027070969705,
+            58.133986938838376,
+            71.00189678553937,
+            80.60209516056888
+          ],
+          "minimum_selected_joint_distance_mm": 49.0027070969705
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 20.614521026611328,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            7.815943759711706,
+            11.33441416535791
+          ],
+          "minimum_selected_joint_distance_mm": 7.815943759711706
+        }
+      }
+    },
+    {
+      "frame_index": 104,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 22.53909683227539,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            102.34174319353869,
+            51.77072920477885,
+            60.22061820811793,
+            72.13110868089073,
+            81.10002827521241
+          ],
+          "minimum_selected_joint_distance_mm": 51.77072920477885
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 19.1226863861084,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            8.991128916118056,
+            10.268705379976659
+          ],
+          "minimum_selected_joint_distance_mm": 8.991128916118056
+        }
+      }
+    },
+    {
+      "frame_index": 107,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 30.41925048828125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            103.6883095054674,
+            50.72553454045924,
+            59.14632041577088,
+            71.15547976190838,
+            80.93273479352891
+          ],
+          "minimum_selected_joint_distance_mm": 50.72553454045924
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 22.353334426879883,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            6.596376008711029,
+            11.530934855056026
+          ],
+          "minimum_selected_joint_distance_mm": 6.596376008711029
+        }
+      }
+    },
+    {
+      "frame_index": 110,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 29.481891632080078,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            101.37476001543408,
+            50.23369844134343,
+            58.60213671724679,
+            70.25815000988794,
+            79.54254295918439
+          ],
+          "minimum_selected_joint_distance_mm": 50.23369844134343
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 24.138790130615234,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            2.2150694057221956,
+            8.448660054860934
+          ],
+          "minimum_selected_joint_distance_mm": 2.2150694057221956
+        }
+      }
+    },
+    {
+      "frame_index": 113,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 30.885950088500977,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.76697597042362,
+            48.04942876649145,
+            59.28987233881643,
+            71.81084432354312,
+            81.7841302950428
+          ],
+          "minimum_selected_joint_distance_mm": 48.04942876649145
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 24.08161735534668,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            6.786326400302173,
+            5.678553283724329
+          ],
+          "minimum_selected_joint_distance_mm": 5.678553283724329
+        }
+      }
+    },
+    {
+      "frame_index": 116,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 83.95449829101562,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.28135924072332,
+            47.839376786401274,
+            60.18412745327921,
+            73.123742194528,
+            83.24935206034449
+          ],
+          "minimum_selected_joint_distance_mm": 47.839376786401274
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 27.011137008666992,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            4.047622925885683,
+            4.0138558845533785
+          ],
+          "minimum_selected_joint_distance_mm": 4.0138558845533785
+        }
+      }
+    },
+    {
+      "frame_index": 119,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 39.63894271850586,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.69358181556376,
+            43.70652931924816,
+            59.162791929050954,
+            73.71442289750215,
+            85.9016271211455
+          ],
+          "minimum_selected_joint_distance_mm": 43.70652931924816
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 26.305011749267578,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            4.647209892410507,
+            3.968243126604418
+          ],
+          "minimum_selected_joint_distance_mm": 3.968243126604418
+        }
+      }
+    },
+    {
+      "frame_index": 120,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 72.6694564819336,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.33707918231279,
+            46.13446491586456,
+            61.508202086614034,
+            75.9060187287547,
+            87.78450957989139
+          ],
+          "minimum_selected_joint_distance_mm": 46.13446491586456
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 23.618764877319336,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            5.941391857247071,
+            3.912308431427959
+          ],
+          "minimum_selected_joint_distance_mm": 3.912308431427959
+        }
+      }
+    },
+    {
+      "frame_index": 122,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 95.1021499633789,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            94.53586761055358,
+            40.735318049163716,
+            57.37864961196477,
+            73.21623872378795,
+            85.79375091202253
+          ],
+          "minimum_selected_joint_distance_mm": 40.735318049163716
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 25.81603240966797,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            6.893574797398644,
+            3.832638129516149
+          ],
+          "minimum_selected_joint_distance_mm": 3.832638129516149
+        }
+      }
+    },
+    {
+      "frame_index": 125,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 95.02339172363281,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.65427162072844,
+            38.11849192591556,
+            57.329391537120195,
+            75.0247674787497,
+            88.81260424395786
+          ],
+          "minimum_selected_joint_distance_mm": 38.11849192591556
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 26.652545928955078,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            5.994148513866404,
+            4.626725930773328
+          ],
+          "minimum_selected_joint_distance_mm": 4.626725930773328
+        }
+      }
+    },
+    {
+      "frame_index": 128,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 77.45599365234375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.88552259245229,
+            41.47820888016383,
+            63.47114409360176,
+            82.47987092959912,
+            97.84660677595032
+          ],
+          "minimum_selected_joint_distance_mm": 41.47820888016383
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 27.231609344482422,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            16.663001177637717,
+            8.794930255073478
+          ],
+          "minimum_selected_joint_distance_mm": 8.794930255073478
+        }
+      }
+    },
+    {
+      "frame_index": 131,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 71.40792846679688,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            99.28820863290832,
+            39.303408370995555,
+            61.67739181758808,
+            81.4111728898509,
+            97.2930039429107
+          ],
+          "minimum_selected_joint_distance_mm": 39.303408370995555
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 30.78748321533203,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            22.63420348895514,
+            12.812418303440445
+          ],
+          "minimum_selected_joint_distance_mm": 12.812418303440445
+        }
+      }
+    },
+    {
+      "frame_index": 134,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 73.43012237548828,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            100.7509066378235,
+            39.8548374032981,
+            62.52849353002438,
+            82.79546015894408,
+            98.926712000469
+          ],
+          "minimum_selected_joint_distance_mm": 39.8548374032981
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 28.6680908203125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            8.346397385648476,
+            1.5343872441139321
+          ],
+          "minimum_selected_joint_distance_mm": 1.5343872441139321
+        }
+      }
+    },
+    {
+      "frame_index": 137,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 34.61767578125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            101.10797164507822,
+            37.590450414595374,
+            49.93523028866141,
+            66.12134433758844,
+            80.31165630547828
+          ],
+          "minimum_selected_joint_distance_mm": 37.590450414595374
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 32.747108459472656,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            6.027266661157836,
+            7.000789479026128
+          ],
+          "minimum_selected_joint_distance_mm": 6.027266661157836
+        }
+      }
+    },
+    {
+      "frame_index": 140,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 38.280784606933594,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            104.76356912441035,
+            38.23986710928551,
+            49.10873949136186,
+            64.90868944208857,
+            79.39031864638758
+          ],
+          "minimum_selected_joint_distance_mm": 38.23986710928551
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 34.977821350097656,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            16.585927468668338,
+            3.67142599952387
+          ],
+          "minimum_selected_joint_distance_mm": 3.67142599952387
+        }
+      }
+    },
+    {
+      "frame_index": 143,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 52.0519905090332,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            103.52614348729493,
+            36.5592538736718,
+            46.57992426914269,
+            63.10060483474382,
+            77.64582805549331
+          ],
+          "minimum_selected_joint_distance_mm": 36.5592538736718
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 61.603858947753906,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            7.999186947183349,
+            1.8946911324909967
+          ],
+          "minimum_selected_joint_distance_mm": 1.8946911324909967
+        }
+      }
+    },
+    {
+      "frame_index": 145,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 95.69828796386719,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            103.805820482583,
+            32.18506319572817,
+            51.38163261943516,
+            72.55974324068947,
+            89.73215179445393
+          ],
+          "minimum_selected_joint_distance_mm": 32.18506319572817
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 39.855228424072266,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            3.2261118981797243,
+            3.587178347387443
+          ],
+          "minimum_selected_joint_distance_mm": 3.2261118981797243
+        }
+      }
+    },
+    {
+      "frame_index": 146,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 99.62582397460938,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            104.16079006083547,
+            32.283585497440896,
+            51.71400938331995,
+            73.03973396152993,
+            90.27805412703094
+          ],
+          "minimum_selected_joint_distance_mm": 32.283585497440896
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 41.344146728515625,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            4.62378931485603,
+            0.9052559472589293
+          ],
+          "minimum_selected_joint_distance_mm": 0.9052559472589293
+        }
+      }
+    },
+    {
+      "frame_index": 149,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 55.271331787109375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            100.62718070096983,
+            31.839008490295946,
+            44.4714658117727,
+            62.374481352778815,
+            77.9709675588686
+          ],
+          "minimum_selected_joint_distance_mm": 31.839008490295946
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 33.76472473144531,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            7.516974983123794,
+            1.153796193966613
+          ],
+          "minimum_selected_joint_distance_mm": 1.153796193966613
+        }
+      }
+    },
+    {
+      "frame_index": 150,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 58.76945495605469,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            101.13203881737225,
+            32.55549983234301,
+            44.41786486678977,
+            61.215830787468384,
+            76.60590167236771
+          ],
+          "minimum_selected_joint_distance_mm": 32.55549983234301
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 30.232337951660156,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            10.756382001640102,
+            0.23953324445998628
+          ],
+          "minimum_selected_joint_distance_mm": 0.23953324445998628
+        }
+      }
+    },
+    {
+      "frame_index": 152,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 70.83111572265625,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            101.52406549862872,
+            31.634443143556325,
+            49.47985558866782,
+            69.2650648156283,
+            85.83634721706007
+          ],
+          "minimum_selected_joint_distance_mm": 31.634443143556325
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 28.12012481689453,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            10.432763669121329,
+            0.24056119451038657
+          ],
+          "minimum_selected_joint_distance_mm": 0.24056119451038657
+        }
+      }
+    },
+    {
+      "frame_index": 155,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 38.97752380371094,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            101.39019257184033,
+            31.53892634913072,
+            45.74395839588941,
+            64.0320191562564,
+            80.00862517799986
+          ],
+          "minimum_selected_joint_distance_mm": 31.53892634913072
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 34.953704833984375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            19.968075122263357,
+            4.4392178253175185
+          ],
+          "minimum_selected_joint_distance_mm": 4.4392178253175185
+        }
+      }
+    },
+    {
+      "frame_index": 158,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 43.04092025756836,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.3869405071379,
+            30.11592816471827,
+            43.38870306505684,
+            61.84133852393284,
+            76.86154751962867
+          ],
+          "minimum_selected_joint_distance_mm": 30.11592816471827
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 30.072952270507812,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            17.667134656461116,
+            15.444036833963292
+          ],
+          "minimum_selected_joint_distance_mm": 15.444036833963292
+        }
+      }
+    },
+    {
+      "frame_index": 161,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.32185363769531,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.55205693367849,
+            32.08737346939905,
+            43.42692332630172,
+            60.81780536607393,
+            74.96784563881789
+          ],
+          "minimum_selected_joint_distance_mm": 32.08737346939905
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 36.78099060058594,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            18.487861436760923,
+            0.620994776748849
+          ],
+          "minimum_selected_joint_distance_mm": 0.620994776748849
+        }
+      }
+    },
+    {
+      "frame_index": 164,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.781761169433594,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.77482043731892,
+            31.771003269007085,
+            43.39181043295022,
+            60.551922260252724,
+            74.63892784230444
+          ],
+          "minimum_selected_joint_distance_mm": 31.771003269007085
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 40.24717330932617,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            19.758385779178496,
+            2.7253613289690968
+          ],
+          "minimum_selected_joint_distance_mm": 2.7253613289690968
+        }
+      }
+    },
+    {
+      "frame_index": 167,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 37.257080078125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.0085995319267,
+            32.05795453365852,
+            44.984605547287806,
+            62.298553669772545,
+            77.46214531057201
+          ],
+          "minimum_selected_joint_distance_mm": 32.05795453365852
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 42.0091552734375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            22.665430715153615,
+            6.413918927059778
+          ],
+          "minimum_selected_joint_distance_mm": 6.413918927059778
+        }
+      }
+    },
+    {
+      "frame_index": 170,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.38189697265625,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.50124592705306,
+            30.962542073807956,
+            42.5054680934566,
+            59.03609819130157,
+            73.93339750843535
+          ],
+          "minimum_selected_joint_distance_mm": 30.962542073807956
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.01700973510742,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            24.53546183976293,
+            8.863431538163088
+          ],
+          "minimum_selected_joint_distance_mm": 8.863431538163088
+        }
+      }
+    },
+    {
+      "frame_index": 173,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 86.61727142333984,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            99.04317419551131,
+            28.231680198107927,
+            46.955077047564046,
+            67.11352697519158,
+            84.0782715369036
+          ],
+          "minimum_selected_joint_distance_mm": 28.231680198107927
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 40.12376022338867,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            22.980693414174922,
+            5.760601512254118
+          ],
+          "minimum_selected_joint_distance_mm": 5.760601512254118
+        }
+      }
+    },
+    {
+      "frame_index": 176,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 83.80418395996094,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.33103102119574,
+            29.726132212246892,
+            47.174377038205485,
+            66.16968849790658,
+            82.53032353789318
+          ],
+          "minimum_selected_joint_distance_mm": 29.726132212246892
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 36.730316162109375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            20.800888191342988,
+            4.044225653262403
+          ],
+          "minimum_selected_joint_distance_mm": 4.044225653262403
+        }
+      }
+    },
+    {
+      "frame_index": 179,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 54.338294982910156,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.26510595082087,
+            32.64883390519542,
+            41.463957640110216,
+            56.87934332310713,
+            70.83738940233137
+          ],
+          "minimum_selected_joint_distance_mm": 32.64883390519542
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 43.959999084472656,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            23.423140820982955,
+            8.937731137887942
+          ],
+          "minimum_selected_joint_distance_mm": 8.937731137887942
+        }
+      }
+    },
+    {
+      "frame_index": 182,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.93769073486328,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.9859937772673,
+            34.09994125233238,
+            43.236543916994506,
+            57.42190753613646,
+            71.15940920026632
+          ],
+          "minimum_selected_joint_distance_mm": 34.09994125233238
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 43.94386291503906,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            24.768661040828263,
+            10.189321314302786
+          ],
+          "minimum_selected_joint_distance_mm": 10.189321314302786
+        }
+      }
+    },
+    {
+      "frame_index": 185,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 51.722328186035156,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            99.28706082311346,
+            35.602501535451196,
+            44.374674545294056,
+            58.32009132949956,
+            71.80417428151488
+          ],
+          "minimum_selected_joint_distance_mm": 35.602501535451196
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.739898681640625,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            25.584630879958194,
+            9.121763301798852
+          ],
+          "minimum_selected_joint_distance_mm": 9.121763301798852
+        }
+      }
+    },
+    {
+      "frame_index": 188,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 57.623695373535156,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.17938572993863,
+            32.985246813104304,
+            43.52786351611813,
+            58.99058232662796,
+            73.46516001006952
+          ],
+          "minimum_selected_joint_distance_mm": 32.985246813104304
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 40.49298858642578,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            27.107335515476535,
+            6.623005454803897
+          ],
+          "minimum_selected_joint_distance_mm": 6.623005454803897
+        }
+      }
+    },
+    {
+      "frame_index": 191,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 46.61566925048828,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.78308626110979,
+            31.000879541896676,
+            44.457126384940665,
+            61.75370730519302,
+            77.13987676964128
+          ],
+          "minimum_selected_joint_distance_mm": 31.000879541896676
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.462257385253906,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            26.79340039836278,
+            2.4118312000039723
+          ],
+          "minimum_selected_joint_distance_mm": 2.4118312000039723
+        }
+      }
+    },
+    {
+      "frame_index": 194,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 58.138572692871094,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.21299444205445,
+            30.16254693828435,
+            41.86376081744526,
+            58.16755715771933,
+            73.4860474673551
+          ],
+          "minimum_selected_joint_distance_mm": 30.16254693828435
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 53.80356979370117,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            25.033648238023144,
+            11.021052185895911
+          ],
+          "minimum_selected_joint_distance_mm": 11.021052185895911
+        }
+      }
+    },
+    {
+      "frame_index": 197,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 50.70733642578125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.95579146200689,
+            30.577240022012457,
+            42.70072812321804,
+            59.003215742970696,
+            74.2404278195985
+          ],
+          "minimum_selected_joint_distance_mm": 30.577240022012457
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 53.08431625366211,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            25.360299465009565,
+            18.304348939502887
+          ],
+          "minimum_selected_joint_distance_mm": 18.304348939502887
+        }
+      }
+    },
+    {
+      "frame_index": 200,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 44.58387756347656,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.15272567251773,
+            31.978850864753884,
+            42.55513745153767,
+            57.62160961004652,
+            72.05727352822088
+          ],
+          "minimum_selected_joint_distance_mm": 31.978850864753884
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 61.165340423583984,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            30.4731832614998,
+            13.848792375929847
+          ],
+          "minimum_selected_joint_distance_mm": 13.848792375929847
+        }
+      }
+    },
+    {
+      "frame_index": 203,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 50.26495361328125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.16879616837844,
+            33.15266814619397,
+            42.54106585351693,
+            56.45149103781194,
+            70.26925264986508
+          ],
+          "minimum_selected_joint_distance_mm": 33.15266814619397
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 53.266578674316406,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            33.26368161665963,
+            32.60746671817832
+          ],
+          "minimum_selected_joint_distance_mm": 32.60746671817832
+        }
+      }
+    },
+    {
+      "frame_index": 206,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 79.54287719726562,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.88922597645097,
+            34.07290429910281,
+            43.61196275903037,
+            57.612049139021245,
+            71.30634314209485
+          ],
+          "minimum_selected_joint_distance_mm": 34.07290429910281
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 52.76346969604492,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            40.89657682381577,
+            43.28985803416292
+          ],
+          "minimum_selected_joint_distance_mm": 40.89657682381577
+        }
+      }
+    },
+    {
+      "frame_index": 209,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 81.77074432373047,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            98.15584015343316,
+            31.796517685990672,
+            44.661874117335586,
+            60.84943408758245,
+            75.96327934882854
+          ],
+          "minimum_selected_joint_distance_mm": 31.796517685990672
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 35.799285888671875,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            36.23638298917537,
+            57.93095229204785
+          ],
+          "minimum_selected_joint_distance_mm": 36.23638298917537
+        }
+      }
+    },
+    {
+      "frame_index": 212,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 102.02383422851562,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.29682283006272,
+            32.92483484510164,
+            42.15605887927723,
+            56.36433260566504,
+            70.01819791120373
+          ],
+          "minimum_selected_joint_distance_mm": 32.92483484510164
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 39.01152801513672,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            30.472584464084036,
+            92.09617706064856
+          ],
+          "minimum_selected_joint_distance_mm": 30.472584464084036
+        }
+      }
+    },
+    {
+      "frame_index": 215,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 105.40719604492188,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.30318394438123,
+            34.477676080044006,
+            43.06299623174396,
+            55.97241787243052,
+            68.9064819108563
+          ],
+          "minimum_selected_joint_distance_mm": 34.477676080044006
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 33.91852951049805,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            28.834027994955083,
+            88.88549050333968
+          ],
+          "minimum_selected_joint_distance_mm": 28.834027994955083
+        }
+      }
+    },
+    {
+      "frame_index": 218,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 100.7240982055664,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.13480216969656,
+            34.74685082819476,
+            43.209582530616906,
+            55.837699204052356,
+            68.70492642234998
+          ],
+          "minimum_selected_joint_distance_mm": 34.74685082819476
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 35.614776611328125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            23.667714299892218,
+            70.49515947137114
+          ],
+          "minimum_selected_joint_distance_mm": 23.667714299892218
+        }
+      }
+    },
+    {
+      "frame_index": 221,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 102.8807601928711,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.74396445487172,
+            32.56781263037976,
+            43.282339878851154,
+            58.16554869846784,
+            72.47101395527861
+          ],
+          "minimum_selected_joint_distance_mm": 32.56781263037976
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 46.16904830932617,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            26.9727921444631,
+            40.80391642263607
+          ],
+          "minimum_selected_joint_distance_mm": 26.9727921444631
+        }
+      }
+    },
+    {
+      "frame_index": 224,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 100.34017181396484,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.48160887175419,
+            32.299244299051736,
+            43.56930269122828,
+            58.840981801118026,
+            73.22777404346316
+          ],
+          "minimum_selected_joint_distance_mm": 32.299244299051736
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 48.75239562988281,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            34.996205106954356,
+            5.890673793745949
+          ],
+          "minimum_selected_joint_distance_mm": 5.890673793745949
+        }
+      }
+    },
+    {
+      "frame_index": 227,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 100.83924102783203,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.03887230426463,
+            31.258999255116425,
+            42.18411258733323,
+            57.76215429365899,
+            72.27466662359578
+          ],
+          "minimum_selected_joint_distance_mm": 31.258999255116425
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.98129653930664,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            33.42932311400366,
+            2.2466950996769364
+          ],
+          "minimum_selected_joint_distance_mm": 2.2466950996769364
+        }
+      }
+    },
+    {
+      "frame_index": 230,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 92.1387710571289,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.08868386550724,
+            33.02667917160886,
+            43.19453318716683,
+            58.01040414831336,
+            71.88384448498739
+          ],
+          "minimum_selected_joint_distance_mm": 33.02667917160886
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 43.4974365234375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            33.343190463208266,
+            0.6999645796491759
+          ],
+          "minimum_selected_joint_distance_mm": 0.6999645796491759
+        }
+      }
+    },
+    {
+      "frame_index": 233,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 89.29441833496094,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.6184468474219,
+            32.69438274888739,
+            43.33211948571482,
+            58.51442499869009,
+            72.71858250555086
+          ],
+          "minimum_selected_joint_distance_mm": 32.69438274888739
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 42.672874450683594,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            28.01789467249418,
+            4.411183449408402
+          ],
+          "minimum_selected_joint_distance_mm": 4.411183449408402
+        }
+      }
+    },
+    {
+      "frame_index": 236,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.54117965698242,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.93038852265191,
+            33.821622825838844,
+            43.80573399616926,
+            58.138912863812585,
+            71.98835941642554
+          ],
+          "minimum_selected_joint_distance_mm": 33.821622825838844
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 46.97768783569336,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            24.463733551023882,
+            9.103117053639133
+          ],
+          "minimum_selected_joint_distance_mm": 9.103117053639133
+        }
+      }
+    },
+    {
+      "frame_index": 239,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 33.666019439697266,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.59628787779586,
+            32.964402360357184,
+            43.121872044583554,
+            58.159020603496465,
+            72.03782224797065
+          ],
+          "minimum_selected_joint_distance_mm": 32.964402360357184
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 44.593109130859375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            25.311274251946276,
+            9.13377092951359
+          ],
+          "minimum_selected_joint_distance_mm": 9.13377092951359
+        }
+      }
+    },
+    {
+      "frame_index": 240,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.67626953125,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.62338256323531,
+            33.254321640722495,
+            42.616941277100885,
+            56.5350550944531,
+            70.14492797705125
+          ],
+          "minimum_selected_joint_distance_mm": 33.254321640722495
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 44.20059585571289,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            22.926150886911866,
+            11.41354097253056
+          ],
+          "minimum_selected_joint_distance_mm": 11.41354097253056
+        }
+      }
+    },
+    {
+      "frame_index": 242,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.82612991333008,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.0296068772119,
+            32.90617386874921,
+            42.95802839406407,
+            57.77930295825206,
+            71.75724192085822
+          ],
+          "minimum_selected_joint_distance_mm": 32.90617386874921
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 44.13595199584961,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            21.601545259613047,
+            15.350712114300709
+          ],
+          "minimum_selected_joint_distance_mm": 15.350712114300709
+        }
+      }
+    },
+    {
+      "frame_index": 245,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 43.69044876098633,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.0841547803026,
+            33.3521868145556,
+            43.26980535116216,
+            58.03888658997852,
+            71.89388932490822
+          ],
+          "minimum_selected_joint_distance_mm": 33.3521868145556
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 42.333011627197266,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            22.462510346070818,
+            16.188884743953853
+          ],
+          "minimum_selected_joint_distance_mm": 16.188884743953853
+        }
+      }
+    },
+    {
+      "frame_index": 248,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 37.817989349365234,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.14196699718204,
+            34.093527362340986,
+            43.19938272236801,
+            57.048723935368514,
+            70.39953772661451
+          ],
+          "minimum_selected_joint_distance_mm": 34.093527362340986
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 43.798152923583984,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            21.884401145785905,
+            18.040532185275705
+          ],
+          "minimum_selected_joint_distance_mm": 18.040532185275705
+        }
+      }
+    },
+    {
+      "frame_index": 251,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 39.410606384277344,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.06492977182069,
+            34.3219800233479,
+            43.8992013478984,
+            58.00250633073956,
+            71.59506326874723
+          ],
+          "minimum_selected_joint_distance_mm": 34.3219800233479
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 41.53390121459961,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            28.380588460262157,
+            25.748195291259556
+          ],
+          "minimum_selected_joint_distance_mm": 25.748195291259556
+        }
+      }
+    },
+    {
+      "frame_index": 254,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 41.61292266845703,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.18082797738239,
+            32.43422375265725,
+            42.124423767134104,
+            56.91026304097757,
+            70.73139664143082
+          ],
+          "minimum_selected_joint_distance_mm": 32.43422375265725
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.021995544433594,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            28.763928105252177,
+            26.71715215754363
+          ],
+          "minimum_selected_joint_distance_mm": 26.71715215754363
+        }
+      }
+    },
+    {
+      "frame_index": 257,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 41.94142532348633,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.32463541906453,
+            34.67547366621918,
+            44.003975381374495,
+            57.66900168143756,
+            70.95891789303649
+          ],
+          "minimum_selected_joint_distance_mm": 34.67547366621918
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.5671501159668,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            28.46303681006172,
+            26.00628252782866
+          ],
+          "minimum_selected_joint_distance_mm": 26.00628252782866
+        }
+      }
+    },
+    {
+      "frame_index": 260,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.96831130981445,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.54434515630187,
+            33.32527130628697,
+            42.549771038213635,
+            56.73991896915855,
+            70.27916077564699
+          ],
+          "minimum_selected_joint_distance_mm": 33.32527130628697
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 49.08395767211914,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            32.50451744211261,
+            30.758054825025102
+          ],
+          "minimum_selected_joint_distance_mm": 30.758054825025102
+        }
+      }
+    },
+    {
+      "frame_index": 263,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 49.69767379760742,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.92652476704582,
+            34.79464932053851,
+            43.58420623498012,
+            57.20924826325854,
+            70.31930662601198
+          ],
+          "minimum_selected_joint_distance_mm": 34.79464932053851
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 42.937591552734375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            32.18839956672062,
+            29.611825605822585
+          ],
+          "minimum_selected_joint_distance_mm": 29.611825605822585
+        }
+      }
+    },
+    {
+      "frame_index": 266,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 48.71478271484375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.70931776559327,
+            34.65704100871178,
+            43.71662655886246,
+            57.28302959202998,
+            70.59459512306967
+          ],
+          "minimum_selected_joint_distance_mm": 34.65704100871178
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.4613037109375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            33.541945127134795,
+            32.37384458701478
+          ],
+          "minimum_selected_joint_distance_mm": 32.37384458701478
+        }
+      }
+    },
+    {
+      "frame_index": 269,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 44.95901107788086,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.4984020059888,
+            33.865951489652005,
+            42.38091808278275,
+            55.64399021250014,
+            68.74310542970466
+          ],
+          "minimum_selected_joint_distance_mm": 33.865951489652005
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 42.0177116394043,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            34.68178979990636,
+            32.95464835933861
+          ],
+          "minimum_selected_joint_distance_mm": 32.95464835933861
+        }
+      }
+    },
+    {
+      "frame_index": 270,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.790679931640625,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.66682355681789,
+            32.69059155651836,
+            43.443780259816215,
+            58.809042775635504,
+            72.95483927142209
+          ],
+          "minimum_selected_joint_distance_mm": 32.69059155651836
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 37.664527893066406,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            32.6067566907727,
+            31.195133118602957
+          ],
+          "minimum_selected_joint_distance_mm": 31.195133118602957
+        }
+      }
+    },
+    {
+      "frame_index": 272,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 33.5854377746582,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.79825118726944,
+            32.04542991996495,
+            43.07427179914196,
+            58.24723494226833,
+            72.5976439017719
+          ],
+          "minimum_selected_joint_distance_mm": 32.04542991996495
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 50.82435989379883,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            26.24550008319432,
+            25.92937857794323
+          ],
+          "minimum_selected_joint_distance_mm": 25.92937857794323
+        }
+      }
+    },
+    {
+      "frame_index": 275,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 36.308860778808594,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.62196336806112,
+            31.642214793925096,
+            43.390876022218954,
+            59.247811376654546,
+            73.80492662359492
+          ],
+          "minimum_selected_joint_distance_mm": 31.642214793925096
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 43.8930778503418,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            33.35272702533963,
+            37.03568356850989
+          ],
+          "minimum_selected_joint_distance_mm": 33.35272702533963
+        }
+      }
+    },
+    {
+      "frame_index": 278,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 38.274471282958984,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.60839585468389,
+            32.71915507059921,
+            42.766753718910046,
+            57.11472671290677,
+            71.02912254697257
+          ],
+          "minimum_selected_joint_distance_mm": 32.71915507059921
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 45.7355842590332,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            32.111313787907974,
+            33.59323332726565
+          ],
+          "minimum_selected_joint_distance_mm": 32.111313787907974
+        }
+      }
+    },
+    {
+      "frame_index": 281,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 30.034238815307617,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            96.45562941402974,
+            32.901195860374436,
+            43.8651004573148,
+            58.28130394257622,
+            72.4893832758256
+          ],
+          "minimum_selected_joint_distance_mm": 32.901195860374436
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 41.31559371948242,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            35.03196472115582,
+            39.114074205350896
+          ],
+          "minimum_selected_joint_distance_mm": 35.03196472115582
+        }
+      }
+    },
+    {
+      "frame_index": 284,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 34.91156005859375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.88730360421503,
+            31.798530302575504,
+            40.724194085413416,
+            53.9832076529439,
+            67.62946966472394
+          ],
+          "minimum_selected_joint_distance_mm": 31.798530302575504
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 41.17884826660156,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            36.876624955996746,
+            40.916998225202356
+          ],
+          "minimum_selected_joint_distance_mm": 36.876624955996746
+        }
+      }
+    },
+    {
+      "frame_index": 287,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 31.891754150390625,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            94.9144640195158,
+            32.62177195922142,
+            40.89455074553266,
+            53.52761395762026,
+            66.48495916224793
+          ],
+          "minimum_selected_joint_distance_mm": 32.62177195922142
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 42.276981353759766,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            40.167449431465194,
+            45.46315558726637
+          ],
+          "minimum_selected_joint_distance_mm": 40.167449431465194
+        }
+      }
+    },
+    {
+      "frame_index": 290,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 32.2049674987793,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            94.24859953948074,
+            33.202676287149714,
+            40.384620997324596,
+            52.41477376365814,
+            64.82088797054188
+          ],
+          "minimum_selected_joint_distance_mm": 33.202676287149714
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 49.34238815307617,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            41.308255263500264,
+            68.7158980844337
+          ],
+          "minimum_selected_joint_distance_mm": 41.308255263500264
+        }
+      }
+    },
+    {
+      "frame_index": 293,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 34.4818115234375,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            92.30819560468888,
+            29.6708773824509,
+            38.62815858572221,
+            53.14145839217543,
+            67.11389680404389
+          ],
+          "minimum_selected_joint_distance_mm": 29.6708773824509
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 40.789085388183594,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            45.65950607450986,
+            81.10713863970065
+          ],
+          "minimum_selected_joint_distance_mm": 45.65950607450986
+        }
+      }
+    },
+    {
+      "frame_index": 296,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 83.28681182861328,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            95.02037013400319,
+            34.604221786080195,
+            42.0874573109804,
+            54.06251277784733,
+            66.58098107889602
+          ],
+          "minimum_selected_joint_distance_mm": 34.604221786080195
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 42.504249572753906,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            43.56427345746933,
+            88.03835468514316
+          ],
+          "minimum_selected_joint_distance_mm": 43.56427345746933
+        }
+      }
+    },
+    {
+      "frame_index": 299,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 32.006187438964844,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            97.67285849385989,
+            38.58204337609081,
+            46.21979232574224,
+            58.14690177352457,
+            70.57024630532041
+          ],
+          "minimum_selected_joint_distance_mm": 38.58204337609081
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 32.29502487182617,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            36.681880098908174,
+            87.81884397063168
+          ],
+          "minimum_selected_joint_distance_mm": 36.681880098908174
+        }
+      }
+    },
+    {
+      "frame_index": 300,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 31.290742874145508,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            99.77862140912369,
+            38.98983718527961,
+            50.174811362893394,
+            64.2330217982675,
+            77.86890345553681
+          ],
+          "minimum_selected_joint_distance_mm": 38.98983718527961
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 34.15781021118164,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            38.90837733694386,
+            92.37800444847554
+          ],
+          "minimum_selected_joint_distance_mm": 38.90837733694386
+        }
+      }
+    },
+    {
+      "frame_index": 302,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 42.20427703857422,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            103.316702861696,
+            47.762903916293205,
+            60.613281205688516,
+            72.95810465154773,
+            84.77823642009749
+          ],
+          "minimum_selected_joint_distance_mm": 47.762903916293205
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 37.400978088378906,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            40.48879739435779,
+            96.52729107280211
+          ],
+          "minimum_selected_joint_distance_mm": 40.48879739435779
+        }
+      }
+    },
+    {
+      "frame_index": 305,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 48.38141632080078,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            99.46950951156926,
+            57.19444139181339,
+            70.43185443226923,
+            79.88198868844849,
+            88.9497096090887
+          ],
+          "minimum_selected_joint_distance_mm": 57.19444139181339
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 32.79784393310547,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            41.2998507749147,
+            95.34768442329053
+          ],
+          "minimum_selected_joint_distance_mm": 41.2998507749147
+        }
+      }
+    },
+    {
+      "frame_index": 308,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 41.51538848876953,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "base",
+          "selected_joint_indices": [
+            0,
+            5,
+            9,
+            13,
+            17
+          ],
+          "selected_landmark_semantics": "interior palm joint centres",
+          "selected_joint_surface_distance_mm": [
+            103.56405284180308,
+            62.386897901578266,
+            77.97188673308881,
+            88.86035823427147,
+            98.42784349901761
+          ],
+          "minimum_selected_joint_distance_mm": 62.386897901578266
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 25.624923706054688,
+          "contact_hypothesis_active": true,
+          "contact_hypothesis_body": "tray",
+          "selected_joint_indices": [
+            4,
+            8
+          ],
+          "selected_landmark_semantics": "MANO thumb/index mesh-tip locations",
+          "selected_joint_surface_distance_mm": [
+            49.07682556292631,
+            84.80471160079534
+          ],
+          "minimum_selected_joint_distance_mm": 49.07682556292631
+        }
+      }
+    },
+    {
+      "frame_index": 311,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 46.99982452392578,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 27.84697151184082,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 314,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 44.65516662597656,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 23.944164276123047,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 315,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": 49.637123107910156,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 20.794469833374023,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 317,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": null,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 21.58864974975586,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 320,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": null,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 27.315155029296875,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 323,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": null,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 25.18827247619629,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    },
+    {
+      "frame_index": 324,
+      "metrics": {
+        "left": {
+          "median_keypoint_disagreement_px": null,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        },
+        "right": {
+          "median_keypoint_disagreement_px": 28.281618118286133,
+          "contact_hypothesis_active": false,
+          "contact_hypothesis_body": null
+        }
+      }
+    }
+  ],
+  "coordinate_system": "OpenCV camera",
+  "rendered_source_frame_indices": [
+    80,
+    83,
+    86,
+    89,
+    90,
+    92,
+    95,
+    98,
+    101,
+    104,
+    107,
+    110,
+    113,
+    116,
+    119,
+    120,
+    122,
+    125,
+    128,
+    131,
+    134,
+    137,
+    140,
+    143,
+    145,
+    146,
+    149,
+    150,
+    152,
+    155,
+    158,
+    161,
+    164,
+    167,
+    170,
+    173,
+    176,
+    179,
+    182,
+    185,
+    188,
+    191,
+    194,
+    197,
+    200,
+    203,
+    206,
+    209,
+    212,
+    215,
+    218,
+    221,
+    224,
+    227,
+    230,
+    233,
+    236,
+    239,
+    240,
+    242,
+    245,
+    248,
+    251,
+    254,
+    257,
+    260,
+    263,
+    266,
+    269,
+    270,
+    272,
+    275,
+    278,
+    281,
+    284,
+    287,
+    290,
+    293,
+    296,
+    299,
+    300,
+    302,
+    305,
+    308,
+    311,
+    314,
+    315,
+    317,
+    320,
+    323,
+    324
+  ],
+  "keyframes": [
+    90,
+    120,
+    145,
+    150,
+    170,
+    200,
+    230,
+    240,
+    270,
+    300,
+    315,
+    324
+  ],
+  "output_fps": 29.9999992682927,
+  "camera_mismatch_policy": "error",
+  "camera_refits": 0,
+  "projection_metric_observations": "Finite source keypoints inside image bounds, non-ambiguous identity; detector visibility remains unknown",
+  "rendering": "Real triangle meshes, EGL rasterization; no generated images",
+  "limitations": [
+    "Hand hidden geometry is inferred by the trained model.",
+    "Projection disagreement is with a separate tracker, not annotated ground truth.",
+    "Selected-joint distances are diagnostics under phase contact hypotheses, not measured contacts.",
+    "Source main joint estimates retain manual tracking/static base assumptions; hooks nominal."
+  ],
+  "scene_config": "/home/guagua/bench2dex2/configs/phone_stand_oblique_scene.json",
+  "scene_config_sha256": "d71e142340d52f177d9626238b22a89eff53e58ab6cc3bfe06acf1b634496ec7",
+  "resolved_inputs": {
+    "hands": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+      "sha256": "a72d59c07cc1739e8229c7a40bdecfb17e43e28320b424f3273745b1a9501905"
+    },
+    "object_track": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/object/object_track.npz",
+      "sha256": "860249befd6664e8cdc9a8eff64013d947b166d5a911e7af4ff03baedbe190ba"
+    },
+    "tracker": {
+      "path": "/home/guagua/bench2dex2/outputs/phone_stand_oblique/hands_temporal.npz",
+      "sha256": "0cb1d2bcdd2fe274c99445a3d6c4d6663443b5c74affd8423b7acde9377cf9c5"
+    },
+    "video": {
+      "path": "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov",
+      "sha256": "86044594d8dc5bc8f5821dacc3c4914cfdae81238775085253b7f1ca5cebb491"
+    },
+    "design": {
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/design.json",
+      "sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4"
+    },
+    "mechanism": {
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/mechanism.py",
+      "sha256": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336"
+    }
+  },
+  "code": "/home/guagua/bench2dex2/scripts/render_hand_object_meshes.py",
+  "code_sha256": "585e12ff58b04cded0a82646a5fbe3a12cb1bf4679ae8ff5be0c3628a28c38d7",
+  "scene_helper_sha256": "6e5a0723fabf10cb0a9a68076e8d09cae3300eb7e2411ffcd1b6e1608c5d4d92",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ]
+}

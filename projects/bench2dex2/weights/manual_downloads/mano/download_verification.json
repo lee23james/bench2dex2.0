@@ -1,0 +1,37 @@
+{
+  "source": "MANO official authenticated download",
+  "source_url": "https://download.is.tue.mpg.de/download.php?domain=mano&resume=1&sfile=mano_v1_2.zip",
+  "license_confirmation": "User explicitly confirmed license acceptance in chat before download",
+  "archive_bytes": 175200815,
+  "archive_sha256": "50976831790ea9657d8110e0c94e50e90eaf35cd76169f0b27e5d32f3fcd951f",
+  "models": {
+    "MANO_LEFT.pkl": {
+      "bytes": 3821391,
+      "sha256": "c4022f7083f2ca7c78b2b3d595abbab52debd32b09d372b16923a801f0ea6a30",
+      "expected_model_keys_present": [
+        "v_template",
+        "shapedirs",
+        "posedirs",
+        "J_regressor",
+        "weights",
+        "kintree_table",
+        "f"
+      ],
+      "upstream_path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/_DATA/data_left/mano_left/MANO_LEFT.pkl"
+    },
+    "MANO_RIGHT.pkl": {
+      "bytes": 3821356,
+      "sha256": "45d60aa3b27ef9107a7afd4e00808f307fd91111e1cfa35afd5c4a62de264767",
+      "expected_model_keys_present": [
+        "v_template",
+        "shapedirs",
+        "posedirs",
+        "J_regressor",
+        "weights",
+        "kintree_table",
+        "f"
+      ],
+      "upstream_path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/_DATA/data/mano/MANO_RIGHT.pkl"
+    }
+  }
+}

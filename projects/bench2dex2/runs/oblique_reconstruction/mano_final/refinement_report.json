@@ -1,0 +1,160 @@
+{
+  "method": "Regularized MANO pose/translation fitting to tracked 2D keypoints, shared hand shape, temporal acceleration and weak phase-based contact hypotheses",
+  "input": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+  "input_sha256": "a72d59c07cc1739e8229c7a40bdecfb17e43e28320b424f3273745b1a9501905",
+  "contact_weight": 0.06,
+  "collision_weight": 2.0,
+  "collision_field_resolution_m": 0.002,
+  "iterations": 250,
+  "elapsed_s": 4.87034273147583,
+  "seed": 2026,
+  "device": "cuda:0",
+  "table_z_m": 0.0,
+  "image_size_wh": [
+    960,
+    540
+  ],
+  "observation_mask": "finite AND 0<=x<W AND 0<=y<H AND non-ambiguous identity AND raw hand valid AND tracker detected where available; no visibility ground truth",
+  "in_frame_keypoint_counts_by_hand": [
+    4830,
+    4979
+  ],
+  "observation_used_counts_by_hand": [
+    4830,
+    4979
+  ],
+  "raw_parameter_mesh_roundtrip_max_error_m": 5.960464477539063e-08,
+  "shape_consistency_max_geometry_change_m_before_optimization": 0.12174759805202484,
+  "metrics": {
+    "left": {
+      "median_keypoint_disagreement_px_before": 48.29136657714844,
+      "median_keypoint_disagreement_px_after": 4.801180839538574,
+      "translation_delta_mm_median": 74.51096177101135,
+      "translation_delta_mm_max": 123.92230331897736,
+      "finger_delta_rotation_deg_p95": 65.95054170476153
+    },
+    "right": {
+      "median_keypoint_disagreement_px_before": 37.95009994506836,
+      "median_keypoint_disagreement_px_after": 2.627143621444702,
+      "translation_delta_mm_median": 51.676761358976364,
+      "translation_delta_mm_max": 83.25903862714767,
+      "finger_delta_rotation_deg_p95": 40.836627000259256
+    }
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "total": 54.46603775024414,
+      "reprojection_loss": 0.671567440032959,
+      "contact_loss": 0.30614516139030457,
+      "contact_weight": 0.06,
+      "collision_loss": 0.26385748386383057,
+      "table_loss": 26.53736686706543
+    },
+    {
+      "iteration": 50,
+      "total": 2.5281596183776855,
+      "reprojection_loss": 2.202364683151245,
+      "contact_loss": 0.6999176144599915,
+      "contact_weight": 0.06,
+      "collision_loss": 0.00864641834050417,
+      "table_loss": 0.03651636093854904
+    },
+    {
+      "iteration": 100,
+      "total": 1.7215116024017334,
+      "reprojection_loss": 1.440798282623291,
+      "contact_loss": 0.4649941325187683,
+      "contact_weight": 0.06,
+      "collision_loss": 0.005873684771358967,
+      "table_loss": 0.017797859385609627
+    },
+    {
+      "iteration": 150,
+      "total": 1.53203284740448,
+      "reprojection_loss": 1.2635852098464966,
+      "contact_loss": 0.38272300362586975,
+      "contact_weight": 0.06,
+      "collision_loss": 0.005751071497797966,
+      "table_loss": 0.01189406681805849
+    },
+    {
+      "iteration": 200,
+      "total": 1.4536411762237549,
+      "reprojection_loss": 1.1888004541397095,
+      "contact_loss": 0.3389008343219757,
+      "contact_weight": 0.06,
+      "collision_loss": 0.005266732070595026,
+      "table_loss": 0.009043379686772823
+    },
+    {
+      "iteration": 249,
+      "total": 1.3963067531585693,
+      "reprojection_loss": 1.1342061758041382,
+      "contact_loss": 0.30104759335517883,
+      "contact_weight": 0.06,
+      "collision_loss": 0.005393572151660919,
+      "table_loss": 0.007020154967904091
+    }
+  ],
+  "limitations": [
+    "2D landmarks are detector estimates, not manual ground truth.",
+    "Contact phases and contacted fingers are assumptions; nearest sampled asset points only.",
+    "Collision uses a coarse 2mm field and assumed table plane; exact penetration must be checked separately. No force/dynamics verification.",
+    "Absolute scale, hidden finger poses and camera calibration remain uncertain.",
+    "This is a local adaptation inspired by multi-cue reconstruction, not a full Do As I Do reproduction."
+  ],
+  "scene_config": "/home/guagua/bench2dex2/configs/phone_stand_oblique_scene.json",
+  "scene_config_sha256": "d71e142340d52f177d9626238b22a89eff53e58ab6cc3bfe06acf1b634496ec7",
+  "resolved_inputs": {
+    "input": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+      "sha256": "a72d59c07cc1739e8229c7a40bdecfb17e43e28320b424f3273745b1a9501905"
+    },
+    "initialize": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/mano_fitted/hand_meshes_camera.npz",
+      "sha256": "09365d3fb39453679fb7effdbbd7b6dab0ba9afc7ae660891700775abd57e767"
+    },
+    "tracker": {
+      "path": "/home/guagua/bench2dex2/outputs/phone_stand_oblique/hands_temporal.npz",
+      "sha256": "0cb1d2bcdd2fe274c99445a3d6c4d6663443b5c74affd8423b7acde9377cf9c5"
+    },
+    "contact_targets": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/contact_targets.npz",
+      "sha256": "370c09525e7477ff88945a896ba3b26f54cb40f11d93d2b57758ad56caff40dd"
+    },
+    "contact_report": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/contact_targets.json",
+      "sha256": "895971ef3b7454dd64108de5d0dae1ab2f1fcef21de62f5047ecfe07d0c786f3"
+    },
+    "checkpoint": {
+      "path": "/home/guagua/bench2dex2/weights/hawor/hawor.ckpt",
+      "sha256": "4d1cc43853c190d6f2c10d9b6295c73109f0faf9ef41ac817a2b31d94b4823f2"
+    },
+    "sdf_report": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/asset_sdf/report.json",
+      "sha256": "0816ac85f7169ae7474da855498ed3d12f0eb2a61b93c6e0c53f92146d1a8d16"
+    },
+    "sdf_transforms": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/asset_sdf/transforms.npz",
+      "sha256": "0fe5c2d02aabe7ce487287444b4813aca54ebeacaa42d3eb60bbf129cf80c714"
+    }
+  },
+  "code": "/home/guagua/bench2dex2/scripts/refine_hawor_mesh.py",
+  "code_sha256": "45a070257390f945633903b86bc2fc204311c46f7268d541ea5456c5bccea182",
+  "scene_helper_sha256": "6e5a0723fabf10cb0a9a68076e8d09cae3300eb7e2411ffcd1b6e1608c5d4d92",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ]
+}

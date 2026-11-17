@@ -1,0 +1,42 @@
+{
+  "video": "data/raw/phone_stand_oblique.mov",
+  "tracker": "outputs/phone_stand_oblique/hands_temporal.npz",
+  "object_track": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_final/object_track.npz",
+  "annotations": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/annotations.json",
+  "asset": "assets/phone_stand_v5",
+  "mano_raw": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/hand_meshes_camera.npz",
+  "output_root": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ],
+  "keyframes": [
+    100,
+    122,
+    150,
+    170,
+    200,
+    226,
+    240,
+    270,
+    300,
+    324
+  ],
+  "validation_frame_range": [
+    95,
+    309
+  ],
+  "camera_mismatch": "error",
+  "table_z_m": 0.0,
+  "asset_sdf": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final/asset_sdf"
+}

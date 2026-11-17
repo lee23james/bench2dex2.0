@@ -1,0 +1,59 @@
+{
+  "status": "exploratory_contact_prior_diagnostic_not_accepted_reconstruction",
+  "source_bundle": "runs/20261112_temporal_identity/hoi_reference.npz",
+  "stride_frames": 8,
+  "method": "per-frame perspective refit with one global hand-local scale per hand/task phase; minimize fingertip/palm point distance to projected asset-component AABB with scale prior",
+  "limitations": [
+    "Contact phase and landmarks are hypotheses, not measured contact labels.",
+    "AABB is not the mesh surface and can understate distance.",
+    "Monocular reprojection cannot identify depth scale without the contact prior.",
+    "This does not edit the reference bundle or establish correct contact/kinematics."
+  ],
+  "results": [
+    {
+      "contact_hypothesis": "left_support_base",
+      "hand_slot": "left",
+      "asset_component": "base",
+      "frames_used": 24,
+      "hypothesized_interval_s": [
+        4.6,
+        14.3
+      ],
+      "raw_hand_scale": 1.0,
+      "best_shared_scale_under_contact_prior": 1.0459648317182892,
+      "aabb_gap_median_raw_mm": 42.09695033219833,
+      "aabb_gap_median_candidate_mm": 24.157206198828867,
+      "candidate_scale_is_metric_truth": false
+    },
+    {
+      "contact_hypothesis": "right_manipulate_arm",
+      "hand_slot": "right",
+      "asset_component": "arm",
+      "frames_used": 10,
+      "hypothesized_interval_s": [
+        6.3,
+        10.45
+      ],
+      "raw_hand_scale": 1.0,
+      "best_shared_scale_under_contact_prior": 0.9690673475848668,
+      "aabb_gap_median_raw_mm": 20.709470577895726,
+      "aabb_gap_median_candidate_mm": 10.5387519551605,
+      "candidate_scale_is_metric_truth": false
+    },
+    {
+      "contact_hypothesis": "right_adjust_tray",
+      "hand_slot": "right",
+      "asset_component": "tray",
+      "frames_used": 14,
+      "hypothesized_interval_s": [
+        10.5,
+        14.3
+      ],
+      "raw_hand_scale": 1.0,
+      "best_shared_scale_under_contact_prior": 0.9235978700915091,
+      "aabb_gap_median_raw_mm": 56.2412435198459,
+      "aabb_gap_median_candidate_mm": 2.1356143409280715,
+      "candidate_scale_is_metric_truth": false
+    }
+  ]
+}

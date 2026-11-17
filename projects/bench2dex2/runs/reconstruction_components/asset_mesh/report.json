@@ -1,0 +1,286 @@
+{
+  "method": "Existing v5 visual STL triangles transformed by original mechanism.py FK and reference main joints; pyrender EGL rendering",
+  "geometry_source": "known pre-existing asset, not newly reconstructed geometry",
+  "source_track": "/home/guagua/bench2dex2/runs/20261112_temporal_identity/object_track.npz",
+  "source_track_sha256": "839aaa87c90062541c20c0e915b53a99ac997fbc37d744f0b8ae08e26bd7923f",
+  "source_design_sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4",
+  "source_mechanism_sha256": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336",
+  "source_mjcf_sha256": "4be0c8c825fbfb1f395ea401b99370d3fd2e2397e40c96a3aab5ddb99987fc5e",
+  "code_sha256": "b2ff59a9bc6c54709e7cb092749f1c561e1db6e7ba1c88e628271bda2e79b2e1",
+  "frames": 591,
+  "fps": 30.000300002999378,
+  "resolution": [
+    960,
+    720
+  ],
+  "body_names": [
+    "base",
+    "arm",
+    "tray",
+    "hook_left",
+    "hook_right"
+  ],
+  "visual_mesh_parts": 35,
+  "triangle_count": 9552,
+  "vertex_count_before_welding": 28656,
+  "collision_only_group3_meshes_excluded": true,
+  "hook_nominal_angle_deg": 0,
+  "frames_with_nominal_hooks": 591,
+  "source_reference_modified": false,
+  "base": "uses original base_pose_world (identity/static-base assumption in current reference)",
+  "materials": "source grey material categories retained; pale neutral surfaces tinted green for readability",
+  "elapsed_s": 11.61775517463684,
+  "mesh_sources": [
+    {
+      "body": "base",
+      "name": "base_0",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/base_0.stl",
+      "sha256": "021e1a02e855c28a78e573bccfe270c8f61f3fbc8b4686e3ebe1083222b0c2e8",
+      "triangles": 220
+    },
+    {
+      "body": "base",
+      "name": "base_1",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/base_1.stl",
+      "sha256": "805200c6293b2ccbcfc73618468bc83af5beece83e43d5d6a7a5ba5f0fd8f1a7",
+      "triangles": 76
+    },
+    {
+      "body": "base",
+      "name": "base_2",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/base_2.stl",
+      "sha256": "c65875e8395abe8ff80ba2f5fee6d6988fef81c39d1c06f70b655b3398a9bd93",
+      "triangles": 192
+    },
+    {
+      "body": "base",
+      "name": "base_3",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/base_3.stl",
+      "sha256": "ea34166cb697e80b1e39d694fe275039d43b237ac86e0253aa4498404c0e516f",
+      "triangles": 76
+    },
+    {
+      "body": "base",
+      "name": "base_4",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/base_4.stl",
+      "sha256": "0b1da50794d1bbf96aa10db9936953ea4ecae720e93a436c37b5f8284f0f4307",
+      "triangles": 192
+    },
+    {
+      "body": "arm",
+      "name": "arm_0",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/arm_0.stl",
+      "sha256": "83684994aaa4b2d1da6299d3962933dc278648e7259d417aa2300ba41def410f",
+      "triangles": 108
+    },
+    {
+      "body": "arm",
+      "name": "arm_1",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/arm_1.stl",
+      "sha256": "0b7f737a0c281feea70077a69cfee97593a1761a80c7b134cb7566f7a0bc38f6",
+      "triangles": 108
+    },
+    {
+      "body": "arm",
+      "name": "arm_2",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/arm_2.stl",
+      "sha256": "53f1091cca2b91ea2ebf306b5634849968c4a775a428555403872dd6d5d3150e",
+      "triangles": 108
+    },
+    {
+      "body": "arm",
+      "name": "arm_3",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/arm_3.stl",
+      "sha256": "535f92a288c7a2d874fb136a2b189b13597bc27e8c78912b22e62bda1c69dc9a",
+      "triangles": 192
+    },
+    {
+      "body": "arm",
+      "name": "arm_4",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/arm_4.stl",
+      "sha256": "b06447260539e5c84be1f879896a3bfe9d78be8b0e68ab6f456101fb1cf3f47f",
+      "triangles": 108
+    },
+    {
+      "body": "arm",
+      "name": "arm_5",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/arm_5.stl",
+      "sha256": "d3dbb4d4bd6c6e6a6633791113243c58fe75f2bcd086a8ac69a0a0fcffdce8fc",
+      "triangles": 192
+    },
+    {
+      "body": "tray",
+      "name": "tray_0",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_0.stl",
+      "sha256": "85d8b651d0ac0b31cc47b4b24cac6d4c16bc2f9cfacf3909952531fe19661f29",
+      "triangles": 444
+    },
+    {
+      "body": "tray",
+      "name": "tray_3",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_3.stl",
+      "sha256": "ce119d4028fc99b933c41f888067fcf6d009fe45511ca48ac5cb65ce6f622204",
+      "triangles": 448
+    },
+    {
+      "body": "tray",
+      "name": "tray_4",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_4.stl",
+      "sha256": "019f44ad5d35fbe8c85a5663d01a915ce0ec71d04b3675a0ee40c53b350138ca",
+      "triangles": 220
+    },
+    {
+      "body": "tray",
+      "name": "tray_5",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_5.stl",
+      "sha256": "b773dfdcbf103cb3ccfc4ee693e0e06567bcec5e0fbf3a922369fdb738d092ab",
+      "triangles": 4444
+    },
+    {
+      "body": "tray",
+      "name": "tray_6",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_6.stl",
+      "sha256": "299a5627d5883e613bba6fb6c55dd226deeda997bd792def3cec3958353d355d",
+      "triangles": 192
+    },
+    {
+      "body": "tray",
+      "name": "tray_7",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_7.stl",
+      "sha256": "ae2e5d2270ec56efecddec2701ea29b5dd22a6bb2970214dc254d720a32cb09d",
+      "triangles": 108
+    },
+    {
+      "body": "tray",
+      "name": "tray_8",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_8.stl",
+      "sha256": "333d190fbe2b5eb914c42267f5a2376b9210ed1fa0515e61b8934204bf6176f3",
+      "triangles": 192
+    },
+    {
+      "body": "tray",
+      "name": "tray_9",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_9.stl",
+      "sha256": "44ed37e341a98a6e5b74827514abbe64b071ec15d9468c947cb5ffb504475fc1",
+      "triangles": 192
+    },
+    {
+      "body": "tray",
+      "name": "tray_10",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_10.stl",
+      "sha256": "03141b88ef8b1d09982365c942061d04a34f87ceacafad4c986758ded616caf7",
+      "triangles": 108
+    },
+    {
+      "body": "tray",
+      "name": "tray_11",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_11.stl",
+      "sha256": "a0d0afac7514b20883b698334a53f3fb672577be883119ce76a49271e7df3751",
+      "triangles": 192
+    },
+    {
+      "body": "tray",
+      "name": "tray_12",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_12.stl",
+      "sha256": "925d550eb7cbb9512d487e6b09df90931da7fbc128bff8e7e6116f80c3362bd2",
+      "triangles": 12
+    },
+    {
+      "body": "tray",
+      "name": "tray_13",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_13.stl",
+      "sha256": "267879bdc23d3c678219c843eac310c6b472859b3ec1532ad67c9d40ce3a5f90",
+      "triangles": 192
+    },
+    {
+      "body": "tray",
+      "name": "tray_14",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_14.stl",
+      "sha256": "48dc019a8b6ad49bd97c3bc48954fcbf41d652d48ff6d0013a9a54d865adcfde",
+      "triangles": 12
+    },
+    {
+      "body": "tray",
+      "name": "tray_15",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/tray_15.stl",
+      "sha256": "47188d685fae46b474ef4351b89e08dd60a821f236d39a68fb492946a1485e7d",
+      "triangles": 192
+    },
+    {
+      "body": "hook_left",
+      "name": "hook_left_0",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_left_0.stl",
+      "sha256": "55f0eeb8c25916527729fe77634e4149803e21f823f2f3de0daf7f9d14be3784",
+      "triangles": 108
+    },
+    {
+      "body": "hook_left",
+      "name": "hook_left_3",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_left_3.stl",
+      "sha256": "db80f622599a65d5d3170b154a28e1aac32100ed1fa1cb758f3a9e72b7d3e708",
+      "triangles": 192
+    },
+    {
+      "body": "hook_left",
+      "name": "hook_left_4",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_left_4.stl",
+      "sha256": "9291d470403ab475180c462bfd124f72008722914f90b1b33baffa1842d726f4",
+      "triangles": 192
+    },
+    {
+      "body": "hook_left",
+      "name": "hook_left_5",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_left_5.stl",
+      "sha256": "59786da3e61f89d3c4947fe0a7921007c64dc92a8079488175a9a21725b6d273",
+      "triangles": 12
+    },
+    {
+      "body": "hook_left",
+      "name": "hook_left_6",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_left_6.stl",
+      "sha256": "ad65a44e1fe6b71be022b0ba49b3f8ae5d68f61ec4886d149ecef07b1def29f1",
+      "triangles": 12
+    },
+    {
+      "body": "hook_right",
+      "name": "hook_right_0",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_right_0.stl",
+      "sha256": "55f0eeb8c25916527729fe77634e4149803e21f823f2f3de0daf7f9d14be3784",
+      "triangles": 108
+    },
+    {
+      "body": "hook_right",
+      "name": "hook_right_3",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_right_3.stl",
+      "sha256": "db80f622599a65d5d3170b154a28e1aac32100ed1fa1cb758f3a9e72b7d3e708",
+      "triangles": 192
+    },
+    {
+      "body": "hook_right",
+      "name": "hook_right_4",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_right_4.stl",
+      "sha256": "cffc63676665415c7d93dfdfd9d215ed9c955cd8ba033ba62ad3485a5a3198d3",
+      "triangles": 192
+    },
+    {
+      "body": "hook_right",
+      "name": "hook_right_5",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_right_5.stl",
+      "sha256": "378bcf16d5051d6f1f955424489cb3dfc2554d81a28e6a86dbbcedb13b9cde47",
+      "triangles": 12
+    },
+    {
+      "body": "hook_right",
+      "name": "hook_right_6",
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/generated/meshes/hook_right_6.stl",
+      "sha256": "ad65a44e1fe6b71be022b0ba49b3f8ae5d68f61ec4886d149ecef07b1def29f1",
+      "triangles": 12
+    }
+  ],
+  "limitations": [
+    "This is kinematic rendering of a known asset; not a physical rollout.",
+    "The two hook rotations remain unknown in the source trajectory; nominal 0 deg shown only for visualization.",
+    "Base and camera calibration assumptions remain those of the supplied reference.",
+    "Artifact is not evidence of robot executability."
+  ]
+}

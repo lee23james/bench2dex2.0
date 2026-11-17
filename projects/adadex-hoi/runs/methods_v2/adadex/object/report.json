@@ -1,0 +1,1247 @@
+{
+  "method": "SAM3D metric monocular mesh + FoundationPose++ core + original Kalman6D + SAM3 video-mask 2D observations",
+  "full_source_frame_range": [
+    80,
+    324
+  ],
+  "frame_count": 245,
+  "mesh_origin_recentered_m": [
+    -0.0063426875941499025,
+    0.03968991478962624,
+    0.27378402406838914
+  ],
+  "est_refine_iter": 10,
+  "track_refine_iter": 5,
+  "cutie": "replaced by provided SAM3 masks as paper already specifies object masks",
+  "no_CAD_or_old_object_trajectory": true,
+  "depth": "MoGe-2 monocular inference, not RGB-D measurement",
+  "whole_object_rigid": true,
+  "seconds": 44.85906100273132,
+  "per_frame": [
+    {
+      "source_frame": 80,
+      "visible_mask_pixels": 42337,
+      "seconds_since_start": 2.9612345695495605
+    },
+    {
+      "source_frame": 81,
+      "visible_mask_pixels": 42322,
+      "seconds_since_start": 3.18436861038208
+    },
+    {
+      "source_frame": 82,
+      "visible_mask_pixels": 42201,
+      "seconds_since_start": 3.359647274017334
+    },
+    {
+      "source_frame": 83,
+      "visible_mask_pixels": 42027,
+      "seconds_since_start": 3.534984827041626
+    },
+    {
+      "source_frame": 84,
+      "visible_mask_pixels": 41903,
+      "seconds_since_start": 3.7102816104888916
+    },
+    {
+      "source_frame": 85,
+      "visible_mask_pixels": 41871,
+      "seconds_since_start": 3.8855700492858887
+    },
+    {
+      "source_frame": 86,
+      "visible_mask_pixels": 41682,
+      "seconds_since_start": 4.060895919799805
+    },
+    {
+      "source_frame": 87,
+      "visible_mask_pixels": 41471,
+      "seconds_since_start": 4.187833070755005
+    },
+    {
+      "source_frame": 88,
+      "visible_mask_pixels": 41033,
+      "seconds_since_start": 4.363170385360718
+    },
+    {
+      "source_frame": 89,
+      "visible_mask_pixels": 40667,
+      "seconds_since_start": 4.538508653640747
+    },
+    {
+      "source_frame": 90,
+      "visible_mask_pixels": 40321,
+      "seconds_since_start": 4.713818311691284
+    },
+    {
+      "source_frame": 91,
+      "visible_mask_pixels": 40237,
+      "seconds_since_start": 4.889113187789917
+    },
+    {
+      "source_frame": 92,
+      "visible_mask_pixels": 39618,
+      "seconds_since_start": 5.064452886581421
+    },
+    {
+      "source_frame": 93,
+      "visible_mask_pixels": 38552,
+      "seconds_since_start": 5.2397637367248535
+    },
+    {
+      "source_frame": 94,
+      "visible_mask_pixels": 37479,
+      "seconds_since_start": 5.4151036739349365
+    },
+    {
+      "source_frame": 95,
+      "visible_mask_pixels": 36743,
+      "seconds_since_start": 5.590442180633545
+    },
+    {
+      "source_frame": 96,
+      "visible_mask_pixels": 36546,
+      "seconds_since_start": 5.765783309936523
+    },
+    {
+      "source_frame": 97,
+      "visible_mask_pixels": 36409,
+      "seconds_since_start": 5.94114351272583
+    },
+    {
+      "source_frame": 98,
+      "visible_mask_pixels": 36295,
+      "seconds_since_start": 6.116181135177612
+    },
+    {
+      "source_frame": 99,
+      "visible_mask_pixels": 36170,
+      "seconds_since_start": 6.24590802192688
+    },
+    {
+      "source_frame": 100,
+      "visible_mask_pixels": 36128,
+      "seconds_since_start": 6.421281099319458
+    },
+    {
+      "source_frame": 101,
+      "visible_mask_pixels": 35984,
+      "seconds_since_start": 6.596594572067261
+    },
+    {
+      "source_frame": 102,
+      "visible_mask_pixels": 35846,
+      "seconds_since_start": 6.771959543228149
+    },
+    {
+      "source_frame": 103,
+      "visible_mask_pixels": 35592,
+      "seconds_since_start": 6.947283983230591
+    },
+    {
+      "source_frame": 104,
+      "visible_mask_pixels": 35527,
+      "seconds_since_start": 7.122652292251587
+    },
+    {
+      "source_frame": 105,
+      "visible_mask_pixels": 35486,
+      "seconds_since_start": 7.297998905181885
+    },
+    {
+      "source_frame": 106,
+      "visible_mask_pixels": 35681,
+      "seconds_since_start": 7.473346948623657
+    },
+    {
+      "source_frame": 107,
+      "visible_mask_pixels": 35731,
+      "seconds_since_start": 7.648715972900391
+    },
+    {
+      "source_frame": 108,
+      "visible_mask_pixels": 35821,
+      "seconds_since_start": 7.824066638946533
+    },
+    {
+      "source_frame": 109,
+      "visible_mask_pixels": 35843,
+      "seconds_since_start": 7.999347925186157
+    },
+    {
+      "source_frame": 110,
+      "visible_mask_pixels": 35738,
+      "seconds_since_start": 8.130632400512695
+    },
+    {
+      "source_frame": 111,
+      "visible_mask_pixels": 35688,
+      "seconds_since_start": 8.306227445602417
+    },
+    {
+      "source_frame": 112,
+      "visible_mask_pixels": 35638,
+      "seconds_since_start": 8.481590270996094
+    },
+    {
+      "source_frame": 113,
+      "visible_mask_pixels": 35753,
+      "seconds_since_start": 8.656918048858643
+    },
+    {
+      "source_frame": 114,
+      "visible_mask_pixels": 35744,
+      "seconds_since_start": 8.832290410995483
+    },
+    {
+      "source_frame": 115,
+      "visible_mask_pixels": 35714,
+      "seconds_since_start": 9.007633209228516
+    },
+    {
+      "source_frame": 116,
+      "visible_mask_pixels": 35433,
+      "seconds_since_start": 9.182992696762085
+    },
+    {
+      "source_frame": 117,
+      "visible_mask_pixels": 35322,
+      "seconds_since_start": 9.358335018157959
+    },
+    {
+      "source_frame": 118,
+      "visible_mask_pixels": 35256,
+      "seconds_since_start": 9.53368878364563
+    },
+    {
+      "source_frame": 119,
+      "visible_mask_pixels": 35253,
+      "seconds_since_start": 9.709043741226196
+    },
+    {
+      "source_frame": 120,
+      "visible_mask_pixels": 34780,
+      "seconds_since_start": 9.884394645690918
+    },
+    {
+      "source_frame": 121,
+      "visible_mask_pixels": 34370,
+      "seconds_since_start": 10.059466361999512
+    },
+    {
+      "source_frame": 122,
+      "visible_mask_pixels": 35036,
+      "seconds_since_start": 10.1851646900177
+    },
+    {
+      "source_frame": 123,
+      "visible_mask_pixels": 34999,
+      "seconds_since_start": 10.360521078109741
+    },
+    {
+      "source_frame": 124,
+      "visible_mask_pixels": 34997,
+      "seconds_since_start": 10.535861730575562
+    },
+    {
+      "source_frame": 125,
+      "visible_mask_pixels": 34834,
+      "seconds_since_start": 10.711174488067627
+    },
+    {
+      "source_frame": 126,
+      "visible_mask_pixels": 34682,
+      "seconds_since_start": 10.886535406112671
+    },
+    {
+      "source_frame": 127,
+      "visible_mask_pixels": 34546,
+      "seconds_since_start": 11.061903476715088
+    },
+    {
+      "source_frame": 128,
+      "visible_mask_pixels": 34366,
+      "seconds_since_start": 11.23730206489563
+    },
+    {
+      "source_frame": 129,
+      "visible_mask_pixels": 34170,
+      "seconds_since_start": 11.41264533996582
+    },
+    {
+      "source_frame": 130,
+      "visible_mask_pixels": 33991,
+      "seconds_since_start": 11.587963581085205
+    },
+    {
+      "source_frame": 131,
+      "visible_mask_pixels": 33911,
+      "seconds_since_start": 11.76329493522644
+    },
+    {
+      "source_frame": 132,
+      "visible_mask_pixels": 33895,
+      "seconds_since_start": 11.938549041748047
+    },
+    {
+      "source_frame": 133,
+      "visible_mask_pixels": 34022,
+      "seconds_since_start": 12.076421976089478
+    },
+    {
+      "source_frame": 134,
+      "visible_mask_pixels": 34455,
+      "seconds_since_start": 12.25199007987976
+    },
+    {
+      "source_frame": 135,
+      "visible_mask_pixels": 36194,
+      "seconds_since_start": 12.427327156066895
+    },
+    {
+      "source_frame": 136,
+      "visible_mask_pixels": 37881,
+      "seconds_since_start": 12.602681636810303
+    },
+    {
+      "source_frame": 137,
+      "visible_mask_pixels": 38749,
+      "seconds_since_start": 12.777996063232422
+    },
+    {
+      "source_frame": 138,
+      "visible_mask_pixels": 40109,
+      "seconds_since_start": 12.953365325927734
+    },
+    {
+      "source_frame": 139,
+      "visible_mask_pixels": 41830,
+      "seconds_since_start": 13.128785848617554
+    },
+    {
+      "source_frame": 140,
+      "visible_mask_pixels": 43832,
+      "seconds_since_start": 13.304091930389404
+    },
+    {
+      "source_frame": 141,
+      "visible_mask_pixels": 45763,
+      "seconds_since_start": 13.479461908340454
+    },
+    {
+      "source_frame": 142,
+      "visible_mask_pixels": 47015,
+      "seconds_since_start": 13.654823541641235
+    },
+    {
+      "source_frame": 143,
+      "visible_mask_pixels": 49112,
+      "seconds_since_start": 13.830169677734375
+    },
+    {
+      "source_frame": 144,
+      "visible_mask_pixels": 51221,
+      "seconds_since_start": 14.005281686782837
+    },
+    {
+      "source_frame": 145,
+      "visible_mask_pixels": 53460,
+      "seconds_since_start": 14.126860618591309
+    },
+    {
+      "source_frame": 146,
+      "visible_mask_pixels": 55781,
+      "seconds_since_start": 14.302204847335815
+    },
+    {
+      "source_frame": 147,
+      "visible_mask_pixels": 57614,
+      "seconds_since_start": 14.477527379989624
+    },
+    {
+      "source_frame": 148,
+      "visible_mask_pixels": 58294,
+      "seconds_since_start": 14.652841329574585
+    },
+    {
+      "source_frame": 149,
+      "visible_mask_pixels": 60000,
+      "seconds_since_start": 14.828157663345337
+    },
+    {
+      "source_frame": 150,
+      "visible_mask_pixels": 61636,
+      "seconds_since_start": 15.003487825393677
+    },
+    {
+      "source_frame": 151,
+      "visible_mask_pixels": 62100,
+      "seconds_since_start": 15.178825616836548
+    },
+    {
+      "source_frame": 152,
+      "visible_mask_pixels": 62785,
+      "seconds_since_start": 15.35416316986084
+    },
+    {
+      "source_frame": 153,
+      "visible_mask_pixels": 63090,
+      "seconds_since_start": 15.529475927352905
+    },
+    {
+      "source_frame": 154,
+      "visible_mask_pixels": 63648,
+      "seconds_since_start": 15.704789638519287
+    },
+    {
+      "source_frame": 155,
+      "visible_mask_pixels": 64126,
+      "seconds_since_start": 15.880101203918457
+    },
+    {
+      "source_frame": 156,
+      "visible_mask_pixels": 64582,
+      "seconds_since_start": 16.021748542785645
+    },
+    {
+      "source_frame": 157,
+      "visible_mask_pixels": 64935,
+      "seconds_since_start": 16.19730544090271
+    },
+    {
+      "source_frame": 158,
+      "visible_mask_pixels": 65123,
+      "seconds_since_start": 16.37268304824829
+    },
+    {
+      "source_frame": 159,
+      "visible_mask_pixels": 65282,
+      "seconds_since_start": 16.547959566116333
+    },
+    {
+      "source_frame": 160,
+      "visible_mask_pixels": 65406,
+      "seconds_since_start": 16.723284006118774
+    },
+    {
+      "source_frame": 161,
+      "visible_mask_pixels": 65375,
+      "seconds_since_start": 16.89857840538025
+    },
+    {
+      "source_frame": 162,
+      "visible_mask_pixels": 65383,
+      "seconds_since_start": 17.07390809059143
+    },
+    {
+      "source_frame": 163,
+      "visible_mask_pixels": 65378,
+      "seconds_since_start": 17.249223470687866
+    },
+    {
+      "source_frame": 164,
+      "visible_mask_pixels": 65365,
+      "seconds_since_start": 17.424557209014893
+    },
+    {
+      "source_frame": 165,
+      "visible_mask_pixels": 65378,
+      "seconds_since_start": 17.599873781204224
+    },
+    {
+      "source_frame": 166,
+      "visible_mask_pixels": 65407,
+      "seconds_since_start": 17.77519154548645
+    },
+    {
+      "source_frame": 167,
+      "visible_mask_pixels": 65405,
+      "seconds_since_start": 17.95027232170105
+    },
+    {
+      "source_frame": 168,
+      "visible_mask_pixels": 65391,
+      "seconds_since_start": 18.078022718429565
+    },
+    {
+      "source_frame": 169,
+      "visible_mask_pixels": 65454,
+      "seconds_since_start": 18.253333806991577
+    },
+    {
+      "source_frame": 170,
+      "visible_mask_pixels": 65495,
+      "seconds_since_start": 18.428677082061768
+    },
+    {
+      "source_frame": 171,
+      "visible_mask_pixels": 65329,
+      "seconds_since_start": 18.60399341583252
+    },
+    {
+      "source_frame": 172,
+      "visible_mask_pixels": 65338,
+      "seconds_since_start": 18.779305934906006
+    },
+    {
+      "source_frame": 173,
+      "visible_mask_pixels": 65314,
+      "seconds_since_start": 18.954647064208984
+    },
+    {
+      "source_frame": 174,
+      "visible_mask_pixels": 65326,
+      "seconds_since_start": 19.129951000213623
+    },
+    {
+      "source_frame": 175,
+      "visible_mask_pixels": 65308,
+      "seconds_since_start": 19.305246591567993
+    },
+    {
+      "source_frame": 176,
+      "visible_mask_pixels": 65356,
+      "seconds_since_start": 19.48058032989502
+    },
+    {
+      "source_frame": 177,
+      "visible_mask_pixels": 65424,
+      "seconds_since_start": 19.655858516693115
+    },
+    {
+      "source_frame": 178,
+      "visible_mask_pixels": 65438,
+      "seconds_since_start": 19.831124782562256
+    },
+    {
+      "source_frame": 179,
+      "visible_mask_pixels": 65473,
+      "seconds_since_start": 19.966682195663452
+    },
+    {
+      "source_frame": 180,
+      "visible_mask_pixels": 65454,
+      "seconds_since_start": 20.142256498336792
+    },
+    {
+      "source_frame": 181,
+      "visible_mask_pixels": 65482,
+      "seconds_since_start": 20.317545652389526
+    },
+    {
+      "source_frame": 182,
+      "visible_mask_pixels": 65458,
+      "seconds_since_start": 20.492859363555908
+    },
+    {
+      "source_frame": 183,
+      "visible_mask_pixels": 65303,
+      "seconds_since_start": 20.668166399002075
+    },
+    {
+      "source_frame": 184,
+      "visible_mask_pixels": 64991,
+      "seconds_since_start": 20.84346628189087
+    },
+    {
+      "source_frame": 185,
+      "visible_mask_pixels": 64300,
+      "seconds_since_start": 21.01880431175232
+    },
+    {
+      "source_frame": 186,
+      "visible_mask_pixels": 64298,
+      "seconds_since_start": 21.194133281707764
+    },
+    {
+      "source_frame": 187,
+      "visible_mask_pixels": 64317,
+      "seconds_since_start": 21.369422435760498
+    },
+    {
+      "source_frame": 188,
+      "visible_mask_pixels": 64353,
+      "seconds_since_start": 21.54473352432251
+    },
+    {
+      "source_frame": 189,
+      "visible_mask_pixels": 64322,
+      "seconds_since_start": 21.72000765800476
+    },
+    {
+      "source_frame": 190,
+      "visible_mask_pixels": 64315,
+      "seconds_since_start": 21.89507269859314
+    },
+    {
+      "source_frame": 191,
+      "visible_mask_pixels": 64288,
+      "seconds_since_start": 22.02285099029541
+    },
+    {
+      "source_frame": 192,
+      "visible_mask_pixels": 64335,
+      "seconds_since_start": 22.198123455047607
+    },
+    {
+      "source_frame": 193,
+      "visible_mask_pixels": 64349,
+      "seconds_since_start": 22.373435735702515
+    },
+    {
+      "source_frame": 194,
+      "visible_mask_pixels": 64406,
+      "seconds_since_start": 22.548726320266724
+    },
+    {
+      "source_frame": 195,
+      "visible_mask_pixels": 64527,
+      "seconds_since_start": 22.724034309387207
+    },
+    {
+      "source_frame": 196,
+      "visible_mask_pixels": 64492,
+      "seconds_since_start": 22.899335145950317
+    },
+    {
+      "source_frame": 197,
+      "visible_mask_pixels": 64495,
+      "seconds_since_start": 23.074645280838013
+    },
+    {
+      "source_frame": 198,
+      "visible_mask_pixels": 64465,
+      "seconds_since_start": 23.249974250793457
+    },
+    {
+      "source_frame": 199,
+      "visible_mask_pixels": 64357,
+      "seconds_since_start": 23.425259113311768
+    },
+    {
+      "source_frame": 200,
+      "visible_mask_pixels": 64118,
+      "seconds_since_start": 23.60057544708252
+    },
+    {
+      "source_frame": 201,
+      "visible_mask_pixels": 64570,
+      "seconds_since_start": 23.775801181793213
+    },
+    {
+      "source_frame": 202,
+      "visible_mask_pixels": 64704,
+      "seconds_since_start": 23.911532163619995
+    },
+    {
+      "source_frame": 203,
+      "visible_mask_pixels": 64798,
+      "seconds_since_start": 24.087088346481323
+    },
+    {
+      "source_frame": 204,
+      "visible_mask_pixels": 64885,
+      "seconds_since_start": 24.262380123138428
+    },
+    {
+      "source_frame": 205,
+      "visible_mask_pixels": 66066,
+      "seconds_since_start": 24.43770432472229
+    },
+    {
+      "source_frame": 206,
+      "visible_mask_pixels": 66603,
+      "seconds_since_start": 24.612995624542236
+    },
+    {
+      "source_frame": 207,
+      "visible_mask_pixels": 67001,
+      "seconds_since_start": 24.788257360458374
+    },
+    {
+      "source_frame": 208,
+      "visible_mask_pixels": 67200,
+      "seconds_since_start": 24.963592052459717
+    },
+    {
+      "source_frame": 209,
+      "visible_mask_pixels": 67298,
+      "seconds_since_start": 25.138887882232666
+    },
+    {
+      "source_frame": 210,
+      "visible_mask_pixels": 67520,
+      "seconds_since_start": 25.314218282699585
+    },
+    {
+      "source_frame": 211,
+      "visible_mask_pixels": 67791,
+      "seconds_since_start": 25.48958468437195
+    },
+    {
+      "source_frame": 212,
+      "visible_mask_pixels": 67886,
+      "seconds_since_start": 25.664849281311035
+    },
+    {
+      "source_frame": 213,
+      "visible_mask_pixels": 67977,
+      "seconds_since_start": 25.839916944503784
+    },
+    {
+      "source_frame": 214,
+      "visible_mask_pixels": 68007,
+      "seconds_since_start": 25.965753078460693
+    },
+    {
+      "source_frame": 215,
+      "visible_mask_pixels": 68004,
+      "seconds_since_start": 26.141091108322144
+    },
+    {
+      "source_frame": 216,
+      "visible_mask_pixels": 68130,
+      "seconds_since_start": 26.316394329071045
+    },
+    {
+      "source_frame": 217,
+      "visible_mask_pixels": 68160,
+      "seconds_since_start": 26.49169111251831
+    },
+    {
+      "source_frame": 218,
+      "visible_mask_pixels": 68191,
+      "seconds_since_start": 26.666995525360107
+    },
+    {
+      "source_frame": 219,
+      "visible_mask_pixels": 68243,
+      "seconds_since_start": 26.8423068523407
+    },
+    {
+      "source_frame": 220,
+      "visible_mask_pixels": 68304,
+      "seconds_since_start": 27.017593383789062
+    },
+    {
+      "source_frame": 221,
+      "visible_mask_pixels": 68682,
+      "seconds_since_start": 27.19291353225708
+    },
+    {
+      "source_frame": 222,
+      "visible_mask_pixels": 69147,
+      "seconds_since_start": 27.368211030960083
+    },
+    {
+      "source_frame": 223,
+      "visible_mask_pixels": 69590,
+      "seconds_since_start": 27.54353642463684
+    },
+    {
+      "source_frame": 224,
+      "visible_mask_pixels": 69991,
+      "seconds_since_start": 27.71875
+    },
+    {
+      "source_frame": 225,
+      "visible_mask_pixels": 70391,
+      "seconds_since_start": 27.856204986572266
+    },
+    {
+      "source_frame": 226,
+      "visible_mask_pixels": 70741,
+      "seconds_since_start": 28.03176760673523
+    },
+    {
+      "source_frame": 227,
+      "visible_mask_pixels": 71272,
+      "seconds_since_start": 28.207034587860107
+    },
+    {
+      "source_frame": 228,
+      "visible_mask_pixels": 71852,
+      "seconds_since_start": 28.382341861724854
+    },
+    {
+      "source_frame": 229,
+      "visible_mask_pixels": 72252,
+      "seconds_since_start": 28.557627201080322
+    },
+    {
+      "source_frame": 230,
+      "visible_mask_pixels": 72641,
+      "seconds_since_start": 28.73292303085327
+    },
+    {
+      "source_frame": 231,
+      "visible_mask_pixels": 72865,
+      "seconds_since_start": 28.90825080871582
+    },
+    {
+      "source_frame": 232,
+      "visible_mask_pixels": 72926,
+      "seconds_since_start": 29.083524227142334
+    },
+    {
+      "source_frame": 233,
+      "visible_mask_pixels": 73108,
+      "seconds_since_start": 29.258830070495605
+    },
+    {
+      "source_frame": 234,
+      "visible_mask_pixels": 73390,
+      "seconds_since_start": 29.434101104736328
+    },
+    {
+      "source_frame": 235,
+      "visible_mask_pixels": 73627,
+      "seconds_since_start": 29.60942268371582
+    },
+    {
+      "source_frame": 236,
+      "visible_mask_pixels": 73883,
+      "seconds_since_start": 29.784444093704224
+    },
+    {
+      "source_frame": 237,
+      "visible_mask_pixels": 74042,
+      "seconds_since_start": 29.912272214889526
+    },
+    {
+      "source_frame": 238,
+      "visible_mask_pixels": 74178,
+      "seconds_since_start": 30.087536096572876
+    },
+    {
+      "source_frame": 239,
+      "visible_mask_pixels": 74278,
+      "seconds_since_start": 30.262766361236572
+    },
+    {
+      "source_frame": 240,
+      "visible_mask_pixels": 74386,
+      "seconds_since_start": 30.43803906440735
+    },
+    {
+      "source_frame": 241,
+      "visible_mask_pixels": 74317,
+      "seconds_since_start": 30.613343715667725
+    },
+    {
+      "source_frame": 242,
+      "visible_mask_pixels": 74215,
+      "seconds_since_start": 30.78864073753357
+    },
+    {
+      "source_frame": 243,
+      "visible_mask_pixels": 73405,
+      "seconds_since_start": 30.963891744613647
+    },
+    {
+      "source_frame": 244,
+      "visible_mask_pixels": 73899,
+      "seconds_since_start": 31.139166593551636
+    },
+    {
+      "source_frame": 245,
+      "visible_mask_pixels": 73232,
+      "seconds_since_start": 31.314436197280884
+    },
+    {
+      "source_frame": 246,
+      "visible_mask_pixels": 74107,
+      "seconds_since_start": 31.489702939987183
+    },
+    {
+      "source_frame": 247,
+      "visible_mask_pixels": 73363,
+      "seconds_since_start": 31.66489291191101
+    },
+    {
+      "source_frame": 248,
+      "visible_mask_pixels": 73950,
+      "seconds_since_start": 31.80091166496277
+    },
+    {
+      "source_frame": 249,
+      "visible_mask_pixels": 73232,
+      "seconds_since_start": 31.976409912109375
+    },
+    {
+      "source_frame": 250,
+      "visible_mask_pixels": 73124,
+      "seconds_since_start": 32.151660203933716
+    },
+    {
+      "source_frame": 251,
+      "visible_mask_pixels": 73657,
+      "seconds_since_start": 32.32687449455261
+    },
+    {
+      "source_frame": 252,
+      "visible_mask_pixels": 72697,
+      "seconds_since_start": 32.50210452079773
+    },
+    {
+      "source_frame": 253,
+      "visible_mask_pixels": 72486,
+      "seconds_since_start": 32.67742872238159
+    },
+    {
+      "source_frame": 254,
+      "visible_mask_pixels": 73041,
+      "seconds_since_start": 32.852656841278076
+    },
+    {
+      "source_frame": 255,
+      "visible_mask_pixels": 73108,
+      "seconds_since_start": 33.02789783477783
+    },
+    {
+      "source_frame": 256,
+      "visible_mask_pixels": 72243,
+      "seconds_since_start": 33.20312476158142
+    },
+    {
+      "source_frame": 257,
+      "visible_mask_pixels": 72927,
+      "seconds_since_start": 33.378368616104126
+    },
+    {
+      "source_frame": 258,
+      "visible_mask_pixels": 72752,
+      "seconds_since_start": 33.55360984802246
+    },
+    {
+      "source_frame": 259,
+      "visible_mask_pixels": 72947,
+      "seconds_since_start": 33.72861051559448
+    },
+    {
+      "source_frame": 260,
+      "visible_mask_pixels": 72945,
+      "seconds_since_start": 33.8504376411438
+    },
+    {
+      "source_frame": 261,
+      "visible_mask_pixels": 72735,
+      "seconds_since_start": 34.02568006515503
+    },
+    {
+      "source_frame": 262,
+      "visible_mask_pixels": 72855,
+      "seconds_since_start": 34.20092582702637
+    },
+    {
+      "source_frame": 263,
+      "visible_mask_pixels": 72786,
+      "seconds_since_start": 34.376211404800415
+    },
+    {
+      "source_frame": 264,
+      "visible_mask_pixels": 72057,
+      "seconds_since_start": 34.5514714717865
+    },
+    {
+      "source_frame": 265,
+      "visible_mask_pixels": 72099,
+      "seconds_since_start": 34.72673749923706
+    },
+    {
+      "source_frame": 266,
+      "visible_mask_pixels": 72665,
+      "seconds_since_start": 34.90200710296631
+    },
+    {
+      "source_frame": 267,
+      "visible_mask_pixels": 71940,
+      "seconds_since_start": 35.07727026939392
+    },
+    {
+      "source_frame": 268,
+      "visible_mask_pixels": 72127,
+      "seconds_since_start": 35.252532720565796
+    },
+    {
+      "source_frame": 269,
+      "visible_mask_pixels": 72640,
+      "seconds_since_start": 35.42779564857483
+    },
+    {
+      "source_frame": 270,
+      "visible_mask_pixels": 72925,
+      "seconds_since_start": 35.60299849510193
+    },
+    {
+      "source_frame": 271,
+      "visible_mask_pixels": 72037,
+      "seconds_since_start": 35.74550127983093
+    },
+    {
+      "source_frame": 272,
+      "visible_mask_pixels": 72062,
+      "seconds_since_start": 35.92099642753601
+    },
+    {
+      "source_frame": 273,
+      "visible_mask_pixels": 72106,
+      "seconds_since_start": 36.096256494522095
+    },
+    {
+      "source_frame": 274,
+      "visible_mask_pixels": 72115,
+      "seconds_since_start": 36.27151346206665
+    },
+    {
+      "source_frame": 275,
+      "visible_mask_pixels": 72109,
+      "seconds_since_start": 36.446781158447266
+    },
+    {
+      "source_frame": 276,
+      "visible_mask_pixels": 72667,
+      "seconds_since_start": 36.6220281124115
+    },
+    {
+      "source_frame": 277,
+      "visible_mask_pixels": 72883,
+      "seconds_since_start": 36.79726982116699
+    },
+    {
+      "source_frame": 278,
+      "visible_mask_pixels": 72855,
+      "seconds_since_start": 36.97253894805908
+    },
+    {
+      "source_frame": 279,
+      "visible_mask_pixels": 72795,
+      "seconds_since_start": 37.14778017997742
+    },
+    {
+      "source_frame": 280,
+      "visible_mask_pixels": 72861,
+      "seconds_since_start": 37.323041677474976
+    },
+    {
+      "source_frame": 281,
+      "visible_mask_pixels": 72821,
+      "seconds_since_start": 37.49831175804138
+    },
+    {
+      "source_frame": 282,
+      "visible_mask_pixels": 72907,
+      "seconds_since_start": 37.67332339286804
+    },
+    {
+      "source_frame": 283,
+      "visible_mask_pixels": 72963,
+      "seconds_since_start": 37.801198959350586
+    },
+    {
+      "source_frame": 284,
+      "visible_mask_pixels": 73036,
+      "seconds_since_start": 37.976441860198975
+    },
+    {
+      "source_frame": 285,
+      "visible_mask_pixels": 73080,
+      "seconds_since_start": 38.15167737007141
+    },
+    {
+      "source_frame": 286,
+      "visible_mask_pixels": 73166,
+      "seconds_since_start": 38.32689189910889
+    },
+    {
+      "source_frame": 287,
+      "visible_mask_pixels": 73189,
+      "seconds_since_start": 38.50211501121521
+    },
+    {
+      "source_frame": 288,
+      "visible_mask_pixels": 73413,
+      "seconds_since_start": 38.677345991134644
+    },
+    {
+      "source_frame": 289,
+      "visible_mask_pixels": 73589,
+      "seconds_since_start": 38.85255551338196
+    },
+    {
+      "source_frame": 290,
+      "visible_mask_pixels": 73791,
+      "seconds_since_start": 39.027790546417236
+    },
+    {
+      "source_frame": 291,
+      "visible_mask_pixels": 73860,
+      "seconds_since_start": 39.20303153991699
+    },
+    {
+      "source_frame": 292,
+      "visible_mask_pixels": 74025,
+      "seconds_since_start": 39.37826204299927
+    },
+    {
+      "source_frame": 293,
+      "visible_mask_pixels": 74128,
+      "seconds_since_start": 39.553443908691406
+    },
+    {
+      "source_frame": 294,
+      "visible_mask_pixels": 74562,
+      "seconds_since_start": 39.68888735771179
+    },
+    {
+      "source_frame": 295,
+      "visible_mask_pixels": 74880,
+      "seconds_since_start": 39.86442828178406
+    },
+    {
+      "source_frame": 296,
+      "visible_mask_pixels": 74979,
+      "seconds_since_start": 40.03964424133301
+    },
+    {
+      "source_frame": 297,
+      "visible_mask_pixels": 74903,
+      "seconds_since_start": 40.21488308906555
+    },
+    {
+      "source_frame": 298,
+      "visible_mask_pixels": 75178,
+      "seconds_since_start": 40.39010739326477
+    },
+    {
+      "source_frame": 299,
+      "visible_mask_pixels": 74249,
+      "seconds_since_start": 40.5653281211853
+    },
+    {
+      "source_frame": 300,
+      "visible_mask_pixels": 75584,
+      "seconds_since_start": 40.7405903339386
+    },
+    {
+      "source_frame": 301,
+      "visible_mask_pixels": 75824,
+      "seconds_since_start": 40.915799617767334
+    },
+    {
+      "source_frame": 302,
+      "visible_mask_pixels": 76056,
+      "seconds_since_start": 41.091023445129395
+    },
+    {
+      "source_frame": 303,
+      "visible_mask_pixels": 76214,
+      "seconds_since_start": 41.26625847816467
+    },
+    {
+      "source_frame": 304,
+      "visible_mask_pixels": 76383,
+      "seconds_since_start": 41.441558837890625
+    },
+    {
+      "source_frame": 305,
+      "visible_mask_pixels": 76250,
+      "seconds_since_start": 41.61653470993042
+    },
+    {
+      "source_frame": 306,
+      "visible_mask_pixels": 76360,
+      "seconds_since_start": 41.7433443069458
+    },
+    {
+      "source_frame": 307,
+      "visible_mask_pixels": 77593,
+      "seconds_since_start": 41.91859841346741
+    },
+    {
+      "source_frame": 308,
+      "visible_mask_pixels": 77313,
+      "seconds_since_start": 42.09383296966553
+    },
+    {
+      "source_frame": 309,
+      "visible_mask_pixels": 77578,
+      "seconds_since_start": 42.26896357536316
+    },
+    {
+      "source_frame": 310,
+      "visible_mask_pixels": 77587,
+      "seconds_since_start": 42.44423508644104
+    },
+    {
+      "source_frame": 311,
+      "visible_mask_pixels": 77842,
+      "seconds_since_start": 42.619438886642456
+    },
+    {
+      "source_frame": 312,
+      "visible_mask_pixels": 78856,
+      "seconds_since_start": 42.79468059539795
+    },
+    {
+      "source_frame": 313,
+      "visible_mask_pixels": 79018,
+      "seconds_since_start": 42.96991539001465
+    },
+    {
+      "source_frame": 314,
+      "visible_mask_pixels": 79031,
+      "seconds_since_start": 43.14516282081604
+    },
+    {
+      "source_frame": 315,
+      "visible_mask_pixels": 79085,
+      "seconds_since_start": 43.320398807525635
+    },
+    {
+      "source_frame": 316,
+      "visible_mask_pixels": 79149,
+      "seconds_since_start": 43.49558472633362
+    },
+    {
+      "source_frame": 317,
+      "visible_mask_pixels": 79170,
+      "seconds_since_start": 43.631200075149536
+    },
+    {
+      "source_frame": 318,
+      "visible_mask_pixels": 79317,
+      "seconds_since_start": 43.806689977645874
+    },
+    {
+      "source_frame": 319,
+      "visible_mask_pixels": 79342,
+      "seconds_since_start": 43.98189640045166
+    },
+    {
+      "source_frame": 320,
+      "visible_mask_pixels": 79397,
+      "seconds_since_start": 44.15717577934265
+    },
+    {
+      "source_frame": 321,
+      "visible_mask_pixels": 79456,
+      "seconds_since_start": 44.33238887786865
+    },
+    {
+      "source_frame": 322,
+      "visible_mask_pixels": 79458,
+      "seconds_since_start": 44.507590532302856
+    },
+    {
+      "source_frame": 323,
+      "visible_mask_pixels": 79423,
+      "seconds_since_start": 44.682819843292236
+    },
+    {
+      "source_frame": 324,
+      "visible_mask_pixels": 79433,
+      "seconds_since_start": 44.85804891586304
+    }
+  ]
+}

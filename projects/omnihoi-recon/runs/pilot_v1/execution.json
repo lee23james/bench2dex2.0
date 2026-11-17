@@ -1,0 +1,79 @@
+{
+  "requested": "M0/M1 keyframe pilot",
+  "run": "pilot_v1",
+  "stages": {
+    "moge": {
+      "returncode": 0,
+      "seconds": 17.49095610099903,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/moge.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-moge3/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/infer_moge.py",
+        "--run",
+        "pilot_v1"
+      ]
+    },
+    "wilor": {
+      "returncode": 0,
+      "seconds": 9.294980582009885,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/wilor.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/infer_wilor.py",
+        "--run",
+        "pilot_v1"
+      ]
+    },
+    "object": {
+      "returncode": 0,
+      "seconds": 0.6896080120059196,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/object.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/fit_object.py",
+        "--run",
+        "pilot_v1"
+      ]
+    },
+    "placement": {
+      "returncode": 0,
+      "seconds": 61.65414431699901,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/placement.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/place_hands.py",
+        "--run",
+        "pilot_v1"
+      ]
+    },
+    "refinement": {
+      "returncode": 0,
+      "seconds": 11.849415657008649,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/refinement.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/refine_pilot.py",
+        "--run",
+        "pilot_v1"
+      ]
+    },
+    "comparison": {
+      "returncode": 0,
+      "seconds": 4.514500172008411,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/comparison.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/compare_pilot.py",
+        "--run",
+        "pilot_v1"
+      ]
+    }
+  },
+  "complete": true
+}

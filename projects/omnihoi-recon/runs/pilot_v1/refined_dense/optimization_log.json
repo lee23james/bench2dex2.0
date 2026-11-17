@@ -1,0 +1,1032 @@
+[
+  {
+    "source_frame_idx": 80,
+    "hand": "left",
+    "initial_surface_gap_m": 0.011999999172985554,
+    "paper_10mm_gate": false,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": []
+  },
+  {
+    "source_frame_idx": 80,
+    "hand": "right",
+    "initial_surface_gap_m": 0.04060349613428116,
+    "paper_10mm_gate": false,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": []
+  },
+  {
+    "source_frame_idx": 120,
+    "hand": "left",
+    "initial_surface_gap_m": 3.3636504213063745e-06,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 4.0978193283081055e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 4.7991042137146,
+        "contact_loss": 0.3568779230117798,
+        "mean_vertex_displacement_m": 0.010511036962270737,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 7.1624531745910645,
+        "contact_loss": 0.5261853337287903,
+        "mean_vertex_displacement_m": 0.01293745543807745,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 7.790244102478027,
+        "contact_loss": 0.5834161043167114,
+        "mean_vertex_displacement_m": 0.012760383076965809,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 7.342772483825684,
+        "contact_loss": 0.8219847083091736,
+        "mean_vertex_displacement_m": 0.015651898458600044,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 8.338424682617188,
+        "contact_loss": 1.0288808345794678,
+        "mean_vertex_displacement_m": 0.01690424233675003,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 120,
+    "hand": "right",
+    "initial_surface_gap_m": 3.8599591789534315e-05,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 15.583513259887695,
+        "contact_loss": 94.08941650390625,
+        "mean_vertex_displacement_m": 0.01359534077346325,
+        "crossing_repair": {
+          "initial_counts": {
+            "2": 4,
+            "3": 3
+          },
+          "accepted_steps": [
+            {
+              "iteration": 0,
+              "alpha": 0.25,
+              "rho_before_after_m": [
+                0.07189856545155912,
+                0.05690539664938213
+              ],
+              "mean_vertex_displacement_m": 0.002320250729098916
+            },
+            {
+              "iteration": 1,
+              "alpha": 0.0625,
+              "rho_before_after_m": [
+                0.05690539664938213,
+                0.05308791961957404
+              ],
+              "mean_vertex_displacement_m": 0.0030176297295838594
+            },
+            {
+              "iteration": 2,
+              "alpha": 0.03125,
+              "rho_before_after_m": [
+                0.05308791961957404,
+                0.05129944439687634
+              ],
+              "mean_vertex_displacement_m": 0.0034075556322932243
+            },
+            {
+              "iteration": 3,
+              "alpha": 0.015625,
+              "rho_before_after_m": [
+                0.05129944439687634,
+                0.05043815240000421
+              ],
+              "mean_vertex_displacement_m": 0.003606955287978053
+            }
+          ],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 25.629304885864258,
+        "contact_loss": 1.9431062936782837,
+        "mean_vertex_displacement_m": 0.02113119699060917,
+        "crossing_repair": {
+          "initial_counts": {
+            "3": 5
+          },
+          "accepted_steps": [],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 26.151134490966797,
+        "contact_loss": 1.7736035585403442,
+        "mean_vertex_displacement_m": 0.018504416570067406,
+        "crossing_repair": {
+          "initial_counts": {
+            "3": 3
+          },
+          "accepted_steps": [],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 24.935415267944336,
+        "contact_loss": 2.385847330093384,
+        "mean_vertex_displacement_m": 0.019934533163905144,
+        "crossing_repair": {
+          "initial_counts": {
+            "3": 4
+          },
+          "accepted_steps": [],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 24.097314834594727,
+        "contact_loss": 2.3455865383148193,
+        "mean_vertex_displacement_m": 0.02050439454615116,
+        "crossing_repair": {
+          "initial_counts": {
+            "3": 3
+          },
+          "accepted_steps": [],
+          "status": "line_search_failed_rollback"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 145,
+    "hand": "left",
+    "initial_surface_gap_m": 4.209569306112826e-05,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 3.3939778804779053,
+        "contact_loss": 100.2401123046875,
+        "mean_vertex_displacement_m": 0.014131076633930206,
+        "crossing_repair": {
+          "initial_counts": {
+            "1": 2
+          },
+          "accepted_steps": [
+            {
+              "iteration": 0,
+              "alpha": 0.5,
+              "rho_before_after_m": [
+                0.007323697791239953,
+                0.003115858490672807
+              ],
+              "mean_vertex_displacement_m": 0.0018057817360386252
+            },
+            {
+              "iteration": 1,
+              "alpha": 0.0625,
+              "rho_before_after_m": [
+                0.003115858490672807,
+                0.0027964862163355475
+              ],
+              "mean_vertex_displacement_m": 0.0018823087448254228
+            },
+            {
+              "iteration": 2,
+              "alpha": 0.03125,
+              "rho_before_after_m": [
+                0.0027964862163355475,
+                0.0026457932980240018
+              ],
+              "mean_vertex_displacement_m": 0.0019176831701770425
+            }
+          ],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 0.6593433022499084,
+        "contact_loss": 1.2631815671920776,
+        "mean_vertex_displacement_m": 0.024184778332710266,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 0.43062475323677063,
+        "contact_loss": 1.1599771976470947,
+        "mean_vertex_displacement_m": 0.022528035566210747,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 0.4221096932888031,
+        "contact_loss": 1.0739145278930664,
+        "mean_vertex_displacement_m": 0.02038593403995037,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 0.5521343946456909,
+        "contact_loss": 1.374356985092163,
+        "mean_vertex_displacement_m": 0.025401797145605087,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 145,
+    "hand": "right",
+    "initial_surface_gap_m": 4.477594757190673e-06,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 3.725290298461914e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 19.650461196899414,
+        "contact_loss": 0.43052154779434204,
+        "mean_vertex_displacement_m": 0.004859997890889645,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 16.580284118652344,
+        "contact_loss": 0.45329028367996216,
+        "mean_vertex_displacement_m": 0.01057929266244173,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 16.000995635986328,
+        "contact_loss": 0.42292630672454834,
+        "mean_vertex_displacement_m": 0.00888268556445837,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 15.974493980407715,
+        "contact_loss": 0.41839128732681274,
+        "mean_vertex_displacement_m": 0.00821671262383461,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 16.229820251464844,
+        "contact_loss": 0.45618265867233276,
+        "mean_vertex_displacement_m": 0.00624662172049284,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 160,
+    "hand": "left",
+    "initial_surface_gap_m": 6.153145932330517e-06,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 3.4532012939453125,
+        "contact_loss": 316.3305358886719,
+        "mean_vertex_displacement_m": 0.012610151432454586,
+        "crossing_repair": {
+          "initial_counts": {
+            "1": 2
+          },
+          "accepted_steps": [
+            {
+              "iteration": 0,
+              "alpha": 0.5,
+              "rho_before_after_m": [
+                0.023568177469858537,
+                0.015194474419709586
+              ],
+              "mean_vertex_displacement_m": 0.0030960559379309416
+            },
+            {
+              "iteration": 1,
+              "alpha": 0.25,
+              "rho_before_after_m": [
+                0.015194474419709586,
+                0.009428563019213632
+              ],
+              "mean_vertex_displacement_m": 0.004656730219721794
+            },
+            {
+              "iteration": 2,
+              "alpha": 0.25,
+              "rho_before_after_m": [
+                0.009428563019213632,
+                0.0062402101382285635
+              ],
+              "mean_vertex_displacement_m": 0.004992267582565546
+            }
+          ],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 1.0737762451171875,
+        "contact_loss": 1.4320857524871826,
+        "mean_vertex_displacement_m": 0.025228766724467278,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 0.8324687480926514,
+        "contact_loss": 1.371337890625,
+        "mean_vertex_displacement_m": 0.02375592477619648,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 2.3040993213653564,
+        "contact_loss": 1.6040986776351929,
+        "mean_vertex_displacement_m": 0.027496270835399628,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 0.8017287850379944,
+        "contact_loss": 1.7593603134155273,
+        "mean_vertex_displacement_m": 0.028597746044397354,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 160,
+    "hand": "right",
+    "initial_surface_gap_m": 3.3177762816194445e-05,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 28.172407150268555,
+        "contact_loss": 0.9437801837921143,
+        "mean_vertex_displacement_m": 0.012781417928636074,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 30.970001220703125,
+        "contact_loss": 1.0695370435714722,
+        "mean_vertex_displacement_m": 0.015386073850095272,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 31.41913604736328,
+        "contact_loss": 1.1845568418502808,
+        "mean_vertex_displacement_m": 0.01738130860030651,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 31.529722213745117,
+        "contact_loss": 1.3063591718673706,
+        "mean_vertex_displacement_m": 0.019127871841192245,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 31.666540145874023,
+        "contact_loss": 1.4054958820343018,
+        "mean_vertex_displacement_m": 0.020336491987109184,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 200,
+    "hand": "left",
+    "initial_surface_gap_m": 1.9162809621775523e-05,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 2.7456939220428467,
+        "contact_loss": 189.3415069580078,
+        "mean_vertex_displacement_m": 0.015144911594688892,
+        "crossing_repair": {
+          "initial_counts": {
+            "1": 1
+          },
+          "accepted_steps": [],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 0.9116921424865723,
+        "contact_loss": 1.5474470853805542,
+        "mean_vertex_displacement_m": 0.02485906146466732,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 2.42974591255188,
+        "contact_loss": 1.336893081665039,
+        "mean_vertex_displacement_m": 0.0220036543905735,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 1.676281452178955,
+        "contact_loss": 1.2855207920074463,
+        "mean_vertex_displacement_m": 0.021422702819108963,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 1.6785451173782349,
+        "contact_loss": 0.811267614364624,
+        "mean_vertex_displacement_m": 0.013479232788085938,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 200,
+    "hand": "right",
+    "initial_surface_gap_m": 0.00010122320964001119,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 37.50994873046875,
+        "contact_loss": 0.8941544890403748,
+        "mean_vertex_displacement_m": 0.014050566591322422,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 37.361209869384766,
+        "contact_loss": 1.014317512512207,
+        "mean_vertex_displacement_m": 0.018158510327339172,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 38.56285095214844,
+        "contact_loss": 1.0578943490982056,
+        "mean_vertex_displacement_m": 0.019260358065366745,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 38.55387878417969,
+        "contact_loss": 1.115757703781128,
+        "mean_vertex_displacement_m": 0.02054753340780735,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 38.39612579345703,
+        "contact_loss": 1.1292762756347656,
+        "mean_vertex_displacement_m": 0.020749302580952644,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 240,
+    "hand": "left",
+    "initial_surface_gap_m": 5.23990684087039e-06,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 2.1429200172424316,
+        "contact_loss": 156.1090545654297,
+        "mean_vertex_displacement_m": 0.01311204582452774,
+        "crossing_repair": {
+          "initial_counts": {
+            "1": 2
+          },
+          "accepted_steps": [
+            {
+              "iteration": 0,
+              "alpha": 0.5,
+              "rho_before_after_m": [
+                0.010045169569281448,
+                0.005071623745930093
+              ],
+              "mean_vertex_displacement_m": 0.0021162366028875113
+            },
+            {
+              "iteration": 1,
+              "alpha": 0.5,
+              "rho_before_after_m": [
+                0.005071623745930093,
+                0.0016641904887199632
+              ],
+              "mean_vertex_displacement_m": 0.003001692472025752
+            },
+            {
+              "iteration": 2,
+              "alpha": 0.125,
+              "rho_before_after_m": [
+                0.0016641904887199632,
+                0.0012033846651261781
+              ],
+              "mean_vertex_displacement_m": 0.0030956673435866833
+            },
+            {
+              "iteration": 3,
+              "alpha": 0.03125,
+              "rho_before_after_m": [
+                0.0012033846651261781,
+                0.0011027349842921697
+              ],
+              "mean_vertex_displacement_m": 0.00311523606069386
+            },
+            {
+              "iteration": 4,
+              "alpha": 0.015625,
+              "rho_before_after_m": [
+                0.0011027349842921697,
+                0.0010544701317787009
+              ],
+              "mean_vertex_displacement_m": 0.003124525537714362
+            }
+          ],
+          "status": "line_search_failed_rollback"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 0.6123321652412415,
+        "contact_loss": 1.1846884489059448,
+        "mean_vertex_displacement_m": 0.023263048380613327,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 0.39991727471351624,
+        "contact_loss": 1.2400199174880981,
+        "mean_vertex_displacement_m": 0.023451045155525208,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 0.3995056450366974,
+        "contact_loss": 1.3148185014724731,
+        "mean_vertex_displacement_m": 0.024413930252194405,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 0.4467713534832001,
+        "contact_loss": 1.3872240781784058,
+        "mean_vertex_displacement_m": 0.025077108293771744,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 240,
+    "hand": "right",
+    "initial_surface_gap_m": 0.0016620580572634935,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 10.78367805480957,
+        "contact_loss": 0.5392658710479736,
+        "mean_vertex_displacement_m": 0.001959775574505329,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 10.75462532043457,
+        "contact_loss": 0.5431585311889648,
+        "mean_vertex_displacement_m": 0.0020280880853533745,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 9.96996784210205,
+        "contact_loss": 0.5471352934837341,
+        "mean_vertex_displacement_m": 0.0029492175672203302,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 9.795963287353516,
+        "contact_loss": 0.5514796376228333,
+        "mean_vertex_displacement_m": 0.0033689700067043304,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 9.202677726745605,
+        "contact_loss": 0.5550110936164856,
+        "mean_vertex_displacement_m": 0.004556898958981037,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 270,
+    "hand": "left",
+    "initial_surface_gap_m": 2.7627187591861002e-05,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 2.1456689834594727,
+        "contact_loss": 3.393773317337036,
+        "mean_vertex_displacement_m": 0.015111755579710007,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 0.4873916804790497,
+        "contact_loss": 1.1765522956848145,
+        "mean_vertex_displacement_m": 0.02338787540793419,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 0.6069568395614624,
+        "contact_loss": 1.2768954038619995,
+        "mean_vertex_displacement_m": 0.023571273311972618,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 0.5119261741638184,
+        "contact_loss": 1.4866997003555298,
+        "mean_vertex_displacement_m": 0.026035794988274574,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 0.6083213090896606,
+        "contact_loss": 1.4976568222045898,
+        "mean_vertex_displacement_m": 0.02622259594500065,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 270,
+    "hand": "right",
+    "initial_surface_gap_m": 0.0016809389926493168,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 12.881690979003906,
+        "contact_loss": 0.542382001876831,
+        "mean_vertex_displacement_m": 0.0018280085641890764,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 12.79063606262207,
+        "contact_loss": 0.5468215942382812,
+        "mean_vertex_displacement_m": 0.0020771443378180265,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 11.944478034973145,
+        "contact_loss": 0.5515099167823792,
+        "mean_vertex_displacement_m": 0.003081530099734664,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 11.746834754943848,
+        "contact_loss": 0.5559993982315063,
+        "mean_vertex_displacement_m": 0.003538917051628232,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 11.06838607788086,
+        "contact_loss": 0.5589668154716492,
+        "mean_vertex_displacement_m": 0.00463750958442688,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 300,
+    "hand": "left",
+    "initial_surface_gap_m": 0.009276972152292728,
+    "paper_10mm_gate": true,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": [
+      {
+        "cycle": 0,
+        "image_loss": 15.223965644836426,
+        "contact_loss": 0.20392414927482605,
+        "mean_vertex_displacement_m": 0.002467372454702854,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 1,
+        "image_loss": 16.17234992980957,
+        "contact_loss": 0.20939302444458008,
+        "mean_vertex_displacement_m": 0.0033861524425446987,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 2,
+        "image_loss": 13.842947006225586,
+        "contact_loss": 0.21588297188282013,
+        "mean_vertex_displacement_m": 0.004672914743423462,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 3,
+        "image_loss": 13.503475189208984,
+        "contact_loss": 0.2237650603055954,
+        "mean_vertex_displacement_m": 0.006127461791038513,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      },
+      {
+        "cycle": 4,
+        "image_loss": 11.660552978515625,
+        "contact_loss": 0.2314087301492691,
+        "mean_vertex_displacement_m": 0.007247564382851124,
+        "crossing_repair": {
+          "initial_counts": {},
+          "accepted_steps": [],
+          "status": "no_crossing"
+        }
+      }
+    ]
+  },
+  {
+    "source_frame_idx": 300,
+    "hand": "right",
+    "initial_surface_gap_m": 0.011999999172985554,
+    "paper_10mm_gate": false,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": []
+  },
+  {
+    "source_frame_idx": 324,
+    "hand": "left",
+    "initial_surface_gap_m": 0.0444575697183609,
+    "paper_10mm_gate": false,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": []
+  },
+  {
+    "source_frame_idx": 324,
+    "hand": "right",
+    "initial_surface_gap_m": 0.09193307906389236,
+    "paper_10mm_gate": false,
+    "mano_roundtrip_max_m": 2.9802322387695312e-08,
+    "cycles": []
+  }
+]

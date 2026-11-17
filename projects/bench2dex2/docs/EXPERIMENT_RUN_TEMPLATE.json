@@ -1,0 +1,32 @@
+{
+  "schema": "bench2dex.experiment_record.v1",
+  "experiment_id": null,
+  "status": "planned",
+  "hypothesis": null,
+  "stage": null,
+  "route": null,
+  "input_versions": [],
+  "code_commit_or_hashes": {},
+  "environment_inventory": null,
+  "seed_list": [],
+  "configuration_path": null,
+  "units_and_coordinate_frames": null,
+  "robot_and_action_semantics": null,
+  "observation_modalities_and_rates": null,
+  "auxiliary_constraints_or_forces": [],
+  "acceptance_criteria_before_run": {},
+  "commands": [],
+  "metrics": {},
+  "episode_counts": {
+    "attempted": null,
+    "successful": null,
+    "accepted_for_training": null
+  },
+  "failure_categories": {},
+  "outputs": [],
+  "representative_videos": [],
+  "conclusion": null,
+  "limitations": [],
+  "next_action": null,
+  "handoff_state_updated": false
+}

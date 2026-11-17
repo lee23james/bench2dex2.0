@@ -1,0 +1,3233 @@
+{
+  "scope": "Real SAM3D generation + FastSAM3D guided pose prediction + official camera conversion and hand-anchored scale alignment",
+  "frame_count": 245,
+  "source_range": [
+    80,
+    324
+  ],
+  "mesh_scale": 0.13827307210225231,
+  "anchor_hand": "left",
+  "reference_frame": 80,
+  "hand_input": "frozen previous hand fit, retained for controlled object-only replacement",
+  "no_old_object_geometry_or_motion_used": true,
+  "official_alignment_cmd": [
+    "/home/guagua/adadex-hoi/.venv-object/bin/python",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/scripts/optimize_translation_scale.py",
+    "--layout-json",
+    "/home/guagua/adadex-hoi/runs/methods_v2/fastsam3d/combined_visualization/layout_camera_frame.json",
+    "--mesh",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/video_segmentation/masks/frame_000080_masks/stand/stand.obj",
+    "--scale",
+    "0.545762300491333",
+    "--pointmap-dir",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/all_frames",
+    "--mask-dir",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/video_segmentation/masks",
+    "--mask-name",
+    "stand",
+    "--hand-meshes",
+    "/home/guagua/adadex-hoi/runs/methods_v2/inputs/frozen_hands_source_indexed.npz",
+    "--anchor-hand",
+    "left",
+    "--ref-frame",
+    "80",
+    "--output",
+    "/home/guagua/adadex-hoi/runs/methods_v2/fastsam3d/combined_visualization/layout_camera_frame_optimized.json"
+  ],
+  "alignment_records": {
+    "method": "hand_anchored_pointmap",
+    "mesh_scale_original": 0.545762300491333,
+    "mesh_scale": 0.13827307210225231,
+    "ref_frame": 80,
+    "ref_frame_k": 0.25335768333167996,
+    "mask_name": "stand",
+    "anchor_hand": "left",
+    "per_frame": [
+      {
+        "frame_idx": 80,
+        "translation_scale": 0.8832994526217207,
+        "pointmap_scale": 0.25170568643382096,
+        "error_before": 0.03355781909617988,
+        "error_after": 0.011894466771423655,
+        "obj_target": [
+          -0.001998741338637061,
+          0.04674862410111416,
+          0.23928980980110934
+        ],
+        "mask_pixels": 42337
+      },
+      {
+        "frame_idx": 81,
+        "translation_scale": 0.9289982514493847,
+        "pointmap_scale": 0.2635149362783308,
+        "error_before": 0.019858701595564472,
+        "error_after": 0.006706299412294433,
+        "obj_target": [
+          -0.0017152948433574594,
+          0.04852741660382956,
+          0.24773755855695337
+        ],
+        "mask_pixels": 42322
+      },
+      {
+        "frame_idx": 82,
+        "translation_scale": 0.9036574764755071,
+        "pointmap_scale": 0.25882769301721964,
+        "error_before": 0.0263976865798336,
+        "error_after": 0.006082104450630497,
+        "obj_target": [
+          -0.00337066132752277,
+          0.04725773298727988,
+          0.24430537377849795
+        ],
+        "mask_pixels": 42201
+      },
+      {
+        "frame_idx": 83,
+        "translation_scale": 0.8890319706024028,
+        "pointmap_scale": 0.2570960701180106,
+        "error_before": 0.030475543035813905,
+        "error_after": 0.005652396094262453,
+        "obj_target": [
+          -0.004125921093143983,
+          0.046749154948197376,
+          0.24337565361435687
+        ],
+        "mask_pixels": 42027
+      },
+      {
+        "frame_idx": 84,
+        "translation_scale": 0.8443410740864665,
+        "pointmap_scale": 0.24706189756888336,
+        "error_before": 0.04319495443495345,
+        "error_after": 0.005232320382908158,
+        "obj_target": [
+          -0.005764660291960724,
+          0.0448200529311001,
+          0.23619685043482364
+        ],
+        "mask_pixels": 41903
+      },
+      {
+        "frame_idx": 85,
+        "translation_scale": 0.819499789310749,
+        "pointmap_scale": 0.24277520864251081,
+        "error_before": 0.05066990666598786,
+        "error_after": 0.005224350122104627,
+        "obj_target": [
+          -0.006110721954273063,
+          0.04405129964813054,
+          0.23260662208242405
+        ],
+        "mask_pixels": 41871
+      },
+      {
+        "frame_idx": 86,
+        "translation_scale": 0.8048604664622395,
+        "pointmap_scale": 0.24282660492508623,
+        "error_before": 0.05559561839995382,
+        "error_after": 0.005724696895962281,
+        "obj_target": [
+          -0.0070006578016614945,
+          0.043795430275962985,
+          0.23183689364587695
+        ],
+        "mask_pixels": 41682
+      },
+      {
+        "frame_idx": 87,
+        "translation_scale": 0.7960278560531542,
+        "pointmap_scale": 0.24207405838406923,
+        "error_before": 0.05846493339659219,
+        "error_after": 0.0058885421164149975,
+        "obj_target": [
+          -0.0072090449483576124,
+          0.043569984145005895,
+          0.2307605408656361
+        ],
+        "mask_pixels": 41471
+      },
+      {
+        "frame_idx": 88,
+        "translation_scale": 0.8058794386242022,
+        "pointmap_scale": 0.2440963050461774,
+        "error_before": 0.05555856020126411,
+        "error_after": 0.005644203907410463,
+        "obj_target": [
+          -0.006120694574879362,
+          0.044355179066825706,
+          0.2330407049321145
+        ],
+        "mask_pixels": 41033
+      },
+      {
+        "frame_idx": 89,
+        "translation_scale": 0.8015873652457681,
+        "pointmap_scale": 0.24284452545380283,
+        "error_before": 0.05702398497861588,
+        "error_after": 0.00558081580993457,
+        "obj_target": [
+          -0.005455962972875872,
+          0.04440075403604446,
+          0.23265175591301082
+        ],
+        "mask_pixels": 40667
+      },
+      {
+        "frame_idx": 90,
+        "translation_scale": 0.81571530769491,
+        "pointmap_scale": 0.24296891191262723,
+        "error_before": 0.05357424419667666,
+        "error_after": 0.007617403312368626,
+        "obj_target": [
+          -0.007723259798921647,
+          0.044980193232333154,
+          0.23762140752275937
+        ],
+        "mask_pixels": 40321
+      },
+      {
+        "frame_idx": 91,
+        "translation_scale": 0.818962298611422,
+        "pointmap_scale": 0.24263238960319175,
+        "error_before": 0.05250026145846698,
+        "error_after": 0.00835688783675634,
+        "obj_target": [
+          -0.008561242727294735,
+          0.044906749544431315,
+          0.2375254757843489
+        ],
+        "mask_pixels": 40237
+      },
+      {
+        "frame_idx": 92,
+        "translation_scale": 0.7932233239846262,
+        "pointmap_scale": 0.23922159423045258,
+        "error_before": 0.061174838065080686,
+        "error_after": 0.007773076276827849,
+        "obj_target": [
+          -0.008809042828509278,
+          0.044756805178678395,
+          0.23562313630251464
+        ],
+        "mask_pixels": 39618
+      },
+      {
+        "frame_idx": 93,
+        "translation_scale": 0.7655803105388542,
+        "pointmap_scale": 0.23756412022456128,
+        "error_before": 0.07159340317521953,
+        "error_after": 0.008296716572871992,
+        "obj_target": [
+          -0.00965974716822944,
+          0.04490294330759545,
+          0.23535265229437977
+        ],
+        "mask_pixels": 38552
+      },
+      {
+        "frame_idx": 94,
+        "translation_scale": 0.7980045353645333,
+        "pointmap_scale": 0.24247008886113763,
+        "error_before": 0.060118555029321286,
+        "error_after": 0.006936583686432067,
+        "obj_target": [
+          -0.008606227494246818,
+          0.04592289847983424,
+          0.23795735820389466
+        ],
+        "mask_pixels": 37479
+      },
+      {
+        "frame_idx": 95,
+        "translation_scale": 0.8021419569754604,
+        "pointmap_scale": 0.24299568441196584,
+        "error_before": 0.0586290641462559,
+        "error_after": 0.006409765086110401,
+        "obj_target": [
+          -0.00824105546102609,
+          0.0461689665992056,
+          0.23771776057821672
+        ],
+        "mask_pixels": 36743
+      },
+      {
+        "frame_idx": 96,
+        "translation_scale": 0.8056284641122989,
+        "pointmap_scale": 0.23869503844047218,
+        "error_before": 0.057160137738939895,
+        "error_after": 0.006431478013818694,
+        "obj_target": [
+          -0.008514629717740863,
+          0.0460223005571396,
+          0.23653249911793056
+        ],
+        "mask_pixels": 36546
+      },
+      {
+        "frame_idx": 97,
+        "translation_scale": 0.8134225153200088,
+        "pointmap_scale": 0.23791298494939683,
+        "error_before": 0.05455927024455924,
+        "error_after": 0.0063068344675884696,
+        "obj_target": [
+          -0.008492178131743147,
+          0.046325824788348485,
+          0.23740347015897076
+        ],
+        "mask_pixels": 36409
+      },
+      {
+        "frame_idx": 98,
+        "translation_scale": 0.7940536860572002,
+        "pointmap_scale": 0.23864800926700022,
+        "error_before": 0.06180644440473017,
+        "error_after": 0.005823928514292637,
+        "obj_target": [
+          -0.008403500655461776,
+          0.0466040422450856,
+          0.2382613599467151
+        ],
+        "mask_pixels": 36295
+      },
+      {
+        "frame_idx": 99,
+        "translation_scale": 0.8206212371001512,
+        "pointmap_scale": 0.24106214423683398,
+        "error_before": 0.052880553098891336,
+        "error_after": 0.005970208664446014,
+        "obj_target": [
+          -0.008283226380008404,
+          0.047407884231278216,
+          0.24120375922597548
+        ],
+        "mask_pixels": 36170
+      },
+      {
+        "frame_idx": 100,
+        "translation_scale": 0.8281501116041403,
+        "pointmap_scale": 0.2448049562165352,
+        "error_before": 0.05055363692983415,
+        "error_after": 0.004981341850839045,
+        "obj_target": [
+          -0.0073567269523256845,
+          0.048095025598884136,
+          0.2432810620734654
+        ],
+        "mask_pixels": 36128
+      },
+      {
+        "frame_idx": 101,
+        "translation_scale": 0.8606901622958935,
+        "pointmap_scale": 0.24785020601882596,
+        "error_before": 0.04035757095241286,
+        "error_after": 0.0066253735958377805,
+        "obj_target": [
+          -0.007076559374533858,
+          0.048794203748638965,
+          0.24650102954898076
+        ],
+        "mask_pixels": 35984
+      },
+      {
+        "frame_idx": 102,
+        "translation_scale": 0.835140918250438,
+        "pointmap_scale": 0.2512895853850801,
+        "error_before": 0.048723350532259034,
+        "error_after": 0.003975893546339003,
+        "obj_target": [
+          -0.006470000626774927,
+          0.04919091248070115,
+          0.24694445680585028
+        ],
+        "mask_pixels": 35846
+      },
+      {
+        "frame_idx": 103,
+        "translation_scale": 0.852165706592494,
+        "pointmap_scale": 0.2501595864498623,
+        "error_before": 0.04287147041992723,
+        "error_after": 0.0040604866656792585,
+        "obj_target": [
+          -0.006213950637760701,
+          0.049202019215711316,
+          0.24663560015481162
+        ],
+        "mask_pixels": 35592
+      },
+      {
+        "frame_idx": 104,
+        "translation_scale": 0.8032093220822071,
+        "pointmap_scale": 0.24662026631347012,
+        "error_before": 0.05964007134167616,
+        "error_after": 0.002695795053801617,
+        "obj_target": [
+          -0.00606064985307804,
+          0.04875999068290107,
+          0.24418074665341713
+        ],
+        "mask_pixels": 35527
+      },
+      {
+        "frame_idx": 105,
+        "translation_scale": 0.8399652337254415,
+        "pointmap_scale": 0.24589999935328877,
+        "error_before": 0.046326971802277024,
+        "error_after": 0.0035795912620739325,
+        "obj_target": [
+          -0.0060008692902528415,
+          0.0487824587770896,
+          0.24327491219591815
+        ],
+        "mask_pixels": 35486
+      },
+      {
+        "frame_idx": 106,
+        "translation_scale": 0.8404485433619411,
+        "pointmap_scale": 0.24437145536257082,
+        "error_before": 0.04585173707876562,
+        "error_after": 0.003507713934575659,
+        "obj_target": [
+          -0.005745422790856991,
+          0.04840141618857842,
+          0.24170379729601618
+        ],
+        "mask_pixels": 35681
+      },
+      {
+        "frame_idx": 107,
+        "translation_scale": 0.8124695303582372,
+        "pointmap_scale": 0.24060287877864303,
+        "error_before": 0.05520324781226049,
+        "error_after": 0.0031966847009965546,
+        "obj_target": [
+          -0.006272204442605997,
+          0.04772503895173432,
+          0.2396575447989534
+        ],
+        "mask_pixels": 35731
+      },
+      {
+        "frame_idx": 108,
+        "translation_scale": 0.8075887179638949,
+        "pointmap_scale": 0.2387671202519512,
+        "error_before": 0.0564384819896832,
+        "error_after": 0.0028551891955745116,
+        "obj_target": [
+          -0.005994969703275968,
+          0.04724769991657825,
+          0.23777950283649094
+        ],
+        "mask_pixels": 35821
+      },
+      {
+        "frame_idx": 109,
+        "translation_scale": 0.8039140462052085,
+        "pointmap_scale": 0.2348699638800817,
+        "error_before": 0.05711073841140744,
+        "error_after": 0.0036465531945238244,
+        "obj_target": [
+          -0.006268272856803717,
+          0.04640038777712834,
+          0.23475739291312803
+        ],
+        "mask_pixels": 35843
+      },
+      {
+        "frame_idx": 110,
+        "translation_scale": 0.8123989823542166,
+        "pointmap_scale": 0.23589452082108103,
+        "error_before": 0.054288713316334565,
+        "error_after": 0.0031193659384372986,
+        "obj_target": [
+          -0.005503520449073193,
+          0.04678870431439548,
+          0.2358309953964085
+        ],
+        "mask_pixels": 35738
+      },
+      {
+        "frame_idx": 111,
+        "translation_scale": 0.7699678344844061,
+        "pointmap_scale": 0.23257183686345442,
+        "error_before": 0.06961336390548743,
+        "error_after": 0.0024445787277789723,
+        "obj_target": [
+          -0.005776791159662703,
+          0.046333592616507206,
+          0.23427898666163743
+        ],
+        "mask_pixels": 35688
+      },
+      {
+        "frame_idx": 112,
+        "translation_scale": 0.7980770491416469,
+        "pointmap_scale": 0.2298405375943971,
+        "error_before": 0.05877210281614445,
+        "error_after": 0.003274661888901324,
+        "obj_target": [
+          -0.005755725396150699,
+          0.04634951355637,
+          0.23304184863840055
+        ],
+        "mask_pixels": 35638
+      },
+      {
+        "frame_idx": 113,
+        "translation_scale": 0.7956312325108034,
+        "pointmap_scale": 0.22879738453522758,
+        "error_before": 0.05947384569953195,
+        "error_after": 0.0037733752064068008,
+        "obj_target": [
+          -0.006331001638106015,
+          0.04620061613562794,
+          0.2321420094508003
+        ],
+        "mask_pixels": 35753
+      },
+      {
+        "frame_idx": 114,
+        "translation_scale": 0.7787205356516682,
+        "pointmap_scale": 0.22734699246190784,
+        "error_before": 0.06494005973528381,
+        "error_after": 0.0025851641197841405,
+        "obj_target": [
+          -0.006054486550580412,
+          0.04573085287329023,
+          0.22957216192144134
+        ],
+        "mask_pixels": 35744
+      },
+      {
+        "frame_idx": 115,
+        "translation_scale": 0.7888653604770155,
+        "pointmap_scale": 0.22617616255397668,
+        "error_before": 0.06080564900053663,
+        "error_after": 0.004320618175684936,
+        "obj_target": [
+          -0.006238213465207795,
+          0.04548333685173453,
+          0.2279520062759903
+        ],
+        "mask_pixels": 35714
+      },
+      {
+        "frame_idx": 116,
+        "translation_scale": 0.7753740921088255,
+        "pointmap_scale": 0.2267055271271636,
+        "error_before": 0.06596297142929253,
+        "error_after": 0.0024870441420623926,
+        "obj_target": [
+          -0.0056858425642439675,
+          0.04581281041567724,
+          0.22859949209984995
+        ],
+        "mask_pixels": 35433
+      },
+      {
+        "frame_idx": 117,
+        "translation_scale": 0.7784973415804403,
+        "pointmap_scale": 0.22546089219474003,
+        "error_before": 0.06532133056200919,
+        "error_after": 0.002634841637501856,
+        "obj_target": [
+          -0.005849745462005118,
+          0.046478846774384935,
+          0.23057185270664046
+        ],
+        "mask_pixels": 35322
+      },
+      {
+        "frame_idx": 118,
+        "translation_scale": 0.7814976180426131,
+        "pointmap_scale": 0.22445506877941457,
+        "error_before": 0.06376774529870985,
+        "error_after": 0.0029310999806735926,
+        "obj_target": [
+          -0.005546830806315142,
+          0.046257997735907566,
+          0.22891941490625575
+        ],
+        "mask_pixels": 35256
+      },
+      {
+        "frame_idx": 119,
+        "translation_scale": 0.7752260609922352,
+        "pointmap_scale": 0.22269780046487717,
+        "error_before": 0.06529455000457238,
+        "error_after": 0.0030340474265120143,
+        "obj_target": [
+          -0.005254265161479504,
+          0.04577603675439565,
+          0.22604131640404296
+        ],
+        "mask_pixels": 35253
+      },
+      {
+        "frame_idx": 120,
+        "translation_scale": 0.7771858839951753,
+        "pointmap_scale": 0.22740524717823543,
+        "error_before": 0.0649516694317179,
+        "error_after": 0.0036606779157047284,
+        "obj_target": [
+          -0.002917579886550739,
+          0.04721772547209617,
+          0.22720203865440552
+        ],
+        "mask_pixels": 34780
+      },
+      {
+        "frame_idx": 121,
+        "translation_scale": 0.7920213705129528,
+        "pointmap_scale": 0.22986892240951698,
+        "error_before": 0.06005160143248585,
+        "error_after": 0.004330302383968501,
+        "obj_target": [
+          -0.0027460074600843404,
+          0.0476682710660399,
+          0.22861529840595432
+        ],
+        "mask_pixels": 34370
+      },
+      {
+        "frame_idx": 122,
+        "translation_scale": 0.7933311138826062,
+        "pointmap_scale": 0.22922558165752993,
+        "error_before": 0.05953629558474756,
+        "error_after": 0.003122622112850461,
+        "obj_target": [
+          -0.0038020350042135553,
+          0.047322909045090025,
+          0.2291097060686797
+        ],
+        "mask_pixels": 35036
+      },
+      {
+        "frame_idx": 123,
+        "translation_scale": 0.8063206304615967,
+        "pointmap_scale": 0.2331853714613225,
+        "error_before": 0.05634578171466768,
+        "error_after": 0.002552427994652725,
+        "obj_target": [
+          -0.004029298456022942,
+          0.04803622685357239,
+          0.23533723157876021
+        ],
+        "mask_pixels": 34999
+      },
+      {
+        "frame_idx": 124,
+        "translation_scale": 0.8231724672011662,
+        "pointmap_scale": 0.2344898980985579,
+        "error_before": 0.050871723347402115,
+        "error_after": 0.0034828597047170894,
+        "obj_target": [
+          -0.004025143639221615,
+          0.048418391570601425,
+          0.23697520596179295
+        ],
+        "mask_pixels": 34997
+      },
+      {
+        "frame_idx": 125,
+        "translation_scale": 0.8250154965006211,
+        "pointmap_scale": 0.23695062183856896,
+        "error_before": 0.050592449056042835,
+        "error_after": 0.0031027933300854264,
+        "obj_target": [
+          -0.0038175696682778704,
+          0.048411723123325257,
+          0.23891416533720422
+        ],
+        "mask_pixels": 34834
+      },
+      {
+        "frame_idx": 126,
+        "translation_scale": 0.833199353130221,
+        "pointmap_scale": 0.23770859700407143,
+        "error_before": 0.04791243442646995,
+        "error_after": 0.0038699953742450098,
+        "obj_target": [
+          -0.0035085770489793194,
+          0.0481728404755243,
+          0.23943253906753978
+        ],
+        "mask_pixels": 34682
+      },
+      {
+        "frame_idx": 127,
+        "translation_scale": 0.8159165689094485,
+        "pointmap_scale": 0.2352828733648508,
+        "error_before": 0.05351901154669349,
+        "error_after": 0.002282976536391184,
+        "obj_target": [
+          -0.004248396998928067,
+          0.04702135478204547,
+          0.23828596011126316
+        ],
+        "mask_pixels": 34546
+      },
+      {
+        "frame_idx": 128,
+        "translation_scale": 0.7959557382726417,
+        "pointmap_scale": 0.23621508986774883,
+        "error_before": 0.06118410945769071,
+        "error_after": 0.0013489320136719914,
+        "obj_target": [
+          -0.00512369884245395,
+          0.046472623334421,
+          0.24024473031482457
+        ],
+        "mask_pixels": 34366
+      },
+      {
+        "frame_idx": 129,
+        "translation_scale": 0.804385860947937,
+        "pointmap_scale": 0.2348419312572043,
+        "error_before": 0.05793128787116939,
+        "error_after": 0.0015274972904479748,
+        "obj_target": [
+          -0.005316306104435106,
+          0.04583311297518597,
+          0.23997045378413118
+        ],
+        "mask_pixels": 34170
+      },
+      {
+        "frame_idx": 130,
+        "translation_scale": 0.8057146295895625,
+        "pointmap_scale": 0.2367420267429642,
+        "error_before": 0.05743818826163772,
+        "error_after": 0.001137052826210987,
+        "obj_target": [
+          -0.0047254007673421805,
+          0.045476370242712554,
+          0.24051125085677583
+        ],
+        "mask_pixels": 33991
+      },
+      {
+        "frame_idx": 131,
+        "translation_scale": 0.8099299111137351,
+        "pointmap_scale": 0.2360326164533027,
+        "error_before": 0.056380854368070735,
+        "error_after": 0.007164202962352163,
+        "obj_target": [
+          -0.00466550261303425,
+          0.04492712441321897,
+          0.24051232554778873
+        ],
+        "mask_pixels": 33911
+      },
+      {
+        "frame_idx": 132,
+        "translation_scale": 0.8117948847105174,
+        "pointmap_scale": 0.23437146836582176,
+        "error_before": 0.05563442584521174,
+        "error_after": 0.0072339997482582016,
+        "obj_target": [
+          -0.004993423890207488,
+          0.04399819368822809,
+          0.24045563112365417
+        ],
+        "mask_pixels": 33895
+      },
+      {
+        "frame_idx": 133,
+        "translation_scale": 0.7982198786723684,
+        "pointmap_scale": 0.23336236393905604,
+        "error_before": 0.06032774162661656,
+        "error_after": 0.005871809010163834,
+        "obj_target": [
+          -0.005425977057262818,
+          0.04315215596587463,
+          0.24012804508940452
+        ],
+        "mask_pixels": 34022
+      },
+      {
+        "frame_idx": 134,
+        "translation_scale": 0.7868834832130229,
+        "pointmap_scale": 0.23039153092951808,
+        "error_before": 0.06373660668613665,
+        "error_after": 0.0032592802399662906,
+        "obj_target": [
+          -0.008134664389321658,
+          0.04133575774501297,
+          0.23814366722182673
+        ],
+        "mask_pixels": 34455
+      },
+      {
+        "frame_idx": 135,
+        "translation_scale": 0.7955374989480601,
+        "pointmap_scale": 0.2290071040781771,
+        "error_before": 0.060326740964081874,
+        "error_after": 0.005013389322756244,
+        "obj_target": [
+          -0.007493942348879609,
+          0.040531310173693415,
+          0.2377625779343778
+        ],
+        "mask_pixels": 36194
+      },
+      {
+        "frame_idx": 136,
+        "translation_scale": 0.7584390349651777,
+        "pointmap_scale": 0.22618296161426485,
+        "error_before": 0.07385599270344859,
+        "error_after": 0.0032704181797065532,
+        "obj_target": [
+          -0.007795180173917948,
+          0.0387726472277191,
+          0.23736011752646596
+        ],
+        "mask_pixels": 37881
+      },
+      {
+        "frame_idx": 137,
+        "translation_scale": 0.7351405214617652,
+        "pointmap_scale": 0.22218841355185373,
+        "error_before": 0.08406796450237243,
+        "error_after": 0.002497985764368809,
+        "obj_target": [
+          -0.008200613650430386,
+          0.03766552175435153,
+          0.23923571569663152
+        ],
+        "mask_pixels": 38749
+      },
+      {
+        "frame_idx": 138,
+        "translation_scale": 0.731979437727269,
+        "pointmap_scale": 0.21925545919351483,
+        "error_before": 0.08465566389156318,
+        "error_after": 0.0013914143118351962,
+        "obj_target": [
+          -0.008205217683577515,
+          0.036081923496344315,
+          0.23770015151755836
+        ],
+        "mask_pixels": 40109
+      },
+      {
+        "frame_idx": 139,
+        "translation_scale": 0.7294635001425013,
+        "pointmap_scale": 0.21462114838162435,
+        "error_before": 0.0857925740609129,
+        "error_after": 0.0011291022587621052,
+        "obj_target": [
+          -0.00839920147149291,
+          0.034651173789540496,
+          0.23811188725887178
+        ],
+        "mask_pixels": 41830
+      },
+      {
+        "frame_idx": 140,
+        "translation_scale": 0.7264946017308417,
+        "pointmap_scale": 0.2142242558232709,
+        "error_before": 0.08712398438244527,
+        "error_after": 0.00030137383956425814,
+        "obj_target": [
+          -0.008863853941113248,
+          0.03268290285304533,
+          0.23897008770637987
+        ],
+        "mask_pixels": 43832
+      },
+      {
+        "frame_idx": 141,
+        "translation_scale": 0.7130236921712498,
+        "pointmap_scale": 0.21413232833032292,
+        "error_before": 0.09374734714534769,
+        "error_after": 0.0017753046101861077,
+        "obj_target": [
+          -0.009048338364932906,
+          0.030669263081743475,
+          0.23964901222433804
+        ],
+        "mask_pixels": 45763
+      },
+      {
+        "frame_idx": 142,
+        "translation_scale": 0.7336854641966059,
+        "pointmap_scale": 0.21253093278306695,
+        "error_before": 0.08772029269637825,
+        "error_after": 0.010605306170777092,
+        "obj_target": [
+          -0.00805441852806156,
+          0.029215029482562105,
+          0.24640377124957571
+        ],
+        "mask_pixels": 47015
+      },
+      {
+        "frame_idx": 143,
+        "translation_scale": 0.7365288547083281,
+        "pointmap_scale": 0.21343127854811583,
+        "error_before": 0.0872122681956369,
+        "error_after": 0.01257214779691547,
+        "obj_target": [
+          -0.008125442580920572,
+          0.026568096685870957,
+          0.24799209985107035
+        ],
+        "mask_pixels": 49112
+      },
+      {
+        "frame_idx": 144,
+        "translation_scale": 0.7321043058045158,
+        "pointmap_scale": 0.2138895866818562,
+        "error_before": 0.09076079658689508,
+        "error_after": 0.016629270691571715,
+        "obj_target": [
+          -0.007744070591140198,
+          0.023518274984034398,
+          0.2506422960451262
+        ],
+        "mask_pixels": 51221
+      },
+      {
+        "frame_idx": 145,
+        "translation_scale": 0.7516934098426508,
+        "pointmap_scale": 0.21207783990934095,
+        "error_before": 0.08250761784882688,
+        "error_after": 0.017432065398151047,
+        "obj_target": [
+          -0.008762056702378257,
+          0.02091537011921364,
+          0.25098523635397396
+        ],
+        "mask_pixels": 53460
+      },
+      {
+        "frame_idx": 146,
+        "translation_scale": 0.8555219347590965,
+        "pointmap_scale": 0.21041310946021324,
+        "error_before": 0.04353622116846772,
+        "error_after": 0.01104914435534291,
+        "obj_target": [
+          -0.009319530889478844,
+          0.01791997261344232,
+          0.25603245047433065
+        ],
+        "mask_pixels": 55781
+      },
+      {
+        "frame_idx": 147,
+        "translation_scale": 0.853759445530332,
+        "pointmap_scale": 0.21181189631619504,
+        "error_before": 0.053774985552897565,
+        "error_after": 0.032897353622295275,
+        "obj_target": [
+          -0.008871647586332382,
+          0.015363172076819216,
+          0.2574337014939817
+        ],
+        "mask_pixels": 57614
+      },
+      {
+        "frame_idx": 148,
+        "translation_scale": 0.8203360507336928,
+        "pointmap_scale": 0.21184890020517924,
+        "error_before": 0.05911196545040702,
+        "error_after": 0.020707103105054067,
+        "obj_target": [
+          -0.009779500989419737,
+          0.013286747012563875,
+          0.25858935868508126
+        ],
+        "mask_pixels": 58294
+      },
+      {
+        "frame_idx": 149,
+        "translation_scale": 0.8406229054949589,
+        "pointmap_scale": 0.21012418723275325,
+        "error_before": 0.047706996791995,
+        "error_after": 0.007614194593494315,
+        "obj_target": [
+          -0.011145297681262864,
+          0.011174756093389006,
+          0.2586355160998859
+        ],
+        "mask_pixels": 60000
+      },
+      {
+        "frame_idx": 150,
+        "translation_scale": 0.8480099423823412,
+        "pointmap_scale": 0.21031442502619874,
+        "error_before": 0.04447114217920126,
+        "error_after": 0.0009529297494491937,
+        "obj_target": [
+          -0.011041861764404512,
+          0.008630842404864093,
+          0.25853975523821415
+        ],
+        "mask_pixels": 61636
+      },
+      {
+        "frame_idx": 151,
+        "translation_scale": 0.9434400276509319,
+        "pointmap_scale": 0.2070840789644774,
+        "error_before": 0.02409528204377346,
+        "error_after": 0.018777598121829272,
+        "obj_target": [
+          -0.012892452508954558,
+          0.0073519214242659045,
+          0.25843318580871333
+        ],
+        "mask_pixels": 62100
+      },
+      {
+        "frame_idx": 152,
+        "translation_scale": 0.9613148512874593,
+        "pointmap_scale": 0.20752692196658337,
+        "error_before": 0.022231238942366,
+        "error_after": 0.01975298033682761,
+        "obj_target": [
+          -0.01410361280297194,
+          0.006304291427126227,
+          0.2598003506357561
+        ],
+        "mask_pixels": 62785
+      },
+      {
+        "frame_idx": 153,
+        "translation_scale": 0.8161333742624458,
+        "pointmap_scale": 0.20590569642462542,
+        "error_before": 0.05912597458481731,
+        "error_after": 0.012557910617583821,
+        "obj_target": [
+          -0.015032121859582595,
+          0.0054971856395817816,
+          0.25996240324471515
+        ],
+        "mask_pixels": 63090
+      },
+      {
+        "frame_idx": 154,
+        "translation_scale": 0.8152391863989908,
+        "pointmap_scale": 0.2055023335501459,
+        "error_before": 0.06015054079165113,
+        "error_after": 0.01291942281208581,
+        "obj_target": [
+          -0.01607999741436636,
+          0.0046058590780554305,
+          0.2612786750311181
+        ],
+        "mask_pixels": 63648
+      },
+      {
+        "frame_idx": 155,
+        "translation_scale": 0.8196114692183941,
+        "pointmap_scale": 0.2094845103163941,
+        "error_before": 0.060196096905849296,
+        "error_after": 0.01719627378305458,
+        "obj_target": [
+          -0.0158404793288434,
+          0.003514823300837952,
+          0.2631145817991469
+        ],
+        "mask_pixels": 64126
+      },
+      {
+        "frame_idx": 156,
+        "translation_scale": 0.8375872700189221,
+        "pointmap_scale": 0.21195026630723685,
+        "error_before": 0.05375700698985038,
+        "error_after": 0.014724268372550598,
+        "obj_target": [
+          -0.016188978700758735,
+          0.0024094853284719678,
+          0.2663220075868499
+        ],
+        "mask_pixels": 64582
+      },
+      {
+        "frame_idx": 157,
+        "translation_scale": 0.8636997275723756,
+        "pointmap_scale": 0.21515544539261675,
+        "error_before": 0.04360339196106861,
+        "error_after": 0.008609511978764566,
+        "obj_target": [
+          -0.016192397475786588,
+          0.001237718014562291,
+          0.2696639288612193
+        ],
+        "mask_pixels": 64935
+      },
+      {
+        "frame_idx": 158,
+        "translation_scale": 1.0185313097842508,
+        "pointmap_scale": 0.218368774153214,
+        "error_before": 0.016683602924296357,
+        "error_after": 0.01596168560730324,
+        "obj_target": [
+          -0.01657722374763282,
+          0.0007666998468614898,
+          0.27137936300551424
+        ],
+        "mask_pixels": 65123
+      },
+      {
+        "frame_idx": 159,
+        "translation_scale": 0.8759720414323905,
+        "pointmap_scale": 0.21772688610857935,
+        "error_before": 0.04035178761842967,
+        "error_after": 0.010383273268215159,
+        "obj_target": [
+          -0.01655581296832008,
+          0.0001276088910618471,
+          0.27285524212416185
+        ],
+        "mask_pixels": 65282
+      },
+      {
+        "frame_idx": 160,
+        "translation_scale": 0.8747673197784925,
+        "pointmap_scale": 0.21758741361660147,
+        "error_before": 0.040596372434710246,
+        "error_after": 0.00932437500371918,
+        "obj_target": [
+          -0.01653688417746277,
+          -0.00045533101607336465,
+          0.2730213602570003
+        ],
+        "mask_pixels": 65406
+      },
+      {
+        "frame_idx": 161,
+        "translation_scale": 1.0219786826570758,
+        "pointmap_scale": 0.2195308149196709,
+        "error_before": 0.017877192701510634,
+        "error_after": 0.016893789805614477,
+        "obj_target": [
+          -0.01609037687225494,
+          -0.0010254542023921884,
+          0.27505866882182595
+        ],
+        "mask_pixels": 65375
+      },
+      {
+        "frame_idx": 162,
+        "translation_scale": 0.8824570339861819,
+        "pointmap_scale": 0.21923450365054714,
+        "error_before": 0.03821667642441882,
+        "error_after": 0.009346576961475115,
+        "obj_target": [
+          -0.016026536202217848,
+          -0.0011691970414306405,
+          0.2746156906973663
+        ],
+        "mask_pixels": 65383
+      },
+      {
+        "frame_idx": 163,
+        "translation_scale": 0.8848909231470975,
+        "pointmap_scale": 0.2197696493394588,
+        "error_before": 0.037215994474823474,
+        "error_after": 0.009390853847104254,
+        "obj_target": [
+          -0.01644874459688006,
+          -0.0009932413103491897,
+          0.27311728034372607
+        ],
+        "mask_pixels": 65378
+      },
+      {
+        "frame_idx": 164,
+        "translation_scale": 0.8866186144700572,
+        "pointmap_scale": 0.22032581367267165,
+        "error_before": 0.036530682532143165,
+        "error_after": 0.008450384054728062,
+        "obj_target": [
+          -0.015820651193050594,
+          -0.0015288526654179437,
+          0.27412134049749004
+        ],
+        "mask_pixels": 65365
+      },
+      {
+        "frame_idx": 165,
+        "translation_scale": 0.8903662090416421,
+        "pointmap_scale": 0.22129317536037688,
+        "error_before": 0.03525981952626962,
+        "error_after": 0.008220043927514561,
+        "obj_target": [
+          -0.015657100073882227,
+          -0.0016089866569166666,
+          0.2746420977541106
+        ],
+        "mask_pixels": 65378
+      },
+      {
+        "frame_idx": 166,
+        "translation_scale": 0.8892337351152519,
+        "pointmap_scale": 0.2210233479117365,
+        "error_before": 0.035215720201197405,
+        "error_after": 0.007719827169215556,
+        "obj_target": [
+          -0.014901128444532716,
+          -0.001737656744311051,
+          0.2720485082985569
+        ],
+        "mask_pixels": 65407
+      },
+      {
+        "frame_idx": 167,
+        "translation_scale": 0.879752337425843,
+        "pointmap_scale": 0.2185884966900736,
+        "error_before": 0.03852605064026231,
+        "error_after": 0.00801899512902525,
+        "obj_target": [
+          -0.01500390570805829,
+          -0.0014643497470066824,
+          0.27182227750920795
+        ],
+        "mask_pixels": 65405
+      },
+      {
+        "frame_idx": 168,
+        "translation_scale": 0.9828879168231514,
+        "pointmap_scale": 0.22146217186476044,
+        "error_before": 0.01860356308877964,
+        "error_after": 0.018006677629728064,
+        "obj_target": [
+          -0.01456014038494273,
+          -0.001448863207227577,
+          0.27096554462017186
+        ],
+        "mask_pixels": 65391
+      },
+      {
+        "frame_idx": 169,
+        "translation_scale": 0.8858574036647296,
+        "pointmap_scale": 0.22011561266610158,
+        "error_before": 0.03619131687746514,
+        "error_after": 0.007211337294621791,
+        "obj_target": [
+          -0.014435728897475117,
+          -0.0013551963811522516,
+          0.271263619136797
+        ],
+        "mask_pixels": 65454
+      },
+      {
+        "frame_idx": 170,
+        "translation_scale": 0.8830542966555078,
+        "pointmap_scale": 0.2192217491477866,
+        "error_before": 0.03722008834663535,
+        "error_after": 0.007874399950628861,
+        "obj_target": [
+          -0.01406757167968703,
+          -0.0012467659024320253,
+          0.2706379912275517
+        ],
+        "mask_pixels": 65495
+      },
+      {
+        "frame_idx": 171,
+        "translation_scale": 0.8792116109641911,
+        "pointmap_scale": 0.21823721520411285,
+        "error_before": 0.03848576297484392,
+        "error_after": 0.007923190982302614,
+        "obj_target": [
+          -0.014150615668310607,
+          -0.0010225187637196292,
+          0.2699451258685041
+        ],
+        "mask_pixels": 65329
+      },
+      {
+        "frame_idx": 172,
+        "translation_scale": 0.8772724924134274,
+        "pointmap_scale": 0.21775082184155486,
+        "error_before": 0.0390563891881056,
+        "error_after": 0.007665022468002461,
+        "obj_target": [
+          -0.014370042311311795,
+          -0.0008583572411874421,
+          0.2694948468572618
+        ],
+        "mask_pixels": 65338
+      },
+      {
+        "frame_idx": 173,
+        "translation_scale": 0.8779573382691923,
+        "pointmap_scale": 0.21800615730491085,
+        "error_before": 0.03848450706330843,
+        "error_after": 0.006587629584994032,
+        "obj_target": [
+          -0.013949732051328975,
+          -0.0008809657677033705,
+          0.26843238677078785
+        ],
+        "mask_pixels": 65314
+      },
+      {
+        "frame_idx": 174,
+        "translation_scale": 0.8754454885734916,
+        "pointmap_scale": 0.21735890516715492,
+        "error_before": 0.03928243108536753,
+        "error_after": 0.006509841397915568,
+        "obj_target": [
+          -0.01383733586058987,
+          -0.0009502176674836132,
+          0.26786887457270103
+        ],
+        "mask_pixels": 65326
+      },
+      {
+        "frame_idx": 175,
+        "translation_scale": 0.8724514599765368,
+        "pointmap_scale": 0.21638346894076477,
+        "error_before": 0.040160031487978226,
+        "error_after": 0.007296730427729805,
+        "obj_target": [
+          -0.013611159897766872,
+          -0.001031433533380005,
+          0.26559215666915525
+        ],
+        "mask_pixels": 65308
+      },
+      {
+        "frame_idx": 176,
+        "translation_scale": 0.8699869606711778,
+        "pointmap_scale": 0.21573121350200328,
+        "error_before": 0.04082077017439081,
+        "error_after": 0.007285308312949431,
+        "obj_target": [
+          -0.01359740935021729,
+          -0.0010661268046620667,
+          0.2641561702164758
+        ],
+        "mask_pixels": 65356
+      },
+      {
+        "frame_idx": 177,
+        "translation_scale": 0.8755748726679021,
+        "pointmap_scale": 0.21723231419940062,
+        "error_before": 0.03902537713296325,
+        "error_after": 0.0070725190364989855,
+        "obj_target": [
+          -0.013211504370354843,
+          -0.0015148950218935725,
+          0.26548699400368897
+        ],
+        "mask_pixels": 65424
+      },
+      {
+        "frame_idx": 178,
+        "translation_scale": 0.8672404363284613,
+        "pointmap_scale": 0.2152247768752478,
+        "error_before": 0.04162892642761739,
+        "error_after": 0.007061695191000361,
+        "obj_target": [
+          -0.01345101821474666,
+          -0.001539157061917578,
+          0.2633662857656228
+        ],
+        "mask_pixels": 65438
+      },
+      {
+        "frame_idx": 179,
+        "translation_scale": 0.8705810105765868,
+        "pointmap_scale": 0.21621897387724612,
+        "error_before": 0.040371127226499326,
+        "error_after": 0.0067917253526283755,
+        "obj_target": [
+          -0.013221961747315797,
+          -0.002101495969504666,
+          0.2632024200420022
+        ],
+        "mask_pixels": 65473
+      },
+      {
+        "frame_idx": 180,
+        "translation_scale": 0.8697252551009967,
+        "pointmap_scale": 0.2160706334766806,
+        "error_before": 0.0406655381561833,
+        "error_after": 0.006127903280016051,
+        "obj_target": [
+          -0.013009561842063574,
+          -0.0023521038057793785,
+          0.26398713255880335
+        ],
+        "mask_pixels": 65454
+      },
+      {
+        "frame_idx": 181,
+        "translation_scale": 1.014657208783874,
+        "pointmap_scale": 0.21541193021145663,
+        "error_before": 0.01642940217785804,
+        "error_after": 0.015998634748244814,
+        "obj_target": [
+          -0.013518921370098524,
+          -0.002218976915904263,
+          0.2624051768512024
+        ],
+        "mask_pixels": 65482
+      },
+      {
+        "frame_idx": 182,
+        "translation_scale": 0.8648397893517034,
+        "pointmap_scale": 0.2147416723401663,
+        "error_before": 0.042152758318484425,
+        "error_after": 0.00704832448044492,
+        "obj_target": [
+          -0.01410366441614494,
+          -0.0020197369563908843,
+          0.2616947606540797
+        ],
+        "mask_pixels": 65458
+      },
+      {
+        "frame_idx": 183,
+        "translation_scale": 0.8707570828871964,
+        "pointmap_scale": 0.21641117435406193,
+        "error_before": 0.04037262185624038,
+        "error_after": 0.006403092688240575,
+        "obj_target": [
+          -0.014199802707296566,
+          -0.002304739624211155,
+          0.2644173088594617
+        ],
+        "mask_pixels": 65303
+      },
+      {
+        "frame_idx": 184,
+        "translation_scale": 0.8654603517982531,
+        "pointmap_scale": 0.21488867866385133,
+        "error_before": 0.04212945964534023,
+        "error_after": 0.007412517595355733,
+        "obj_target": [
+          -0.014496484885995864,
+          -0.0020255413405668755,
+          0.26264804554836796
+        ],
+        "mask_pixels": 64991
+      },
+      {
+        "frame_idx": 185,
+        "translation_scale": 0.8712381757499742,
+        "pointmap_scale": 0.21633831832659883,
+        "error_before": 0.040319993632884445,
+        "error_after": 0.007307904582876445,
+        "obj_target": [
+          -0.014094281466223768,
+          -0.0021427221298791835,
+          0.26417265127539546
+        ],
+        "mask_pixels": 64300
+      },
+      {
+        "frame_idx": 186,
+        "translation_scale": 0.8650352429537963,
+        "pointmap_scale": 0.21473495385516644,
+        "error_before": 0.042390482655859665,
+        "error_after": 0.007684792425562978,
+        "obj_target": [
+          -0.014438352825494785,
+          -0.0017652724545088316,
+          0.263090208618537
+        ],
+        "mask_pixels": 64298
+      },
+      {
+        "frame_idx": 187,
+        "translation_scale": 0.8652987752334698,
+        "pointmap_scale": 0.21486131392944213,
+        "error_before": 0.04231607999658627,
+        "error_after": 0.007217702095240562,
+        "obj_target": [
+          -0.01407698878015605,
+          -0.001938204015896148,
+          0.26378680024808754
+        ],
+        "mask_pixels": 64317
+      },
+      {
+        "frame_idx": 188,
+        "translation_scale": 0.8606334451251245,
+        "pointmap_scale": 0.21361081792691486,
+        "error_before": 0.04390962827793175,
+        "error_after": 0.007911272890308572,
+        "obj_target": [
+          -0.014324053048955093,
+          -0.001767638617132028,
+          0.26267708412956803
+        ],
+        "mask_pixels": 64353
+      },
+      {
+        "frame_idx": 189,
+        "translation_scale": 0.8572911246725832,
+        "pointmap_scale": 0.21282581940143783,
+        "error_before": 0.04513364561549093,
+        "error_after": 0.007755927092854805,
+        "obj_target": [
+          -0.014222286958974359,
+          -0.00183464060100157,
+          0.2631082872903745
+        ],
+        "mask_pixels": 64322
+      },
+      {
+        "frame_idx": 190,
+        "translation_scale": 0.8616114457069365,
+        "pointmap_scale": 0.21378188413880436,
+        "error_before": 0.0435738254094846,
+        "error_after": 0.007920351845658063,
+        "obj_target": [
+          -0.014248669304814943,
+          -0.001721756508460022,
+          0.2627902978404186
+        ],
+        "mask_pixels": 64315
+      },
+      {
+        "frame_idx": 191,
+        "translation_scale": 0.8654238149856915,
+        "pointmap_scale": 0.2148251185677867,
+        "error_before": 0.04229237116203341,
+        "error_after": 0.007693905218756178,
+        "obj_target": [
+          -0.013832304538806073,
+          -0.00203381625347741,
+          0.26349654061908045
+        ],
+        "mask_pixels": 64288
+      },
+      {
+        "frame_idx": 192,
+        "translation_scale": 0.8751552857284113,
+        "pointmap_scale": 0.21719326604279957,
+        "error_before": 0.0389491155241856,
+        "error_after": 0.007536138130931309,
+        "obj_target": [
+          -0.013508589975512478,
+          -0.0022209740092093283,
+          0.26394965783214686
+        ],
+        "mask_pixels": 64335
+      },
+      {
+        "frame_idx": 193,
+        "translation_scale": 0.8644903394740401,
+        "pointmap_scale": 0.21447966720941045,
+        "error_before": 0.04235702756553998,
+        "error_after": 0.0074623483708727515,
+        "obj_target": [
+          -0.013103753991487416,
+          -0.0023087665178897696,
+          0.2620206953176828
+        ],
+        "mask_pixels": 64349
+      },
+      {
+        "frame_idx": 194,
+        "translation_scale": 0.8581142951037211,
+        "pointmap_scale": 0.2129212247963613,
+        "error_before": 0.04456720177699655,
+        "error_after": 0.0076634104239313135,
+        "obj_target": [
+          -0.013190862505725987,
+          -0.002324870458264565,
+          0.26154492322028244
+        ],
+        "mask_pixels": 64406
+      },
+      {
+        "frame_idx": 195,
+        "translation_scale": 1.0616130063342732,
+        "pointmap_scale": 0.21547390446047474,
+        "error_before": 0.020904969890583762,
+        "error_after": 0.014529774372662223,
+        "obj_target": [
+          -0.013312600491012683,
+          -0.002457856014667123,
+          0.2649024676259365
+        ],
+        "mask_pixels": 64527
+      },
+      {
+        "frame_idx": 196,
+        "translation_scale": 0.8645684900736171,
+        "pointmap_scale": 0.21453954613076792,
+        "error_before": 0.04262074732991997,
+        "error_after": 0.007358755717534665,
+        "obj_target": [
+          -0.0128138310359618,
+          -0.002656294734998954,
+          0.2639809095954461
+        ],
+        "mask_pixels": 64492
+      },
+      {
+        "frame_idx": 197,
+        "translation_scale": 0.8626318234312804,
+        "pointmap_scale": 0.21395561426920512,
+        "error_before": 0.043218041780408153,
+        "error_after": 0.007643759969979771,
+        "obj_target": [
+          -0.012933160692604487,
+          -0.002421659281760219,
+          0.26302821338203813
+        ],
+        "mask_pixels": 64495
+      },
+      {
+        "frame_idx": 198,
+        "translation_scale": 0.8627708976486999,
+        "pointmap_scale": 0.21395905333258183,
+        "error_before": 0.04321328470360908,
+        "error_after": 0.007617806020651942,
+        "obj_target": [
+          -0.012806469073380358,
+          -0.002546084988673071,
+          0.2632917584576374
+        ],
+        "mask_pixels": 64465
+      },
+      {
+        "frame_idx": 199,
+        "translation_scale": 0.8656726255410433,
+        "pointmap_scale": 0.21462006196968744,
+        "error_before": 0.042317015173726914,
+        "error_after": 0.007567502000567849,
+        "obj_target": [
+          -0.012731075456811639,
+          -0.0025200173963672128,
+          0.2641347313683132
+        ],
+        "mask_pixels": 64357
+      },
+      {
+        "frame_idx": 200,
+        "translation_scale": 0.86112897910857,
+        "pointmap_scale": 0.21371140847530806,
+        "error_before": 0.04363720048652804,
+        "error_after": 0.006928357676152654,
+        "obj_target": [
+          -0.012676882127582015,
+          -0.0023660695753454086,
+          0.2632197232845529
+        ],
+        "mask_pixels": 64118
+      },
+      {
+        "frame_idx": 201,
+        "translation_scale": 0.859585255060259,
+        "pointmap_scale": 0.21339347503764125,
+        "error_before": 0.04407980513003162,
+        "error_after": 0.007299219671816645,
+        "obj_target": [
+          -0.012941558210311122,
+          -0.002465673824993273,
+          0.2620613937745415
+        ],
+        "mask_pixels": 64570
+      },
+      {
+        "frame_idx": 202,
+        "translation_scale": 0.8638743196855977,
+        "pointmap_scale": 0.214579714058727,
+        "error_before": 0.04273129340088127,
+        "error_after": 0.006769875319653616,
+        "obj_target": [
+          -0.012433321193144165,
+          -0.0028865542328781225,
+          0.26378499890858054
+        ],
+        "mask_pixels": 64704
+      },
+      {
+        "frame_idx": 203,
+        "translation_scale": 0.8603698145539866,
+        "pointmap_scale": 0.21368902823759264,
+        "error_before": 0.04355583964463503,
+        "error_after": 0.006770183505711859,
+        "obj_target": [
+          -0.012474642084683574,
+          -0.002603316836067588,
+          0.26103162374897215
+        ],
+        "mask_pixels": 64798
+      },
+      {
+        "frame_idx": 204,
+        "translation_scale": 0.8526244759770336,
+        "pointmap_scale": 0.2117066125503769,
+        "error_before": 0.04618549419023353,
+        "error_after": 0.0068898512731340985,
+        "obj_target": [
+          -0.012431167485046926,
+          -0.0027025508715802435,
+          0.260029609903484
+        ],
+        "mask_pixels": 64885
+      },
+      {
+        "frame_idx": 205,
+        "translation_scale": 0.8484395781867147,
+        "pointmap_scale": 0.21060384796065268,
+        "error_before": 0.047788998195602034,
+        "error_after": 0.0071935217817473,
+        "obj_target": [
+          -0.011834836098526216,
+          -0.00428223006936803,
+          0.2602706191851302
+        ],
+        "mask_pixels": 66066
+      },
+      {
+        "frame_idx": 206,
+        "translation_scale": 0.8583275259619011,
+        "pointmap_scale": 0.2130876213672851,
+        "error_before": 0.04439530595739912,
+        "error_after": 0.007161570195803588,
+        "obj_target": [
+          -0.011715642831547704,
+          -0.004836049205302437,
+          0.2612281885821073
+        ],
+        "mask_pixels": 66603
+      },
+      {
+        "frame_idx": 207,
+        "translation_scale": 0.8609827682511911,
+        "pointmap_scale": 0.21379075467237293,
+        "error_before": 0.04365091569875778,
+        "error_after": 0.006790346901394161,
+        "obj_target": [
+          -0.011367770068984082,
+          -0.005601229452019095,
+          0.2628214938610849
+        ],
+        "mask_pixels": 67001
+      },
+      {
+        "frame_idx": 208,
+        "translation_scale": 0.8665687738128695,
+        "pointmap_scale": 0.2148910859791377,
+        "error_before": 0.04157908928836556,
+        "error_after": 0.007418753698975149,
+        "obj_target": [
+          -0.01076892275755817,
+          -0.005751654116028883,
+          0.26132663875180395
+        ],
+        "mask_pixels": 67200
+      },
+      {
+        "frame_idx": 209,
+        "translation_scale": 0.8666582868376115,
+        "pointmap_scale": 0.2149013965347598,
+        "error_before": 0.04167347810165177,
+        "error_after": 0.0072642516941108385,
+        "obj_target": [
+          -0.011037209624897834,
+          -0.005589191960065895,
+          0.26231668971955774
+        ],
+        "mask_pixels": 67298
+      },
+      {
+        "frame_idx": 210,
+        "translation_scale": 0.865537057257377,
+        "pointmap_scale": 0.21463646365560368,
+        "error_before": 0.04241561401808261,
+        "error_after": 0.007162775989340871,
+        "obj_target": [
+          -0.010691711803168996,
+          -0.0061467446883204935,
+          0.26464444152226996
+        ],
+        "mask_pixels": 67520
+      },
+      {
+        "frame_idx": 211,
+        "translation_scale": 0.8659066367777488,
+        "pointmap_scale": 0.21465507056156802,
+        "error_before": 0.04235470376054924,
+        "error_after": 0.007205121739325864,
+        "obj_target": [
+          -0.010718039265472615,
+          -0.006284953615521602,
+          0.26499410361666875
+        ],
+        "mask_pixels": 67791
+      },
+      {
+        "frame_idx": 212,
+        "translation_scale": 0.8695363568198036,
+        "pointmap_scale": 0.21561216901339597,
+        "error_before": 0.041068424667015616,
+        "error_after": 0.007015446653481102,
+        "obj_target": [
+          -0.01047595928806544,
+          -0.006453353656507618,
+          0.26520246257413427
+        ],
+        "mask_pixels": 67886
+      },
+      {
+        "frame_idx": 213,
+        "translation_scale": 0.9232589963158506,
+        "pointmap_scale": 0.21644304034703093,
+        "error_before": 0.0368318290079866,
+        "error_after": 0.029692944919290472,
+        "obj_target": [
+          -0.01044253191848947,
+          -0.006593168378937447,
+          0.2667222561864817
+        ],
+        "mask_pixels": 67977
+      },
+      {
+        "frame_idx": 214,
+        "translation_scale": 0.8784763182464829,
+        "pointmap_scale": 0.2178684827706588,
+        "error_before": 0.03844558354555293,
+        "error_after": 0.006927724347854601,
+        "obj_target": [
+          -0.010517522659797551,
+          -0.006544259522682096,
+          0.26887265445870134
+        ],
+        "mask_pixels": 68007
+      },
+      {
+        "frame_idx": 215,
+        "translation_scale": 0.8858783069170727,
+        "pointmap_scale": 0.21980908793426926,
+        "error_before": 0.036249370848448946,
+        "error_after": 0.006960765606064823,
+        "obj_target": [
+          -0.010508961671888167,
+          -0.006717533502281041,
+          0.2717244499564275
+        ],
+        "mask_pixels": 68004
+      },
+      {
+        "frame_idx": 216,
+        "translation_scale": 0.8883220109758132,
+        "pointmap_scale": 0.2206587520169682,
+        "error_before": 0.0356367592371791,
+        "error_after": 0.006654271170526059,
+        "obj_target": [
+          -0.010566965892560815,
+          -0.006817311350967546,
+          0.2741942895313464
+        ],
+        "mask_pixels": 68130
+      },
+      {
+        "frame_idx": 217,
+        "translation_scale": 0.9222805974413434,
+        "pointmap_scale": 0.22183924199361255,
+        "error_before": 0.0374408264377379,
+        "error_after": 0.02978266120527994,
+        "obj_target": [
+          -0.010801796551416915,
+          -0.0065195028876603375,
+          0.2748692067788534
+        ],
+        "mask_pixels": 68160
+      },
+      {
+        "frame_idx": 218,
+        "translation_scale": 0.8968990526910887,
+        "pointmap_scale": 0.22282321782806397,
+        "error_before": 0.032960884175214755,
+        "error_after": 0.00716841613783463,
+        "obj_target": [
+          -0.010833301061732178,
+          -0.006357196801770958,
+          0.27586811339527145
+        ],
+        "mask_pixels": 68191
+      },
+      {
+        "frame_idx": 219,
+        "translation_scale": 0.8899544584197814,
+        "pointmap_scale": 0.2211364060577507,
+        "error_before": 0.035187903332857,
+        "error_after": 0.007118636991475562,
+        "obj_target": [
+          -0.011286608069157128,
+          -0.005965345050327489,
+          0.27467060528787524
+        ],
+        "mask_pixels": 68243
+      },
+      {
+        "frame_idx": 220,
+        "translation_scale": 0.8933787898067056,
+        "pointmap_scale": 0.22190794681403275,
+        "error_before": 0.03429415662562672,
+        "error_after": 0.007911051029700846,
+        "obj_target": [
+          -0.011431349562718032,
+          -0.006004720856506343,
+          0.2756489763715215
+        ],
+        "mask_pixels": 68304
+      },
+      {
+        "frame_idx": 221,
+        "translation_scale": 0.8882709529288436,
+        "pointmap_scale": 0.22059935742629302,
+        "error_before": 0.0361355087684986,
+        "error_after": 0.008226254195144118,
+        "obj_target": [
+          -0.011506734496921883,
+          -0.005831548124030972,
+          0.2758388203522331
+        ],
+        "mask_pixels": 68682
+      },
+      {
+        "frame_idx": 222,
+        "translation_scale": 0.8817530982742205,
+        "pointmap_scale": 0.2191021863543723,
+        "error_before": 0.03782867403022987,
+        "error_after": 0.00734945105196469,
+        "obj_target": [
+          -0.010734337337093586,
+          -0.006018763114153676,
+          0.27304981157273467
+        ],
+        "mask_pixels": 69147
+      },
+      {
+        "frame_idx": 223,
+        "translation_scale": 0.8681372183624465,
+        "pointmap_scale": 0.21507636535898322,
+        "error_before": 0.04168882474749926,
+        "error_after": 0.0079103933860589,
+        "obj_target": [
+          -0.01052411118952691,
+          -0.004972705458715088,
+          0.2659012406593505
+        ],
+        "mask_pixels": 69590
+      },
+      {
+        "frame_idx": 224,
+        "translation_scale": 0.8665927435909505,
+        "pointmap_scale": 0.21426167304185473,
+        "error_before": 0.0417991415259128,
+        "error_after": 0.008990975332012745,
+        "obj_target": [
+          -0.00996308090516361,
+          -0.0044386798628960195,
+          0.26172633606856444
+        ],
+        "mask_pixels": 69991
+      },
+      {
+        "frame_idx": 225,
+        "translation_scale": 0.8619021410654947,
+        "pointmap_scale": 0.21318396445384702,
+        "error_before": 0.04333120861930309,
+        "error_after": 0.008853490826038195,
+        "obj_target": [
+          -0.009740090101029372,
+          -0.004444978654400689,
+          0.2614136756152734
+        ],
+        "mask_pixels": 70391
+      },
+      {
+        "frame_idx": 226,
+        "translation_scale": 0.8623681478796862,
+        "pointmap_scale": 0.2130349826974422,
+        "error_before": 0.042936875510224244,
+        "error_after": 0.008936446097298939,
+        "obj_target": [
+          -0.00885014952429436,
+          -0.0043402432963000545,
+          0.2599792289748529
+        ],
+        "mask_pixels": 70741
+      },
+      {
+        "frame_idx": 227,
+        "translation_scale": 0.8614889016563045,
+        "pointmap_scale": 0.21264052952686918,
+        "error_before": 0.043101220018993705,
+        "error_after": 0.008955418164212017,
+        "obj_target": [
+          -0.008101631897855524,
+          -0.004419199403817506,
+          0.25920094081273826
+        ],
+        "mask_pixels": 71272
+      },
+      {
+        "frame_idx": 228,
+        "translation_scale": 0.8527029018689386,
+        "pointmap_scale": 0.21038016106706178,
+        "error_before": 0.045698328307230446,
+        "error_after": 0.00934197975758976,
+        "obj_target": [
+          -0.008079409236153842,
+          -0.004040863458958842,
+          0.2560666675846983
+        ],
+        "mask_pixels": 71852
+      },
+      {
+        "frame_idx": 229,
+        "translation_scale": 0.8524923031571312,
+        "pointmap_scale": 0.21037731369345813,
+        "error_before": 0.04569031480758863,
+        "error_after": 0.009434468476315551,
+        "obj_target": [
+          -0.007566210462669795,
+          -0.004116524215028311,
+          0.2555712266003828
+        ],
+        "mask_pixels": 72252
+      },
+      {
+        "frame_idx": 230,
+        "translation_scale": 0.8460147312544518,
+        "pointmap_scale": 0.20896283656896653,
+        "error_before": 0.047822550715792646,
+        "error_after": 0.009407975054271394,
+        "obj_target": [
+          -0.0074384942353629135,
+          -0.004085013945395611,
+          0.25494595329165437
+        ],
+        "mask_pixels": 72641
+      },
+      {
+        "frame_idx": 231,
+        "translation_scale": 0.84345826076206,
+        "pointmap_scale": 0.20854580761865865,
+        "error_before": 0.04879270109671951,
+        "error_after": 0.010210791986317375,
+        "obj_target": [
+          -0.00761253755695597,
+          -0.003961329813515629,
+          0.25467340555650264
+        ],
+        "mask_pixels": 72865
+      },
+      {
+        "frame_idx": 232,
+        "translation_scale": 0.8460769208588279,
+        "pointmap_scale": 0.20912015364549258,
+        "error_before": 0.047251369187999416,
+        "error_after": 0.010077719425564667,
+        "obj_target": [
+          -0.0073178829325202255,
+          -0.0036780129016082963,
+          0.25167940340973755
+        ],
+        "mask_pixels": 72926
+      },
+      {
+        "frame_idx": 233,
+        "translation_scale": 0.8445219470862133,
+        "pointmap_scale": 0.20871007454013593,
+        "error_before": 0.0479734372274346,
+        "error_after": 0.01062968698204106,
+        "obj_target": [
+          -0.007126834428580586,
+          -0.003600209533659207,
+          0.2521995848362971
+        ],
+        "mask_pixels": 73108
+      },
+      {
+        "frame_idx": 234,
+        "translation_scale": 0.8356332544207586,
+        "pointmap_scale": 0.20659556118602426,
+        "error_before": 0.05122937703637509,
+        "error_after": 0.010775182662764013,
+        "obj_target": [
+          -0.007071371528725862,
+          -0.0036246780023364844,
+          0.25289473140406116
+        ],
+        "mask_pixels": 73390
+      },
+      {
+        "frame_idx": 235,
+        "translation_scale": 0.8395773065985165,
+        "pointmap_scale": 0.20762000019062088,
+        "error_before": 0.04965108807159579,
+        "error_after": 0.011459874806553456,
+        "obj_target": [
+          -0.007419535770410407,
+          -0.0030142307719406916,
+          0.251349007890431
+        ],
+        "mask_pixels": 73627
+      },
+      {
+        "frame_idx": 236,
+        "translation_scale": 0.8257048945875355,
+        "pointmap_scale": 0.20413465805550376,
+        "error_before": 0.054521758477750995,
+        "error_after": 0.011632553926112272,
+        "obj_target": [
+          -0.006773879413538603,
+          -0.0032732104197910894,
+          0.2509510377241754
+        ],
+        "mask_pixels": 73883
+      },
+      {
+        "frame_idx": 237,
+        "translation_scale": 0.8271965183312189,
+        "pointmap_scale": 0.20457078452625255,
+        "error_before": 0.054369159108564845,
+        "error_after": 0.012014102934339604,
+        "obj_target": [
+          -0.006717776473103329,
+          -0.003337554986012105,
+          0.2525565968627487
+        ],
+        "mask_pixels": 74042
+      },
+      {
+        "frame_idx": 238,
+        "translation_scale": 0.8174638147300398,
+        "pointmap_scale": 0.20221848443374246,
+        "error_before": 0.05750721291724989,
+        "error_after": 0.012481521808980203,
+        "obj_target": [
+          -0.006867574340640711,
+          -0.003001726422018368,
+          0.25037684210214334
+        ],
+        "mask_pixels": 74178
+      },
+      {
+        "frame_idx": 239,
+        "translation_scale": 0.8194334819953191,
+        "pointmap_scale": 0.2025971637108311,
+        "error_before": 0.05631321996723221,
+        "error_after": 0.012535534627280255,
+        "obj_target": [
+          -0.006230983650842764,
+          -0.0029806178335316166,
+          0.24829963576125316
+        ],
+        "mask_pixels": 74278
+      },
+      {
+        "frame_idx": 240,
+        "translation_scale": 0.8104350150959162,
+        "pointmap_scale": 0.2003452685849915,
+        "error_before": 0.05941321968337925,
+        "error_after": 0.012579683120954985,
+        "obj_target": [
+          -0.005088408304361539,
+          -0.0033783829643710232,
+          0.2471858562090529
+        ],
+        "mask_pixels": 74386
+      },
+      {
+        "frame_idx": 241,
+        "translation_scale": 0.8005372775884396,
+        "pointmap_scale": 0.19805081879045414,
+        "error_before": 0.06332053882821613,
+        "error_after": 0.013592426183732164,
+        "obj_target": [
+          -0.005724243220467912,
+          -0.0031343001574104037,
+          0.246968017747795
+        ],
+        "mask_pixels": 74317
+      },
+      {
+        "frame_idx": 242,
+        "translation_scale": 0.8010043084081986,
+        "pointmap_scale": 0.1981842944974685,
+        "error_before": 0.06310384424752223,
+        "error_after": 0.013091968666202073,
+        "obj_target": [
+          -0.005686092980393256,
+          -0.0032177877183587854,
+          0.24735354553783792
+        ],
+        "mask_pixels": 74215
+      },
+      {
+        "frame_idx": 243,
+        "translation_scale": 0.8005427613840926,
+        "pointmap_scale": 0.1983030764428107,
+        "error_before": 0.06371956462483909,
+        "error_after": 0.014488033529743503,
+        "obj_target": [
+          -0.005990632300950205,
+          -0.0032101887286583204,
+          0.24819739044207004
+        ],
+        "mask_pixels": 73405
+      },
+      {
+        "frame_idx": 244,
+        "translation_scale": 0.8010602938466372,
+        "pointmap_scale": 0.19829618478932096,
+        "error_before": 0.06343201973615141,
+        "error_after": 0.01426489675122825,
+        "obj_target": [
+          -0.00576918458569789,
+          -0.003109742000683983,
+          0.24816980528390495
+        ],
+        "mask_pixels": 73899
+      },
+      {
+        "frame_idx": 245,
+        "translation_scale": 0.8012654324873059,
+        "pointmap_scale": 0.1984544622794744,
+        "error_before": 0.06346152850479886,
+        "error_after": 0.014734700761542924,
+        "obj_target": [
+          -0.005652641341018019,
+          -0.003140058770414851,
+          0.24838038206393548
+        ],
+        "mask_pixels": 73232
+      },
+      {
+        "frame_idx": 246,
+        "translation_scale": 0.8067805466377216,
+        "pointmap_scale": 0.19983244514206516,
+        "error_before": 0.06184189722460028,
+        "error_after": 0.01488055968920782,
+        "obj_target": [
+          -0.005357038840399217,
+          -0.0029337230533182726,
+          0.2503382421569347
+        ],
+        "mask_pixels": 74107
+      },
+      {
+        "frame_idx": 247,
+        "translation_scale": 0.8046574359784527,
+        "pointmap_scale": 0.19948243128718304,
+        "error_before": 0.0624422832963084,
+        "error_after": 0.014890134524885721,
+        "obj_target": [
+          -0.005346228311865986,
+          -0.0030042988004722743,
+          0.2497495731895507
+        ],
+        "mask_pixels": 73363
+      },
+      {
+        "frame_idx": 248,
+        "translation_scale": 0.8063573786020583,
+        "pointmap_scale": 0.1998299996774185,
+        "error_before": 0.06207424216746495,
+        "error_after": 0.014713595568020021,
+        "obj_target": [
+          -0.004777918784208149,
+          -0.003147332490134991,
+          0.25111905217909025
+        ],
+        "mask_pixels": 73950
+      },
+      {
+        "frame_idx": 249,
+        "translation_scale": 0.807980766434054,
+        "pointmap_scale": 0.2001889596977465,
+        "error_before": 0.06155817085411158,
+        "error_after": 0.01517460576069036,
+        "obj_target": [
+          -0.004558089041047916,
+          -0.0032825627574545047,
+          0.25106369992417477
+        ],
+        "mask_pixels": 73232
+      },
+      {
+        "frame_idx": 250,
+        "translation_scale": 0.805977258329165,
+        "pointmap_scale": 0.1996774508215944,
+        "error_before": 0.062010673541356226,
+        "error_after": 0.015204482695759696,
+        "obj_target": [
+          -0.005019647850932812,
+          -0.0029792514659529867,
+          0.2497000762794471
+        ],
+        "mask_pixels": 73124
+      },
+      {
+        "frame_idx": 251,
+        "translation_scale": 0.8171363513444496,
+        "pointmap_scale": 0.20205763395982446,
+        "error_before": 0.058090532281103766,
+        "error_after": 0.01436353641187987,
+        "obj_target": [
+          -0.004286326889624145,
+          -0.00316800193894181,
+          0.2512722469473155
+        ],
+        "mask_pixels": 73657
+      },
+      {
+        "frame_idx": 252,
+        "translation_scale": 0.8198693550761422,
+        "pointmap_scale": 0.20279485106116588,
+        "error_before": 0.05750366703119376,
+        "error_after": 0.014798880916730085,
+        "obj_target": [
+          -0.004251146693875232,
+          -0.003251824934666525,
+          0.25248324037525194
+        ],
+        "mask_pixels": 72697
+      },
+      {
+        "frame_idx": 253,
+        "translation_scale": 0.8221058541867291,
+        "pointmap_scale": 0.20333414301658218,
+        "error_before": 0.056864337831977474,
+        "error_after": 0.014757222371321115,
+        "obj_target": [
+          -0.004042983885408011,
+          -0.0034322635974053523,
+          0.2531412888372077
+        ],
+        "mask_pixels": 72486
+      },
+      {
+        "frame_idx": 254,
+        "translation_scale": 0.8241288805928543,
+        "pointmap_scale": 0.2037409447710862,
+        "error_before": 0.05627304988266172,
+        "error_after": 0.014487089372443375,
+        "obj_target": [
+          -0.003967568272964836,
+          -0.003385801008445162,
+          0.25391203693372777
+        ],
+        "mask_pixels": 73041
+      },
+      {
+        "frame_idx": 255,
+        "translation_scale": 0.8260091153973176,
+        "pointmap_scale": 0.20399120680757388,
+        "error_before": 0.05550011213875535,
+        "error_after": 0.014185638059070532,
+        "obj_target": [
+          -0.0034026011816404855,
+          -0.003585175029463032,
+          0.25347708536896946
+        ],
+        "mask_pixels": 73108
+      },
+      {
+        "frame_idx": 256,
+        "translation_scale": 0.8269355920591528,
+        "pointmap_scale": 0.20419482033129735,
+        "error_before": 0.055230873359128865,
+        "error_after": 0.014185002722830525,
+        "obj_target": [
+          -0.0030381502622325307,
+          -0.0038132514414599625,
+          0.25360969467613603
+        ],
+        "mask_pixels": 72243
+      },
+      {
+        "frame_idx": 257,
+        "translation_scale": 0.8336943953577092,
+        "pointmap_scale": 0.20559139299356996,
+        "error_before": 0.05266369644858364,
+        "error_after": 0.013348711770338665,
+        "obj_target": [
+          -0.0023606260585812555,
+          -0.004053296803516092,
+          0.25352100834682395
+        ],
+        "mask_pixels": 72927
+      },
+      {
+        "frame_idx": 258,
+        "translation_scale": 0.8407266697255306,
+        "pointmap_scale": 0.20714653270540817,
+        "error_before": 0.05032043422302935,
+        "error_after": 0.013136122894620624,
+        "obj_target": [
+          -0.001909365365598617,
+          -0.004239565648718677,
+          0.25411021588869526
+        ],
+        "mask_pixels": 72752
+      },
+      {
+        "frame_idx": 259,
+        "translation_scale": 0.843130088678974,
+        "pointmap_scale": 0.20766574404475455,
+        "error_before": 0.049577064718060324,
+        "error_after": 0.013054920709941204,
+        "obj_target": [
+          -0.002065875152107738,
+          -0.004234365344473849,
+          0.2545509319852306
+        ],
+        "mask_pixels": 72947
+      },
+      {
+        "frame_idx": 260,
+        "translation_scale": 0.8417862537125562,
+        "pointmap_scale": 0.20725773158715544,
+        "error_before": 0.0499543684107351,
+        "error_after": 0.012824350228067528,
+        "obj_target": [
+          -0.0020890437586817967,
+          -0.00412273075447242,
+          0.25413999845914154
+        ],
+        "mask_pixels": 72945
+      },
+      {
+        "frame_idx": 261,
+        "translation_scale": 0.8483229011871569,
+        "pointmap_scale": 0.20876517240677173,
+        "error_before": 0.04787738863329791,
+        "error_after": 0.01285744383678183,
+        "obj_target": [
+          -0.0018880909499759402,
+          -0.004264376993197309,
+          0.2549640147685809
+        ],
+        "mask_pixels": 72735
+      },
+      {
+        "frame_idx": 262,
+        "translation_scale": 0.8470363732535157,
+        "pointmap_scale": 0.20821970442726495,
+        "error_before": 0.048093719108217206,
+        "error_after": 0.012553541068141535,
+        "obj_target": [
+          -0.0018162387653958278,
+          -0.0041285741267059126,
+          0.2537303358098407
+        ],
+        "mask_pixels": 72855
+      },
+      {
+        "frame_idx": 263,
+        "translation_scale": 0.845728658691983,
+        "pointmap_scale": 0.20775696815697298,
+        "error_before": 0.048461491036049006,
+        "error_after": 0.012589490717452918,
+        "obj_target": [
+          -0.0021387847348742633,
+          -0.0038892257165384636,
+          0.2528605658595761
+        ],
+        "mask_pixels": 72786
+      },
+      {
+        "frame_idx": 264,
+        "translation_scale": 0.8425993188036377,
+        "pointmap_scale": 0.20691903140645118,
+        "error_before": 0.04953805433895142,
+        "error_after": 0.01281095874334845,
+        "obj_target": [
+          -0.0022511909583426415,
+          -0.003794291543132093,
+          0.25217161920071884
+        ],
+        "mask_pixels": 72057
+      },
+      {
+        "frame_idx": 265,
+        "translation_scale": 0.836770923805066,
+        "pointmap_scale": 0.20557349863134133,
+        "error_before": 0.05164371155976568,
+        "error_after": 0.013511678037861847,
+        "obj_target": [
+          -0.002977302300016138,
+          -0.003453439470056323,
+          0.25130793696311604
+        ],
+        "mask_pixels": 72099
+      },
+      {
+        "frame_idx": 266,
+        "translation_scale": 0.8369277971620578,
+        "pointmap_scale": 0.20544737028637133,
+        "error_before": 0.051511785500723384,
+        "error_after": 0.013021597068219619,
+        "obj_target": [
+          -0.002203410844321227,
+          -0.0037434617430500555,
+          0.2512840675170125
+        ],
+        "mask_pixels": 72665
+      },
+      {
+        "frame_idx": 267,
+        "translation_scale": 0.8381849918403897,
+        "pointmap_scale": 0.2056642700146072,
+        "error_before": 0.05109515354706259,
+        "error_after": 0.012973513379893296,
+        "obj_target": [
+          -0.0021607760755175676,
+          -0.003750279493839978,
+          0.25128525926503575
+        ],
+        "mask_pixels": 71940
+      },
+      {
+        "frame_idx": 268,
+        "translation_scale": 0.8383230268517491,
+        "pointmap_scale": 0.2055669364991329,
+        "error_before": 0.05085157012447319,
+        "error_after": 0.012709097197594792,
+        "obj_target": [
+          -0.002056518855512973,
+          -0.003744477870337222,
+          0.250265365419433
+        ],
+        "mask_pixels": 72127
+      },
+      {
+        "frame_idx": 269,
+        "translation_scale": 0.8413644487979823,
+        "pointmap_scale": 0.20632866591114807,
+        "error_before": 0.05009366347319087,
+        "error_after": 0.012481367996892168,
+        "obj_target": [
+          -0.0018408658755168367,
+          -0.003945923877226233,
+          0.2521076518830677
+        ],
+        "mask_pixels": 72640
+      },
+      {
+        "frame_idx": 270,
+        "translation_scale": 0.8218712290114047,
+        "pointmap_scale": 0.2011901049381009,
+        "error_before": 0.05776046906408512,
+        "error_after": 0.012490320610485543,
+        "obj_target": [
+          -0.0005330533063218346,
+          -0.0044829924205139066,
+          0.2543446208760598
+        ],
+        "mask_pixels": 72925
+      },
+      {
+        "frame_idx": 271,
+        "translation_scale": 0.8214568997983631,
+        "pointmap_scale": 0.20104310533754965,
+        "error_before": 0.05797369887923807,
+        "error_after": 0.01299283579755332,
+        "obj_target": [
+          -0.0008771875013062758,
+          -0.004383030300263734,
+          0.253908620417013
+        ],
+        "mask_pixels": 72037
+      },
+      {
+        "frame_idx": 272,
+        "translation_scale": 0.8213238590077597,
+        "pointmap_scale": 0.20110719252996911,
+        "error_before": 0.057970735930022825,
+        "error_after": 0.012835438376536298,
+        "obj_target": [
+          -0.0009223409488038209,
+          -0.004319491403161707,
+          0.25390680665307264
+        ],
+        "mask_pixels": 72062
+      },
+      {
+        "frame_idx": 273,
+        "translation_scale": 0.8249280211252146,
+        "pointmap_scale": 0.20192423556573957,
+        "error_before": 0.056801018606964834,
+        "error_after": 0.01268137922119306,
+        "obj_target": [
+          -0.0007831871899440651,
+          -0.004392353784048737,
+          0.2546776927073743
+        ],
+        "mask_pixels": 72106
+      },
+      {
+        "frame_idx": 274,
+        "translation_scale": 0.8275615271354413,
+        "pointmap_scale": 0.20262153395905547,
+        "error_before": 0.05584042036054385,
+        "error_after": 0.012293535817033652,
+        "obj_target": [
+          -0.0008546727645611235,
+          -0.004430566728637349,
+          0.25509264777022467
+        ],
+        "mask_pixels": 72115
+      },
+      {
+        "frame_idx": 275,
+        "translation_scale": 0.829367350631739,
+        "pointmap_scale": 0.20298984877475457,
+        "error_before": 0.05520107455315493,
+        "error_after": 0.012242432680498112,
+        "obj_target": [
+          -0.0009484383586964296,
+          -0.0043935849469770374,
+          0.2550798543165503
+        ],
+        "mask_pixels": 72109
+      },
+      {
+        "frame_idx": 276,
+        "translation_scale": 0.8290569296956646,
+        "pointmap_scale": 0.20302307907958855,
+        "error_before": 0.05517237819763764,
+        "error_after": 0.011813616509268285,
+        "obj_target": [
+          -0.0013895735351579924,
+          -0.004125278891289115,
+          0.25477203575133883
+        ],
+        "mask_pixels": 72667
+      },
+      {
+        "frame_idx": 277,
+        "translation_scale": 0.8275092620058996,
+        "pointmap_scale": 0.2024762395544754,
+        "error_before": 0.05597444132324058,
+        "error_after": 0.012233928679861233,
+        "obj_target": [
+          -0.0020383789737780517,
+          -0.003958320208640495,
+          0.2548390298994756
+        ],
+        "mask_pixels": 72883
+      },
+      {
+        "frame_idx": 278,
+        "translation_scale": 0.8238745716881686,
+        "pointmap_scale": 0.2016241349916609,
+        "error_before": 0.057009321896796125,
+        "error_after": 0.012071228791949178,
+        "obj_target": [
+          -0.0022095708296115957,
+          -0.003894321481421041,
+          0.25328520487933326
+        ],
+        "mask_pixels": 72855
+      },
+      {
+        "frame_idx": 279,
+        "translation_scale": 0.826414826050561,
+        "pointmap_scale": 0.20228010178964434,
+        "error_before": 0.056277316472644216,
+        "error_after": 0.01197493916154164,
+        "obj_target": [
+          -0.002259755163049826,
+          -0.003955399560847284,
+          0.2543638154240053
+        ],
+        "mask_pixels": 72795
+      },
+      {
+        "frame_idx": 280,
+        "translation_scale": 0.8282827031159542,
+        "pointmap_scale": 0.20256653267423724,
+        "error_before": 0.05564804097620933,
+        "error_after": 0.011783223080411714,
+        "obj_target": [
+          -0.00228789356983726,
+          -0.004021326170892882,
+          0.2543696793342992
+        ],
+        "mask_pixels": 72861
+      },
+      {
+        "frame_idx": 281,
+        "translation_scale": 0.8182206919269779,
+        "pointmap_scale": 0.2001125350485392,
+        "error_before": 0.05905286697877963,
+        "error_after": 0.012039421205934596,
+        "obj_target": [
+          -0.0028598656983493953,
+          -0.003700865290692086,
+          0.252352145424851
+        ],
+        "mask_pixels": 72821
+      },
+      {
+        "frame_idx": 282,
+        "translation_scale": 0.8161149852363696,
+        "pointmap_scale": 0.19941280077410112,
+        "error_before": 0.0597029725594968,
+        "error_after": 0.011955294276055788,
+        "obj_target": [
+          -0.0026753056385350332,
+          -0.00394426538254794,
+          0.25111611823137614
+        ],
+        "mask_pixels": 72907
+      },
+      {
+        "frame_idx": 283,
+        "translation_scale": 0.8213731900011864,
+        "pointmap_scale": 0.20063744409907047,
+        "error_before": 0.058058438918046525,
+        "error_after": 0.012045939319406774,
+        "obj_target": [
+          -0.0025132270901304377,
+          -0.004276555799659076,
+          0.2521669881456084
+        ],
+        "mask_pixels": 72963
+      },
+      {
+        "frame_idx": 284,
+        "translation_scale": 0.827989928420706,
+        "pointmap_scale": 0.20214233266571147,
+        "error_before": 0.056055242653410046,
+        "error_after": 0.01208615616457392,
+        "obj_target": [
+          -0.0022661848534889367,
+          -0.004503889392819094,
+          0.254006706213329
+        ],
+        "mask_pixels": 73036
+      },
+      {
+        "frame_idx": 285,
+        "translation_scale": 0.8266690122922329,
+        "pointmap_scale": 0.20173519726509276,
+        "error_before": 0.05677775038389501,
+        "error_after": 0.012552595803190078,
+        "obj_target": [
+          -0.0025381652469117777,
+          -0.004509511293943919,
+          0.25429711527323884
+        ],
+        "mask_pixels": 73080
+      },
+      {
+        "frame_idx": 286,
+        "translation_scale": 0.8295366868607698,
+        "pointmap_scale": 0.20229320743510545,
+        "error_before": 0.05605705069741108,
+        "error_after": 0.012797185551464597,
+        "obj_target": [
+          -0.0022433568039894464,
+          -0.004758382671365212,
+          0.25528869125604714
+        ],
+        "mask_pixels": 73166
+      },
+      {
+        "frame_idx": 287,
+        "translation_scale": 0.8272507700449871,
+        "pointmap_scale": 0.2015377795016535,
+        "error_before": 0.056892529753406924,
+        "error_after": 0.012990913914307818,
+        "obj_target": [
+          -0.0023818566548490794,
+          -0.004686195135848115,
+          0.2545685218261925
+        ],
+        "mask_pixels": 73189
+      },
+      {
+        "frame_idx": 288,
+        "translation_scale": 0.8318620672686002,
+        "pointmap_scale": 0.20256394076926096,
+        "error_before": 0.055469459690817347,
+        "error_after": 0.013048762676237011,
+        "obj_target": [
+          -0.0020779001827488375,
+          -0.004952053972970723,
+          0.2557009593858225
+        ],
+        "mask_pixels": 73413
+      },
+      {
+        "frame_idx": 289,
+        "translation_scale": 0.8389235595024731,
+        "pointmap_scale": 0.204118960652627,
+        "error_before": 0.05312352400952185,
+        "error_after": 0.012767622601718905,
+        "obj_target": [
+          -0.00175142822635517,
+          -0.0052810635136174774,
+          0.2571167956218695
+        ],
+        "mask_pixels": 73589
+      },
+      {
+        "frame_idx": 290,
+        "translation_scale": 0.8375392816563859,
+        "pointmap_scale": 0.20359855663387988,
+        "error_before": 0.05371613692632482,
+        "error_after": 0.013109971398558415,
+        "obj_target": [
+          -0.0017874417536676984,
+          -0.005474951417608086,
+          0.256645610857181
+        ],
+        "mask_pixels": 73791
+      },
+      {
+        "frame_idx": 291,
+        "translation_scale": 0.8398394923538833,
+        "pointmap_scale": 0.20395247911613873,
+        "error_before": 0.053200771624953874,
+        "error_after": 0.013478742973132663,
+        "obj_target": [
+          -0.0019175567864033322,
+          -0.005576907697637107,
+          0.25743538530308585
+        ],
+        "mask_pixels": 73860
+      },
+      {
+        "frame_idx": 292,
+        "translation_scale": 0.8399123010968903,
+        "pointmap_scale": 0.20364992075929386,
+        "error_before": 0.0530446626481541,
+        "error_after": 0.013523245405555688,
+        "obj_target": [
+          -0.0016528698885620169,
+          -0.005768018679732714,
+          0.256143751104511
+        ],
+        "mask_pixels": 74025
+      },
+      {
+        "frame_idx": 293,
+        "translation_scale": 0.8305959346372138,
+        "pointmap_scale": 0.2009581388671858,
+        "error_before": 0.05652272613453446,
+        "error_after": 0.014556211220731622,
+        "obj_target": [
+          -0.0019689953711052033,
+          -0.005637124843361686,
+          0.25413221792979096
+        ],
+        "mask_pixels": 74128
+      },
+      {
+        "frame_idx": 294,
+        "translation_scale": 0.8319168897054864,
+        "pointmap_scale": 0.20101322639804298,
+        "error_before": 0.05638808577798845,
+        "error_after": 0.015210824305335572,
+        "obj_target": [
+          -0.0021338563337953004,
+          -0.005989405799538945,
+          0.2544620706371546
+        ],
+        "mask_pixels": 74562
+      },
+      {
+        "frame_idx": 295,
+        "translation_scale": 0.8287024793737058,
+        "pointmap_scale": 0.20004919194717957,
+        "error_before": 0.05767166697370029,
+        "error_after": 0.01561076306091429,
+        "obj_target": [
+          -0.0022565667604932393,
+          -0.006221053538390954,
+          0.25397089166586984
+        ],
+        "mask_pixels": 74880
+      },
+      {
+        "frame_idx": 296,
+        "translation_scale": 0.83124132226505,
+        "pointmap_scale": 0.20061697726287464,
+        "error_before": 0.057002524448341904,
+        "error_after": 0.015792725727968877,
+        "obj_target": [
+          -0.002034617935606012,
+          -0.006443448617014,
+          0.25504949461487475
+        ],
+        "mask_pixels": 74979
+      },
+      {
+        "frame_idx": 297,
+        "translation_scale": 0.827784328578205,
+        "pointmap_scale": 0.19980186061939562,
+        "error_before": 0.0583216775763075,
+        "error_after": 0.016028145320569804,
+        "obj_target": [
+          -0.002338573006456457,
+          -0.006461304971863466,
+          0.25476185000652246
+        ],
+        "mask_pixels": 74903
+      },
+      {
+        "frame_idx": 298,
+        "translation_scale": 0.8396674225188904,
+        "pointmap_scale": 0.20275414679051312,
+        "error_before": 0.05404824477334664,
+        "error_after": 0.01570489250778817,
+        "obj_target": [
+          -0.0022299968727575586,
+          -0.006615284779828971,
+          0.25609013654472834
+        ],
+        "mask_pixels": 75178
+      },
+      {
+        "frame_idx": 299,
+        "translation_scale": 0.8474263311091058,
+        "pointmap_scale": 0.20475122003625223,
+        "error_before": 0.05200444823104204,
+        "error_after": 0.016267020281715287,
+        "obj_target": [
+          -0.002463021174643726,
+          -0.00684860450848028,
+          0.2595220858875398
+        ],
+        "mask_pixels": 74249
+      },
+      {
+        "frame_idx": 300,
+        "translation_scale": 0.877855238934793,
+        "pointmap_scale": 0.21225059953150877,
+        "error_before": 0.04166705731537436,
+        "error_after": 0.014460296092678165,
+        "obj_target": [
+          -0.0001219351043010991,
+          -0.008052508218968978,
+          0.265941554150928
+        ],
+        "mask_pixels": 75584
+      },
+      {
+        "frame_idx": 301,
+        "translation_scale": 0.8885393189172744,
+        "pointmap_scale": 0.21521696851300526,
+        "error_before": 0.03906186975415947,
+        "error_after": 0.014929150181490675,
+        "obj_target": [
+          -0.0011363691830720696,
+          -0.0076019033952886075,
+          0.2732225081590156
+        ],
+        "mask_pixels": 75824
+      },
+      {
+        "frame_idx": 302,
+        "translation_scale": 0.8653379510803824,
+        "pointmap_scale": 0.20982742384729208,
+        "error_before": 0.04572055228632112,
+        "error_after": 0.015055757867071721,
+        "obj_target": [
+          -0.002343427535044032,
+          -0.006145716890085067,
+          0.2640928686681515
+        ],
+        "mask_pixels": 76056
+      },
+      {
+        "frame_idx": 303,
+        "translation_scale": 0.84845191967919,
+        "pointmap_scale": 0.20648739231912613,
+        "error_before": 0.05037410647541316,
+        "error_after": 0.014214452315695509,
+        "obj_target": [
+          -0.0025117437249445596,
+          -0.005781737233657047,
+          0.2589237300131749
+        ],
+        "mask_pixels": 76214
+      },
+      {
+        "frame_idx": 304,
+        "translation_scale": 0.8251698169397322,
+        "pointmap_scale": 0.20101830377602464,
+        "error_before": 0.0575811183756046,
+        "error_after": 0.013830068623049575,
+        "obj_target": [
+          -0.0027392739690199064,
+          -0.005351350691554558,
+          0.2532134272138409
+        ],
+        "mask_pixels": 76383
+      },
+      {
+        "frame_idx": 305,
+        "translation_scale": 0.8203237765080559,
+        "pointmap_scale": 0.20023043682915864,
+        "error_before": 0.059008652457999605,
+        "error_after": 0.013431025018832515,
+        "obj_target": [
+          -0.0029825921239771402,
+          -0.00516429302439269,
+          0.25271634541776367
+        ],
+        "mask_pixels": 76250
+      },
+      {
+        "frame_idx": 306,
+        "translation_scale": 0.8302107427943294,
+        "pointmap_scale": 0.20310687791962323,
+        "error_before": 0.055528404781368085,
+        "error_after": 0.012682040141937804,
+        "obj_target": [
+          -0.0027736115670327216,
+          -0.005347164790860996,
+          0.25547099938010587
+        ],
+        "mask_pixels": 76360
+      },
+      {
+        "frame_idx": 307,
+        "translation_scale": 0.839442187926198,
+        "pointmap_scale": 0.20605287974369754,
+        "error_before": 0.05247763107335225,
+        "error_after": 0.011764345944839976,
+        "obj_target": [
+          -0.0032598791796076693,
+          -0.005182641999602153,
+          0.25961130173772023
+        ],
+        "mask_pixels": 77593
+      },
+      {
+        "frame_idx": 308,
+        "translation_scale": 0.859666123176405,
+        "pointmap_scale": 0.2116754150559012,
+        "error_before": 0.04596168848837607,
+        "error_after": 0.011303713746204104,
+        "obj_target": [
+          -0.003979137324622073,
+          -0.00517447861279962,
+          0.2659836338096093
+        ],
+        "mask_pixels": 77313
+      },
+      {
+        "frame_idx": 309,
+        "translation_scale": 0.8632463782720433,
+        "pointmap_scale": 0.21313141897399904,
+        "error_before": 0.04442109592018754,
+        "error_after": 0.010289547044600014,
+        "obj_target": [
+          -0.004427436689687134,
+          -0.00502530940157998,
+          0.2666109004304873
+        ],
+        "mask_pixels": 77578
+      },
+      {
+        "frame_idx": 310,
+        "translation_scale": 0.8875599639323134,
+        "pointmap_scale": 0.21890113579869908,
+        "error_before": 0.036795692446971257,
+        "error_after": 0.010623270518652137,
+        "obj_target": [
+          -0.004545730150386909,
+          -0.004915890516001598,
+          0.27151363543672435
+        ],
+        "mask_pixels": 77587
+      },
+      {
+        "frame_idx": 311,
+        "translation_scale": 0.918995322098997,
+        "pointmap_scale": 0.22665778525266825,
+        "error_before": 0.02781473027446095,
+        "error_after": 0.01148954842753962,
+        "obj_target": [
+          -0.005447048546648389,
+          -0.0045611995903726485,
+          0.2801685720816864
+        ],
+        "mask_pixels": 77842
+      },
+      {
+        "frame_idx": 312,
+        "translation_scale": 0.9556001308316762,
+        "pointmap_scale": 0.23538240738810448,
+        "error_before": 0.017533416257380686,
+        "error_after": 0.010896923565440239,
+        "obj_target": [
+          -0.005203492427634918,
+          -0.004892559586131721,
+          0.28804430950731197
+        ],
+        "mask_pixels": 78856
+      },
+      {
+        "frame_idx": 313,
+        "translation_scale": 0.9632499481182086,
+        "pointmap_scale": 0.23734104763966987,
+        "error_before": 0.01513299074062521,
+        "error_after": 0.010096657155384827,
+        "obj_target": [
+          -0.004976183820430677,
+          -0.0053698228840252105,
+          0.28747882051656193
+        ],
+        "mask_pixels": 79018
+      },
+      {
+        "frame_idx": 314,
+        "translation_scale": 0.9987887710420355,
+        "pointmap_scale": 0.2464884596403051,
+        "error_before": 0.009199407593934898,
+        "error_after": 0.009191846308176932,
+        "obj_target": [
+          -0.005674902976730761,
+          -0.006198955032435265,
+          0.30030256082719
+        ],
+        "mask_pixels": 79031
+      },
+      {
+        "frame_idx": 315,
+        "translation_scale": 1.0528324054570326,
+        "pointmap_scale": 0.25990208583766894,
+        "error_before": 0.01784456458901753,
+        "error_after": 0.007743082236257145,
+        "obj_target": [
+          -0.004791114688625003,
+          -0.006892866093716209,
+          0.31272751024279744
+        ],
+        "mask_pixels": 79085
+      },
+      {
+        "frame_idx": 316,
+        "translation_scale": 1.0740346892616317,
+        "pointmap_scale": 0.2653504013776601,
+        "error_before": 0.023412964025704208,
+        "error_after": 0.006989337504956418,
+        "obj_target": [
+          -0.005300368164319322,
+          -0.007357041074634297,
+          0.3172588317616585
+        ],
+        "mask_pixels": 79149
+      },
+      {
+        "frame_idx": 317,
+        "translation_scale": 1.1109751143561146,
+        "pointmap_scale": 0.27496802888319843,
+        "error_before": 0.03407617922102366,
+        "error_after": 0.006680574538755137,
+        "obj_target": [
+          -0.006320509135780708,
+          -0.00797145756098228,
+          0.32826472608481505
+        ],
+        "mask_pixels": 79170
+      },
+      {
+        "frame_idx": 318,
+        "translation_scale": 1.1804553607893238,
+        "pointmap_scale": 0.29290304942804263,
+        "error_before": 0.05385979046309596,
+        "error_after": 0.005347330065551547,
+        "obj_target": [
+          -0.006697513372035585,
+          -0.008578097429872956,
+          0.34515454978373394
+        ],
+        "mask_pixels": 79317
+      },
+      {
+        "frame_idx": 319,
+        "translation_scale": 1.2133869239132133,
+        "pointmap_scale": 0.30157382582203357,
+        "error_before": 0.0631068298416724,
+        "error_after": 0.005312640178544397,
+        "obj_target": [
+          -0.008199051073109559,
+          -0.00870880870639103,
+          0.3528442687359523
+        ],
+        "mask_pixels": 79342
+      },
+      {
+        "frame_idx": 320,
+        "translation_scale": 1.2717409819902725,
+        "pointmap_scale": 0.3161111978206749,
+        "error_before": 0.0796907468839514,
+        "error_after": 0.004317580983411276,
+        "obj_target": [
+          -0.008371304128237639,
+          -0.008985272199677112,
+          0.36810018866598126
+        ],
+        "mask_pixels": 79397
+      },
+      {
+        "frame_idx": 321,
+        "translation_scale": 1.36833872474583,
+        "pointmap_scale": 0.3401206433070668,
+        "error_before": 0.10511038338033665,
+        "error_after": 0.002742825842490925,
+        "obj_target": [
+          -0.007715667996656017,
+          -0.009244144307621667,
+          0.38646654965641614
+        ],
+        "mask_pixels": 79456
+      },
+      {
+        "frame_idx": 322,
+        "translation_scale": 1.505850862860168,
+        "pointmap_scale": 0.3745518360596031,
+        "error_before": 0.14146042108476703,
+        "error_after": 0.0009773949614810427,
+        "obj_target": [
+          -0.007345923566661056,
+          -0.00935932400201666,
+          0.4174682230088227
+        ],
+        "mask_pixels": 79458
+      },
+      {
+        "frame_idx": 323,
+        "translation_scale": 1.6307920893600625,
+        "pointmap_scale": 0.4062069588709343,
+        "error_before": 0.17340444653414028,
+        "error_after": 0.002481193811283047,
+        "obj_target": [
+          -0.009198372521993209,
+          -0.009703854821180394,
+          0.4445443429451698
+        ],
+        "mask_pixels": 79423
+      },
+      {
+        "frame_idx": 324,
+        "translation_scale": 1.7071010645764797,
+        "pointmap_scale": 0.4295385719963759,
+        "error_before": 0.1926215760189296,
+        "error_after": 0.00570407488975952,
+        "obj_target": [
+          -0.00871170936234647,
+          -0.010010699295702113,
+          0.46119866920439095
+        ],
+        "mask_pixels": 79433
+      }
+    ]
+  }
+}

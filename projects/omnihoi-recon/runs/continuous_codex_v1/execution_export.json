@@ -1,0 +1,14 @@
+{
+  "diagnostic_placement": "Only its scene_alignment.json is needed; unconstrained hand fit stopped after alignment. Trusted placements computed independently.",
+  "place_hands_trusted.py": {
+    "returncode": -15,
+    "seconds": 120.79229071999725,
+    "command": [
+      "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+      "-u",
+      "/home/guagua/omnihoi-recon/scripts/place_hands_trusted.py",
+      "--run",
+      "continuous_codex_v1"
+    ]
+  }
+}

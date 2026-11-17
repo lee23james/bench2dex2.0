@@ -1,0 +1,33 @@
+{
+  "status": "partial algorithm pilot, not full OmniHOI reproduction",
+  "implemented": [
+    "per-finger stop-gradient occlusion-order loss",
+    "palmar attraction with near-finger gate",
+    "full surface area-weighted penetration",
+    "alternating theta/beta then theta/root",
+    "Algorithm-1-style numerical crossing repair: odd/even crossings, all-vertex pixel metric, damped finite differences, line search and rollback"
+  ],
+  "not_implemented": [
+    "author-exact enclosure geometry/normalization"
+  ],
+  "contact_model": "paper_proxy",
+  "attraction_formula": "(d/sigma)*log1p(d/sigma)",
+  "enclosure_proxy": "finger convex hull object face-center area/ell^2, exponent capped at 8, refreshed/detached each cycle",
+  "selected_keyframes_per_hand": [
+    49,
+    49
+  ],
+  "joint_temporal_optimization": false,
+  "source_frame_count": 245,
+  "contiguous_source_frames": true,
+  "temporal_smoothing_applied": false,
+  "extensions": [
+    "pose/beta/placement trust bounds",
+    "mask support/coverage priors",
+    "half-resolution image-stage rasterization",
+    "palmar selector from anatomical joint normal requires visual review",
+    "trusted variant adds projection priors in both stages and final rollback above 10px median/20px P95"
+  ],
+  "initial_variant": "coarse",
+  "not_a_final_result": true
+}

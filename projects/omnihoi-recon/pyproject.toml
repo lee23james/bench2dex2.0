@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omnihoi-recon"
+version = "0.1.0"
+description = "Paper-guided monocular hand-object reconstruction, articulated CAD adaptation"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "av", "opencv-python", "trimesh"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,28 @@
+{
+  "requested_model": "gpt-6-astra",
+  "returned_model": "gpt-6-astra",
+  "response_id": "resp_01b97d8ac36ec321016af3175feb0887d181b9e31aea9e470c",
+  "provider": "https://backend.intelalloc.com/v1",
+  "source_images": [
+    "reference/folded_side.jpg",
+    "reference/open_side.jpg",
+    "reference/open_oblique.jpg"
+  ],
+  "physical_validation": "local MuJoCo and Isaac Sim reports available",
+  "usage": {
+    "input_tokens": 6659,
+    "input_tokens_details": {
+      "cached_tokens": 3968,
+      "cache_write_tokens": 0
+    },
+    "output_tokens": 2905,
+    "output_tokens_details": {
+      "reasoning_tokens": 1034
+    },
+    "total_tokens": 9564
+  },
+  "workflow": "Astra parameter design followed by local deterministic USD/MJCF export and physics verification; official Artisan pipeline not executed",
+  "source_photos": "Six in-chat close-up photographs interpreted by coordinator. Model received the three listed video frames and a textual description of the photographs.",
+  "astra_review": "generated/astra_review.json",
+  "design_sha256": "0bf724fbcd8addf92ab7dd54335c2c86f8e39e82e9e2c0eff26330a99933c3ca"
+}

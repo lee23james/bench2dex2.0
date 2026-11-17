@@ -1,0 +1,32 @@
+{
+  "backend": "official SAM2.1 Hiera tiny image predictor",
+  "independent_of_object_trajectory": true,
+  "object_geometry_ROI_used": false,
+  "manual_box_only": true,
+  "object_mask_postprocessing": "Independent RGB base-component SAM pass unioned with whole-stand pass; image-only: keep positive-prompt-supported connected components >=30 pixels and fill isolated holes <=80 pixels; raw object SAM mask also retained. No mesh ROI or hand-mask subtraction.",
+  "purpose": "Independent visible silhouette diagnostic, not manually annotated pixel ground truth",
+  "frames": [
+    150,
+    170,
+    200,
+    240,
+    270,
+    360
+  ],
+  "source_video": "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov",
+  "source_hands": "/home/guagua/bench2dex2/outputs/phone_stand_oblique/hands_temporal.npz",
+  "manual_prompts_sha256": "5c306ea4170b4822c442a58ece089a47671699df3a805bd247b1669d6d84afb2",
+  "video_sha256": "86044594d8dc5bc8f5821dacc3c4914cfdae81238775085253b7f1ca5cebb491",
+  "hands_sha256": "0cb1d2bcdd2fe274c99445a3d6c4d6663443b5c74affd8423b7acde9377cf9c5",
+  "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "source_repo_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+  "code_sha256": "1a7fb76d126e20e571222a496048e9b9da6bdfadd93064b971b1c58ea4ba4bdb",
+  "cuda_peak_allocated_gb": 0.5511674880981445,
+  "elapsed_s": 1.3667643070220947,
+  "limitations": [
+    "Hand-mask negatives inherit hand detection and segmentation errors.",
+    "Manual boxes/points constrain SAM estimates; no mask IoU ground truth.",
+    "Tray and hand portions clipped by the image border remain unobserved.",
+    "Independently segmented classes can overlap; no forced partitioning or geometry-based cropping is used."
+  ]
+}

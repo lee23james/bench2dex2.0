@@ -1,0 +1,272 @@
+{
+  "camera_config_sha256": "90de39d7106e5320b4491f58ae73180cb75ab861f2b5774c5f14ca27e40d0cec",
+  "stages": {
+    "hawor_inference": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv-hawor/bin/python",
+        "/home/guagua/bench2dex2/scripts/run_hawor_chain.py",
+        "inference",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor",
+        "--camera-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/camera/camera_config.json"
+      ],
+      "seconds": 160.96701479900003,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/tracks_0_410/frame_chunks_all.npy": "87b35b9c6bee0820b09d9fcd3511dc5ad8217a5f331312ff7eba9016b5b01737",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/tracks_0_410/mesh_model_masks.npy": "fe880ada8e926a56ffcdacad95939aa680365e00c0116e9168dcc66ed926135a"
+      },
+      "integrity_note": "Original mesh-only mask copied before SLAM adds SAM3 masks; hash-identical. Validate immutable copy to support resume."
+    },
+    "hawor_slam": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv-hawor/bin/python",
+        "/home/guagua/bench2dex2/scripts/run_hawor_chain.py",
+        "slam",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor",
+        "--camera-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/camera/camera_config.json"
+      ],
+      "seconds": 91.30132718499999,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/SLAM/hawor_slam_w_scale_0_410.npz": "b51bb50116a1ee1f804566dee3bcea2fd47cdc78a07da679b52e00232ebc69a9"
+      }
+    },
+    "hawor_infiller": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv-hawor/bin/python",
+        "/home/guagua/bench2dex2/scripts/run_hawor_chain.py",
+        "infiller",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor",
+        "--camera-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/camera/camera_config.json"
+      ],
+      "seconds": 7.933059739999862,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/infiller_result.pt": "39ff81bb205a4a8c2fa8e5b47993f3810103785000d07f2e7f260b38abdafb1e"
+      }
+    },
+    "hawor_export": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv-hawor/bin/python",
+        "/home/guagua/bench2dex2/scripts/run_hawor_chain.py",
+        "export",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor",
+        "--camera-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/camera/camera_config.json"
+      ],
+      "seconds": 3.8088705910001863,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/upstream_meshes_camera.npz": "4acb6550bd0dbc99a405972007e02b620e26710e6dfcc3fcb4ea417314dcdacf",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/hand_meshes_camera.npz": "5d37ed55598bf18847a99bd835b98caf7ee9bc179da68dc6df3d8d6e0aa527e2"
+      }
+    },
+    "cad_calibration_lk": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "-m",
+        "bench2dex2.articulated_feature_fit",
+        "--video",
+        "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov",
+        "--annotations",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/annotations.json",
+        "--asset",
+        "/home/guagua/bench2dex2/assets/phone_stand_v5",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_initial/object_track.npz"
+      ],
+      "seconds": 3.15839063899989,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_initial/object_track.npz": "f440568817bdab38ca1c85e90fc909d6f65dd2ed3f7f1a29d78fed1ca42346ec",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_initial/object_track.json": "d1822c99c80ed149424c2b103f2220a3b7ef2f5a52891b6fc27c434b2bbd2a4e"
+      }
+    },
+    "cad_tapir_preliminary": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/fit_articulated_tapir.py",
+        "--hands",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/hand_meshes_camera.npz",
+        "--object-track",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_initial/object_track.npz",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_preliminary"
+      ],
+      "seconds": 5.522551106000037,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_preliminary/object_track.npz": "f5d8610278a6a0bd96af3d48da7901d086f63a7beb90d018f08c4f54e76b2ee9",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_preliminary/associations.json": "66f5a0a8b639f4b74516c5a319c4613b12a20a6dca410c8c8083d682eb1ff19c"
+      }
+    },
+    "first_fit_sdf": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/refresh_articulated_constraints.py",
+        "--scene-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit_scene.json"
+      ],
+      "seconds": 0.45305329799998617,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit/asset_sdf/transforms.npz": "71bc118be273b7b9daed7260c230c074a9660df198be58b430aa43656c4d5d49"
+      }
+    },
+    "first_fit_targets": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/prepare_mesh_contact_targets.py",
+        "--scene-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit_scene.json"
+      ],
+      "seconds": 2.9667016880000574,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit/contact_targets.npz": "a2ec55a54b63ca2590ce3568812a40ef27b24894b62ce59f724e6c7101eb2cf5"
+      }
+    },
+    "first_hand_fit": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/refine_hawor_mesh.py",
+        "--scene-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit_scene.json",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit/refined",
+        "--collision-weight",
+        "15",
+        "--contact-weight",
+        ".3",
+        "--collision-margin",
+        ".001",
+        "--left-accel-weight",
+        "10",
+        "--left-speed-weight",
+        ".1",
+        "--pose-accel-weight",
+        "10",
+        "--pose-speed-weight",
+        ".5",
+        "--left-root-max-deg",
+        "20",
+        "--left-keypoint-weight",
+        ".25",
+        "--left-silhouette-weight",
+        "5",
+        "--left-masks",
+        "/home/guagua/bench2dex2/runs/official_components_reprocess/sam3/masks.npz",
+        "--observation-masks",
+        "/home/guagua/bench2dex2/runs/official_components_reprocess/sam3/masks.npz",
+        "--iterations",
+        "700",
+        "--seed",
+        "2026"
+      ],
+      "seconds": 55.45824483299998,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit/refined/hand_meshes_camera.npz": "a52e87e2f5817ea46af5691f61ce808de28b1eb3cb9e13f033ec07c38f62e1de"
+      }
+    },
+    "cad_tapir_final": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/fit_articulated_tapir.py",
+        "--hands",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit/refined/hand_meshes_camera.npz",
+        "--object-track",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_initial/object_track.npz",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_final"
+      ],
+      "seconds": 7.699643759000082,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_final/object_track.npz": "e9b579bcc292e42b2a92b61025a40c01c1d58d98ebbbc50b2ac4dc9a263abfeb",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_final/cad_projected_tracks.npz": "b0dc7c60b3f65d9c0e818e2fb844dbe2f4199af6426b7c63d126cbac423fc0af"
+      }
+    },
+    "contact_initialization": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/initialize_contact_shift.py",
+        "--hands",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit/refined/hand_meshes_camera.npz",
+        "--proposal",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_final/contact_translation_proposal.npz",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/contact_initialized.npz"
+      ],
+      "seconds": 0.5880869590000657,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/contact_initialized.npz": "ba5c1b1c5bc885edf9eb6b7a65db424bd1f34ae840165f493b2164113eba84cd"
+      }
+    },
+    "final_sdf": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/refresh_articulated_constraints.py",
+        "--scene-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final_scene.json"
+      ],
+      "seconds": 0.6304627929998787,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final/asset_sdf/transforms.npz": "5df27bd75c8e254aea27d706daaf8f4cf1e51b2c8a5fa0543208cebbb1f96622"
+      }
+    },
+    "final_targets": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/prepare_mesh_contact_targets.py",
+        "--scene-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final_scene.json"
+      ],
+      "seconds": 4.529305479999948,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final/contact_targets.npz": "5939c34f64c3fdfb4cecb526a70730610517607195cdc4d56ff604c004c28bc9"
+      }
+    },
+    "final_hand_fit": {
+      "command": [
+        "/home/guagua/bench2dex2/.venv/bin/python",
+        "/home/guagua/bench2dex2/scripts/refine_hawor_mesh.py",
+        "--scene-config",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final_scene.json",
+        "--initialize",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/contact_initialized.npz",
+        "--output",
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final/refined",
+        "--collision-weight",
+        "20",
+        "--contact-weight",
+        ".8",
+        "--collision-margin",
+        ".001",
+        "--left-accel-weight",
+        "10",
+        "--left-speed-weight",
+        ".1",
+        "--pose-accel-weight",
+        "10",
+        "--pose-speed-weight",
+        ".5",
+        "--left-root-max-deg",
+        "20",
+        "--left-keypoint-weight",
+        ".25",
+        "--left-silhouette-weight",
+        "5",
+        "--left-masks",
+        "/home/guagua/bench2dex2/runs/official_components_reprocess/sam3/masks.npz",
+        "--observation-masks",
+        "/home/guagua/bench2dex2/runs/official_components_reprocess/sam3/masks.npz",
+        "--iterations",
+        "700",
+        "--seed",
+        "2026"
+      ],
+      "seconds": 27.477117960999976,
+      "outputs": {
+        "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/final/refined/hand_meshes_camera.npz": "8216a8a08c4c0ad03f0e9026b1a8cc9b803b87beabdc6e94f4139ae05ae6b1cb"
+      }
+    }
+  }
+}

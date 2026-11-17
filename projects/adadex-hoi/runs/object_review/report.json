@@ -1,0 +1,25 @@
+{
+  "scope": "2 frozen anchor frames, 3 seconds each, rotating inspection views; no articulated motion tracking",
+  "source_frames": [
+    80,
+    240
+  ],
+  "fps": 30,
+  "frames": 180,
+  "shape_postprocessing": "decimation to 30k faces only for preview",
+  "observation_agreement": {
+    "80/Previous measured-design CAD": {
+      "visible_mask_iou": 0.852169776196583
+    },
+    "80/New SAM3D generated object": {
+      "visible_mask_iou": 0.6972978612415233
+    },
+    "240/Previous measured-design CAD": {
+      "visible_mask_iou": 0.7495587873913724
+    },
+    "240/New SAM3D generated object": {
+      "visible_mask_iou": 0.6808823529411765
+    }
+  },
+  "caution": "SAM3D generation used the same RGB/mask/depth; IoU is a fit residual, not independent 3D accuracy."
+}

@@ -1,0 +1,45 @@
+{
+  "method": "Deterministic samples of supplied visual asset triangles in object-track camera space",
+  "contact_semantics": "Configured hand/body/frame phases are hypotheses, not observations",
+  "inactive_slots": "Zero placeholders, active=false, empty body_name; not contact evidence",
+  "samples_per_hand_frame": 1536,
+  "seed": 2026,
+  "frames": 245,
+  "scene_config": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/newhand_scene.json",
+  "scene_config_sha256": "4d5f2c0f8234f39de232237e463637b5716f9a3de101082cda1955f442b0b4c9",
+  "resolved_inputs": {
+    "hands": {
+      "path": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/hawor/hand_meshes_camera.npz",
+      "sha256": "f89f067c82e79614599207aa8c77d56644582bf42a6b008c2f6da254a89f7d98"
+    },
+    "object_track": {
+      "path": "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/object/object_track.npz",
+      "sha256": "bac37ee4bc3661628dbe179c7c9064f39e966d6ff25df24d70c934d68db66aac"
+    },
+    "design": {
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/design.json",
+      "sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4"
+    },
+    "mechanism": {
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/mechanism.py",
+      "sha256": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336"
+    }
+  },
+  "code": "/home/guagua/bench2dex2/scripts/prepare_mesh_contact_targets.py",
+  "code_sha256": "bc2ea27490526d81f27849b7e9edc3f034d0df95bdeeedc39d188a61f3ca726e",
+  "scene_helper_sha256": "6e5a0723fabf10cb0a9a68076e8d09cae3300eb7e2411ffcd1b6e1608c5d4d92",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ]
+}

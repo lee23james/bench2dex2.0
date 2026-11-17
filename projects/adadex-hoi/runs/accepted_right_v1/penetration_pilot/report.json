@@ -1,0 +1,171 @@
+{
+  "frozen_snapshot": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
+  "snapshot_manifest_sha256": "c76e8d60d857546c72b7d200f71c74f8451d29c77376577ce34d7e3499764607",
+  "snapshot_files_verified": 79,
+  "source_frames": [
+    80,
+    81,
+    82
+  ],
+  "frame_count": 3,
+  "surface_intersection": "FCL BVH triangle intersection, all 35 unchanged visual meshes, including open relief; touch can also produce a surface intersection.",
+  "inside_depth": "Ray containment and exact nearest triangle distance in each closed welded visual part. Per sample, maximum component depth. No filling holes, no convex hull or collision proxies.",
+  "closed_volume_parts": 34,
+  "open_parts_excluded_from_depth_but_included_in_triangle_test": [
+    "tray_5"
+  ],
+  "sample_points_per_hand": 9245,
+  "sampling": "All778 vertices, every unique edge midpoint, four subdivided-face centroids per1538 original triangles.",
+  "thresholds_mm": [
+    1,
+    3
+  ],
+  "summary": {
+    "left": {
+      "frames": 3,
+      "triangle_intersection_frames": 0,
+      "frames_with_dense_inside_gt_1mm": 0,
+      "frames_with_dense_inside_gt_3mm": 0,
+      "maximum_sampled_depth_mm": 0.0,
+      "frame_max_depth_mm_median": 0.0,
+      "worst_source_frame": 80,
+      "worst_part": null,
+      "max_vertices_inside_gt_1mm": 0,
+      "max_sampled_hand_area_inside_gt_1mm_percent": 0.0,
+      "maximum_below_assumed_table_mm": 4.737523948031036
+    },
+    "right": {
+      "frames": 3,
+      "triangle_intersection_frames": 0,
+      "frames_with_dense_inside_gt_1mm": 0,
+      "frames_with_dense_inside_gt_3mm": 0,
+      "maximum_sampled_depth_mm": 0.0,
+      "frame_max_depth_mm_median": 0.0,
+      "worst_source_frame": 80,
+      "worst_part": null,
+      "max_vertices_inside_gt_1mm": 0,
+      "max_sampled_hand_area_inside_gt_1mm_percent": 0.0,
+      "maximum_below_assumed_table_mm": 0.0
+    }
+  },
+  "left_right_surface_intersection_frames": 0,
+  "elapsed_seconds": 0.16426444053649902,
+  "records": [
+    {
+      "source_frame": 80,
+      "clip_time_s": 0.0,
+      "hands": {
+        "left": {
+          "surface_triangle_intersection": false,
+          "intersecting_parts": [],
+          "intersecting_hand_faces": 0,
+          "reported_triangle_contacts": 0,
+          "vertices_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_3mm": 0,
+          "sampled_max_component_depth_mm": 0.0,
+          "deepest_part": null,
+          "sampled_hand_area_inside_gt_1mm_mm2": 0.0,
+          "sampled_hand_area_inside_gt_1mm_percent": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        },
+        "right": {
+          "surface_triangle_intersection": false,
+          "intersecting_parts": [],
+          "intersecting_hand_faces": 0,
+          "reported_triangle_contacts": 0,
+          "vertices_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_3mm": 0,
+          "sampled_max_component_depth_mm": 0.0,
+          "deepest_part": null,
+          "sampled_hand_area_inside_gt_1mm_mm2": 0.0,
+          "sampled_hand_area_inside_gt_1mm_percent": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "left_right_surface_intersection": false,
+      "left_right_reported_triangle_contacts": 0
+    },
+    {
+      "source_frame": 81,
+      "clip_time_s": 0.03333333333333333,
+      "hands": {
+        "left": {
+          "surface_triangle_intersection": false,
+          "intersecting_parts": [],
+          "intersecting_hand_faces": 0,
+          "reported_triangle_contacts": 0,
+          "vertices_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_3mm": 0,
+          "sampled_max_component_depth_mm": 0.0,
+          "deepest_part": null,
+          "sampled_hand_area_inside_gt_1mm_mm2": 0.0,
+          "sampled_hand_area_inside_gt_1mm_percent": 0.0,
+          "max_below_assumed_table_mm": 1.2576607997203115
+        },
+        "right": {
+          "surface_triangle_intersection": false,
+          "intersecting_parts": [],
+          "intersecting_hand_faces": 0,
+          "reported_triangle_contacts": 0,
+          "vertices_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_3mm": 0,
+          "sampled_max_component_depth_mm": 0.0,
+          "deepest_part": null,
+          "sampled_hand_area_inside_gt_1mm_mm2": 0.0,
+          "sampled_hand_area_inside_gt_1mm_percent": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "left_right_surface_intersection": false,
+      "left_right_reported_triangle_contacts": 0
+    },
+    {
+      "source_frame": 82,
+      "clip_time_s": 0.06666666666666667,
+      "hands": {
+        "left": {
+          "surface_triangle_intersection": false,
+          "intersecting_parts": [],
+          "intersecting_hand_faces": 0,
+          "reported_triangle_contacts": 0,
+          "vertices_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_3mm": 0,
+          "sampled_max_component_depth_mm": 0.0,
+          "deepest_part": null,
+          "sampled_hand_area_inside_gt_1mm_mm2": 0.0,
+          "sampled_hand_area_inside_gt_1mm_percent": 0.0,
+          "max_below_assumed_table_mm": 4.737523948031036
+        },
+        "right": {
+          "surface_triangle_intersection": false,
+          "intersecting_parts": [],
+          "intersecting_hand_faces": 0,
+          "reported_triangle_contacts": 0,
+          "vertices_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_1mm": 0,
+          "dense_samples_inside_gt_3mm": 0,
+          "sampled_max_component_depth_mm": 0.0,
+          "deepest_part": null,
+          "sampled_hand_area_inside_gt_1mm_mm2": 0.0,
+          "sampled_hand_area_inside_gt_1mm_percent": 0.0,
+          "max_below_assumed_table_mm": 0.0
+        }
+      },
+      "left_right_surface_intersection": false,
+      "left_right_reported_triangle_contacts": 0
+    }
+  ],
+  "limits": [
+    "This tests the selected estimated meshes, not measured real anatomy/contact.",
+    "Dense sampling and maximum component distance are not an exact union penetration depth or complete continuous collision certificate.",
+    "Open MANO wrist does not affect hand-surface points against closed object parts. No hand self-collision or object self-collision audit.",
+    "Left/right hand test reports triangle surface intersection, not volume overlap depth.",
+    "Table below-zero result uses the original assumed table plane and calibration, not measured table height.",
+    "Hook angles retain original nominal-zero assumption."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "mujoco_version": "4.0.1",
+  "frames": 245,
+  "fk_max_abs_error": 6.106226635438361e-16,
+  "kinematic_replay": "Reference q assigned then mj_forward; hand skeleton is non-colliding visualization",
+  "dynamic_probe": "Fixed base + virtual position servos; not hand-driven or robot-executable validation",
+  "hook_assumption": "Both fixed at nominal zero",
+  "dynamic_error_deg_rmse": [
+    1.4704450373022242,
+    0.6994805437591387
+  ],
+  "dynamic_error_deg_p95_max": [
+    [
+      3.9972253012612833,
+      1.7903377441978714
+    ],
+    [
+      4.44733270406219,
+      2.0739051501552654
+    ]
+  ],
+  "max_proxy_overlap_mm": 0.13322643545198876,
+  "physics_parameters": "Masses, friction and torque limits are estimates"
+}

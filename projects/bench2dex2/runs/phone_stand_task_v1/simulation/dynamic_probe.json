@@ -1,0 +1,4436 @@
+{
+  "mujoco_version": "4.0.1",
+  "frames": 245,
+  "fk_max_abs_error": 6.106226635438361e-16,
+  "kinematic_replay": "Reference q assigned then mj_forward; hand skeleton is non-colliding visualization",
+  "dynamic_probe": "Fixed base + virtual position servos; not hand-driven or robot-executable validation",
+  "hook_assumption": "Both fixed at nominal zero",
+  "dynamic_error_deg_rmse": [
+    1.4704450373022242,
+    0.6994805437591387
+  ],
+  "dynamic_error_deg_p95_max": [
+    [
+      3.9972253012612833,
+      1.7903377441978714
+    ],
+    [
+      4.44733270406219,
+      2.0739051501552654
+    ]
+  ],
+  "max_proxy_overlap_mm": 0.13322643545198876,
+  "physics_parameters": "Masses, friction and torque limits are estimates",
+  "records": [
+    {
+      "source_frame": 80,
+      "time_s": 0.0,
+      "q_rad": [
+        0.0,
+        0.0
+      ],
+      "target_rad": [
+        0.0,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.0,
+        0.0
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 81,
+      "time_s": 0.03333300000000028,
+      "q_rad": [
+        -1.938981905599778e-07,
+        3.674967142352493e-07
+      ],
+      "target_rad": [
+        0.00039025608566589653,
+        0.00012507614155765623
+      ],
+      "actuator_force_nm": [
+        0.014994970797560462,
+        0.004768373739853239
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 82,
+      "time_s": 0.06666600000000011,
+      "q_rad": [
+        -1.6283232758667011e-07,
+        1.2565364990984622e-06
+      ],
+      "target_rad": [
+        0.000813760154414922,
+        0.00019434731802903116
+      ],
+      "actuator_force_nm": [
+        0.03221706808490292,
+        0.007633258763472281
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 83,
+      "time_s": 0.10000000000000009,
+      "q_rad": [
+        -1.2851842601608272e-07,
+        2.4504964104508515e-06
+      ],
+      "target_rad": [
+        0.0012727847788482904,
+        0.00031529596890322864
+      ],
+      "actuator_force_nm": [
+        0.04981378575337157,
+        0.01217730940696234
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 84,
+      "time_s": 0.13333299999999992,
+      "q_rad": [
+        -8.989541384470906e-08,
+        4.041028368500402e-06
+      ],
+      "target_rad": [
+        0.001817602664232254,
+        0.00037130762939341366
+      ],
+      "actuator_force_nm": [
+        0.07183481304410108,
+        0.014544894644352092
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 85,
+      "time_s": 0.1666660000000002,
+      "q_rad": [
+        -4.6941289837469276e-08,
+        5.893113104118631e-06
+      ],
+      "target_rad": [
+        0.0024360520765185356,
+        0.0004602342960424721
+      ],
+      "actuator_force_nm": [
+        0.09694826551259618,
+        0.018038272072159894
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 86,
+      "time_s": 0.20000000000000018,
+      "q_rad": [
+        5.972267168865555e-09,
+        7.840706711555617e-06
+      ],
+      "target_rad": [
+        0.0031745396554470062,
+        0.0004808887606486678
+      ],
+      "actuator_force_nm": [
+        0.12520637870884596,
+        0.01880201124986288
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 87,
+      "time_s": 0.233333,
+      "q_rad": [
+        2.1881509584706343e-07,
+        1.0054658030894845e-05
+      ],
+      "target_rad": [
+        0.004008437506854534,
+        0.0005295061855576932
+      ],
+      "actuator_force_nm": [
+        0.15898455983062196,
+        0.020625618696018984
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 88,
+      "time_s": 0.2666660000000003,
+      "q_rad": [
+        6.956968144637201e-07,
+        1.2375928765171429e-05
+      ],
+      "target_rad": [
+        0.004975527059286833,
+        0.000505773932673037
+      ],
+      "actuator_force_nm": [
+        0.1982007044589622,
+        0.019677646421977727
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 89,
+      "time_s": 0.30000000000000027,
+      "q_rad": [
+        1.419379119930721e-06,
+        1.459633323832768e-05
+      ],
+      "target_rad": [
+        0.006035908125340939,
+        0.0005141235888004303
+      ],
+      "actuator_force_nm": [
+        0.2388054683282787,
+        0.019883047664643713
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 90,
+      "time_s": 0.3333330000000001,
+      "q_rad": [
+        2.5084192463970477e-06,
+        1.6955860504286685e-05
+      ],
+      "target_rad": [
+        0.00721128610894084,
+        0.00044841747148893774
+      ],
+      "actuator_force_nm": [
+        0.2864303138679113,
+        0.01728651085813004
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 91,
+      "time_s": 0.36666599999999994,
+      "q_rad": [
+        3.956074335890903e-06,
+        1.9247788709576047e-05
+      ],
+      "target_rad": [
+        0.0084496159106493,
+        0.0004252321959938854
+      ],
+      "actuator_force_nm": [
+        0.33678413746948765,
+        0.016183456190166316
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 92,
+      "time_s": 0.3999999999999999,
+      "q_rad": [
+        5.6614883953955714e-06,
+        2.1316430880564363e-05
+      ],
+      "target_rad": [
+        0.009746799245476723,
+        0.0003297095827292651
+      ],
+      "actuator_force_nm": [
+        0.3864677700538153,
+        0.012494328940117691
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 93,
+      "time_s": 0.4333330000000002,
+      "q_rad": [
+        7.84925047245672e-06,
+        2.3362216018686386e-05
+      ],
+      "target_rad": [
+        0.0110411262139678,
+        0.00027544546173885465
+      ],
+      "actuator_force_nm": [
+        0.4391834660420693,
+        0.010104944689783736
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 94,
+      "time_s": 0.466666,
+      "q_rad": [
+        1.041576711008476e-05,
+        2.523619134976256e-05
+      ],
+      "target_rad": [
+        0.012293330393731594,
+        0.00018436703248880804
+      ],
+      "actuator_force_nm": [
+        0.49022624160743383,
+        0.006378874432445175
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 95,
+      "time_s": 0.5,
+      "q_rad": [
+        1.3160150266953932e-05,
+        2.682029950207475e-05
+      ],
+      "target_rad": [
+        0.013440174981951714,
+        0.00011978845577687025
+      ],
+      "actuator_force_nm": [
+        0.534227947708673,
+        0.0038207008194073994
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 96,
+      "time_s": 0.5333330000000003,
+      "q_rad": [
+        1.6383721885936267e-05,
+        2.8318134214993644e-05
+      ],
+      "target_rad": [
+        0.01439439132809639,
+        5.370504368329421e-05
+      ],
+      "actuator_force_nm": [
+        0.5734839164159314,
+        0.0010743396957982282
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 97,
+      "time_s": 0.5666660000000001,
+      "q_rad": [
+        1.987408453208465e-05,
+        2.963970368847837e-05
+      ],
+      "target_rad": [
+        0.01522371731698513,
+        1.5868212358327582e-05
+      ],
+      "actuator_force_nm": [
+        0.6073726963294533,
+        -0.0005620609329803766
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 98,
+      "time_s": 0.6000000000000001,
+      "q_rad": [
+        2.3362950139319277e-05,
+        3.075731301452136e-05
+      ],
+      "target_rad": [
+        0.015897177159786224,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.63321175126055,
+        -0.0012299677457583932
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 99,
+      "time_s": 0.6333329999999999,
+      "q_rad": [
+        2.7254541863005902e-05,
+        3.1856929507034026e-05
+      ],
+      "target_rad": [
+        0.016538061201572418,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.6592764369838187,
+        -0.0013096544431067526
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 100,
+      "time_s": 0.6666660000000002,
+      "q_rad": [
+        3.1312478919627244e-05,
+        3.2907871124694374e-05
+      ],
+      "target_rad": [
+        0.017014283686876297,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.6788026939739478,
+        -0.0013505253640679587
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 101,
+      "time_s": 0.7000000000000002,
+      "q_rad": [
+        3.52585485593493e-05,
+        3.3874563418133865e-05
+      ],
+      "target_rad": [
+        0.017490703612565994,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.696934583363107,
+        -0.0013886065614174034
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 102,
+      "time_s": 0.733333,
+      "q_rad": [
+        3.958571755391208e-05,
+        3.4888304874451316e-05
+      ],
+      "target_rad": [
+        0.017967773601412773,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7162199788507742,
+        -0.001428792716476021
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 103,
+      "time_s": 0.7666660000000003,
+      "q_rad": [
+        4.405096987869034e-05,
+        3.589376185456299e-05
+      ],
+      "target_rad": [
+        0.018435610458254814,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7351395545224989,
+        -0.001468788479607105
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 104,
+      "time_s": 0.8000000000000003,
+      "q_rad": [
+        4.990769550046177e-05,
+        3.672003490866076e-05
+      ],
+      "target_rad": [
+        0.01903536729514599,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7578855652623815,
+        -0.0015062075507880168
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 105,
+      "time_s": 0.8333330000000001,
+      "q_rad": [
+        0.0003050607586077026,
+        2.2830772339146336e-05
+      ],
+      "target_rad": [
+        0.01957353763282299,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7574334250412957,
+        -0.00030333789759788056
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 106,
+      "time_s": 0.8666659999999999,
+      "q_rad": [
+        0.0008312930696104432,
+        1.753389803610836e-06
+      ],
+      "target_rad": [
+        0.02028103545308113,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7574101030259963,
+        0.0006197581204556775
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 107,
+      "time_s": 0.8999999999999999,
+      "q_rad": [
+        0.0014501829870071,
+        -1.1562640792672578e-05
+      ],
+      "target_rad": [
+        0.020982399582862854,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.757196405654627,
+        0.0006737431495452169
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 108,
+      "time_s": 0.9333330000000002,
+      "q_rad": [
+        0.002189074510656695,
+        -7.426455052333171e-06
+      ],
+      "target_rad": [
+        0.02179332822561264,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7573270047144312,
+        -1.6039530301682693e-06
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 109,
+      "time_s": 0.966666,
+      "q_rad": [
+        0.0029842777598984662,
+        1.3574978364448445e-06
+      ],
+      "target_rad": [
+        0.022592252120375633,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7572153461368937,
+        -0.00028704596064665287
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 110,
+      "time_s": 1.0,
+      "q_rad": [
+        0.0037424275958641063,
+        6.1422907174778805e-06
+      ],
+      "target_rad": [
+        0.023383256047964096,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7571837981773711,
+        -0.00037991478771610986
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 111,
+      "time_s": 1.0333330000000003,
+      "q_rad": [
+        0.004523872662130252,
+        1.0756718901120284e-05
+      ],
+      "target_rad": [
+        0.02410925179719925,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7570723417939735,
+        -0.0005908481354900603
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 112,
+      "time_s": 1.0666660000000001,
+      "q_rad": [
+        0.005229628470408035,
+        1.795971045769559e-05
+      ],
+      "target_rad": [
+        0.024716105312108994,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7569146294231431,
+        -0.0009855409415011087
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 113,
+      "time_s": 1.1,
+      "q_rad": [
+        0.005775874820570851,
+        2.8663710452743046e-05
+      ],
+      "target_rad": [
+        0.02515522576868534,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7567114339574907,
+        -0.0015581799469088073
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 114,
+      "time_s": 1.133333,
+      "q_rad": [
+        0.006187820726600471,
+        4.450492602657608e-05
+      ],
+      "target_rad": [
+        0.025390159338712692,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.756506582202311,
+        -0.002338407509418205
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 115,
+      "time_s": 1.1666660000000002,
+      "q_rad": [
+        0.006391181392627122,
+        6.454488636705398e-05
+      ],
+      "target_rad": [
+        0.025400489568710327,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7563075210506877,
+        -0.0032614088046870092
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 116,
+      "time_s": 1.2000000000000002,
+      "q_rad": [
+        0.006417674132304254,
+        8.34382992976432e-05
+      ],
+      "target_rad": [
+        0.025165114551782608,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7502337399041541,
+        -0.0038901168000961086
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 117,
+      "time_s": 1.233333,
+      "q_rad": [
+        0.0064233033724254126,
+        9.513748577567474e-05
+      ],
+      "target_rad": [
+        0.024560661986470222,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.7262889767983802,
+        -0.004098447996390651
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 118,
+      "time_s": 1.2666660000000003,
+      "q_rad": [
+        0.00642816693866566,
+        0.0001014456122177982
+      ],
+      "target_rad": [
+        0.02366873063147068,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.6901827239618112,
+        -0.00421905333985186
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 119,
+      "time_s": 1.3000000000000003,
+      "q_rad": [
+        0.006432242608479174,
+        0.000104878141796344
+      ],
+      "target_rad": [
+        0.02234225533902645,
+        0.0
+      ],
+      "actuator_force_nm": [
+        0.6394480667023921,
+        -0.00429303722693921
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 120,
+      "time_s": 1.333333,
+      "q_rad": [
+        0.006436054746559142,
+        0.00010717871691423388
+      ],
+      "target_rad": [
+        0.02081463485956192,
+        2.1232168364804238e-05
+      ],
+      "actuator_force_nm": [
+        0.5774683504435869,
+        -0.0035356726863259424
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 121,
+      "time_s": 1.366666,
+      "q_rad": [
+        0.0064393187353314315,
+        0.00010884100536770634
+      ],
+      "target_rad": [
+        0.01906958408653736,
+        0.0001950462901731953
+      ],
+      "actuator_force_nm": [
+        0.5065054695466782,
+        0.0032582033680077114
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 122,
+      "time_s": 1.4,
+      "q_rad": [
+        0.006441869842707423,
+        0.00011037063262173827
+      ],
+      "target_rad": [
+        0.0174422487616539,
+        0.0006557555170729756
+      ],
+      "actuator_force_nm": [
+        0.44383834377412273,
+        0.02065184137463758
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 123,
+      "time_s": 1.4333320000000005,
+      "q_rad": [
+        0.006444060671685859,
+        0.00011262336252504348
+      ],
+      "target_rad": [
+        0.016090748831629753,
+        0.0014882677933201194
+      ],
+      "actuator_force_nm": [
+        0.3879623704356624,
+        0.05360572369421027
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 124,
+      "time_s": 1.4666660000000005,
+      "q_rad": [
+        0.00644580850961299,
+        0.00011638988169115033
+      ],
+      "target_rad": [
+        0.015346072614192963,
+        0.0028341880533844233
+      ],
+      "actuator_force_nm": [
+        0.35655287520898665,
+        0.10748321593958314
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 125,
+      "time_s": 1.5000000000000004,
+      "q_rad": [
+        0.00642735901800101,
+        0.00016986578139832075
+      ],
+      "target_rad": [
+        0.015543120913207531,
+        0.004687770735472441
+      ],
+      "actuator_force_nm": [
+        0.36773819125785373,
+        0.16766226447738097
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 126,
+      "time_s": 1.5333330000000003,
+      "q_rad": [
+        0.006258005074257062,
+        0.0014703812014540518
+      ],
+      "target_rad": [
+        0.01703258603811264,
+        0.007253222167491913
+      ],
+      "actuator_force_nm": [
+        0.43262681862555785,
+        0.1666824576668834
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 127,
+      "time_s": 1.5666660000000001,
+      "q_rad": [
+        0.006150818217504114,
+        0.003929357313624154
+      ],
+      "target_rad": [
+        0.0202165599912405,
+        0.010456155054271221
+      ],
+      "actuator_force_nm": [
+        0.5625010697385737,
+        0.16665672169344917
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 128,
+      "time_s": 1.6,
+      "q_rad": [
+        0.007237090667817162,
+        0.0064581586986586816
+      ],
+      "target_rad": [
+        0.02562834322452545,
+        0.014408254995942116
+      ],
+      "actuator_force_nm": [
+        0.6172255264290025,
+        0.24785402446522437
+      ],
+      "contact_count": 2,
+      "maximum_collision_proxy_overlap_mm": 0.07011865830308407
+    },
+    {
+      "source_frame": 129,
+      "time_s": 1.633333,
+      "q_rad": [
+        0.011867266692475174,
+        0.007806844557751196
+      ],
+      "target_rad": [
+        0.03391064703464508,
+        0.01911800354719162
+      ],
+      "actuator_force_nm": [
+        0.7011057156624629,
+        0.43552296277757097
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 130,
+      "time_s": 1.6666659999999998,
+      "q_rad": [
+        0.021151903669308594,
+        0.012577158256093696
+      ],
+      "target_rad": [
+        0.046153515577316284,
+        0.02464214153587818
+      ],
+      "actuator_force_nm": [
+        0.6149702642127721,
+        0.38917738301490845
+      ],
+      "contact_count": 2,
+      "maximum_collision_proxy_overlap_mm": 0.10868125817119526
+    },
+    {
+      "source_frame": 131,
+      "time_s": 1.6999999999999997,
+      "q_rad": [
+        0.03296205773166614,
+        0.018044401084951277
+      ],
+      "target_rad": [
+        0.06354911625385284,
+        0.03098994679749012
+      ],
+      "actuator_force_nm": [
+        0.6695752860507689,
+        0.22848228448856023
+      ],
+      "contact_count": 2,
+      "maximum_collision_proxy_overlap_mm": 0.13322643545198876
+    },
+    {
+      "source_frame": 132,
+      "time_s": 1.7333330000000005,
+      "q_rad": [
+        0.051366016664675294,
+        0.02426329175639934
+      ],
+      "target_rad": [
+        0.08724456280469894,
+        0.03813605010509491
+      ],
+      "actuator_force_nm": [
+        0.7633954114516754,
+        0.17416059502425885
+      ],
+      "contact_count": 2,
+      "maximum_collision_proxy_overlap_mm": 0.005060450890317633
+    },
+    {
+      "source_frame": 133,
+      "time_s": 1.7666660000000003,
+      "q_rad": [
+        0.07549761757327789,
+        0.03373722363146152
+      ],
+      "target_rad": [
+        0.11814738810062408,
+        0.04598073661327362
+      ],
+      "actuator_force_nm": [
+        0.7921521883247111,
+        0.16665497564605447
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 134,
+      "time_s": 1.8000000000000003,
+      "q_rad": [
+        0.10568211465280128,
+        0.042295261070025916
+      ],
+      "target_rad": [
+        0.15667182207107544,
+        0.05433371290564537
+      ],
+      "actuator_force_nm": [
+        0.7974079751337104,
+        0.16944933801027062
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 135,
+      "time_s": 1.833333,
+      "q_rad": [
+        0.14546111580727344,
+        0.05107021480415368
+      ],
+      "target_rad": [
+        0.20247194170951843,
+        0.06287030130624771
+      ],
+      "actuator_force_nm": [
+        0.8017105492594663,
+        0.17046379979124238
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 136,
+      "time_s": 1.866666,
+      "q_rad": [
+        0.19240577386716043,
+        0.05969528630656204
+      ],
+      "target_rad": [
+        0.25419408082962036,
+        0.07116976380348206
+      ],
+      "actuator_force_nm": [
+        0.8039145320214409,
+        0.17064614375358467
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 137,
+      "time_s": 1.9,
+      "q_rad": [
+        0.24193094379574387,
+        0.06742992118345417
+      ],
+      "target_rad": [
+        0.3102051913738251,
+        0.07874821871519089
+      ],
+      "actuator_force_nm": [
+        0.804648288726419,
+        0.17026771594036516
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 138,
+      "time_s": 1.9333329999999997,
+      "q_rad": [
+        0.2985349939772222,
+        0.07487007990886209
+      ],
+      "target_rad": [
+        0.3685540556907654,
+        0.08520588278770447
+      ],
+      "actuator_force_nm": [
+        0.8024451667535377,
+        0.1697472644234268
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 139,
+      "time_s": 1.9666660000000005,
+      "q_rad": [
+        0.3577555161615628,
+        0.08115792264352031
+      ],
+      "target_rad": [
+        0.4283442795276642,
+        0.09029082953929901
+      ],
+      "actuator_force_nm": [
+        0.8001377760092865,
+        0.1691886751494458
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 140,
+      "time_s": 2.0000000000000004,
+      "q_rad": [
+        0.4151101342886037,
+        0.08583732930971945
+      ],
+      "target_rad": [
+        0.48935064673423767,
+        0.09398321062326431
+      ],
+      "actuator_force_nm": [
+        0.7984837008798102,
+        0.16869848004228993
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 141,
+      "time_s": 2.0333330000000003,
+      "q_rad": [
+        0.4774366418947341,
+        0.08949771604475626
+      ],
+      "target_rad": [
+        0.5515880584716797,
+        0.09642638266086578
+      ],
+      "actuator_force_nm": [
+        0.7966572114508352,
+        0.16865064717823763
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 142,
+      "time_s": 2.066666,
+      "q_rad": [
+        0.540926845977316,
+        0.09205114041209309
+      ],
+      "target_rad": [
+        0.6146168112754822,
+        0.09814565628767014
+      ],
+      "actuator_force_nm": [
+        0.7937705878186208,
+        0.16934568524090032
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 143,
+      "time_s": 2.1,
+      "q_rad": [
+        0.6014966705771239,
+        0.09390403942678532
+      ],
+      "target_rad": [
+        0.6783155202865601,
+        0.09979080408811569
+      ],
+      "actuator_force_nm": [
+        0.7908770508179686,
+        0.17064724967708056
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 144,
+      "time_s": 2.133333,
+      "q_rad": [
+        0.6664784605979434,
+        0.09587116796320841
+      ],
+      "target_rad": [
+        0.7423915266990662,
+        0.10197052359580994
+      ],
+      "actuator_force_nm": [
+        0.7869878662850418,
+        0.1725811296699713
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 145,
+      "time_s": 2.1666659999999998,
+      "q_rad": [
+        0.7319434730001685,
+        0.09832477496026365
+      ],
+      "target_rad": [
+        0.8068522810935974,
+        0.10496002435684204
+      ],
+      "actuator_force_nm": [
+        0.7829974432243603,
+        0.17454417743887873
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 146,
+      "time_s": 2.1999999999999997,
+      "q_rad": [
+        0.7938812047806245,
+        0.101348919891769
+      ],
+      "target_rad": [
+        0.8715018033981323,
+        0.10888255387544632
+      ],
+      "actuator_force_nm": [
+        0.7786857570885317,
+        0.17647466875500317
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 147,
+      "time_s": 2.2333330000000005,
+      "q_rad": [
+        0.859824883542188,
+        0.10543338698459533
+      ],
+      "target_rad": [
+        0.9360571503639221,
+        0.11372746527194977
+      ],
+      "actuator_force_nm": [
+        0.7734287154476149,
+        0.178326092383152
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 148,
+      "time_s": 2.2666660000000003,
+      "q_rad": [
+        0.9255683690545315,
+        0.11044806657754255
+      ],
+      "target_rad": [
+        1.0000576972961426,
+        0.11946974694728851
+      ],
+      "actuator_force_nm": [
+        0.7673336747842896,
+        0.180153674209949
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 149,
+      "time_s": 2.3000000000000003,
+      "q_rad": [
+        0.9867435410650613,
+        0.11601677533351856
+      ],
+      "target_rad": [
+        1.0627410411834717,
+        0.12609228491783142
+      ],
+      "actuator_force_nm": [
+        0.7603290870743251,
+        0.18198650187906829
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 150,
+      "time_s": 2.333333,
+      "q_rad": [
+        1.0501880202738128,
+        0.12278950648840334
+      ],
+      "target_rad": [
+        1.1230137348175049,
+        0.13351784646511078
+      ],
+      "actuator_force_nm": [
+        0.7517211874479628,
+        0.18375520965673076
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 151,
+      "time_s": 2.366666,
+      "q_rad": [
+        1.1109341933438264,
+        0.13036633278062926
+      ],
+      "target_rad": [
+        1.179681658744812,
+        0.14162814617156982
+      ],
+      "actuator_force_nm": [
+        0.7420537107900458,
+        0.18539269332747832
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 152,
+      "time_s": 2.4,
+      "q_rad": [
+        1.164580397694166,
+        0.13812298910422008
+      ],
+      "target_rad": [
+        1.2317126989364624,
+        0.15027551352977753
+      ],
+      "actuator_force_nm": [
+        0.7318209179228461,
+        0.1868327739100044
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 153,
+      "time_s": 2.4333329999999997,
+      "q_rad": [
+        1.2169839264701032,
+        0.14687685484972557
+      ],
+      "target_rad": [
+        1.2785000801086426,
+        0.15928871929645538
+      ],
+      "actuator_force_nm": [
+        0.7219717978596307,
+        0.18805642720149063
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 154,
+      "time_s": 2.4666660000000005,
+      "q_rad": [
+        1.2640346470348816,
+        0.15598874560446166
+      ],
+      "target_rad": [
+        1.319766640663147,
+        0.1684877723455429
+      ],
+      "actuator_force_nm": [
+        0.7128275393235626,
+        0.18903713017567014
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 155,
+      "time_s": 2.5000000000000004,
+      "q_rad": [
+        1.3031680214445138,
+        0.16470573662421964
+      ],
+      "target_rad": [
+        1.355563759803772,
+        0.17764459550380707
+      ],
+      "actuator_force_nm": [
+        0.7043660958990401,
+        0.18967594362585327
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 156,
+      "time_s": 2.5333330000000003,
+      "q_rad": [
+        1.3393951452296242,
+        0.17395705586039711
+      ],
+      "target_rad": [
+        1.3862240314483643,
+        0.18667584657669067
+      ],
+      "actuator_force_nm": [
+        0.6973910228865847,
+        0.19025056362591464
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 157,
+      "time_s": 2.566666,
+      "q_rad": [
+        1.3703963118563638,
+        0.18298182412047748
+      ],
+      "target_rad": [
+        1.412224531173706,
+        0.19524452090263367
+      ],
+      "actuator_force_nm": [
+        0.691526513535031,
+        0.19033475083118212
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 158,
+      "time_s": 2.6,
+      "q_rad": [
+        1.3951898508903415,
+        0.1911923859443151
+      ],
+      "target_rad": [
+        1.4340556859970093,
+        0.20356854796409607
+      ],
+      "actuator_force_nm": [
+        0.6862583310174202,
+        0.1907553888710236
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 159,
+      "time_s": 2.633333,
+      "q_rad": [
+        1.4173192781526287,
+        0.19947175651676058
+      ],
+      "target_rad": [
+        1.4520241022109985,
+        0.21118013560771942
+      ],
+      "actuator_force_nm": [
+        0.6818137460240763,
+        0.19044797240494127
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 160,
+      "time_s": 2.6666659999999998,
+      "q_rad": [
+        1.4354774577748297,
+        0.20720373441393694
+      ],
+      "target_rad": [
+        1.4665393829345703,
+        0.21832959353923798
+      ],
+      "actuator_force_nm": [
+        0.6780859319323795,
+        0.19060036044045248
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 161,
+      "time_s": 2.6999999999999997,
+      "q_rad": [
+        1.4490724468483382,
+        0.21377640933318875
+      ],
+      "target_rad": [
+        1.4773777723312378,
+        0.22437222301959991
+      ],
+      "actuator_force_nm": [
+        0.6736790532804022,
+        0.1896962175218384
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 162,
+      "time_s": 2.7333330000000005,
+      "q_rad": [
+        1.4601087424748076,
+        0.21981509235316363
+      ],
+      "target_rad": [
+        1.4852871894836426,
+        0.2294195145368576
+      ],
+      "actuator_force_nm": [
+        0.6712411991002369,
+        0.18917802633613334
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 163,
+      "time_s": 2.7666660000000003,
+      "q_rad": [
+        1.467772334131557,
+        0.22464550600013974
+      ],
+      "target_rad": [
+        1.4898449182510376,
+        0.23299840092658997
+      ],
+      "actuator_force_nm": [
+        0.6678820938475667,
+        0.1879947088878815
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 164,
+      "time_s": 2.8000000000000003,
+      "q_rad": [
+        1.4721663728683325,
+        0.22793583166052445
+      ],
+      "target_rad": [
+        1.4920088052749634,
+        0.2352452278137207
+      ],
+      "actuator_force_nm": [
+        0.6663491767438785,
+        0.18703451177470676
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 165,
+      "time_s": 2.833333,
+      "q_rad": [
+        1.474004064191711,
+        0.2301654142488685
+      ],
+      "target_rad": [
+        1.4911439418792725,
+        0.2358660250902176
+      ],
+      "actuator_force_nm": [
+        0.6636406288613088,
+        0.17106737464510324
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 166,
+      "time_s": 2.866666,
+      "q_rad": [
+        1.4741557964982617,
+        0.231332548420452
+      ],
+      "target_rad": [
+        1.488186240196228,
+        0.2351391464471817
+      ],
+      "actuator_force_nm": [
+        0.5615035749716384,
+        0.12441696393034185
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 167,
+      "time_s": 2.9,
+      "q_rad": [
+        1.4741960485346495,
+        0.23189023922395297
+      ],
+      "target_rad": [
+        1.4829318523406982,
+        0.23312093317508698
+      ],
+      "actuator_force_nm": [
+        0.3609754918078565,
+        0.03936436087948891
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 168,
+      "time_s": 2.9333329999999997,
+      "q_rad": [
+        1.4742178899704392,
+        0.23219004971513138
+      ],
+      "target_rad": [
+        1.4766792058944702,
+        0.23028738796710968
+      ],
+      "actuator_force_nm": [
+        0.10792943186287118,
+        -0.07880171307049011
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 169,
+      "time_s": 2.9666660000000005,
+      "q_rad": [
+        1.4742819072079327,
+        0.23213332776714574
+      ],
+      "target_rad": [
+        1.469374418258667,
+        0.2269367128610611
+      ],
+      "actuator_force_nm": [
+        -0.19761728324360917,
+        -0.18047627827910695
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 170,
+      "time_s": 3.0000000000000004,
+      "q_rad": [
+        1.47443621786275,
+        0.23027919437677347
+      ],
+      "target_rad": [
+        1.4623281955718994,
+        0.22354592382907867
+      ],
+      "actuator_force_nm": [
+        -0.4709055282232413,
+        -0.17749465498065753
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 171,
+      "time_s": 3.0333330000000003,
+      "q_rad": [
+        1.4739275464737325,
+        0.22743953369050046
+      ],
+      "target_rad": [
+        1.4557859897613525,
+        0.2204904854297638
+      ],
+      "actuator_force_nm": [
+        -0.6490081631948499,
+        -0.17568818943756703
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 172,
+      "time_s": 3.066666,
+      "q_rad": [
+        1.4703658243766662,
+        0.2247236791448258
+      ],
+      "target_rad": [
+        1.4509214162826538,
+        0.21820063889026642
+      ],
+      "actuator_force_nm": [
+        -0.637087351159316,
+        -0.17480472829286953
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 173,
+      "time_s": 3.1,
+      "q_rad": [
+        1.4668029983256783,
+        0.22277454163892044
+      ],
+      "target_rad": [
+        1.4479488134384155,
+        0.2168664038181305
+      ],
+      "actuator_force_nm": [
+        -0.6318961988991632,
+        -0.17389414883220766
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 174,
+      "time_s": 3.133333,
+      "q_rad": [
+        1.4641587129529285,
+        0.22146054151934283
+      ],
+      "target_rad": [
+        1.4466320276260376,
+        0.2165943682193756
+      ],
+      "actuator_force_nm": [
+        -0.6295733925591662,
+        -0.16139139165593974
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 175,
+      "time_s": 3.1666659999999998,
+      "q_rad": [
+        1.4631970364238502,
+        0.2207349419548
+      ],
+      "target_rad": [
+        1.4472917318344116,
+        0.21742185950279236
+      ],
+      "actuator_force_nm": [
+        -0.6274385356745711,
+        -0.11435514508591815
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 176,
+      "time_s": 3.1999999999999997,
+      "q_rad": [
+        1.4631434610957204,
+        0.22035588902811784
+      ],
+      "target_rad": [
+        1.4496982097625732,
+        0.21933887898921967
+      ],
+      "actuator_force_nm": [
+        -0.5427416352582739,
+        -0.03522656960385717
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 177,
+      "time_s": 3.2333330000000005,
+      "q_rad": [
+        1.4631258306841366,
+        0.220150670746453
+      ],
+      "target_rad": [
+        1.4543578624725342,
+        0.2223207950592041
+      ],
+      "actuator_force_nm": [
+        -0.3577283425175679,
+        0.08697993217875677
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 178,
+      "time_s": 3.2666660000000003,
+      "q_rad": [
+        1.4630420495527436,
+        0.22034337898233622
+      ],
+      "target_rad": [
+        1.4605214595794678,
+        0.2261400669813156
+      ],
+      "actuator_force_nm": [
+        -0.09719386931165275,
+        0.19403682963104174
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 179,
+      "time_s": 3.3000000000000003,
+      "q_rad": [
+        1.4628323029586656,
+        0.22284473741967856
+      ],
+      "target_rad": [
+        1.4681525230407715,
+        0.23075656592845917
+      ],
+      "actuator_force_nm": [
+        0.1994919739049692,
+        0.19193514555578517
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 180,
+      "time_s": 3.333333,
+      "q_rad": [
+        1.4627329712319068,
+        0.227031816913976
+      ],
+      "target_rad": [
+        1.476013422012329,
+        0.23576639592647552
+      ],
+      "actuator_force_nm": [
+        0.5207003070368827,
+        0.19106442008073898
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 181,
+      "time_s": 3.366666,
+      "q_rad": [
+        1.463757245443478,
+        0.2320438233923103
+      ],
+      "target_rad": [
+        1.4836978912353516,
+        0.24124759435653687
+      ],
+      "actuator_force_nm": [
+        0.6880917907133224,
+        0.19084779752472159
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 182,
+      "time_s": 3.4,
+      "q_rad": [
+        1.4681789885971375,
+        0.2370644892883019
+      ],
+      "target_rad": [
+        1.4898407459259033,
+        0.24657073616981506
+      ],
+      "actuator_force_nm": [
+        0.676473539670468,
+        0.19063720128082196
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 183,
+      "time_s": 3.4333329999999997,
+      "q_rad": [
+        1.4733050924455673,
+        0.24250451714489216
+      ],
+      "target_rad": [
+        1.4942892789840698,
+        0.2520129978656769
+      ],
+      "actuator_force_nm": [
+        0.671237950137261,
+        0.19098957684458817
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 184,
+      "time_s": 3.4666660000000005,
+      "q_rad": [
+        1.4770643575146079,
+        0.2477116925357046
+      ],
+      "target_rad": [
+        1.4963021278381348,
+        0.25670263171195984
+      ],
+      "actuator_force_nm": [
+        0.6673277241880271,
+        0.1900668299282149
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 185,
+      "time_s": 3.5000000000000004,
+      "q_rad": [
+        1.4787635564587978,
+        0.25221424091720124
+      ],
+      "target_rad": [
+        1.4963048696517944,
+        0.2610566318035126
+      ],
+      "actuator_force_nm": [
+        0.6654118625282734,
+        0.18999075788214626
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 186,
+      "time_s": 3.5333330000000003,
+      "q_rad": [
+        1.4790473506329471,
+        0.2563627319552356
+      ],
+      "target_rad": [
+        1.494605541229248,
+        0.26437652111053467
+      ],
+      "actuator_force_nm": [
+        0.6229920758635856,
+        0.18881047745010449
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 187,
+      "time_s": 3.566666,
+      "q_rad": [
+        1.4790939518060437,
+        0.2598691016532228
+      ],
+      "target_rad": [
+        1.4918245077133179,
+        0.2673991620540619
+      ],
+      "actuator_force_nm": [
+        0.5103878230366448,
+        0.1889875460498569
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 188,
+      "time_s": 3.6,
+      "q_rad": [
+        1.4791485183785482,
+        0.2626003746671968
+      ],
+      "target_rad": [
+        1.4886977672576904,
+        0.2696315050125122
+      ],
+      "actuator_force_nm": [
+        0.3879660624479513,
+        0.18820850077558404
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 189,
+      "time_s": 3.633333,
+      "q_rad": [
+        1.4791733085011898,
+        0.2650880694717302
+      ],
+      "target_rad": [
+        1.4861634969711304,
+        0.2718786299228668
+      ],
+      "actuator_force_nm": [
+        0.28316261744807747,
+        0.18872118522978099
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 190,
+      "time_s": 3.6666659999999998,
+      "q_rad": [
+        1.4791963980687304,
+        0.2673192900303436
+      ],
+      "target_rad": [
+        1.4850857257843018,
+        0.2738246023654938
+      ],
+      "actuator_force_nm": [
+        0.23584800087018465,
+        0.1884793526788755
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 191,
+      "time_s": 3.6999999999999997,
+      "q_rad": [
+        1.479196983257141,
+        0.2693393300029325
+      ],
+      "target_rad": [
+        1.485734462738037,
+        0.275974303483963
+      ],
+      "actuator_force_nm": [
+        0.25998363811758196,
+        0.18896252294863736
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 192,
+      "time_s": 3.7333330000000005,
+      "q_rad": [
+        1.4792094249632175,
+        0.27141410944401195
+      ],
+      "target_rad": [
+        1.4876651763916016,
+        0.27786335349082947
+      ],
+      "actuator_force_nm": [
+        0.3347544680012646,
+        0.18860056567755912
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 193,
+      "time_s": 3.7666660000000003,
+      "q_rad": [
+        1.479226876020826,
+        0.2733033668788319
+      ],
+      "target_rad": [
+        1.4898638725280762,
+        0.2795456051826477
+      ],
+      "actuator_force_nm": [
+        0.42326005969705705,
+        0.1884496284780539
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 194,
+      "time_s": 3.8000000000000003,
+      "q_rad": [
+        1.4792706324181926,
+        0.2746797565969675
+      ],
+      "target_rad": [
+        1.491456151008606,
+        0.28045856952667236
+      ],
+      "actuator_force_nm": [
+        0.4823237402206928,
+        0.1875101518122424
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 195,
+      "time_s": 3.833333,
+      "q_rad": [
+        1.4793198314300358,
+        0.27557006905228976
+      ],
+      "target_rad": [
+        1.4919495582580566,
+        0.2805231511592865
+      ],
+      "actuator_force_nm": [
+        0.502981350478386,
+        0.17642655633099302
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 196,
+      "time_s": 3.866666,
+      "q_rad": [
+        1.4793499934923515,
+        0.27601283274175287
+      ],
+      "target_rad": [
+        1.4912934303283691,
+        0.2790798246860504
+      ],
+      "actuator_force_nm": [
+        0.477502527369154,
+        0.11306464640753866
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 197,
+      "time_s": 3.9,
+      "q_rad": [
+        1.479365700914884,
+        0.27622440949824373
+      ],
+      "target_rad": [
+        1.4892113208770752,
+        0.27662861347198486
+      ],
+      "actuator_force_nm": [
+        0.3983869039418906,
+        0.016471134813411226
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 198,
+      "time_s": 3.9333329999999997,
+      "q_rad": [
+        1.4793752783835041,
+        0.2763368743604476
+      ],
+      "target_rad": [
+        1.4861011505126953,
+        0.2722778618335724
+      ],
+      "actuator_force_nm": [
+        0.2737618194875324,
+        -0.15805422053541207
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 199,
+      "time_s": 3.9666660000000005,
+      "q_rad": [
+        1.4796355661285834,
+        0.27424261848194625
+      ],
+      "target_rad": [
+        1.4815040826797485,
+        0.2666845917701721
+      ],
+      "actuator_force_nm": [
+        0.07078316623503866,
+        -0.1804745745935179
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 200,
+      "time_s": 4.0,
+      "q_rad": [
+        1.4798248246307668,
+        0.2694155431818242
+      ],
+      "target_rad": [
+        1.4759472608566284,
+        0.2595992386341095
+      ],
+      "actuator_force_nm": [
+        -0.14641127166624557,
+        -0.18020579496734435
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 201,
+      "time_s": 4.033333000000001,
+      "q_rad": [
+        1.4799533927539317,
+        0.26243049774204286
+      ],
+      "target_rad": [
+        1.4692460298538208,
+        0.25136512517929077
+      ],
+      "actuator_force_nm": [
+        -0.4205452524776945,
+        -0.18038998697640096
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 202,
+      "time_s": 4.066666,
+      "q_rad": [
+        1.4797789999121407,
+        0.2541213584081326
+      ],
+      "target_rad": [
+        1.4623364210128784,
+        0.242249995470047
+      ],
+      "actuator_force_nm": [
+        -0.6524710274035144,
+        -0.1803807376169484
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 203,
+      "time_s": 4.1,
+      "q_rad": [
+        1.476110713461834,
+        0.24554227906734363
+      ],
+      "target_rad": [
+        1.4554113149642944,
+        0.23278433084487915
+      ],
+      "actuator_force_nm": [
+        -0.6418670261956549,
+        -0.18064543659490262
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 204,
+      "time_s": 4.133333,
+      "q_rad": [
+        1.470295758723744,
+        0.23603052782738676
+      ],
+      "target_rad": [
+        1.449130654335022,
+        0.22321465611457825
+      ],
+      "actuator_force_nm": [
+        -0.6366686661393643,
+        -0.18074518783725324
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 205,
+      "time_s": 4.166665999999999,
+      "q_rad": [
+        1.4643483981872467,
+        0.22656264074687785
+      ],
+      "target_rad": [
+        1.443572998046875,
+        0.2141614556312561
+      ],
+      "actuator_force_nm": [
+        -0.634292771779748,
+        -0.18014339577329963
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 206,
+      "time_s": 4.199999999999999,
+      "q_rad": [
+        1.4591320089244706,
+        0.21801765052113573
+      ],
+      "target_rad": [
+        1.438580870628357,
+        0.20567238330841064
+      ],
+      "actuator_force_nm": [
+        -0.6331566374638697,
+        -0.17974046779024455
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 207,
+      "time_s": 4.233333,
+      "q_rad": [
+        1.4540181185989123,
+        0.20963729584762344
+      ],
+      "target_rad": [
+        1.4339247941970825,
+        0.1982378214597702
+      ],
+      "actuator_force_nm": [
+        -0.6326733324212341,
+        -0.1787984150682025
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 208,
+      "time_s": 4.266666000000001,
+      "q_rad": [
+        1.4492378626164528,
+        0.20221887731889163
+      ],
+      "target_rad": [
+        1.429489254951477,
+        0.19182325899600983
+      ],
+      "actuator_force_nm": [
+        -0.6322956656522152,
+        -0.17814836171809834
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 209,
+      "time_s": 4.300000000000001,
+      "q_rad": [
+        1.4450116966666908,
+        0.19626475867440468
+      ],
+      "target_rad": [
+        1.4253612756729126,
+        0.1866469532251358
+      ],
+      "actuator_force_nm": [
+        -0.6316675808012562,
+        -0.17717032360377605
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 210,
+      "time_s": 4.333333,
+      "q_rad": [
+        1.4409517902596365,
+        0.1911603829390238
+      ],
+      "target_rad": [
+        1.4218753576278687,
+        0.18279007077217102
+      ],
+      "actuator_force_nm": [
+        -0.6305051034759614,
+        -0.17625876986136735
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 211,
+      "time_s": 4.366666,
+      "q_rad": [
+        1.43763047160529,
+        0.1874717124093786
+      ],
+      "target_rad": [
+        1.4193836450576782,
+        0.18044504523277283
+      ],
+      "actuator_force_nm": [
+        -0.6290356592423691,
+        -0.17512505564315184
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 212,
+      "time_s": 4.4,
+      "q_rad": [
+        1.4354053458423177,
+        0.18534716179002192
+      ],
+      "target_rad": [
+        1.4179797172546387,
+        0.1798027604818344
+      ],
+      "actuator_force_nm": [
+        -0.6277276026837839,
+        -0.16353823563237668
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 213,
+      "time_s": 4.433332999999999,
+      "q_rad": [
+        1.434067155709397,
+        0.18415425833589047
+      ],
+      "target_rad": [
+        1.4176068305969238,
+        0.18108461797237396
+      ],
+      "actuator_force_nm": [
+        -0.6268076322683811,
+        -0.0951421348545054
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 214,
+      "time_s": 4.466666,
+      "q_rad": [
+        1.4337165986994163,
+        0.18351825791470944
+      ],
+      "target_rad": [
+        1.4180967807769775,
+        0.18449530005455017
+      ],
+      "actuator_force_nm": [
+        -0.6230641348438652,
+        0.0522790502870869
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 215,
+      "time_s": 4.5,
+      "q_rad": [
+        1.4335609150560047,
+        0.18368579344150543
+      ],
+      "target_rad": [
+        1.4191843271255493,
+        0.19021901488304138
+      ],
+      "actuator_force_nm": [
+        -0.563500116657778,
+        0.1969076738664315
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 216,
+      "time_s": 4.533333000000001,
+      "q_rad": [
+        1.4331416122065257,
+        0.18818571482539795
+      ],
+      "target_rad": [
+        1.4206002950668335,
+        0.19838587939739227
+      ],
+      "actuator_force_nm": [
+        -0.4942364518532685,
+        0.1952708854757148
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 217,
+      "time_s": 4.566666,
+      "q_rad": [
+        1.4328443968415132,
+        0.19634004922745085
+      ],
+      "target_rad": [
+        1.4219977855682373,
+        0.20911018550395966
+      ],
+      "actuator_force_nm": [
+        -0.4280146408266461,
+        0.19625170040353979
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 218,
+      "time_s": 4.6,
+      "q_rad": [
+        1.4325965634143658,
+        0.20678523298247806
+      ],
+      "target_rad": [
+        1.4229305982589722,
+        0.22248736023902893
+      ],
+      "actuator_force_nm": [
+        -0.3823811448335235,
+        0.1982668244855983
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 219,
+      "time_s": 4.633333,
+      "q_rad": [
+        1.432348049944274,
+        0.22066537298307912
+      ],
+      "target_rad": [
+        1.4230023622512817,
+        0.23861338198184967
+      ],
+      "actuator_force_nm": [
+        -0.3677823187177651,
+        0.2004631089750184
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 220,
+      "time_s": 4.666665999999999,
+      "q_rad": [
+        1.4321039958742936,
+        0.23743293095419088
+      ],
+      "target_rad": [
+        1.4219541549682617,
+        0.2575395405292511
+      ],
+      "actuator_force_nm": [
+        -0.3992296458126603,
+        0.20279390684730636
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 221,
+      "time_s": 4.699999999999999,
+      "q_rad": [
+        1.4318764228103558,
+        0.25587398072007245
+      ],
+      "target_rad": [
+        1.4196993112564087,
+        0.279246985912323
+      ],
+      "actuator_force_nm": [
+        -0.4756801586535033,
+        0.205283352622045
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 222,
+      "time_s": 4.733333,
+      "q_rad": [
+        1.431652806543286,
+        0.2782139404771584
+      ],
+      "target_rad": [
+        1.4162952899932861,
+        0.30361542105674744
+      ],
+      "actuator_force_nm": [
+        -0.6033607365054507,
+        0.2074908479816493
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 223,
+      "time_s": 4.766666000000001,
+      "q_rad": [
+        1.4300869518349641,
+        0.30324007453060686
+      ],
+      "target_rad": [
+        1.4118763208389282,
+        0.33038684725761414
+      ],
+      "actuator_force_nm": [
+        -0.6338313461755334,
+        0.20953425415371463
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 224,
+      "time_s": 4.800000000000001,
+      "q_rad": [
+        1.4264597548531035,
+        0.3290251096787923
+      ],
+      "target_rad": [
+        1.406746745109558,
+        0.35923755168914795
+      ],
+      "actuator_force_nm": [
+        -0.6311160337567543,
+        0.21121018081571385
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 225,
+      "time_s": 4.833333,
+      "q_rad": [
+        1.421432323802769,
+        0.35847652965909227
+      ],
+      "target_rad": [
+        1.4010467529296875,
+        0.38986936211586
+      ],
+      "actuator_force_nm": [
+        -0.6295240292341475,
+        0.2125733493732742
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 226,
+      "time_s": 4.866666,
+      "q_rad": [
+        1.4157666520534642,
+        0.3897347666560564
+      ],
+      "target_rad": [
+        1.395160436630249,
+        0.42194822430610657
+      ],
+      "actuator_force_nm": [
+        -0.6278594317853461,
+        0.2136948964921288
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 227,
+      "time_s": 4.9,
+      "q_rad": [
+        1.4100167767264866,
+        0.42049410425087214
+      ],
+      "target_rad": [
+        1.3887845277786255,
+        0.4551296532154083
+      ],
+      "actuator_force_nm": [
+        -0.6272622304817475,
+        0.21463865763796264
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 228,
+      "time_s": 4.933332999999999,
+      "q_rad": [
+        1.4036242578534637,
+        0.45424131274973606
+      ],
+      "target_rad": [
+        1.382422924041748,
+        0.48905518651008606
+      ],
+      "actuator_force_nm": [
+        -0.6255501516914848,
+        0.2152336617269519
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 229,
+      "time_s": 4.966666,
+      "q_rad": [
+        1.3970064959702373,
+        0.4887199765932817
+      ],
+      "target_rad": [
+        1.3757151365280151,
+        0.5233562588691711
+      ],
+      "actuator_force_nm": [
+        -0.6247981493315606,
+        0.2155674289684768
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 230,
+      "time_s": 5.0,
+      "q_rad": [
+        1.390667856310733,
+        0.521503028270158
+      ],
+      "target_rad": [
+        1.3691542148590088,
+        0.5576995015144348
+      ],
+      "actuator_force_nm": [
+        -0.6230982962959501,
+        0.2156614789213549
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 231,
+      "time_s": 5.033333000000001,
+      "q_rad": [
+        1.3838873835972214,
+        0.5563620542220342
+      ],
+      "target_rad": [
+        1.3624526262283325,
+        0.5917896628379822
+      ],
+      "actuator_force_nm": [
+        -0.6221426100112524,
+        0.21557111032401366
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 232,
+      "time_s": 5.066666,
+      "q_rad": [
+        1.3772119035368264,
+        0.5909659777944356
+      ],
+      "target_rad": [
+        1.3561660051345825,
+        0.6254128813743591
+      ],
+      "actuator_force_nm": [
+        -0.6201122128157905,
+        0.21537642633512988
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 233,
+      "time_s": 5.1,
+      "q_rad": [
+        1.3711336908938978,
+        0.6231080424663243
+      ],
+      "target_rad": [
+        1.3500252962112427,
+        0.6584434509277344
+      ],
+      "actuator_force_nm": [
+        -0.6190119607770228,
+        0.21510957456743185
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 234,
+      "time_s": 5.133333,
+      "q_rad": [
+        1.3650179243392906,
+        0.6566864611526742
+      ],
+      "target_rad": [
+        1.3444836139678955,
+        0.6908157467842102
+      ],
+      "actuator_force_nm": [
+        -0.6170230952673421,
+        0.21489854291669275
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 235,
+      "time_s": 5.166665999999999,
+      "q_rad": [
+        1.3594584246618029,
+        0.6895774204441709
+      ],
+      "target_rad": [
+        1.339581847190857,
+        0.7224491834640503
+      ],
+      "actuator_force_nm": [
+        -0.6153506647073499,
+        0.2146313297934519
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 236,
+      "time_s": 5.199999999999999,
+      "q_rad": [
+        1.3548418970207716,
+        0.7198147239698081
+      ],
+      "target_rad": [
+        1.3354135751724243,
+        0.7532471418380737
+      ],
+      "actuator_force_nm": [
+        -0.6137103645267246,
+        0.21420794350320804
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 237,
+      "time_s": 5.233333,
+      "q_rad": [
+        1.3506201030829486,
+        0.7510871145451542
+      ],
+      "target_rad": [
+        1.331907033920288,
+        0.7830994129180908
+      ],
+      "actuator_force_nm": [
+        -0.61241813714188,
+        0.21375327301640112
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 238,
+      "time_s": 5.266666000000001,
+      "q_rad": [
+        1.3470480010230907,
+        0.7813595590793764
+      ],
+      "target_rad": [
+        1.3289448022842407,
+        0.811886727809906
+      ],
+      "actuator_force_nm": [
+        -0.6114103532448922,
+        0.21318796665654816
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 239,
+      "time_s": 5.300000000000001,
+      "q_rad": [
+        1.3441132186796196,
+        0.8088175530941172
+      ],
+      "target_rad": [
+        1.3262073993682861,
+        0.8394826650619507
+      ],
+      "actuator_force_nm": [
+        -0.6109564414315543,
+        0.2124166314728484
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 240,
+      "time_s": 5.333333,
+      "q_rad": [
+        1.3411763188580281,
+        0.8367780651627227
+      ],
+      "target_rad": [
+        1.3233903646469116,
+        0.865750789642334
+      ],
+      "actuator_force_nm": [
+        -0.6108499299570553,
+        0.21160366694319777
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 241,
+      "time_s": 5.366666,
+      "q_rad": [
+        1.338140218500927,
+        0.8633485518243474
+      ],
+      "target_rad": [
+        1.3202369213104248,
+        0.8905693292617798
+      ],
+      "actuator_force_nm": [
+        -0.6109051669049563,
+        0.2106829703667259
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 242,
+      "time_s": 5.4,
+      "q_rad": [
+        1.335058100343064,
+        0.88696679850044
+      ],
+      "target_rad": [
+        1.3168160915374756,
+        0.9138352870941162
+      ],
+      "actuator_force_nm": [
+        -0.6106090237003556,
+        0.20957060458461996
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 243,
+      "time_s": 5.433332999999999,
+      "q_rad": [
+        1.3314993669254649,
+        0.9105026820547697
+      ],
+      "target_rad": [
+        1.3130617141723633,
+        0.9354668259620667
+      ],
+      "actuator_force_nm": [
+        -0.6103244074054288,
+        0.20850030223419935
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 244,
+      "time_s": 5.466666,
+      "q_rad": [
+        1.3276570178142826,
+        0.9323778172660909
+      ],
+      "target_rad": [
+        1.3090931177139282,
+        0.9554920792579651
+      ],
+      "actuator_force_nm": [
+        -0.6097475871384077,
+        0.2075038109661662
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 245,
+      "time_s": 5.5,
+      "q_rad": [
+        1.323824630537202,
+        0.951416127862793
+      ],
+      "target_rad": [
+        1.3049260377883911,
+        0.9738621711730957
+      ],
+      "actuator_force_nm": [
+        -0.6092719500816486,
+        0.20630939352790278
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 246,
+      "time_s": 5.533332,
+      "q_rad": [
+        1.3196953485656964,
+        0.9700491850210886
+      ],
+      "target_rad": [
+        1.3009568452835083,
+        0.9907198548316956
+      ],
+      "actuator_force_nm": [
+        -0.6080392248085076,
+        0.2054414294548792
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 247,
+      "time_s": 5.566666,
+      "q_rad": [
+        1.3157936499078673,
+        0.9871019342503174
+      ],
+      "target_rad": [
+        1.2974492311477661,
+        1.0061112642288208
+      ],
+      "actuator_force_nm": [
+        -0.6066853038732205,
+        0.20455989793851614
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 248,
+      "time_s": 5.6,
+      "q_rad": [
+        1.3126678716377862,
+        1.0017767140251945
+      ],
+      "target_rad": [
+        1.2948822975158691,
+        1.0201483964920044
+      ],
+      "actuator_force_nm": [
+        -0.604792433401613,
+        0.20369390556273714
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 249,
+      "time_s": 5.633333,
+      "q_rad": [
+        1.3101766927846705,
+        1.0159882807954628
+      ],
+      "target_rad": [
+        1.2932544946670532,
+        1.0328490734100342
+      ],
+      "actuator_force_nm": [
+        -0.6034986859925127,
+        0.202875674287462
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 250,
+      "time_s": 5.666665999999999,
+      "q_rad": [
+        1.3084739728949852,
+        1.0287414464978941
+      ],
+      "target_rad": [
+        1.2921754121780396,
+        1.0440762042999268
+      ],
+      "actuator_force_nm": [
+        -0.6031728575300335,
+        0.20181913451389022
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 251,
+      "time_s": 5.699999999999999,
+      "q_rad": [
+        1.3073851424056344,
+        1.0393545151469397
+      ],
+      "target_rad": [
+        1.2914453744888306,
+        1.0538194179534912
+      ],
+      "actuator_force_nm": [
+        -0.6029934486328727,
+        0.20069247582264182
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 252,
+      "time_s": 5.733333,
+      "q_rad": [
+        1.3066964002337964,
+        1.0490644311844426
+      ],
+      "target_rad": [
+        1.2912129163742065,
+        1.0618597269058228
+      ],
+      "actuator_force_nm": [
+        -0.6024198160790704,
+        0.199378606507004
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 253,
+      "time_s": 5.766665999999999,
+      "q_rad": [
+        1.306497583182297,
+        1.0570936885593614
+      ],
+      "target_rad": [
+        1.291563630104065,
+        1.068302035331726
+      ],
+      "actuator_force_nm": [
+        -0.5949170394520493,
+        0.19828883511174666
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 254,
+      "time_s": 5.799999999999999,
+      "q_rad": [
+        1.3063867128191653,
+        1.06308652517791
+      ],
+      "target_rad": [
+        1.2926075458526611,
+        1.073061227798462
+      ],
+      "actuator_force_nm": [
+        -0.5507632240765901,
+        0.19695913822751265
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 255,
+      "time_s": 5.833333,
+      "q_rad": [
+        1.3062794029039644,
+        1.0678826370586552
+      ],
+      "target_rad": [
+        1.2942379713058472,
+        1.0764027833938599
+      ],
+      "actuator_force_nm": [
+        -0.481661555728337,
+        0.196126885512534
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 256,
+      "time_s": 5.866666,
+      "q_rad": [
+        1.3061784664961136,
+        1.0711786544462576
+      ],
+      "target_rad": [
+        1.2962393760681152,
+        1.0783861875534058
+      ],
+      "actuator_force_nm": [
+        -0.396759482161265,
+        0.1952528454610274
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 257,
+      "time_s": 5.9,
+      "q_rad": [
+        1.3060968598334084,
+        1.0730783926274166
+      ],
+      "target_rad": [
+        1.2984741926193237,
+        1.079330325126648
+      ],
+      "actuator_force_nm": [
+        -0.3081904524738661,
+        0.1946665243633845
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 258,
+      "time_s": 5.933332999999999,
+      "q_rad": [
+        1.3060400856352723,
+        1.07419733113128
+      ],
+      "target_rad": [
+        1.3008902072906494,
+        1.0794137716293335
+      ],
+      "actuator_force_nm": [
+        -0.20836067934036606,
+        0.18141813086783998
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 259,
+      "time_s": 5.966666,
+      "q_rad": [
+        1.3060092782875243,
+        1.074752249816176
+      ],
+      "target_rad": [
+        1.3033719062805176,
+        1.0790772438049316
+      ],
+      "actuator_force_nm": [
+        -0.10672934049612337,
+        0.15978260774848962
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 260,
+      "time_s": 6.0,
+      "q_rad": [
+        1.305994634258389,
+        1.0750179244712967
+      ],
+      "target_rad": [
+        1.305863380432129,
+        1.0781887769699097
+      ],
+      "actuator_force_nm": [
+        -0.010845809253517302,
+        0.12192511767583625
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 261,
+      "time_s": 6.033332999999999,
+      "q_rad": [
+        1.3059870203943034,
+        1.0751633088762955
+      ],
+      "target_rad": [
+        1.308248519897461,
+        1.0775851011276245
+      ],
+      "actuator_force_nm": [
+        0.08682126187149208,
+        0.0942754797278127
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 262,
+      "time_s": 6.066666,
+      "q_rad": [
+        1.3059837892320514,
+        1.075237140199108
+      ],
+      "target_rad": [
+        1.3102678060531616,
+        1.076351284980774
+      ],
+      "actuator_force_nm": [
+        0.16981410509635708,
+        0.04374259002096892
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 263,
+      "time_s": 6.1,
+      "q_rad": [
+        1.3059829282246493,
+        1.0752727998944782
+      ],
+      "target_rad": [
+        1.3118330240249634,
+        1.0756230354309082
+      ],
+      "actuator_force_nm": [
+        0.23025656753365809,
+        0.01481578383996407
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 264,
+      "time_s": 6.133333,
+      "q_rad": [
+        1.3059833023165661,
+        1.0752915966757313
+      ],
+      "target_rad": [
+        1.3128635883331299,
+        1.0744575262069702
+      ],
+      "actuator_force_nm": [
+        0.2735387891754826,
+        -0.031933759916121573
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 265,
+      "time_s": 6.166665999999999,
+      "q_rad": [
+        1.3059844080213336,
+        1.0752992461766362
+      ],
+      "target_rad": [
+        1.3135017156600952,
+        1.0739823579788208
+      ],
+      "actuator_force_nm": [
+        0.30013872832997635,
+        -0.052444534417915634
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 266,
+      "time_s": 6.199999999999999,
+      "q_rad": [
+        1.3059858096630135,
+        1.0753005745567756
+      ],
+      "target_rad": [
+        1.3137328624725342,
+        1.073122501373291
+      ],
+      "actuator_force_nm": [
+        0.309275669855154,
+        -0.08504502282393389
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 267,
+      "time_s": 6.233333,
+      "q_rad": [
+        1.3059874964383893,
+        1.0752980603358235
+      ],
+      "target_rad": [
+        1.31385338306427,
+        1.073195457458496
+      ],
+      "actuator_force_nm": [
+        0.3143845775750549,
+        -0.08410130365381718
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 268,
+      "time_s": 6.266665999999999,
+      "q_rad": [
+        1.3059893385009422,
+        1.0752934480774463
+      ],
+      "target_rad": [
+        1.313995122909546,
+        1.0731858015060425
+      ],
+      "actuator_force_nm": [
+        0.3200559176612998,
+        -0.08412859527370387
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 269,
+      "time_s": 6.299999999999999,
+      "q_rad": [
+        1.305991210018605,
+        1.07528834141105
+      ],
+      "target_rad": [
+        1.314353346824646,
+        1.0738588571548462
+      ],
+      "actuator_force_nm": [
+        0.33355776392653524,
+        -0.058615594047097375
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 270,
+      "time_s": 6.333333,
+      "q_rad": [
+        1.3059933940999975,
+        1.0752833630210614
+      ],
+      "target_rad": [
+        1.314805030822754,
+        1.0747714042663574
+      ],
+      "actuator_force_nm": [
+        0.3516682751888851,
+        -0.021789321945327345
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 271,
+      "time_s": 6.366666,
+      "q_rad": [
+        1.3059957702224985,
+        1.0752799306106091
+      ],
+      "target_rad": [
+        1.3151535987854004,
+        1.0760557651519775
+      ],
+      "actuator_force_nm": [
+        0.3659539769667788,
+        0.030090713295408023
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 272,
+      "time_s": 6.4,
+      "q_rad": [
+        1.3059981385898891,
+        1.0752789899682949
+      ],
+      "target_rad": [
+        1.3153315782546997,
+        1.0774993896484375
+      ],
+      "actuator_force_nm": [
+        0.372826256366956,
+        0.08534717273231962
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 273,
+      "time_s": 6.433332999999999,
+      "q_rad": [
+        1.3060007348326033,
+        1.0752811667334092
+      ],
+      "target_rad": [
+        1.3153201341629028,
+        1.0792367458343506
+      ],
+      "actuator_force_nm": [
+        0.37270808460379357,
+        0.15532238381815944
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 274,
+      "time_s": 6.466666,
+      "q_rad": [
+        1.3060403375198244,
+        1.075475098301638
+      ],
+      "target_rad": [
+        1.3151817321777344,
+        1.080988883972168
+      ],
+      "actuator_force_nm": [
+        0.36251545988270095,
+        0.19839827575918179
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 275,
+      "time_s": 6.5,
+      "q_rad": [
+        1.3061087091394799,
+        1.076659259764471
+      ],
+      "target_rad": [
+        1.314955472946167,
+        1.0830049514770508
+      ],
+      "actuator_force_nm": [
+        0.3528165339360285,
+        0.19745912145679512
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 276,
+      "time_s": 6.533332999999999,
+      "q_rad": [
+        1.306129120162597,
+        1.0783919873292833
+      ],
+      "target_rad": [
+        1.3147344589233398,
+        1.0848658084869385
+      ],
+      "actuator_force_nm": [
+        0.34419016831147076,
+        0.1966812878219244
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 277,
+      "time_s": 6.566666,
+      "q_rad": [
+        1.3061408145781654,
+        1.0802811822465557
+      ],
+      "target_rad": [
+        1.31436288356781,
+        1.0868343114852905
+      ],
+      "actuator_force_nm": [
+        0.32889300057638593,
+        0.1967300658268485
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 278,
+      "time_s": 6.6,
+      "q_rad": [
+        1.3061303218226272,
+        1.0819920856270087
+      ],
+      "target_rad": [
+        1.3139344453811646,
+        1.0884268283843994
+      ],
+      "actuator_force_nm": [
+        0.3135022566445187,
+        0.1961370381881551
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 279,
+      "time_s": 6.633333,
+      "q_rad": [
+        1.3061180507410282,
+        1.0836064612061969
+      ],
+      "target_rad": [
+        1.3135004043579102,
+        1.0898319482803345
+      ],
+      "actuator_force_nm": [
+        0.29626708710513583,
+        0.19603027238516546
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 280,
+      "time_s": 6.666665999999999,
+      "q_rad": [
+        1.3060913617497332,
+        1.0848841896766965
+      ],
+      "target_rad": [
+        1.313025712966919,
+        1.0907126665115356
+      ],
+      "actuator_force_nm": [
+        0.2784083571817959,
+        0.19544619218851267
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 281,
+      "time_s": 6.699999999999999,
+      "q_rad": [
+        1.3060633394694066,
+        1.0856824824114166
+      ],
+      "target_rad": [
+        1.312581181526184,
+        1.0911624431610107
+      ],
+      "actuator_force_nm": [
+        0.26248956345096985,
+        0.19510322537363578
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 282,
+      "time_s": 6.733333,
+      "q_rad": [
+        1.306041093908725,
+        1.086173030553818
+      ],
+      "target_rad": [
+        1.3122498989105225,
+        1.0910810232162476
+      ],
+      "actuator_force_nm": [
+        0.24947365298989155,
+        0.1845016702404081
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 283,
+      "time_s": 6.766665999999999,
+      "q_rad": [
+        1.3060294633926888,
+        1.0864198398306395
+      ],
+      "target_rad": [
+        1.3122177124023438,
+        1.090622067451477
+      ],
+      "actuator_force_nm": [
+        0.2478250839464593,
+        0.16240285848274993
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 284,
+      "time_s": 6.799999999999999,
+      "q_rad": [
+        1.3060246132514914,
+        1.0865406897675125
+      ],
+      "target_rad": [
+        1.3124269247055054,
+        1.0898059606552124
+      ],
+      "actuator_force_nm": [
+        0.25570630451393583,
+        0.1293259871744823
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 285,
+      "time_s": 6.833333,
+      "q_rad": [
+        1.3060227493525802,
+        1.086608872885198
+      ],
+      "target_rad": [
+        1.3129520416259766,
+        1.0886563062667847
+      ],
+      "actuator_force_nm": [
+        0.2763629019188727,
+        0.08204087769397717
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 286,
+      "time_s": 6.866666,
+      "q_rad": [
+        1.3060226936278092,
+        1.0866443855581218
+      ],
+      "target_rad": [
+        1.3138251304626465,
+        1.087143063545227
+      ],
+      "actuator_force_nm": [
+        0.3113847125931599,
+        0.020283803774979958
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 287,
+      "time_s": 6.9,
+      "q_rad": [
+        1.306023597313382,
+        1.086661010916352
+      ],
+      "target_rad": [
+        1.3148971796035767,
+        1.0852406024932861
+      ],
+      "actuator_force_nm": [
+        0.35232905604121356,
+        -0.052663141524277535
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 288,
+      "time_s": 6.933332999999999,
+      "q_rad": [
+        1.3060251940685765,
+        1.0866672044864305
+      ],
+      "target_rad": [
+        1.315929889678955,
+        1.0829342603683472
+      ],
+      "actuator_force_nm": [
+        0.3944765593405677,
+        -0.14570155905961002
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 289,
+      "time_s": 6.966666,
+      "q_rad": [
+        1.3059222739671776,
+        1.085829676598819
+      ],
+      "target_rad": [
+        1.3167498111724854,
+        1.0802443027496338
+      ],
+      "actuator_force_nm": [
+        0.43598442169162155,
+        -0.16881257056729737
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 290,
+      "time_s": 7.0,
+      "q_rad": [
+        1.3058537195191549,
+        1.0837186870304174
+      ],
+      "target_rad": [
+        1.3173433542251587,
+        1.0772277116775513
+      ],
+      "actuator_force_nm": [
+        0.4596917897705808,
+        -0.16798101198205018
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 291,
+      "time_s": 7.033332999999999,
+      "q_rad": [
+        1.3058209179786955,
+        1.0808301208130588
+      ],
+      "target_rad": [
+        1.3174033164978027,
+        1.0739904642105103
+      ],
+      "actuator_force_nm": [
+        0.4638696041173631,
+        -0.1677085211899012
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 292,
+      "time_s": 7.066666,
+      "q_rad": [
+        1.3058066451039805,
+        1.0776137173832647
+      ],
+      "target_rad": [
+        1.3172687292099,
+        1.0706409215927124
+      ],
+      "actuator_force_nm": [
+        0.4588608560224685,
+        -0.1676023852726587
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 293,
+      "time_s": 7.1,
+      "q_rad": [
+        1.3058028010121454,
+        1.0744521953756585
+      ],
+      "target_rad": [
+        1.3167365789413452,
+        1.0672712326049805
+      ],
+      "actuator_force_nm": [
+        0.4386811706379419,
+        -0.16752242332086098
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 294,
+      "time_s": 7.133333,
+      "q_rad": [
+        1.3058059070407302,
+        1.0710665960248942
+      ],
+      "target_rad": [
+        1.316333293914795,
+        1.0639662742614746
+      ],
+      "actuator_force_nm": [
+        0.4216234386501725,
+        -0.16740487754635325
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 295,
+      "time_s": 7.166665999999999,
+      "q_rad": [
+        1.3058164613475824,
+        1.0677632975680764
+      ],
+      "target_rad": [
+        1.3159877061843872,
+        1.0608386993408203
+      ],
+      "actuator_force_nm": [
+        0.40683599552424,
+        -0.16719916214476171
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 296,
+      "time_s": 7.199999999999999,
+      "q_rad": [
+        1.3058343083446922,
+        1.0648408001735579
+      ],
+      "target_rad": [
+        1.3161953687667847,
+        1.0580127239227295
+      ],
+      "actuator_force_nm": [
+        0.41344491047762943,
+        -0.16687683272216702
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 297,
+      "time_s": 7.233333,
+      "q_rad": [
+        1.3058594528624925,
+        1.0620373645105377
+      ],
+      "target_rad": [
+        1.3166450262069702,
+        1.0555745363235474
+      ],
+      "actuator_force_nm": [
+        0.43005507842238444,
+        -0.16652370504647962
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 298,
+      "time_s": 7.266665999999999,
+      "q_rad": [
+        1.3058910991799746,
+        1.059646325705683
+      ],
+      "target_rad": [
+        1.3174171447753906,
+        1.0536189079284668
+      ],
+      "actuator_force_nm": [
+        0.4596340971595225,
+        -0.16610102477232402
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 299,
+      "time_s": 7.299999999999999,
+      "q_rad": [
+        1.3059244124036802,
+        1.0578355153855339
+      ],
+      "target_rad": [
+        1.3180326223373413,
+        1.0521587133407593
+      ],
+      "actuator_force_nm": [
+        0.48196224671369947,
+        -0.16568789826477825
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 300,
+      "time_s": 7.333333,
+      "q_rad": [
+        1.3059620373585403,
+        1.0564160132693006
+      ],
+      "target_rad": [
+        1.318598985671997,
+        1.051241397857666
+      ],
+      "actuator_force_nm": [
+        0.5036265210139419,
+        -0.16526097344049617
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 301,
+      "time_s": 7.366666,
+      "q_rad": [
+        1.305997863255587,
+        1.0555176012998815
+      ],
+      "target_rad": [
+        1.318857192993164,
+        1.050792932510376
+      ],
+      "actuator_force_nm": [
+        0.5132947462385076,
+        -0.16496068718003443
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 302,
+      "time_s": 7.4,
+      "q_rad": [
+        1.306023067946763,
+        1.0550448046087322
+      ],
+      "target_rad": [
+        1.318874478340149,
+        1.0507675409317017
+      ],
+      "actuator_force_nm": [
+        0.5132866805693084,
+        -0.15853433017965557
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 303,
+      "time_s": 7.433332999999999,
+      "q_rad": [
+        1.3060389616528099,
+        1.0547872138954404
+      ],
+      "target_rad": [
+        1.3184870481491089,
+        1.0510225296020508
+      ],
+      "actuator_force_nm": [
+        0.4981315568582687,
+        -0.14468685880542154
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 304,
+      "time_s": 7.466666,
+      "q_rad": [
+        1.3060483330855048,
+        1.0546556935299098
+      ],
+      "target_rad": [
+        1.3177891969680786,
+        1.0515186786651611
+      ],
+      "actuator_force_nm": [
+        0.46994015379076615,
+        -0.12262029933781804
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 305,
+      "time_s": 7.5,
+      "q_rad": [
+        1.3060540567995713,
+        1.0545896707325155
+      ],
+      "target_rad": [
+        1.3167426586151123,
+        1.0521252155303955
+      ],
+      "actuator_force_nm": [
+        0.4298842140946135,
+        -0.09823544208787638
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 306,
+      "time_s": 7.533332999999999,
+      "q_rad": [
+        1.306058316378284,
+        1.0545508541844009
+      ],
+      "target_rad": [
+        1.3155606985092163,
+        1.052815556526184
+      ],
+      "actuator_force_nm": [
+        0.3818636498818009,
+        -0.06952481188805137
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 307,
+      "time_s": 7.566666,
+      "q_rad": [
+        1.3060614728925903,
+        1.0545290706412596
+      ],
+      "target_rad": [
+        1.3145160675048828,
+        1.0535095930099487
+      ],
+      "actuator_force_nm": [
+        0.3389253855307288,
+        -0.04077012805462488
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 308,
+      "time_s": 7.6,
+      "q_rad": [
+        1.3060638773775424,
+        1.0545171680068541
+      ],
+      "target_rad": [
+        1.3140870332717896,
+        1.0542070865631104
+      ],
+      "actuator_force_nm": [
+        0.32187647280667875,
+        -0.013744404988116798
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 309,
+      "time_s": 7.633333,
+      "q_rad": [
+        1.3060661912478162,
+        1.0545099864146277
+      ],
+      "target_rad": [
+        1.3143061399459839,
+        1.0548521280288696
+      ],
+      "actuator_force_nm": [
+        0.3291722046470156,
+        0.012833180182404647
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 310,
+      "time_s": 7.666665999999999,
+      "q_rad": [
+        1.3060685544892363,
+        1.0545064917782354
+      ],
+      "target_rad": [
+        1.3153023719787598,
+        1.0554320812225342
+      ],
+      "actuator_force_nm": [
+        0.36847576161366646,
+        0.03663583627965039
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 311,
+      "time_s": 7.699999999999999,
+      "q_rad": [
+        1.306071011932838,
+        1.054505591254286
+      ],
+      "target_rad": [
+        1.3165013790130615,
+        1.0559179782867432
+      ],
+      "actuator_force_nm": [
+        0.41424727790170124,
+        0.055333802830816126
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 312,
+      "time_s": 7.733333,
+      "q_rad": [
+        1.3060739459986035,
+        1.0545065625784802
+      ],
+      "target_rad": [
+        1.3178164958953857,
+        1.056423544883728
+      ],
+      "actuator_force_nm": [
+        0.467496752281221,
+        0.0758149214898367
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 313,
+      "time_s": 7.766665999999999,
+      "q_rad": [
+        1.306077241204818,
+        1.054509226567851
+      ],
+      "target_rad": [
+        1.3190230131149292,
+        1.056995153427124
+      ],
+      "actuator_force_nm": [
+        0.5167533404186173,
+        0.09887069580712193
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 314,
+      "time_s": 7.799999999999999,
+      "q_rad": [
+        1.3060806510048013,
+        1.0545133104253352
+      ],
+      "target_rad": [
+        1.3199543952941895,
+        1.0579931735992432
+      ],
+      "actuator_force_nm": [
+        0.5525912740875114,
+        0.1366317368733121
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 315,
+      "time_s": 7.833333,
+      "q_rad": [
+        1.3060845465701605,
+        1.05451979298913
+      ],
+      "target_rad": [
+        1.3206119537353516,
+        1.0592340230941772
+      ],
+      "actuator_force_nm": [
+        0.5799129585580545,
+        0.18633635733775122
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 316,
+      "time_s": 7.866666,
+      "q_rad": [
+        1.3061702936822859,
+        1.0552935889429258
+      ],
+      "target_rad": [
+        1.3204072713851929,
+        1.061403751373291
+      ],
+      "actuator_force_nm": [
+        0.5670363394908904,
+        0.19802428453562726
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 317,
+      "time_s": 7.9,
+      "q_rad": [
+        1.3062343504953384,
+        1.0571397903787787
+      ],
+      "target_rad": [
+        1.3194586038589478,
+        1.0641191005706787
+      ],
+      "actuator_force_nm": [
+        0.5296748404321505,
+        0.19783164889471294
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 318,
+      "time_s": 7.933332999999999,
+      "q_rad": [
+        1.3063081433690829,
+        1.0601020233580358
+      ],
+      "target_rad": [
+        1.3171932697296143,
+        1.0680058002471924
+      ],
+      "actuator_force_nm": [
+        0.4371863828320244,
+        0.19889885238268334
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 319,
+      "time_s": 7.966666,
+      "q_rad": [
+        1.306377274118195,
+        1.0641273092555055
+      ],
+      "target_rad": [
+        1.313575029373169,
+        1.0728254318237305
+      ],
+      "actuator_force_nm": [
+        0.28916868456566647,
+        0.19951880733995608
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 320,
+      "time_s": 8.0,
+      "q_rad": [
+        1.3064529179234012,
+        1.0689484033584653
+      ],
+      "target_rad": [
+        1.3083183765411377,
+        1.0788798332214355
+      ],
+      "actuator_force_nm": [
+        0.08526270349211984,
+        0.20069292950280015
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 321,
+      "time_s": 8.033332999999999,
+      "q_rad": [
+        1.3065330441461507,
+        1.0752352786336337
+      ],
+      "target_rad": [
+        1.3011854887008667,
+        1.086105227470398
+      ],
+      "actuator_force_nm": [
+        -0.20440974579447868,
+        0.20160995107640645
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 322,
+      "time_s": 8.066666,
+      "q_rad": [
+        1.30661518724172,
+        1.0827597860686424
+      ],
+      "target_rad": [
+        1.2925384044647217,
+        1.0945589542388916
+      ],
+      "actuator_force_nm": [
+        -0.558064707784304,
+        0.20260760707107295
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 323,
+      "time_s": 8.1,
+      "q_rad": [
+        1.303390129712937,
+        1.0909985689726205
+      ],
+      "target_rad": [
+        1.2820194959640503,
+        1.1042108535766602
+      ],
+      "actuator_force_nm": [
+        -0.6235440072912581,
+        0.20327472437740823
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    },
+    {
+      "source_frame": 324,
+      "time_s": 8.133333,
+      "q_rad": [
+        1.2945919416283094,
+        1.1007061537235376
+      ],
+      "target_rad": [
+        1.2704614400863647,
+        1.1144381761550903
+      ],
+      "actuator_force_nm": [
+        -0.6151799427611522,
+        0.20347561125515767
+      ],
+      "contact_count": 0,
+      "maximum_collision_proxy_overlap_mm": 0.0
+    }
+  ]
+}

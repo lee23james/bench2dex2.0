@@ -1,0 +1,85 @@
+{
+  "source_video": "data/raw/phone_stand_oblique.mov",
+  "frame_count": 410,
+  "fps_nominal": 30,
+  "same_take_as_side_video": false,
+  "comparison": {
+    "advantages": [
+      "Tray front surface and right thumb/palm are more visible than in side view.",
+      "Base front area and left index contact on base remain visible through much of the action."
+    ],
+    "limitations": [
+      "Upper main hinge is mostly behind the tray and should not receive invented visible 2D centre labels.",
+      "Left hand is partly outside the left/bottom frame and many fingers are self-occluded.",
+      "Around frames 165–300, the tray top and parts of the right hand extend beyond the upper image boundary.",
+      "Changing upper-axis angle should be fitted from visible tray corners/neck and known articulation rather than side-view image angles."
+    ]
+  },
+  "approximate_visual_phases": [
+    {
+      "frames": [
+        0,
+        75
+      ],
+      "description": "folded stand, hands absent"
+    },
+    {
+      "frames": [
+        86,
+        135
+      ],
+      "description": "hands approach; left index holds base while right hand grips tray region"
+    },
+    {
+      "frames": [
+        135,
+        180
+      ],
+      "description": "rapid lift of assembly; right hand remains on tray"
+    },
+    {
+      "frames": [
+        180,
+        225
+      ],
+      "description": "brief hold and right-hand grip adjustment"
+    },
+    {
+      "frames": [
+        225,
+        285
+      ],
+      "description": "further tray/arm angle adjustment"
+    },
+    {
+      "frames": [
+        300,
+        335
+      ],
+      "description": "left hand then right hand withdraw"
+    },
+    {
+      "frames": [
+        345,
+        409
+      ],
+      "description": "stand remains visible without hand support"
+    }
+  ],
+  "hook_observation": "Hooks become visible with the tray lifted. No clear separate hook-opening manipulation was identified in inspected frames; do not infer exact hook joint sequence.",
+  "camera_motion": "ORB+RANSAC on upper background shows roughly 0–2 px median displacement and up to ~1.1% local scale deviation from frame 0. This is a diagnostic of image changes, not 6D camera calibration; exact static camera is not established.",
+  "base_motion": "Visible base position is broadly similar; small slip cannot be quantified reliably from these inspected frames because of perspective/camera changes and occlusion.",
+  "key_review_frames": [
+    0,
+    90,
+    120,
+    135,
+    150,
+    180,
+    225,
+    270,
+    300,
+    330,
+    409
+  ]
+}

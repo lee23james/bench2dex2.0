@@ -1,0 +1,775 @@
+{
+  "schema": "bench2dex2.visible_surfaces.v1",
+  "method": "SAM2.1 masks + MoGe2 neighboring pixel triangulation",
+  "coordinates": "OpenCV camera: X right, Y down, Z forward; independent frame cameras",
+  "scale": "learned metric prediction, not physically calibrated",
+  "complete_mano_mesh": false,
+  "hidden_surface_completion": false,
+  "contact_optimization": false,
+  "source_masks": "/home/guagua/bench2dex2/runs/reconstruction_components/segmentation/stride15/masks.npz",
+  "masks_sha256": "774ccaa1c34583275a4c77b7686df6089519a557db9fef9d8b32550e20de5ea6",
+  "source_depth": "/home/guagua/bench2dex2/runs/reconstruction_components/depth",
+  "stride_pixels": 2,
+  "boundary_erosion_pixels": 1,
+  "edge_threshold_m": "max(0.008, 0.025*median triangle camera Z)",
+  "rendering": "EGL pyrender; semantic colors and actual surface geometry; no image generation",
+  "sequence": "Sampled frames held until next sampled timestamp; no interpolated geometry",
+  "frames": [
+    {
+      "frame_index": 0,
+      "timestamp_s": 0.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3306,
+          "faces": 6240,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 15,
+      "timestamp_s": 0.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3296,
+          "faces": 6195,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 30,
+      "timestamp_s": 1.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3306,
+          "faces": 6207,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 45,
+      "timestamp_s": 1.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3300,
+          "faces": 6185,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 60,
+      "timestamp_s": 2.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3296,
+          "faces": 6181,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 75,
+      "timestamp_s": 2.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3290,
+          "faces": 6169,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 90,
+      "timestamp_s": 3.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3299,
+          "faces": 6192,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 105,
+      "timestamp_s": 3.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3293,
+          "faces": 6177,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 120,
+      "timestamp_s": 4.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3294,
+          "faces": 6194,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 135,
+      "timestamp_s": 4.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 205,
+          "faces": 215,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 3282,
+          "faces": 6166,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 150,
+      "timestamp_s": 5.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7975,
+          "faces": 15450,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 696,
+          "faces": 1253,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 165,
+      "timestamp_s": 5.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 8024,
+          "faces": 15436,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3423,
+          "faces": 6456,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 173,
+      "timestamp_s": 5.766667,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7530,
+          "faces": 14427,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3925,
+          "faces": 7363,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 180,
+      "timestamp_s": 6.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6569,
+          "faces": 12662,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 4254,
+          "faces": 7974,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 195,
+      "timestamp_s": 6.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7241,
+          "faces": 14039,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 4456,
+          "faces": 8512,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 210,
+      "timestamp_s": 7.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6946,
+          "faces": 13447,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3932,
+          "faces": 7468,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 787,
+          "faces": 1422,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 225,
+      "timestamp_s": 7.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6756,
+          "faces": 13062,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3916,
+          "faces": 7336,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 843,
+          "faces": 1269,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 240,
+      "timestamp_s": 8.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6567,
+          "faces": 12693,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3584,
+          "faces": 6457,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 799,
+          "faces": 1220,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 255,
+      "timestamp_s": 8.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6735,
+          "faces": 13023,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3934,
+          "faces": 7179,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 782,
+          "faces": 1193,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 270,
+      "timestamp_s": 9.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6956,
+          "faces": 13427,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3949,
+          "faces": 7128,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 1198,
+          "faces": 1919,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 285,
+      "timestamp_s": 9.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6770,
+          "faces": 13062,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3762,
+          "faces": 6886,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 542,
+          "faces": 859,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 300,
+      "timestamp_s": 10.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7264,
+          "faces": 14031,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 4891,
+          "faces": 8975,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 1216,
+          "faces": 1890,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 315,
+      "timestamp_s": 10.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 6912,
+          "faces": 13320,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 4791,
+          "faces": 8859,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 962,
+          "faces": 1481,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 330,
+      "timestamp_s": 11.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7397,
+          "faces": 14294,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 4354,
+          "faces": 7965,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 407,
+          "faces": 613,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 345,
+      "timestamp_s": 11.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7588,
+          "faces": 14704,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3850,
+          "faces": 6938,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 790,
+          "faces": 1183,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 360,
+      "timestamp_s": 12.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7874,
+          "faces": 15244,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3647,
+          "faces": 6523,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 1052,
+          "faces": 1599,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 375,
+      "timestamp_s": 12.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7796,
+          "faces": 15070,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3615,
+          "faces": 6440,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 1400,
+          "faces": 2283,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 390,
+      "timestamp_s": 13.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7479,
+          "faces": 14459,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3556,
+          "faces": 6415,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 1372,
+          "faces": 2235,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 405,
+      "timestamp_s": 13.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 7629,
+          "faces": 14757,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3600,
+          "faces": 6463,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 1402,
+          "faces": 2276,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 420,
+      "timestamp_s": 14.0,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 8121,
+          "faces": 15674,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 4035,
+          "faces": 7371,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 1317,
+          "faces": 2090,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 435,
+      "timestamp_s": 14.5,
+      "parts": [
+        {
+          "name": "left_hand_visible",
+          "vertices": 16526,
+          "faces": 32044,
+          "watertight": false
+        },
+        {
+          "name": "right_hand_visible",
+          "vertices": 3393,
+          "faces": 6293,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 2641,
+          "faces": 4495,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 450,
+      "timestamp_s": 15.0,
+      "parts": [
+        {
+          "name": "right_hand_visible",
+          "vertices": 3661,
+          "faces": 6911,
+          "watertight": false
+        },
+        {
+          "name": "stand_visible",
+          "vertices": 2818,
+          "faces": 4796,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 465,
+      "timestamp_s": 15.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3262,
+          "faces": 5785,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 480,
+      "timestamp_s": 16.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3214,
+          "faces": 5674,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 495,
+      "timestamp_s": 16.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3192,
+          "faces": 5627,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 500,
+      "timestamp_s": 16.666667,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3195,
+          "faces": 5631,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 510,
+      "timestamp_s": 17.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3189,
+          "faces": 5618,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 525,
+      "timestamp_s": 17.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3188,
+          "faces": 5609,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 540,
+      "timestamp_s": 18.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3195,
+          "faces": 5640,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 555,
+      "timestamp_s": 18.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3208,
+          "faces": 5658,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 570,
+      "timestamp_s": 19.0,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3201,
+          "faces": 5653,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 585,
+      "timestamp_s": 19.5,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3180,
+          "faces": 5608,
+          "watertight": false
+        }
+      ]
+    },
+    {
+      "frame_index": 590,
+      "timestamp_s": 19.666667,
+      "parts": [
+        {
+          "name": "stand_visible",
+          "vertices": 3184,
+          "faces": 5614,
+          "watertight": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Visible surface geometry only; holes and open backs are expected.",
+    "Mask errors and monocular depth errors affect the mesh.",
+    "No temporal camera or scale stabilization.",
+    "Touching pixels do not establish physically valid 3D contact."
+  ]
+}

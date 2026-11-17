@@ -1,0 +1,153 @@
+{
+  "status": "completed_and_integrity_validated_not_quality_accepted",
+  "source_frame_range_inclusive": [
+    80,
+    324
+  ],
+  "frame_count": 245,
+  "fps": 30,
+  "tests_passed": 28,
+  "baseline_promoted": false,
+  "SAM3_1_used": false,
+  "SAM3_1_blocker": "official gated weights HTTP401, no local credentials",
+  "generated_parts_integrated_with_hand_optimization": false,
+  "hinge_constraints_recovered": false,
+  "artifacts": {
+    "README.md": {
+      "bytes": 5953,
+      "sha256": "452d7fcaf419f8c3e9eba95fea5cdd02063f774388a864065e8610eac455540a"
+    },
+    "ADAPTIVE_REVISION_REPORT.md": {
+      "bytes": 11542,
+      "sha256": "a0e2ec1e8cd2270d21e744d320be6bc117892a1825d254a65cf24793cb9b11b9"
+    },
+    "IMPLEMENTATION_STATUS.json": {
+      "bytes": 4407,
+      "sha256": "2b01d0ce256d21e162b046d831041c50360ced150a108557aea64a2f4993a48c"
+    },
+    "envs/object_runtime_audit.json": {
+      "bytes": 7074,
+      "sha256": "792ff6d9f465b2adc888bfe51cfe5890923266a315dfa4c8bacae33fd10db86f"
+    },
+    "envs/object_revision_patches.diff": {
+      "bytes": 4059,
+      "sha256": "03a0b6ce9ead86c15adcd66f63da8e1e39c93a71a26ce404559ec34cb624d780"
+    },
+    "envs/object-revision-resolved.txt": {
+      "bytes": 5031,
+      "sha256": "4b55c4795e5651945d5eb6a64fed240fd2acc3c9627243d0a693146dccc80130"
+    },
+    "runs/adaptive_contact_v2_sam3_control/comparison_refined_adaptive/full_comparison.mp4": {
+      "bytes": 4446047,
+      "sha256": "e4f73c50b414282d13121b09461c5b591aa089e643c1a5017b5c8b9075e3fbf9"
+    },
+    "runs/adaptive_contact_v2_sam3_control/comparison_refined_adaptive/validation.json": {
+      "bytes": 3378,
+      "sha256": "24b99031b5dad20f7db9afed5f6c85a8875abecbd293e4349a485b4e18817630"
+    },
+    "runs/adaptive_contact_v2_sam3_control/refined_adaptive/hands.npz": {
+      "bytes": 4905429,
+      "sha256": "c4d0192c24dbbb6601c544dd7bd6b50ffdbb49906679629a8443c1edcc6dcbca"
+    },
+    "runs/adaptive_contact_v2_sam3_control/evaluation/adaptive_validation.json": {
+      "bytes": 11459,
+      "sha256": "b46628f7af16ab796b5d17ac567e1b5ab005a678eb9c8eb6455c2f2b804c8578"
+    },
+    "runs/adaptive_contact_v2_sam3_control/evaluation/summary.json": {
+      "bytes": 3478,
+      "sha256": "3883b52e787eb341dd1c35b0468227bee975e1e8cd0461c5e2c8e7a72a6c66ab"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/comparison/generated_parts_comparison.mp4": {
+      "bytes": 3848433,
+      "sha256": "704107c864aa2bebf27b09d44e3c68a46d48a813c529f3544ea75550851b72ad"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/comparison/report.json": {
+      "bytes": 11440,
+      "sha256": "71b77773029ed6436ec42917845af1aa890b66bf8bc3f5689a0036f5b0c71c2b"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/validation.json": {
+      "bytes": 1615,
+      "sha256": "37ab61df8c8c0164712a513a812c8a41c993c150ed9762f0c08948d1a126ec7a"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/depth_gate_audit.json": {
+      "bytes": 31913,
+      "sha256": "e969a3f7cdaff2fcbfd0e7f343c6617ff145e01ad8895218270704109723f61f"
+    },
+    "runs/adaptive_contact_v2_sam3_control/sam31_access.json": {
+      "bytes": 577,
+      "sha256": "b7292694141f737ba4b5f4649e07139236c26ab043e0a5b5b39668089c305190"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/base/poses.npz": {
+      "bytes": 13041,
+      "sha256": "5a89e5e8b65c5c91df4343e296107f72e91aee8c53f7041d3952589630261418"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/base/per_frame.json": {
+      "bytes": 73994,
+      "sha256": "53f74488fb19dd829b6730211963e12bac1a1aa6b6d16553144979e54c534bee"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/base/report.json": {
+      "bytes": 3739,
+      "sha256": "98e229894af1d8e7ad4ee6ae43b289734292281aa51cb081e3dcf29d37c70b86"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/base/tracking_local.obj": {
+      "bytes": 1459230,
+      "sha256": "f4e9828e61b2822fdb64077fd05a3a9676033ebcdf8cf0b05267e51ad0679eed"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/sam3d/base/report.json": {
+      "bytes": 916,
+      "sha256": "8e8fbedf8c844c3af8b15a988aa6d00682c3391f89d7e85650884a9fb7de4555"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/sam3d/base/tracking_mesh.obj": {
+      "bytes": 1447398,
+      "sha256": "32535d81e32db563c0d50a75d4470d38db4b4b71557ee4a186ead17640526ec0"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/arm/poses.npz": {
+      "bytes": 13157,
+      "sha256": "2bc08c5b7c4c9f66e7a962ba84592a79c02bf983a1eebc02a4f85217eef728aa"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/arm/per_frame.json": {
+      "bytes": 73897,
+      "sha256": "ebd295a716ac1517c0c618a5e6e4a550c61014cb5e57d643ba2aa4ed9424178c"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/arm/report.json": {
+      "bytes": 3736,
+      "sha256": "37200092c2debb3ae87f69dd51bd6555a9532f98379fc471167ba0fbe3c343a2"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/arm/tracking_local.obj": {
+      "bytes": 1464291,
+      "sha256": "2ee3873c790520208bde781554ca008673ef0f02b9405bb712f7a7ed3d061eef"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/sam3d/arm/report.json": {
+      "bytes": 916,
+      "sha256": "ec49d3d341beaec94cd26e609071aa097fe1270bce25547bf3f167840971f882"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/sam3d/arm/tracking_mesh.obj": {
+      "bytes": 1446090,
+      "sha256": "57862cc83f3ce72d8606cedb896065afdb0881b298355fa16458cec144c1c9c3"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/tray/poses.npz": {
+      "bytes": 13152,
+      "sha256": "f128670bab49c65f10d5f2f6c0aaf0e48cad87edb84ed1ba5510c4c3fb306f18"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/tray/per_frame.json": {
+      "bytes": 74048,
+      "sha256": "b5f3812c7dee169843c7531d5a84a0eec8fe3503a3c89cbb49561516b8dd181c"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/tray/report.json": {
+      "bytes": 3737,
+      "sha256": "c75e2a419470f05c0c61f7fbf4aa5dad6f0931fc9f7a9576ac9f74c227ef24a8"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/foundationpose/tray/tracking_local.obj": {
+      "bytes": 1463839,
+      "sha256": "caafe34f70b240ac63b1c63d734de6c348b293bcce945f924586882fcb26adaa"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/sam3d/tray/report.json": {
+      "bytes": 918,
+      "sha256": "3b4876efe0596cca28a0a0f6036689ed7bdc16f6d2587416f1e1b38ab82b79c2"
+    },
+    "runs/adaptive_contact_v2_sam3_control/object_diagnostics/sam3d/tray/tracking_mesh.obj": {
+      "bytes": 1467094,
+      "sha256": "b6902515323f987147302de3affd8861d4695063b246914baff144c535136c9f"
+    }
+  }
+}

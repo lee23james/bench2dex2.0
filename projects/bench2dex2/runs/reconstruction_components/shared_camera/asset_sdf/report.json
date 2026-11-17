@@ -1,0 +1,12 @@
+{
+  "spacing_target_m": 0.002,
+  "positive_inside": true,
+  "excluded_nonvolume_parts": [
+    "tray_5"
+  ],
+  "method": "Maximum of closed-component signed triangle distances, discretized in body-local coordinates; negative outside",
+  "limitations": [
+    "2mm grid can miss thin details; use exact triangle checks after fitting.",
+    "Hooks use nominal zero visual pose."
+  ]
+}

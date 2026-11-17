@@ -1,0 +1,92 @@
+{
+  "artifacts": {
+    "01_oblique_segmentation.mp4": {
+      "frames": 410,
+      "fps": 30.0,
+      "resolution": [
+        1920.0,
+        630.0
+      ],
+      "duration_s": 13.666666666666666,
+      "source": "/home/guagua/bench2dex2/runs/group_meeting_20261112/oblique/segmentation_comparison.mp4",
+      "sha256": "34ace0897ed42cf3f0845cd8571e76d662932d1248e51279aac7db5c368ac7bd"
+    },
+    "02_side_segmentation.mp4": {
+      "frames": 591,
+      "fps": 30.0,
+      "resolution": [
+        1920.0,
+        630.0
+      ],
+      "duration_s": 19.7,
+      "source": "/home/guagua/bench2dex2/runs/group_meeting_20261112/side/segmentation_comparison.mp4",
+      "sha256": "af6d1cd32176376eee154b6152af28c15f5121429441fd42a3ee75dea518a4c0"
+    },
+    "03_oblique_reconstruction.mp4": {
+      "frames": 245,
+      "fps": 30.0,
+      "resolution": [
+        1280.0,
+        844.0
+      ],
+      "duration_s": 8.166666666666666,
+      "source": "/home/guagua/bench2dex2/runs/oblique_reconstruction/final_render/hand_object_meshes.mp4",
+      "sha256": "79744f090ae068e808ed61c3766c0b3fdb12e5543b944fc5736c973d3a79ff53"
+    },
+    "04_side_reconstruction.mp4": {
+      "frames": 301,
+      "fps": 30.0,
+      "resolution": [
+        1280.0,
+        844.0
+      ],
+      "duration_s": 10.033333333333333,
+      "source": "/home/guagua/bench2dex2/runs/reconstruction_components/mano_final/hand_object_meshes.mp4",
+      "sha256": "2c30a4e37b318c72d08e8386ac2810a88fc803e78f48aaa5f11abfa278dc386d"
+    },
+    "oblique_segmentation_overlay.mp4": {
+      "frames": 410,
+      "fps": 30.0,
+      "resolution": [
+        960.0,
+        630.0
+      ],
+      "duration_s": 13.666666666666666,
+      "source": "/home/guagua/bench2dex2/runs/group_meeting_20261112/oblique/segmentation_overlay.mp4",
+      "sha256": "2563b08d1e212320cd97b34b817706083d86c9fd9f316dd0379ed6820f06eee0"
+    },
+    "side_segmentation_overlay.mp4": {
+      "frames": 591,
+      "fps": 30.0,
+      "resolution": [
+        960.0,
+        630.0
+      ],
+      "duration_s": 19.7,
+      "source": "/home/guagua/bench2dex2/runs/group_meeting_20261112/side/segmentation_overlay.mp4",
+      "sha256": "c1211660eaeb85948a988bb1556d9b55c794712c8f7c649f60c0bcdc1f5aff84"
+    },
+    "oblique_model_viewer.html": {
+      "source": "/home/guagua/bench2dex2/runs/oblique_reconstruction/final_render/viewer.html",
+      "sha256": "e4fd282927b814a8cf745912b27002e3c12964bbfea08349a94c7bf86a14f840"
+    },
+    "oblique_frame_270.glb": {
+      "source": "/home/guagua/bench2dex2/runs/oblique_reconstruction/final_render/frame_000270.glb",
+      "sha256": "0f09517369ba38b01fd49a6b14cfd2e81a7ac7637ec89f6a321a251d7131c4bd"
+    },
+    "oblique_reconstruction.jpg": {
+      "source": "/home/guagua/bench2dex2/runs/oblique_reconstruction/final_render/frame_000270_review.jpg",
+      "sha256": "35ba42c72e7e7added1b8d4874ad1c4445e3b9a898c20d651c9241f19a070d82"
+    },
+    "oblique_segmentation.jpg": {
+      "source": "/home/guagua/bench2dex2/runs/group_meeting_20261112/oblique/preview_0270.jpg",
+      "sha256": "f7a4a988936e6219e839322a01611c33a2a72ac6955361d6ebeaeeb163491a33"
+    }
+  },
+  "mask_counts": {
+    "oblique": 410,
+    "side": 591
+  },
+  "masks_mutually_exclusive": true,
+  "tests": "15 passed, 2 subtests passed"
+}

@@ -1,0 +1,15 @@
+{
+  "working_hand_bundle": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/hands.npz",
+  "working_object_bundle": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/object_track.npz",
+  "selection": "Retain current CAD-constrained reconstruction as a working baseline; do not replace it with raw native, rigid-only or ungated pointmap translations.",
+  "basis": [
+    "Current has the strongest visible-mask agreement and closest candidate contacts among the three human-pose variants.",
+    "Rigid-only exactly preserves native fingers but worsens left silhouette and right contact gap.",
+    "Official alignment improves its own target residual but violates base/table and source-feature agreement.",
+    "First custom fitting stage introduces most pose change; this is an intervention location, not ground-truth proof of error."
+  ],
+  "not_accepted_as_ground_truth": true,
+  "frozen_snapshot_replaced": false,
+  "retargeting": "remain_on_hold",
+  "next": "Keep native finger priors; inspect occluded fingers and use bounded/confidence-weighted pose updates rather than locking all fingers or trusting one depth anchor."
+}

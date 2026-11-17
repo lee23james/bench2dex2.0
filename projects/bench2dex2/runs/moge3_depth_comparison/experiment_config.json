@@ -1,0 +1,62 @@
+{
+  "source_frames": [
+    80,
+    324
+  ],
+  "fps": 30,
+  "references": [
+    {
+      "name": "selected_right",
+      "hands": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/hands.npz",
+      "manifest": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/manifest.json",
+      "description": "Latest user-selected WiLoR/Dyn + existing depth-translation frozen hand reference",
+      "hands_sha256": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b"
+    },
+    {
+      "name": "previous_fitted",
+      "hands": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/hands.npz",
+      "manifest": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/manifest.json",
+      "description": "Earlier HaWoR/MANO CAD-constrained fitted reference",
+      "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b"
+    }
+  ],
+  "primary_reference": "selected_right",
+  "object_track": "/home/guagua/bench2dex2/runs/phone_stand_task_v1/snapshot/object_track.npz",
+  "images": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+  "models": {
+    "v1": {
+      "pointmaps": "/home/guagua/bench2dex2/runs/hoi_method_comparison/pointmaps",
+      "num_tokens": 2500
+    },
+    "v2": {
+      "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v2/pointmaps",
+      "num_tokens": 2500
+    },
+    "v3": {
+      "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3/pointmaps",
+      "num_tokens": 2500,
+      "refine_steps": 3
+    },
+    "v3_default": {
+      "pointmaps": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3_default/pointmaps",
+      "num_tokens": 3600,
+      "refine_steps": 3
+    }
+  },
+  "additional_diagnostic": {
+    "v3_step0": "/home/guagua/bench2dex2/runs/moge3_depth_comparison/v3_step0/pointmaps"
+  },
+  "main_camera": "Frozen K for projection/raycast; native model K recorded, not applied to hand/CAD",
+  "primary_interval": [
+    95,
+    309
+  ],
+  "sampling_rays": 2000,
+  "rng": "source_frame*2 + hand_side; same rays on common valid support across models",
+  "candidate_scope": "Only whole-object translation along existing camera translation ray; no angle, shape, scale, hand or camera update",
+  "metric_limits": [
+    "Geometry compatibility with frozen reference, not metric depth ground truth.",
+    "Latest selected hands already used MoGe-v1 depth alignment, which favors v1 compatibility.",
+    "TAPIR points partly participated in CAD fitting; held-out manual points are few."
+  ]
+}

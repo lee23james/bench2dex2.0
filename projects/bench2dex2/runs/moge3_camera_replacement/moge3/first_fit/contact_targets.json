@@ -1,0 +1,45 @@
+{
+  "method": "Deterministic samples of supplied visual asset triangles in object-track camera space",
+  "contact_semantics": "Configured hand/body/frame phases are hypotheses, not observations",
+  "inactive_slots": "Zero placeholders, active=false, empty body_name; not contact evidence",
+  "samples_per_hand_frame": 1536,
+  "seed": 2026,
+  "frames": 245,
+  "scene_config": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/first_fit_scene.json",
+  "scene_config_sha256": "d92ae721d1a64ce3d2e2e76d670f72d4275c72c228cedb66f8141baf58fdd9ba",
+  "resolved_inputs": {
+    "hands": {
+      "path": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/hawor/hand_meshes_camera.npz",
+      "sha256": "5d37ed55598bf18847a99bd835b98caf7ee9bc179da68dc6df3d8d6e0aa527e2"
+    },
+    "object_track": {
+      "path": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/moge3/object_preliminary/object_track.npz",
+      "sha256": "f5d8610278a6a0bd96af3d48da7901d086f63a7beb90d018f08c4f54e76b2ee9"
+    },
+    "design": {
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/design.json",
+      "sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4"
+    },
+    "mechanism": {
+      "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/mechanism.py",
+      "sha256": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336"
+    }
+  },
+  "code": "/home/guagua/bench2dex2/scripts/prepare_mesh_contact_targets.py",
+  "code_sha256": "bc2ea27490526d81f27849b7e9edc3f034d0df95bdeeedc39d188a61f3ca726e",
+  "scene_helper_sha256": "13f4dd2ee072342e0513eeea985030db3ecbd8214db74f0287be15a00f7db823",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ]
+}

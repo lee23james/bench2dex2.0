@@ -1,0 +1,98 @@
+{
+  "frozen_files_verified": 79,
+  "native_mano_roundtrip": {
+    "left": {
+      "original_native_roundtrip_max_coordinate_error_m": 0.0
+    },
+    "right": {
+      "original_native_roundtrip_max_coordinate_error_m": 0.0
+    }
+  },
+  "official_cli_equivalence": {
+    "source_frame": 200,
+    "strict_intrinsics": true,
+    "joint_pose_baked_into_cad": true,
+    "comparisons": {
+      "native_left": {
+        "official_translation_scale": 1.2409234408308691,
+        "adapter_formula_scale": 1.2409234408308694,
+        "abs_difference": 2.220446049250313e-16,
+        "front_surface_rays": 1864
+      },
+      "native_right": {
+        "official_translation_scale": 0.9726377921327118,
+        "adapter_formula_scale": 0.9726377921327117,
+        "abs_difference": 1.1102230246251565e-16,
+        "front_surface_rays": 1285
+      },
+      "current_left": {
+        "official_translation_scale": 0.965810724761432,
+        "adapter_formula_scale": 0.965810724761432,
+        "abs_difference": 0.0,
+        "front_surface_rays": 1969
+      },
+      "current_right": {
+        "official_translation_scale": 0.9928699024561428,
+        "adapter_formula_scale": 0.9928699024561428,
+        "abs_difference": 0.0,
+        "front_surface_rays": 1518
+      }
+    },
+    "passed": true
+  },
+  "locked_finger_rotation_max_abs_diff": {
+    "left": 0.0,
+    "right": 0.0
+  },
+  "videos": {
+    "native_vs_current": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "91e8073218ed68df8cc72fa4ecbe820917e17219b0774d66dedb590de801ea7b"
+    },
+    "stages_overlay": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "ebfa1ed2b6657d08e1d6be1db4d1ff498f4173e7df35b72044e2ffbc049c28e7"
+    },
+    "stages_3d": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "3bdec429d77a8bf1566dd5ca01b12da028c814767069c214a5b9fb8d5defbb6f"
+    },
+    "alignment_overlay": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "651942f5304e90df85837ab3f66b585a7767a8064601c213940b505147dd9776"
+    },
+    "alignment_3d": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "ccbc04e8f040ba41ba5196e870cedad759703ad7b326747edf8f288ce469ccfb"
+    },
+    "rigid_comparison": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "e029bcffe4f72928d8d84a317329bf7c07870a6f448a3c96cba64424fd8dfffb"
+    },
+    "rigid_overlay": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "0c6672782be3f456425bbd8d6d14dc37cb7d523d26b0263edcffe97412adb624"
+    },
+    "rigid_3d": {
+      "frames": 245,
+      "fps": 30.0,
+      "sha256": "e6faefb5101cf1d51ae9c3e5df641e7ca4f2613df8d2022d168b26a9eec16444"
+    }
+  },
+  "source_sha256": {
+    "scripts/compare_hoi_methods.py": "4b672fcb9028ff3e60945ba4b2d0c57d44b5cd076c558ac8b14dbacdfce38bbc",
+    "scripts/hoi_native_shape_ablation.py": "b1d2855d97b3c3d821800559d09618445078ed75c4280cf2df585b178bfcd522",
+    "scripts/hoi_official_pointmaps.py": "b98a0c75c482db501110d417025ccaf87ddbfe44cf99ce0ce16c7d3d891eabe9",
+    "scripts/validate_official_hoi_alignment.py": "ef61e8846834f2b3b1c669b85613f28e7ad4a497e5be675e2e171af3f287ab01",
+    "scripts/summarize_hoi_methods.py": "bf8ce7e8cfeddf3ec7c85328c2f81420b63a96dc0e138c23d7e6469e8f1cd18c",
+    "scripts/refine_hawor_mesh.py": "548ef380128b3bfaf2f4ac190f1f5e59615c676b69a3bd0c6ec4c68c33f7ac4f",
+    "scripts/run_hoi_method_comparison.sh": "53a940bbdfd7b31d9b35fd12e8d8d05d0af6bcc06fc6addeebc5210ea5b45c1d"
+  }
+}

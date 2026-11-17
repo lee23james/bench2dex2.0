@@ -1,0 +1,171 @@
+{
+  "metrics": {
+    "astra": {
+      "silhouette_iou_p10_median": [
+        0.7876347152344536,
+        0.8138896020539153
+      ],
+      "heldout_170_median_p95_px": [
+        6.653339153900992,
+        10.054833460274237
+      ],
+      "left": {
+        "contact_window_tip_mm_p50_p95": [
+          10.797745403270167,
+          13.851349854799684
+        ],
+        "frames_with_edge_crossings": 215,
+        "crossing_edge_count_p50_max": [
+          51.0,
+          63.0
+        ]
+      },
+      "right": {
+        "contact_window_tip_mm_p50_p95": [
+          16.9217961984342,
+          42.7725016565971
+        ],
+        "frames_with_edge_crossings": 116,
+        "crossing_edge_count_p50_max": [
+          0.0,
+          245.0
+        ]
+      }
+    },
+    "visual": {
+      "silhouette_iou_p10_median": [
+        0.6390952215828243,
+        0.8014343282562667
+      ],
+      "heldout_170_median_p95_px": [
+        7.104359905503015,
+        12.211605674205465
+      ],
+      "left": {
+        "contact_window_tip_mm_p50_p95": [
+          3.933904676144794,
+          6.917423561271374
+        ],
+        "frames_with_edge_crossings": 182,
+        "crossing_edge_count_p50_max": [
+          73.0,
+          100.0
+        ]
+      },
+      "right": {
+        "contact_window_tip_mm_p50_p95": [
+          23.668013949338583,
+          38.006830326181294
+        ],
+        "frames_with_edge_crossings": 131,
+        "crossing_edge_count_p50_max": [
+          7.0,
+          293.0
+        ]
+      }
+    },
+    "matched_cad": {
+      "silhouette_iou_p10_median": [
+        0.6939831532517059,
+        0.7259515570934256
+      ],
+      "heldout_170_median_p95_px": [
+        5.761435908212894,
+        15.599198282840113
+      ],
+      "left": {
+        "contact_window_tip_mm_p50_p95": [
+          10.758668990320116,
+          13.770079686229042
+        ],
+        "frames_with_edge_crossings": 216,
+        "crossing_edge_count_p50_max": [
+          59.0,
+          79.0
+        ]
+      },
+      "right": {
+        "contact_window_tip_mm_p50_p95": [
+          23.560376039860692,
+          49.36967125036363
+        ],
+        "frames_with_edge_crossings": 126,
+        "crossing_edge_count_p50_max": [
+          15.0,
+          259.0
+        ]
+      }
+    },
+    "original": {
+      "silhouette_iou_p10_median": [
+        0.7071447114478843,
+        0.7293377599161279
+      ],
+      "heldout_170_median_p95_px": [
+        3.1823607147014004,
+        14.627034675019983
+      ],
+      "left": {
+        "contact_window_tip_mm_p50_p95": [
+          13.2048184667396,
+          16.43365794431086
+        ],
+        "frames_with_edge_crossings": 214,
+        "crossing_edge_count_p50_max": [
+          54.0,
+          80.0
+        ]
+      },
+      "right": {
+        "contact_window_tip_mm_p50_p95": [
+          20.891546615859966,
+          48.47758682916652
+        ],
+        "frames_with_edge_crossings": 130,
+        "crossing_edge_count_p50_max": [
+          19.0,
+          265.0
+        ]
+      }
+    }
+  },
+  "videos": {
+    "astra": {
+      "frames": 245,
+      "fps": 30,
+      "size": [
+        1280,
+        422
+      ],
+      "sha256": "650337574e6814193a6b874c4f738c1bed8743c1362565709ecfa33f20bda240"
+    },
+    "visual": {
+      "frames": 245,
+      "fps": 30,
+      "size": [
+        1280,
+        422
+      ],
+      "sha256": "391891c15b0ea2c539da5cfebdd517e57af0c67887fda4b0dcd7a96a3a01d5ef"
+    }
+  },
+  "inputs": {
+    "/home/guagua/bench2dex2/runs/articulated_temporal_reprocess/hawor/upstream_meshes_camera.npz": "c05e09af36f3bd2267ee671dce331774c76e2f24fb43b9c0035cd480e93ecf26",
+    "/home/guagua/bench2dex2/runs/official_components_reprocess/sam3/masks.npz": "6fa5030579fd53da3212a1755c9eef3f111ad6e2c71ceefe1492c3ce2e5b7fa3",
+    "/home/guagua/bench2dex2/runs/official_components_reprocess/bootstapir/tracks.npz": "33bb8802cdd91b72553eff4e1e46d85c18613e660e8ac336c916f3fc6c98e96b",
+    "/home/guagua/bench2dex2/data/raw/phone_stand_oblique.mov": "86044594d8dc5bc8f5821dacc3c4914cfdae81238775085253b7f1ca5cebb491"
+  },
+  "frozen_refs": {
+    "selected_right": {
+      "files": 79,
+      "hands_sha256": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b",
+      "manifest_sha256": "c76e8d60d857546c72b7d200f71c74f8451d29c77376577ce34d7e3499764607"
+    },
+    "previous_fitted": {
+      "files": 79,
+      "hands_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b",
+      "manifest_sha256": "aa97cfb6d906e3dfdb3a753aadbfe6fc2fb4ad1771a1d8afe623a3e7134b7aa6"
+    }
+  },
+  "baseline_changed": false
+}

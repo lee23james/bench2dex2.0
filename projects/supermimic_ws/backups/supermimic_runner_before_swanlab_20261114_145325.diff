@@ -1,0 +1,70 @@
+diff --git a/src/supermimic/runners/supermimic_runner.py b/src/supermimic/runners/supermimic_runner.py
+index 814b489..2bbcd74 100644
+--- a/src/supermimic/runners/supermimic_runner.py
++++ b/src/supermimic/runners/supermimic_runner.py
+@@ -1,5 +1,6 @@
+ from __future__ import annotations
+ 
++import os
+ import time
+ from concurrent.futures import Future, ThreadPoolExecutor
+ from dataclasses import asdict, dataclass, field
+@@ -10,6 +11,7 @@ from typing import Annotated, Literal
+ import torch
+ import torch.nn as nn
+ import tyro
++import swanlab
+ import wandb
+ from rsl_rl.models import MLPModel
+ from tensordict import TensorDict
+@@ -471,6 +473,16 @@ class BaseRunner[CfgT: BaseRunnerCfg]:
+     }
+ 
+     default_name = f"{self.task_id}{name_suffix}-{log_dir.name}"
++
++    # Record W&B-compatible metrics in local SwanLab.
++    swanlab.sync_wandb(
++      mode="local",
++      wandb_run=False,
++      log_dir=str(
++        Path.home() / "supermimic_ws" / "swanlog" / "supermimic"
++      ),
++    )
++
+     wandb.init(
+       project=self.cfg.wandb_project,
+       name=self.cfg.run_name or default_name,
+@@ -674,7 +686,20 @@ class SuperMimicRunner(BaseRunner[SuperMimicRunnerCfg]):
+     policy_learn_time = 0.0
+     loss_dict: dict[str, torch.Tensor] = {}
+     log_count = 0
+-    uploader = ThreadPoolExecutor(max_workers=1)
++    # Local checkpoints are always saved.
++    # Online W&B artifact upload is optional.
++    upload_artifacts = (
++      os.environ.get("SUPERMIMIC_UPLOAD_WANDB_ARTIFACTS", "0") == "1"
++    )
++
++    uploader = (
++      ThreadPoolExecutor(max_workers=1)
++      if upload_artifacts else None
++    )
++
++    if not upload_artifacts:
++      print("[INFO] W&B artifact upload disabled; local checkpoints enabled.")
++
+     upload: Future | None = None
+ 
+     for step in range(self.cfg.max_iterations):
+@@ -748,7 +773,9 @@ class SuperMimicRunner(BaseRunner[SuperMimicRunnerCfg]):
+             run_name=wandb.run.name,
+             term_widths=self._representation.proprio_term_widths(self._num_actions),
+           )
+-        upload = uploader.submit(log_model_artifact, checkpoint_files)
++        if uploader is not None:
++          upload = uploader.submit(log_model_artifact, checkpoint_files)
+ 
+-    uploader.shutdown()
++    if uploader is not None:
++      uploader.shutdown()
+     self._cleanup()

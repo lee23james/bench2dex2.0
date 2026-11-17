@@ -1,0 +1,42 @@
+{
+  "positive_cached_MoGe_intrinsics": [
+    [
+      0.8351764678955078,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      1.4847581386566162,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "binned_renderer_exact_binary_equivalence": true,
+  "proxy_vs_full_silhouette_iou": 0.9903052064631956,
+  "measurements": [
+    {
+      "name": "naive_full",
+      "faces": 382900,
+      "pixels": 38726,
+      "reference_mask_iou": 0.7037916684181764
+    },
+    {
+      "name": "binned_full",
+      "faces": 382900,
+      "pixels": 38726,
+      "reference_mask_iou": 0.7037916684181764
+    },
+    {
+      "name": "binned_proxy",
+      "faces": 60000,
+      "pixels": 38876,
+      "reference_mask_iou": 0.7058329307483879
+    }
+  ],
+  "scope": "Reference-frame regression for renderer optimization; decimation is a documented rendering approximation."
+}

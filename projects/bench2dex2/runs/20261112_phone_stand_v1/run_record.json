@@ -1,0 +1,56 @@
+{
+  "recorded_at": "2026-11-12T00:21:15.734192+08:00",
+  "run_command": ".venv/bin/python scripts/run_phone_stand.py --output runs/20261112_phone_stand_v1 --reuse-hands outputs/phone_stand_side/hands.npz",
+  "pipeline_exit_code": 0,
+  "hand_inference": "Executed on all 591 source frames in outputs/phone_stand_side, reused with SHA256 provenance verification",
+  "upstream_commit": "824591b808c342b20079c3b4198a8c2bdf88c74e",
+  "versions": {
+    "numpy": "1.26.0",
+    "scipy": "1.15.3",
+    "opencv-contrib-python": "4.11.0.86",
+    "mediapipe": "1.2.2",
+    "av": "18.1.0",
+    "trimesh": "4.5.1",
+    "matplotlib": "3.10.3"
+  },
+  "checks": {
+    "geometry_unit_tests_passed": 7,
+    "hawor_format_synthetic_roundtrip_passed": true,
+    "actual_hawor_inference_executed": false,
+    "h264_decoded_frames": 591,
+    "unknown_hook_nan_preserved": true,
+    "missing_hand_nan_preserved": true,
+    "source_timestamps_monotonic": true,
+    "viewer_browser_time_slider_verified": true
+  },
+  "code_sha256": {
+    "src/bench2dex2/assemble.py": "a31580210b16514527137c24a49c3e719ae7b9c833d1befa437bb417766eb7eb",
+    "src/bench2dex2/viewer.html": "c8a7cd491966bfa7f2953537298d5976e091af57ce56da7912d0ae297d015e2f",
+    "src/bench2dex2/hand_tracking.py": "c587ec26688f8f8a0a8190831be7f9c3e1f363292fa22551380ea60018ab674a",
+    "src/bench2dex2/import_hawor.py": "5c48ccc941649c606afa9593dce089b8f0735e09a982c5c694ac2d037c253ad3",
+    "src/bench2dex2/preview.py": "3f18c7d91dd72277db78ff076289bdca41303c08277957f0d48907a8b5bac8fe",
+    "src/bench2dex2/__init__.py": "b3e99e215bc53209b82340e2115a7a44cb254511c16b9226c981e5a50cc0b692",
+    "src/bench2dex2/object_tracking.py": "3d35de8c3bd1a19824874522f40780d794c0da7fdb02af8ac1754ed0ff6a4dee",
+    "scripts/run_phone_stand.py": "1481e0262c917c8cfb5dcf6d5c6d6bef8c2960b58ad2bb37f4b8098c981ce494",
+    "scripts/check_upstream.py": "c3f0adf9662359a17e125d4385261b87f808a8abec4ca4dda10bc5f91b1bb6bc",
+    "configs/phone_stand_side_annotations.json": "3b1d1e1ab7c4ca0ac1e65b8e5e24bffc133ec23ad255a1e69514002304e8fc99",
+    "tests/test_geometry.py": "b10bafd6e87511edd64c7a751da31a48ecb5c6a63920539b82d08f829daa8f76"
+  },
+  "output_sha256": {
+    "runs/20261112_phone_stand_v1/object_overlay_0500.jpg": "c244a9b8c01790f0fd351c6b2f61960643549b57539b0f9cb3b5055379fbfc03",
+    "runs/20261112_phone_stand_v1/object_overlay_0440.jpg": "dcc8aecc1d78c38d602ca3f5e80012d9dc0b251e97f863d133b634ef4a2e0862",
+    "runs/20261112_phone_stand_v1/object_overlay_0330.jpg": "21c1c91690020fd3818be1ac5e8682d65388c14df3b3a55b779920c7bc87e6a2",
+    "runs/20261112_phone_stand_v1/hoi_reference.json": "08a0a0017af24235cbf03ef401fb137dcf7e80e02f22eeba62aa166c8331efe4",
+    "runs/20261112_phone_stand_v1/object_track.json": "6d54a3dd2a03e8162ea6d6f3f86e6560379cf06fa25d0078e65616d2c1a74d5d",
+    "runs/20261112_phone_stand_v1/object_track.npz": "839aaa87c90062541c20c0e915b53a99ac997fbc37d744f0b8ae08e26bd7923f",
+    "runs/20261112_phone_stand_v1/viewer.html": "46a81d55102a481e274c8248674d07def778323c220b6400b18a8cfb4e468c02",
+    "runs/20261112_phone_stand_v1/object_overlay_0000.jpg": "e82d4bc6bfcb1e98a5e86a0ac1ee090993d7c3a10f3d8c3038f6484daeb76813",
+    "runs/20261112_phone_stand_v1/review.jpg": "55546cc17ca3aef9604daccb5e79380b501cd3a0069b4aaebc82725c978d8abb",
+    "runs/20261112_phone_stand_v1/object_overlay.mp4": "8f4ac79353a503184176cead2668675e7a8b94784a7fd2cebd6d44451078ede0",
+    "runs/20261112_phone_stand_v1/object_overlay_0210.jpg": "dc63dcb33338fddb1531561ffe165d6525860e6dc734eb8aab269f1c7cbcb7c6",
+    "runs/20261112_phone_stand_v1/hoi_reference.npz": "ae61ee1df5b02c9df91d3dd73c46020e7b0064e8835bb3ce13c6bc2f534e9873",
+    "runs/20261112_phone_stand_v1/comparison.mp4": "9d2be6cf9a9cb4f8297f8284830ca745aa2ae11b193c77175ca328b302b840e5",
+    "runs/20261112_phone_stand_v1/object_overlay_0240.jpg": "6d59826c7ac56ae06f49055226ed6375203cdd17ed1d8240a5d72e827e4151d8",
+    "runs/20261112_phone_stand_v1/trajectory_diagnostics.png": "589bc83722f775eb7404afe4a291b1ff38bf08e346677ed50a1a68d6e5b8e921"
+  }
+}

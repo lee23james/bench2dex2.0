@@ -1,0 +1,591 @@
+{
+  "method": "Regularized MANO repair using detector observations and weak contacts.\n\nPreserves raw data and fixed object/camera inputs. Sampled SDF penalties do not\nestablish physical validity. In-frame observations are not visibility labels.\n",
+  "input": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+  "initialize": "/home/guagua/bench2dex2/runs/palm_orientation_repair/root_restored/hand_meshes_camera.npz",
+  "input_sha256": "a72d59c07cc1739e8229c7a40bdecfb17e43e28320b424f3273745b1a9501905",
+  "iterations": 400,
+  "elapsed_s": 12.570780992507935,
+  "seed": 2026,
+  "device": "cuda:0",
+  "contact_weight": 0.3,
+  "collision_weight": 3.0,
+  "left_accel_weight": 10.0,
+  "left_speed_weight": 0.1,
+  "lock_left_root": false,
+  "left_root_max_deg": 20.0,
+  "left_keypoint_weight": 0.25,
+  "left_silhouette_weight": 5.0,
+  "left_masks": "runs/official_components_reprocess/sam3/masks.npz",
+  "collision_margin_m": 0.0005,
+  "collision_field_spacing_xyz_m": {
+    "base": [
+      0.0007499999964521045,
+      0.000747826089548028,
+      0.0007416666669150194
+    ],
+    "arm": [
+      0.0007473684219153305,
+      0.0007482758624286487,
+      0.0007333333538638221
+    ],
+    "tray": [
+      0.0007467948878422762,
+      0.000747826089548028,
+      0.0007399999988575777
+    ],
+    "hook_left": [
+      0.0007439024288479875,
+      0.0007440476231276989,
+      0.0007401960661598281
+    ],
+    "hook_right": [
+      0.0007439024288479875,
+      0.0007440476231276989,
+      0.0007401960661598281
+    ]
+  },
+  "sdf_report": {
+    "spacing_target_m": 0.00075,
+    "padding_m": 0.008,
+    "positive_inside": true,
+    "excluded_nonvolume_parts": [
+      "tray_5"
+    ],
+    "method": "Maximum closed-component signed triangle distances in body-local coordinates; negative outside",
+    "limitations": [
+      "Grid may miss thin details; use exact triangle checks after fitting.",
+      "Unknown hooks use nominal zero for collision geometry."
+    ],
+    "scene_config": "/home/guagua/bench2dex2/configs/phone_stand_oblique_scene.json",
+    "scene_config_sha256": "d71e142340d52f177d9626238b22a89eff53e58ab6cc3bfe06acf1b634496ec7",
+    "resolved_inputs": {
+      "hands": {
+        "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+        "sha256": "a72d59c07cc1739e8229c7a40bdecfb17e43e28320b424f3273745b1a9501905"
+      },
+      "object_track": {
+        "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/object/object_track.npz",
+        "sha256": "860249befd6664e8cdc9a8eff64013d947b166d5a911e7af4ff03baedbe190ba"
+      },
+      "design": {
+        "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/design.json",
+        "sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4"
+      },
+      "mechanism": {
+        "path": "/home/guagua/bench2dex2/assets/phone_stand_v5/mechanism.py",
+        "sha256": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336"
+      }
+    },
+    "code": "/home/guagua/bench2dex2/scripts/prepare_asset_sdf.py",
+    "code_sha256": "fa278c4676f49880ed595db07a352369ecb810793f726de40718d11d31edae6b",
+    "scene_helper_sha256": "6e5a0723fabf10cb0a9a68076e8d09cae3300eb7e2411ffcd1b6e1608c5d4d92",
+    "contact_phases": [
+      {
+        "hand": "left",
+        "body": "base",
+        "start_frame": 85,
+        "end_frame": 309
+      },
+      {
+        "hand": "right",
+        "body": "tray",
+        "start_frame": 95,
+        "end_frame": 309
+      }
+    ]
+  },
+  "raw_parameter_mesh_roundtrip_max_error_m": 5.960464477539063e-08,
+  "frame_count": 245,
+  "source_frame_range": [
+    80,
+    324
+  ],
+  "sampling": "Vertices, unique edge midpoints and face centroids; equal sample weighting",
+  "selection": {
+    "selected_iteration": 389,
+    "eligible_candidates": 241,
+    "rejected_candidates": 0,
+    "objective": "Collision plus table and explicitly configured left temporal regularization; initialization fallback",
+    "guard": "Per hand mean and p95 detector disagreement and active contact-hypothesis distance",
+    "allowed_fractional_increase": 0.15,
+    "reprojection_slack_px": 2.0,
+    "contact_slack_m": 0.002,
+    "baseline": {
+      "left": {
+        "reprojection_px": [
+          83.12931060791016,
+          215.9293212890625
+        ],
+        "contact_hypothesis_mm": [
+          31.466367721557617,
+          72.84707641601562
+        ]
+      },
+      "right": {
+        "reprojection_px": [
+          6.671090602874756,
+          23.218820571899414
+        ],
+        "contact_hypothesis_mm": [
+          5.10404634475708,
+          8.261931419372559
+        ]
+      },
+      "silhouette_loss": 8.85901927947998,
+      "collision_loss": 0.0032984474673867226,
+      "table_loss": 0.0722256749868393,
+      "left_accel_loss": 0.3097732365131378,
+      "left_speed_loss": 0.3235890567302704,
+      "max_margin_violation_mm": 0.8802691102027893
+    },
+    "selected": {
+      "left": {
+        "reprojection_px": [
+          51.72670364379883,
+          136.4090118408203
+        ],
+        "contact_hypothesis_mm": [
+          4.02147102355957,
+          11.021507263183594
+        ]
+      },
+      "right": {
+        "reprojection_px": [
+          6.19441556930542,
+          22.47715187072754
+        ],
+        "contact_hypothesis_mm": [
+          5.515820503234863,
+          8.913594245910645
+        ]
+      },
+      "silhouette_loss": 0.1995818316936493,
+      "collision_loss": 0.014045333489775658,
+      "table_loss": 0.011906438507139683,
+      "left_accel_loss": 0.015201354399323463,
+      "left_speed_loss": 0.12878897786140442,
+      "max_margin_violation_mm": 3.9000792503356934
+    },
+    "final_iterate": {
+      "left": {
+        "reprojection_px": [
+          51.693607330322266,
+          136.30189514160156
+        ],
+        "contact_hypothesis_mm": [
+          4.029967308044434,
+          11.268945693969727
+        ]
+      },
+      "right": {
+        "reprojection_px": [
+          6.188320636749268,
+          22.327774047851562
+        ],
+        "contact_hypothesis_mm": [
+          5.492160320281982,
+          8.889053344726562
+        ]
+      },
+      "silhouette_loss": 0.1992056965827942,
+      "collision_loss": 0.012725481763482094,
+      "table_loss": 0.011703383177518845,
+      "left_accel_loss": 0.016630908474326134,
+      "left_speed_loss": 0.1292063295841217,
+      "max_margin_violation_mm": 3.62738299369812
+    },
+    "statistic_order": [
+      "mean",
+      "p95"
+    ]
+  },
+  "observation_mask": "Finite, in frame, nonambiguous identity, raw valid and detected if available; not visibility ground truth",
+  "observation_used_counts_by_hand": [
+    4830,
+    4979
+  ],
+  "history": [
+    {
+      "iteration": 0,
+      "total": 52.062744140625,
+      "collision_factor": 0.0,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            83.12931060791016,
+            215.9293212890625
+          ],
+          "contact_hypothesis_mm": [
+            31.466367721557617,
+            72.84707641601562
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.671090602874756,
+            23.218820571899414
+          ],
+          "contact_hypothesis_mm": [
+            5.10404634475708,
+            8.261931419372559
+          ]
+        },
+        "silhouette_loss": 8.85901927947998,
+        "collision_loss": 0.0032984474673867226,
+        "table_loss": 0.0722256749868393,
+        "left_accel_loss": 0.3097732365131378,
+        "left_speed_loss": 0.3235890567302704,
+        "max_margin_violation_mm": 0.8802691102027893
+      }
+    },
+    {
+      "iteration": 50,
+      "total": 4.280754089355469,
+      "collision_factor": 0.08333333333333333,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            57.4557991027832,
+            143.3062744140625
+          ],
+          "contact_hypothesis_mm": [
+            6.371397495269775,
+            18.444658279418945
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            5.989559650421143,
+            21.619733810424805
+          ],
+          "contact_hypothesis_mm": [
+            4.7826128005981445,
+            7.869159698486328
+          ]
+        },
+        "silhouette_loss": 0.3219730257987976,
+        "collision_loss": 0.13377617299556732,
+        "table_loss": 0.08128321915864944,
+        "left_accel_loss": 0.022759661078453064,
+        "left_speed_loss": 0.15654189884662628,
+        "max_margin_violation_mm": 5.6364264488220215
+      }
+    },
+    {
+      "iteration": 100,
+      "total": 3.699800968170166,
+      "collision_factor": 0.5,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            55.19620132446289,
+            139.55809020996094
+          ],
+          "contact_hypothesis_mm": [
+            5.029057025909424,
+            15.02297592163086
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.449914455413818,
+            22.27716064453125
+          ],
+          "contact_hypothesis_mm": [
+            5.611462116241455,
+            8.747822761535645
+          ]
+        },
+        "silhouette_loss": 0.24473409354686737,
+        "collision_loss": 0.02986087277531624,
+        "table_loss": 0.023793047294020653,
+        "left_accel_loss": 0.02002781629562378,
+        "left_speed_loss": 0.14203239977359772,
+        "max_margin_violation_mm": 3.8471295833587646
+      }
+    },
+    {
+      "iteration": 150,
+      "total": 3.5405311584472656,
+      "collision_factor": 0.9166666666666666,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            53.944705963134766,
+            137.66664123535156
+          ],
+          "contact_hypothesis_mm": [
+            4.577607154846191,
+            13.16573715209961
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.472776889801025,
+            22.77471160888672
+          ],
+          "contact_hypothesis_mm": [
+            5.701469421386719,
+            8.717440605163574
+          ]
+        },
+        "silhouette_loss": 0.22375082969665527,
+        "collision_loss": 0.018828537315130234,
+        "table_loss": 0.017004957422614098,
+        "left_accel_loss": 0.019044596701860428,
+        "left_speed_loss": 0.13535849750041962,
+        "max_margin_violation_mm": 3.9726858139038086
+      }
+    },
+    {
+      "iteration": 200,
+      "total": 3.4327313899993896,
+      "collision_factor": 1.0,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            53.11261749267578,
+            137.15122985839844
+          ],
+          "contact_hypothesis_mm": [
+            4.328822612762451,
+            12.501581192016602
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.3700408935546875,
+            22.461288452148438
+          ],
+          "contact_hypothesis_mm": [
+            5.689372539520264,
+            8.877628326416016
+          ]
+        },
+        "silhouette_loss": 0.21384529769420624,
+        "collision_loss": 0.015935255214571953,
+        "table_loss": 0.01541942823678255,
+        "left_accel_loss": 0.01775468699634075,
+        "left_speed_loss": 0.13192875683307648,
+        "max_margin_violation_mm": 3.7596120834350586
+      }
+    },
+    {
+      "iteration": 250,
+      "total": 3.378756523132324,
+      "collision_factor": 1.0,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            52.51326370239258,
+            136.99246215820312
+          ],
+          "contact_hypothesis_mm": [
+            4.227217674255371,
+            11.611848831176758
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.244548797607422,
+            22.341552734375
+          ],
+          "contact_hypothesis_mm": [
+            5.611796855926514,
+            8.66427993774414
+          ]
+        },
+        "silhouette_loss": 0.20792803168296814,
+        "collision_loss": 0.015394660644233227,
+        "table_loss": 0.014381400309503078,
+        "left_accel_loss": 0.018670806661248207,
+        "left_speed_loss": 0.13081687688827515,
+        "max_margin_violation_mm": 3.617126226425171
+      }
+    },
+    {
+      "iteration": 300,
+      "total": 3.320246696472168,
+      "collision_factor": 1.0,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            52.12503433227539,
+            137.02732849121094
+          ],
+          "contact_hypothesis_mm": [
+            4.166554927825928,
+            11.638526916503906
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.159555435180664,
+            22.047555923461914
+          ],
+          "contact_hypothesis_mm": [
+            5.524590015411377,
+            8.627327919006348
+          ]
+        },
+        "silhouette_loss": 0.20354051887989044,
+        "collision_loss": 0.013676172122359276,
+        "table_loss": 0.012978036887943745,
+        "left_accel_loss": 0.018216755241155624,
+        "left_speed_loss": 0.1305125206708908,
+        "max_margin_violation_mm": 3.6483397483825684
+      }
+    },
+    {
+      "iteration": 350,
+      "total": 3.287496328353882,
+      "collision_factor": 1.0,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            51.8953857421875,
+            136.7336883544922
+          ],
+          "contact_hypothesis_mm": [
+            4.0964813232421875,
+            11.353103637695312
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.16296911239624,
+            22.419282913208008
+          ],
+          "contact_hypothesis_mm": [
+            5.544776916503906,
+            8.591997146606445
+          ]
+        },
+        "silhouette_loss": 0.2013113647699356,
+        "collision_loss": 0.013592922128736973,
+        "table_loss": 0.012001371011137962,
+        "left_accel_loss": 0.016866987571120262,
+        "left_speed_loss": 0.12949848175048828,
+        "max_margin_violation_mm": 3.7864255905151367
+      }
+    },
+    {
+      "iteration": 400,
+      "total": 3.2669193744659424,
+      "collision_factor": 1.0,
+      "contact_weight": 0.3,
+      "admissible": true,
+      "metrics": {
+        "left": {
+          "reprojection_px": [
+            51.693607330322266,
+            136.30189514160156
+          ],
+          "contact_hypothesis_mm": [
+            4.029967308044434,
+            11.268945693969727
+          ]
+        },
+        "right": {
+          "reprojection_px": [
+            6.188320636749268,
+            22.327774047851562
+          ],
+          "contact_hypothesis_mm": [
+            5.492160320281982,
+            8.889053344726562
+          ]
+        },
+        "silhouette_loss": 0.1992056965827942,
+        "collision_loss": 0.012725481763482094,
+        "table_loss": 0.011703383177518845,
+        "left_accel_loss": 0.016630908474326134,
+        "left_speed_loss": 0.1292063295841217,
+        "max_margin_violation_mm": 3.62738299369812
+      }
+    }
+  ],
+  "limitations": [
+    "No ground truth hand pose or camera calibration; fixed camera/object inputs.",
+    "Optional left root trust region is a raw-network prior, not measured orientation.",
+    "Optional mask fit uses projected surface samples, not exact differentiable rasterization; mask overlap is a fitting metric when enabled.",
+    "Contact phases/fingers are hypotheses. Selection thresholds express a tradeoff, not truth.",
+    "SDF spacing is computed from grid bounds/shape; sdf_report retains generator target spacing.",
+    "Dense samples can still miss intersections, especially geometry absent from a coarse field.",
+    "No exact triangle audit, self-collision, hand-hand collision, forces or physical-validity certification.",
+    "Table is an assumed plane; unknown object hook angles retain supplied nominal geometry."
+  ],
+  "scene_config": "/home/guagua/bench2dex2/configs/phone_stand_oblique_scene.json",
+  "scene_config_sha256": "d71e142340d52f177d9626238b22a89eff53e58ab6cc3bfe06acf1b634496ec7",
+  "resolved_inputs": {
+    "left_masks": {
+      "path": "/home/guagua/bench2dex2/runs/official_components_reprocess/sam3/masks.npz",
+      "sha256": "6fa5030579fd53da3212a1755c9eef3f111ad6e2c71ceefe1492c3ce2e5b7fa3"
+    },
+    "input": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/hawor_raw/hand_meshes_camera.npz",
+      "sha256": "a72d59c07cc1739e8229c7a40bdecfb17e43e28320b424f3273745b1a9501905"
+    },
+    "initialize": {
+      "path": "/home/guagua/bench2dex2/runs/palm_orientation_repair/root_restored/hand_meshes_camera.npz",
+      "sha256": "19f800a292724b894dc073541f101c04db52bd4574434d6e7b5b7ddf3f323933"
+    },
+    "tracker": {
+      "path": "/home/guagua/bench2dex2/outputs/phone_stand_oblique/hands_temporal.npz",
+      "sha256": "0cb1d2bcdd2fe274c99445a3d6c4d6663443b5c74affd8423b7acde9377cf9c5"
+    },
+    "contact_targets": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/contact_targets.npz",
+      "sha256": "370c09525e7477ff88945a896ba3b26f54cb40f11d93d2b57758ad56caff40dd"
+    },
+    "checkpoint": {
+      "path": "/home/guagua/bench2dex2/weights/hawor/hawor.ckpt",
+      "sha256": "4d1cc43853c190d6f2c10d9b6295c73109f0faf9ef41ac817a2b31d94b4823f2"
+    },
+    "contact_report": {
+      "path": "/home/guagua/bench2dex2/runs/oblique_reconstruction/contact_targets.json",
+      "sha256": "895971ef3b7454dd64108de5d0dae1ab2f1fcef21de62f5047ecfe07d0c786f3"
+    },
+    "sdf_report": {
+      "path": "/home/guagua/bench2dex2/runs/api_collision_repair/asset_sdf/report.json",
+      "sha256": "a2b88b39e93d8dab92220cf9202a4ac1d44f24586e23d8deeac45c4f5397a557"
+    },
+    "sdf_transforms": {
+      "path": "/home/guagua/bench2dex2/runs/api_collision_repair/asset_sdf/transforms.npz",
+      "sha256": "0fe5c2d02aabe7ce487287444b4813aca54ebeacaa42d3eb60bbf129cf80c714"
+    }
+  },
+  "code": "/home/guagua/bench2dex2/scripts/refine_hawor_mesh.py",
+  "code_sha256": "6b4748072c135b13d1d75eeb7bcb7e0b1ae045e8af77b16072833f562fb6d8e7",
+  "scene_helper_sha256": "6e5a0723fabf10cb0a9a68076e8d09cae3300eb7e2411ffcd1b6e1608c5d4d92",
+  "contact_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 85,
+      "end_frame": 309
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 95,
+      "end_frame": 309
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "method": "Regularized MANO pose/translation fitting to tracked 2D keypoints, shared hand shape, temporal acceleration and weak phase-based contact hypotheses",
+  "input": "/home/guagua/bench2dex2/runs/hawor_dense150_450/hand_meshes_camera.npz",
+  "input_sha256": "30200a87d18d805522beb9ef2c63c6dbec1fe881820edbbe6631919a810982e5",
+  "contact_weight": 0.06,
+  "collision_weight": 0.6,
+  "collision_field_resolution_m": 0.002,
+  "iterations": 250,
+  "elapsed_s": 3.909120798110962,
+  "raw_parameter_mesh_roundtrip_max_error_m": 1.1920928955078125e-07,
+  "shape_consistency_max_geometry_change_m_before_optimization": 0.15145215392112732,
+  "metrics": {
+    "left": {
+      "median_keypoint_disagreement_px_before": 32.752685546875,
+      "median_keypoint_disagreement_px_after": 3.6601476669311523,
+      "translation_delta_mm_median": 40.029752999544144,
+      "translation_delta_mm_max": 148.2754647731781,
+      "finger_delta_rotation_deg_p95": 62.011956150065515
+    },
+    "right": {
+      "median_keypoint_disagreement_px_before": 19.78022003173828,
+      "median_keypoint_disagreement_px_after": 2.9948861598968506,
+      "translation_delta_mm_median": 44.23516243696213,
+      "translation_delta_mm_max": 101.40752792358398,
+      "finger_delta_rotation_deg_p95": 41.42134856680138
+    }
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "total": 2.2110061645507812,
+      "reprojection_loss": 0.4456557035446167,
+      "contact_loss": 0.3675660490989685,
+      "contact_weight": 0.06,
+      "collision_loss": 0.6559710502624512,
+      "table_loss": 0.6216873526573181
+    },
+    {
+      "iteration": 50,
+      "total": 0.9427511692047119,
+      "reprojection_loss": 0.5393563508987427,
+      "contact_loss": 0.4915349781513214,
+      "contact_weight": 0.06,
+      "collision_loss": 0.30941253900527954,
+      "table_loss": 0.031761638820171356
+    },
+    {
+      "iteration": 100,
+      "total": 0.8533275127410889,
+      "reprojection_loss": 0.5060002207756042,
+      "contact_loss": 0.46725818514823914,
+      "contact_weight": 0.06,
+      "collision_loss": 0.25363799929618835,
+      "table_loss": 0.02011316828429699
+    },
+    {
+      "iteration": 150,
+      "total": 0.8227097392082214,
+      "reprojection_loss": 0.48817068338394165,
+      "contact_loss": 0.451968252658844,
+      "contact_weight": 0.06,
+      "collision_loss": 0.23976321518421173,
+      "table_loss": 0.01605580933392048
+    },
+    {
+      "iteration": 200,
+      "total": 0.8055622577667236,
+      "reprojection_loss": 0.4750595688819885,
+      "contact_loss": 0.4464966356754303,
+      "contact_weight": 0.06,
+      "collision_loss": 0.2326519936323166,
+      "table_loss": 0.014548791572451591
+    },
+    {
+      "iteration": 249,
+      "total": 0.7908048033714294,
+      "reprojection_loss": 0.46174323558807373,
+      "contact_loss": 0.4412735402584076,
+      "contact_weight": 0.06,
+      "collision_loss": 0.22823107242584229,
+      "table_loss": 0.013790966011583805
+    }
+  ],
+  "limitations": [
+    "2D landmarks are detector estimates, not manual ground truth.",
+    "Contact phases and contacted fingers are assumptions; nearest sampled asset points only.",
+    "Collision uses a coarse 2mm field and assumed table plane; exact penetration must be checked separately. No force/dynamics verification.",
+    "Absolute scale, hidden finger poses and camera calibration remain uncertain.",
+    "This is a local adaptation inspired by multi-cue reconstruction, not a full Do As I Do reproduction."
+  ]
+}

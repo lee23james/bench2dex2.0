@@ -1,0 +1,54 @@
+{
+  "requested_model": "gpt-6-astra",
+  "returned_model": "gpt-6-astra",
+  "response_id": "resp_0258d2b89f55f3f3016af32107d02487d0984517dd7a9ba75b",
+  "provider": "https://backend.intelalloc.com/v1",
+  "source_images": [
+    "reference/source_photos/upper_hinge_closeup.jpg",
+    "reference/source_photos/lower_hinge_closeup.jpg",
+    "reference/source_photos/rear_view.jpg",
+    "reference/source_photos/front_view.jpg",
+    "reference/source_photos/side_view.jpg",
+    "reference/source_photos/folded_view.jpg"
+  ],
+  "source_photo_sha256": {
+    "upper_hinge_closeup.jpg": "a761d74d2f2fe792c96da2203cadc19499900f5f2dd6d25d0b2876af09505210",
+    "lower_hinge_closeup.jpg": "67307c22a8a27c719ad4b0e1c60b7e56de633413ea1fc95e5a306549e5ac3cca",
+    "rear_view.jpg": "9bc6a8b2e9f9ac9ef716b3fa9f11a96de9bcba8711280a3e03f89515042c3b0f",
+    "front_view.jpg": "73b2a0ccd7711a02a9528e06699f82c010c0d23601783e61796e64f7347ab586",
+    "side_view.jpg": "f5f05670dbe1321c4cd64e9811bfd08e60aad9686d017a7ee620eef75bdd763e",
+    "folded_view.jpg": "9dec8401e6d4498bf9f859e568c32b509f22e463b198681e5119698e13136c7e"
+  },
+  "previous_preview_sha256": "17f3bdb2d6bbd034ff13a765131e6d8503c1e43aa6e376d4c12727da073c74f5",
+  "usage": {
+    "input_tokens": 18417,
+    "input_tokens_details": {
+      "cached_tokens": 2659,
+      "cache_write_tokens": 0
+    },
+    "output_tokens": 4957,
+    "output_tokens_details": {
+      "reasoning_tokens": 628
+    },
+    "total_tokens": 23374
+  },
+  "workflow": "Six-photo Astra appearance correction, then local deterministic geometry export",
+  "physical_validation": {
+    "mujoco": "3.3.7; 3 poses x 1.2 s; max joint drift 0.012802 deg; both torque tests moved; 87 path samples without contact penetrations over 0.5 mm under default parent-child exclusion",
+    "isaac": "Sim 5.1 / Lab 2.3.2 PhysX; 3 poses x 1.2 s; max joint drift 0.621493 deg",
+    "robot_contact_execution": "not tested",
+    "real_folded_pose_reconstruction": "unresolved; fixed 190 mm extension and inherited stacking convention"
+  },
+  "artifact_sha256": {
+    "design.json": "57485217744cbca2ff7ebf70af60ef7ecaae0c93df01e488709093a0e7edc518",
+    "build_asset.py": "0e6cd8cf912ac6c78a8a0fa9da7681cd8599679b4ab4fd4df35a4f9f62b050a5",
+    "shape_geometry.py": "cf3e2b818ad0ea8209b95563d166d0da0a1de25128ea6f6aa84293a57dd195b0",
+    "generated/phone_stand_open.usda": "f02a049fc1f286c58e5a716af792ccb28767d16576ee5aa8b89466b32c611e02",
+    "generated/phone_stand_folded.usda": "13851428dfa1f18579d71a836db9e81cdbf56d94fe33603bd68efc1ddbede89f",
+    "generated/phone_stand.xml": "41dbe346d92b0db1717c8f66503b8172fec0dfcc35f64d0bd9fb16f12669b137",
+    "generated/physics_report.json": "b82c5284cc7d15af0c8c24b419f3790842ac7ce85e42b0f340722d570a0ea6a3",
+    "generated/isaac_report.json": "25b2c6b3002f4ca53448bb5b6dbd170c90788ee22360adeabc08420e3fb15f5d",
+    "generated/geometry_report.json": "0074051a17ea2d11a7355c96d4c32a75b399b5bf3e057dca8c7c9a8167725d42"
+  },
+  "implementation_notes": "Local builder implements estimated shape corrections with simplified collision compounds; see geometry_report.json for remaining approximations. No additional Astra review of v2 previews was performed."
+}

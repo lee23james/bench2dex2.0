@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-11-11T19:26:13.400663+00:00",
+  "method": "Local pretrained mesh inference and regularized reconstruction",
+  "frame_count": 301,
+  "source_frame_range": [
+    150,
+    450
+  ],
+  "source_time_range_s": [
+    5.0,
+    15.0
+  ],
+  "video_decoded_frames": {
+    "hand_object_meshes.mp4": 301
+  },
+  "glb_triangles": 12628,
+  "finite_positive_depth": true,
+  "source_pts_faces_intrinsics_preserved": true,
+  "tests": "11 passed, 2 subtests passed",
+  "initialization": "mano_collision_data/hand_meshes_camera.npz; exact frozen initialization hashed below",
+  "final_command": ".venv-hawor/bin/python scripts/refine_hawor_mesh.py --initialize runs/reconstruction_components/mano_collision_data/hand_meshes_camera.npz --output runs/reconstruction_components/mano_final_data --iterations 250 --collision-weight 2",
+  "external_inference_api_used": false,
+  "full_official_do_as_i_do_reproduction": false,
+  "accepted_for_retargeting": false,
+  "physics_validated": false,
+  "robot_executable": false,
+  "sha256": {
+    "runs/reconstruction_components/mano_final_data/hand_meshes_camera.npz": "86a517da76f22648cbc41026e0ae90d2c0d34dab109c407659ce47502562328c",
+    "runs/reconstruction_components/mano_final_data/refinement_report.json": "f1da2f94580507ae20adfca5df1d56135f4f4d0d3e78d7ee346c49f42a96bf80",
+    "runs/reconstruction_components/mano_final_data/alignment_validation.json": "4d7df12ff28a9c48cf1b804b46dfb274145e5fa24819ea0c850c0cab6e7dd9fc",
+    "runs/reconstruction_components/mano_final/hand_object_meshes.mp4": "2c30a4e37b318c72d08e8386ac2810a88fc803e78f48aaa5f11abfa278dc386d",
+    "runs/reconstruction_components/mano_final/viewer.html": "af45c79eb7d62aa31d8253ffc6d0657fe89dd73fb83a95be98c53de22c8dd8fa",
+    "runs/reconstruction_components/mano_final/frame_000330.glb": "1f7b3eded823607b45ec9bc3695abe70c3b6358aba58d8c5f19624b27638d980",
+    "runs/reconstruction_components/mano_collision_data/hand_meshes_camera.npz": "eaf1d11731661b121da844ef8bd723020c8f320bc132590383db21e85bf8a5bd",
+    "runs/hawor_dense150_450/hand_meshes_camera.npz": "30200a87d18d805522beb9ef2c63c6dbec1fe881820edbbe6631919a810982e5",
+    "runs/reconstruction_components/shared_camera/object_track.npz": "ae75ea87fc5fec50a11d5f3447991ad5f660e2b215f96ba2414f3b96967e13e1",
+    "runs/reconstruction_components/shared_camera/contact_targets.npz": "e0fa28714bd2499f4612203069579a7d6aacd053ece0aadabb45b970d7c1346d",
+    "runs/reconstruction_components/shared_camera/asset_sdf/tray.npz": "19ba214dc626b66ee48bd3b158a45404110e67ac4ead9f752c1113bb85adf7dc",
+    "runs/reconstruction_components/shared_camera/asset_sdf/base.npz": "e440969996bd8bb4f85d6a2f40146b9cb9a48b73bc0b9f10b38d1032335bf8d8",
+    "runs/reconstruction_components/shared_camera/asset_sdf/arm.npz": "02a3fba2ab6bbe539e2aff46c26f612e5d6cd09c177292ec077fcc8079110e74",
+    "runs/reconstruction_components/shared_camera/asset_sdf/hook_right.npz": "e1759bcfe4d69bbe7e4d631fb53ca83d54fcc8496ceffab4cba99baf924e9acb",
+    "runs/reconstruction_components/shared_camera/asset_sdf/transforms.npz": "683bd6bead06e5a462641607d8d5e330b29316c0e35f4d4069f7d29fbf824dee",
+    "runs/reconstruction_components/shared_camera/asset_sdf/hook_left.npz": "3d9583c3a02f6ee76b035aa7451a02148b436052e666a992de01eb640d8567d6",
+    "scripts/infer_hawor_mesh.py": "1a26a3c25e1865f3070a14f7fbfd053ab3cbb26d1bd5047887219764330e9d83",
+    "scripts/refit_object_camera.py": "134547add9028036046f215768b7fac7692703780fe783752861ce612f30aa11",
+    "scripts/refine_hawor_mesh.py": "108fad2b9cf2169530ab2647cc022d158ae19f8a7709e436318f663c3c80cae1",
+    "scripts/render_hand_object_meshes.py": "3d80c741e23cedfd373bb53d3ec27867019ef099719dddfbc4ed7748b39eb971",
+    "scripts/check_hand_object_alignment.py": "fd23f6a32cd0d5bde76626ac9988621d18e787bcd29f1ddb76688007b91d2a08",
+    "scripts/prepare_asset_sdf.py": "c2f662622e7756a62e072b9148ac651e552213442e83f008ee75d63daeab97e4",
+    "src/bench2dex2/surface_reconstruction.py": "b1034211bc8f83e43b12f3555f67ef069c52185bb71b02acec312e26467966f9",
+    "src/bench2dex2/surface_viewer.html": "4c0d2e85ea72bea126cf23ce2cb5b6427415cec2492c2518957f4600e22020a0"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "method": "new PnP + multistart bounded two-axis nonlinear fit + PCHIP",
+  "source_2d_annotations": "/home/guagua/bench2dex2/configs/phone_stand_oblique_annotations.json",
+  "annotation_sha256": "3e46de858894b113b418f6d44837e58ea271225848f22698baed364b6d57f669",
+  "old_object_track_loaded": false,
+  "old_hand_loaded": false,
+  "base_pose_camera": [
+    [
+      0.6508853851370027,
+      0.7552489405334826,
+      0.07711843643453814,
+      -0.04983612207256644
+    ],
+    [
+      0.21077452695582022,
+      -0.08218617298389855,
+      -0.9740736788132667,
+      0.05220670197395395
+    ],
+    [
+      -0.7293300447682147,
+      0.6502649235452522,
+      -0.21268101703039027,
+      0.334361598330823
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "base_corner_error_px": [
+    5.3065680070303385,
+    3.3207309902637028,
+    4.706409929947596,
+    7.072246442884694
+  ],
+  "heldout_source_frames": [
+    185,
+    270
+  ],
+  "fitted_keyframes": [
+    {
+      "source_frame_idx": 0,
+      "q_rad": [
+        0.039948669976692615,
+        1.1277168719421754e-19
+      ],
+      "median_residual_px": 9.707098058727507,
+      "observation_count": 2,
+      "underconstrained": true
+    },
+    {
+      "source_frame_idx": 65,
+      "q_rad": [
+        0.039948669976692615,
+        1.1277168719421754e-19
+      ],
+      "median_residual_px": 9.707098058727507,
+      "observation_count": 2,
+      "underconstrained": true
+    },
+    {
+      "source_frame_idx": 145,
+      "q_rad": [
+        0.8532045926001173,
+        0.06956714866610732
+      ],
+      "median_residual_px": 10.339364700481193,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 150,
+      "q_rad": [
+        1.2368998848722363,
+        0.1628516482341741
+      ],
+      "median_residual_px": 13.82064531791627,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 160,
+      "q_rad": [
+        1.548106754693219,
+        0.2575955965113512
+      ],
+      "median_residual_px": 10.290025266732417,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 200,
+      "q_rad": [
+        1.564153259884043,
+        0.3191886759418159
+      ],
+      "median_residual_px": 12.555790716491336,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 220,
+      "q_rad": [
+        1.5057560963753662,
+        0.31523492732743424
+      ],
+      "median_residual_px": 11.713787399726025,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 240,
+      "q_rad": [
+        1.3355675748707474,
+        0.9211353958379902
+      ],
+      "median_residual_px": 9.08857324056339,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 300,
+      "q_rad": [
+        1.2726646975998777,
+        1.2040630414918105
+      ],
+      "median_residual_px": 9.547098164467174,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 315,
+      "q_rad": [
+        1.280708480314521,
+        1.1871865949614453
+      ],
+      "median_residual_px": 9.576020314690464,
+      "observation_count": 5,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 360,
+      "q_rad": [
+        1.2905481101126404,
+        1.1549893418474741
+      ],
+      "median_residual_px": 12.492089635845883,
+      "observation_count": 6,
+      "underconstrained": false
+    },
+    {
+      "source_frame_idx": 409,
+      "q_rad": [
+        1.2905481101126404,
+        1.1549893418474741
+      ],
+      "median_residual_px": 12.492089635845883,
+      "observation_count": 6,
+      "underconstrained": false
+    }
+  ],
+  "folded_visual_prior_enabled": true,
+  "limitations": [
+    "Static base initialization; base sliding is not yet fitted.",
+    "Between sparse observations main-axis motion is interpolated, not a fresh dense measurement.",
+    "Unknown hooks drawn at nominal zero, never marked observed.",
+    "Known CAD geometry, not SAM3D generated geometry."
+  ]
+}

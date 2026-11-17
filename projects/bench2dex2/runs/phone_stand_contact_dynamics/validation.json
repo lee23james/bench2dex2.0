@@ -1,0 +1,35 @@
+{
+  "videos": {
+    "v2_fixed_hybrid_slow": {
+      "decoded_frames": 245,
+      "fps": 15.0,
+      "expected_frames": 245
+    },
+    "v2_fixed_upper_s7": {
+      "decoded_frames": 125,
+      "fps": 30.0,
+      "expected_frames": 125
+    },
+    "v2_free_hybrid_slow": {
+      "decoded_frames": 245,
+      "fps": 15.0,
+      "expected_frames": 245
+    }
+  },
+  "ast_parse": "passed",
+  "contact_tests": 5,
+  "vision_pytest": "22 passed, 1 skipped (contact env), 2 subtests passed",
+  "frozen_manifest": "all79 verified in summary",
+  "causal_ablation": {
+    "identical_control_replay_qpos_max_abs_diff": 0.0,
+    "object_final_collision_on_deg": [
+      74.65279967921138,
+      59.46637479237065
+    ],
+    "object_final_collision_off_deg": [
+      -1.0358183050815084e-05,
+      0.025472635796488542
+    ],
+    "same_ctrl_arrays": true
+  }
+}

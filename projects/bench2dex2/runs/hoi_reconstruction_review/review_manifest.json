@@ -1,0 +1,28 @@
+{
+  "status": "human_hoi_review_requested_before_further_retargeting",
+  "frames": 245,
+  "source_frame_range": [
+    80,
+    324
+  ],
+  "fps": 30.0,
+  "duration_s": 8.166666666666666,
+  "pose_optimization_run": false,
+  "new_reconstruction_inference_run": false,
+  "robot_retargeting_run": false,
+  "hand_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b",
+  "object_sha256": "05766bf27e4f7bc60ed50f78f47e504aed0eabe59b5e0fc1c0e1eac311bbd7fc",
+  "render_report": "/home/guagua/bench2dex2/runs/hoi_reconstruction_review/four_panel/report.json",
+  "code_sha256": "14329dd8e60502e908ab0a4953109bcbb788565972bbe39cbf058580bc5bdc61",
+  "changes": "New triangle-mesh render, concise review titles and panel exports; input poses unchanged.",
+  "limits": [
+    "Occluded fingers are model-inferred.",
+    "Existing CAD base is fixed, hooks nominal zero.",
+    "Low sampled penetration does not prove pose accuracy or measured contact."
+  ],
+  "review_notes": [
+    "Frame122: left palm contour is approximate; inspect source overlay rather than smoothness alone.",
+    "Frame150: inspect right thumb/index grasp and left index/base alignment during lower-hinge opening.",
+    "Frame300: visible contact/occluded fingers remain inferred; do not treat mesh proximity as contact truth."
+  ]
+}

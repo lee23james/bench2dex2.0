@@ -1,0 +1,72 @@
+{
+  "requested": "M0/M1 keyframe pilot",
+  "run": "pilot_v1",
+  "variant": "trusted",
+  "stages": {
+    "trusted_placement": {
+      "returncode": 0,
+      "seconds": 25.900772688997677,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/trusted_placement.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/place_hands_trusted.py",
+        "--run",
+        "pilot_v1"
+      ]
+    },
+    "refinement": {
+      "returncode": 0,
+      "seconds": 12.564726702999906,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/refinement.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/refine_pilot.py",
+        "--run",
+        "pilot_v1",
+        "--initial",
+        "trusted"
+      ]
+    },
+    "comparison": {
+      "returncode": 0,
+      "seconds": 4.712729063990992,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/comparison.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/compare_pilot.py",
+        "--run",
+        "pilot_v1",
+        "--stage",
+        "refined_trusted"
+      ]
+    },
+    "evaluation": {
+      "returncode": 0,
+      "seconds": 34.23585126901162,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/evaluation.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/evaluate_pilot.py",
+        "--run",
+        "pilot_v1"
+      ]
+    },
+    "audit": {
+      "returncode": 0,
+      "seconds": 0.39525311200122815,
+      "log": "/home/guagua/omnihoi-recon/runs/pilot_v1/logs/audit.log",
+      "command": [
+        "/home/guagua/omnihoi-recon/.venv-refine/bin/python",
+        "-u",
+        "/home/guagua/omnihoi-recon/scripts/audit_scene.py",
+        "--run",
+        "pilot_v1"
+      ]
+    }
+  },
+  "complete": true
+}

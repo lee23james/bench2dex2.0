@@ -1,0 +1,20 @@
+{
+  "method": "actual newly executed SAM3D with external MoGe-3 pointmap",
+  "source_frame_idx": 322,
+  "part": "base",
+  "seed": 7,
+  "seconds": 21.1828453540802,
+  "rgb_sha256": "cbd1885e5f1cb9e84c745953f30a77af5437f8a3967df5a6ccbb6faa0f1068d8",
+  "pointmap_sha256": "8723d5bd940b5c3777078f0c21defe165cb4878fa4127ae6445dc18b1275459d",
+  "mask": "CAD-assisted rigid-part mask intersected with old SAM3",
+  "depth": "cached new-project MoGe-3, table-aligned and known-asset gauge; pinhole xyz regenerated from aligned z",
+  "mesh_vertices": 210046,
+  "mesh_faces": 420100,
+  "tracking_faces": 40000,
+  "scope": "rigid diagnostic, NOT recovered articulated whole object",
+  "checkpoint_root": "/home/guagua/adadex-hoi/third_party/sam-3d-objects/checkpoints/hf",
+  "SAM3_1_used": false,
+  "postprocess": false,
+  "texture_baking": false,
+  "checkpoint_revision_reference": "2e73555018d2741ccd486e56c24fac41155a1dc6"
+}

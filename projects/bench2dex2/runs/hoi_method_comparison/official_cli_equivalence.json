@@ -1,0 +1,32 @@
+{
+  "source_frame": 200,
+  "strict_intrinsics": true,
+  "joint_pose_baked_into_cad": true,
+  "comparisons": {
+    "native_left": {
+      "official_translation_scale": 1.2409234408308691,
+      "adapter_formula_scale": 1.2409234408308694,
+      "abs_difference": 2.220446049250313e-16,
+      "front_surface_rays": 1864
+    },
+    "native_right": {
+      "official_translation_scale": 0.9726377921327118,
+      "adapter_formula_scale": 0.9726377921327117,
+      "abs_difference": 1.1102230246251565e-16,
+      "front_surface_rays": 1285
+    },
+    "current_left": {
+      "official_translation_scale": 0.965810724761432,
+      "adapter_formula_scale": 0.965810724761432,
+      "abs_difference": 0.0,
+      "front_surface_rays": 1969
+    },
+    "current_right": {
+      "official_translation_scale": 0.9928699024561428,
+      "adapter_formula_scale": 0.9928699024561428,
+      "abs_difference": 0.0,
+      "front_surface_rays": 1518
+    }
+  },
+  "passed": true
+}

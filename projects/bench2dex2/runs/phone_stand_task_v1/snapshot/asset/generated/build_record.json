@@ -1,0 +1,17 @@
+{
+  "asset_id": "white_dual_hinge_stand_001",
+  "revision": "v5",
+  "started_at_utc": "2026-11-10T16:41:01.604230+00:00",
+  "finished_at_utc": "2026-11-10T16:41:02.054443+00:00",
+  "build_elapsed_seconds": 0.45022344199969666,
+  "design_sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4",
+  "script_sha256": {
+    "build_asset.py": "9d8c9ae83d96d65dea0d7247dad124003e1a5c0151bbba3b1a8320aa9c63e663",
+    "shape_geometry.py": "6bd701ca09ec600334dafa1701547513ad0d29106855c13d9c13a15a856f3f79",
+    "mechanism.py": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336"
+  },
+  "rigid_bodies": 5,
+  "passive_joints": 4,
+  "default_pose": "folded",
+  "base": "free"
+}

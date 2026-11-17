@@ -1,0 +1,27 @@
+{
+  "checkpoint_sha256": "3e97aafc7dd08d883a4cc5a027df61fdb6fda6136dbd1319405413862ada6bb2",
+  "detector_sha256": "5ef3df44e42d2db52d4ffe91f83a22ce9925e2acc9abebf453f2c5d22e380033",
+  "fresh_inference": true,
+  "old_hand_pose_loaded": false,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "seconds": 16.34308923401113,
+  "K_px": [
+    [
+      753.0845260620117,
+      0.0,
+      479.5
+    ],
+    [
+      0.0,
+      753.0845260620117,
+      269.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "left_convention": "canonical-right MANO parameters; mirror final vertices/joints in x before translation"
+}

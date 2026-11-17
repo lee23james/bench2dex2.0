@@ -1,0 +1,50 @@
+{
+  "objects": [
+    {
+      "frame_index": 200,
+      "local_to_scene": {
+        "translation_camera_frame": [
+          -0.04867611163392819,
+          0.04701400144424196,
+          0.3110271643968476
+        ],
+        "quat_wxyz_camera_frame": [
+          0.5910488051364928,
+          0.689080888026548,
+          0.3507302085531594,
+          -0.22981984359825322
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "translation_scale_optimized": 0.965810724761432
+      }
+    }
+  ],
+  "translation_scale_optimization": {
+    "method": "hand_anchored_pointmap",
+    "mesh_scale_original": 1.0,
+    "mesh_scale": 1.0,
+    "ref_frame": null,
+    "ref_frame_k": null,
+    "mask_name": "stand",
+    "anchor_hand": "left",
+    "per_frame": [
+      {
+        "frame_idx": 200,
+        "translation_scale": 0.965810724761432,
+        "pointmap_scale": 0.21391508138073387,
+        "error_before": 0.04029080630155655,
+        "error_after": 0.03868313701924378,
+        "obj_target": [
+          -0.012855029664579715,
+          -0.0022919798934716434,
+          0.2634705723304665
+        ],
+        "mask_pixels": 64118
+      }
+    ]
+  }
+}

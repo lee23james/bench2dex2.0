@@ -1,0 +1,545 @@
+{
+  "schema_version": "bench2dex2.upstream-preflight.v1",
+  "checked_at": "2026-11-12T00:17:53+08:00",
+  "checked_date": "2026-11-12",
+  "timezone": "Asia/Shanghai",
+  "project_root": "/home/guagua/bench2dex2",
+  "scope": "Offline file/Git/interpreter discovery; writes only this report; no tokens or credential stores read.",
+  "status": "blocked",
+  "official_reconstruction_inference_verified": false,
+  "upstream": {
+    "path": "/home/guagua/bench2dex2/third_party/do-as-i-do",
+    "source_url": "https://github.com/malik-group/do-as-i-do",
+    "head_probe": {
+      "command": [
+        "git",
+        "-C",
+        "/home/guagua/bench2dex2/third_party/do-as-i-do",
+        "rev-parse",
+        "--verify",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "824591b808c342b20079c3b4198a8c2bdf88c74e",
+      "stderr": ""
+    },
+    "head": "824591b808c342b20079c3b4198a8c2bdf88c74e",
+    "status": "checkout_present_not_runtime_verified",
+    "tracked_changes": {
+      "command": [
+        "git",
+        "-C",
+        "/home/guagua/bench2dex2/third_party/do-as-i-do",
+        "status",
+        "--porcelain",
+        "--untracked-files=no"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "submodule_command": {
+      "command": [
+        "git",
+        "-C",
+        "/home/guagua/bench2dex2/third_party/do-as-i-do",
+        "submodule",
+        "status",
+        "--recursive"
+      ],
+      "returncode": 0,
+      "stdout": "-823d4784dbf73a9a58ca8b2384dee1eaf8fc1c6b reconstruction/modules/Fast-SAM3D\n 2c3fa0c06e54a1b192c1ff692eaa89d526cd6317 reconstruction/modules/HaWoR (heads/main)\n-24e0c2a125d2b37b35719124d1f758777c150ca8 reconstruction/modules/HaWoR/thirdparty/DROID-SLAM/thirdparty/eigen\n-0fa9ce8ffca86d985eca9e189a99690d6f3d4df6 reconstruction/modules/HaWoR/thirdparty/DROID-SLAM/thirdparty/lietorch\n-875b010016f4c86936985b74ffcd7230e6979d02 reconstruction/modules/sam-3d-objects\n-b8e18f5f021fb27c4f6eeb1a8f4ecfa3fa0bec39 reconstruction/modules/sam3\n f2f8888a803051ea42cd79c89cfca6c25dfeae77 reconstruction/modules/tapnet (heads/main)",
+      "stderr": ""
+    },
+    "submodules": [
+      {
+        "path": "reconstruction/modules/tapnet",
+        "expected_commit": "f2f8888a803051ea42cd79c89cfca6c25dfeae77",
+        "actual_commit": "f2f8888a803051ea42cd79c89cfca6c25dfeae77",
+        "status": "at_recorded_commit"
+      },
+      {
+        "path": "reconstruction/modules/sam-3d-objects",
+        "expected_commit": "875b010016f4c86936985b74ffcd7230e6979d02",
+        "status": "uninitialized"
+      },
+      {
+        "path": "reconstruction/modules/Fast-SAM3D",
+        "expected_commit": "823d4784dbf73a9a58ca8b2384dee1eaf8fc1c6b",
+        "status": "uninitialized"
+      },
+      {
+        "path": "reconstruction/modules/HaWoR",
+        "expected_commit": "2c3fa0c06e54a1b192c1ff692eaa89d526cd6317",
+        "actual_commit": "2c3fa0c06e54a1b192c1ff692eaa89d526cd6317",
+        "status": "at_recorded_commit"
+      },
+      {
+        "path": "reconstruction/modules/sam3",
+        "expected_commit": "b8e18f5f021fb27c4f6eeb1a8f4ecfa3fa0bec39",
+        "status": "uninitialized"
+      }
+    ],
+    "all_recorded_submodules_initialized": false,
+    "pinned_sources": {
+      "reconstruction": "https://github.com/malik-group/do-as-i-do/blob/824591b808c342b20079c3b4198a8c2bdf88c74e/reconstruction/README.md",
+      "weight_setup": "https://github.com/malik-group/do-as-i-do/blob/824591b808c342b20079c3b4198a8c2bdf88c74e/reconstruction/setup/02_fetch_weights.sh",
+      "environment_setup": "https://github.com/malik-group/do-as-i-do/blob/824591b808c342b20079c3b4198a8c2bdf88c74e/reconstruction/env/README.md",
+      "paths": "https://github.com/malik-group/do-as-i-do/blob/824591b808c342b20079c3b4198a8c2bdf88c74e/reconstruction/config/paths.sh"
+    }
+  },
+  "required_artifacts": [
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_generator.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_encoder.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_generator.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_encoder.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_mesh.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_mesh.pt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_gs.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_gs_4.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_decoder.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_encoder.safetensors",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/pipeline.yaml",
+      "minimum_bytes_sanity_check": 1,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_configuration",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_generator.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_encoder.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_generator.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_encoder.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_mesh.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_mesh.pt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_gs.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_gs_4.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_decoder.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_encoder.safetensors",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_mesh_or_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/pipeline.yaml",
+      "minimum_bytes_sanity_check": 1,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "sam3d_configuration",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/checkpoints/hawor.ckpt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "hand_reconstruction",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/checkpoints/infiller.pt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "hand_reconstruction",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/external/detector.pt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "hand_reconstruction",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/model_config.yaml",
+      "minimum_bytes_sanity_check": 1,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "hand_reconstruction_config",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh"
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/external/droid.pth",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "moving_camera_hawor",
+      "required_by_default_static_camera_pipeline": false,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh",
+      "note": "Default upstream uses --static_camera; imports/builds may still require SLAM dependencies."
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/thirdparty/Metric3D/weights/metric_depth_vit_large_800k.pth",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "moving_camera_hawor",
+      "required_by_default_static_camera_pipeline": false,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh",
+      "note": "Default upstream uses --static_camera; imports/builds may still require SLAM dependencies."
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/_DATA/data/mano/MANO_RIGHT.pkl",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "licensed_mano_model",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://mano.is.tue.mpg.de/",
+      "note": "Presence is checked; the pickle is never deserialized and license access is not inspected."
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/_DATA/data_left/mano_left/MANO_LEFT.pkl",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "licensed_mano_model",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://mano.is.tue.mpg.de/",
+      "note": "Presence is checked; the pickle is never deserialized and license access is not inspected."
+    },
+    {
+      "path": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/weights/tapnet/bootstapir_checkpoint_v2.pt",
+      "minimum_bytes_sanity_check": 1024,
+      "content_load_verified": false,
+      "status": "missing_or_not_regular_file",
+      "stage": "point_tracking",
+      "required_by_default_static_camera_pipeline": true,
+      "source_url": "https://storage.googleapis.com/dm-tapnet/bootstap/bootstapir_checkpoint_v2.pt"
+    }
+  ],
+  "missing_or_invalid_required_artifact_paths": [
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_generator.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_encoder.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_generator.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_encoder.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_mesh.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_mesh.pt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_gs.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/slat_decoder_gs_4.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_decoder.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/ss_encoder.safetensors",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects/checkpoints/hf/pipeline.yaml",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_generator.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_encoder.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_generator.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_encoder.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_mesh.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_mesh.pt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_gs.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/slat_decoder_gs_4.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_decoder.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/ss_encoder.safetensors",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D/checkpoints/hf/pipeline.yaml",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/checkpoints/hawor.ckpt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/checkpoints/infiller.pt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/external/detector.pt",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/weights/hawor/model_config.yaml",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/_DATA/data/mano/MANO_RIGHT.pkl",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/_DATA/data_left/mano_left/MANO_LEFT.pkl",
+    "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/weights/tapnet/bootstapir_checkpoint_v2.pt"
+  ],
+  "environments": [
+    {
+      "config_variable": "ENV_SAM3",
+      "name": "sam3",
+      "searched_prefixes": [
+        "/home/guagua/miniforge3/envs/sam3",
+        "/home/guagua/miniconda3/envs/sam3",
+        "/home/guagua/anaconda3/envs/sam3",
+        "/home/guagua/.conda/envs/sam3"
+      ],
+      "status": "missing_python_executable",
+      "package_imports_verified": false,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/env/README.md"
+    },
+    {
+      "config_variable": "ENV_SAM3D",
+      "name": "sam3d",
+      "searched_prefixes": [
+        "/home/guagua/miniforge3/envs/sam3d",
+        "/home/guagua/miniconda3/envs/sam3d",
+        "/home/guagua/anaconda3/envs/sam3d",
+        "/home/guagua/.conda/envs/sam3d"
+      ],
+      "status": "missing_python_executable",
+      "package_imports_verified": false,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/env/README.md"
+    },
+    {
+      "config_variable": "ENV_HAWOR",
+      "name": "hawor",
+      "searched_prefixes": [
+        "/home/guagua/miniforge3/envs/hawor",
+        "/home/guagua/miniconda3/envs/hawor",
+        "/home/guagua/anaconda3/envs/hawor",
+        "/home/guagua/.conda/envs/hawor"
+      ],
+      "status": "missing_python_executable",
+      "package_imports_verified": false,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/env/README.md"
+    },
+    {
+      "config_variable": "ENV_TAPNET",
+      "name": "tapnet",
+      "searched_prefixes": [
+        "/home/guagua/miniforge3/envs/tapnet",
+        "/home/guagua/miniconda3/envs/tapnet",
+        "/home/guagua/anaconda3/envs/tapnet",
+        "/home/guagua/.conda/envs/tapnet"
+      ],
+      "status": "missing_python_executable",
+      "package_imports_verified": false,
+      "source_url": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/env/README.md"
+    }
+  ],
+  "project_weights": {
+    "path": "/home/guagua/bench2dex2/weights",
+    "files": [
+      {
+        "path": "/home/guagua/bench2dex2/weights/hand_landmarker.task",
+        "minimum_bytes_sanity_check": 1,
+        "content_load_verified": false,
+        "size_bytes": 7819105,
+        "status": "present_unvalidated",
+        "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+        "documented_model_source_url": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task",
+        "source_identity_verified": false
+      }
+    ],
+    "satisfies_official_pipeline": false,
+    "note": "A MediaPipe hand_landmarker.task is a separate frontend and does not replace HaWoR/MANO/SAM3D weights."
+  },
+  "deferred_checks": [
+    {
+      "name": "gated_SAM3_and_SAM3D_access",
+      "status": "not_checked_no_credentials_read",
+      "source_urls": [
+        "https://huggingface.co/facebook/sam3",
+        "https://huggingface.co/facebook/sam-3d-objects"
+      ]
+    },
+    {
+      "name": "SAM3_MoGe_GeoCalib_runtime_downloads_and_cache",
+      "status": "not_checked_offline",
+      "note": "No Hugging Face or torch cache was scanned. Runtime-loaded models remain unverified."
+    },
+    {
+      "name": "GPU_CUDA_and_32GB_VRAM",
+      "status": "not_checked",
+      "note": "Official full reconstruction requires NVIDIA GPU >=32GB; this script does not import torch or run GPU work."
+    },
+    {
+      "name": "package_imports_native_extensions_and_actual_inference",
+      "status": "not_run"
+    }
+  ],
+  "blockers": [
+    "submodules_not_all_at_recorded_commits",
+    "required_local_weight_or_configuration_files_missing_or_invalid",
+    "required_conda_environment_interpreters_missing"
+  ],
+  "sources": {
+    "do_as_i_do": "https://github.com/malik-group/do-as-i-do",
+    "do_as_i_do_paper": "https://arxiv.org/html/2606.19333v1",
+    "reconstruction": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/README.md",
+    "weight_setup": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/setup/02_fetch_weights.sh",
+    "environment_setup": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/env/README.md",
+    "paths": "https://github.com/malik-group/do-as-i-do/blob/main/reconstruction/config/paths.sh",
+    "retargeting": "https://github.com/malik-group/do-as-i-do/blob/main/retargeting/README.md",
+    "deployment": "https://github.com/malik-group/do-as-i-do/blob/main/deployment/README.md",
+    "hawor": "https://github.com/malik-group/HaWoR",
+    "hawor_output_coordinates": "https://github.com/malik-group/HaWoR/blob/main/demo.py",
+    "sam3": "https://huggingface.co/facebook/sam3",
+    "sam3d": "https://huggingface.co/facebook/sam-3d-objects",
+    "mano": "https://mano.is.tue.mpg.de/",
+    "mano_license": "https://mano.is.tue.mpg.de/license.html",
+    "bootstapir": "https://storage.googleapis.com/dm-tapnet/bootstap/bootstapir_checkpoint_v2.pt",
+    "hand_landmarker_model": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task",
+    "hawor_checkpoint": "https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/checkpoints/hawor.ckpt",
+    "hawor_infiller": "https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/checkpoints/infiller.pt",
+    "hawor_model_config": "https://huggingface.co/ThunderVVV/HaWoR/resolve/main/hawor/model_config.yaml",
+    "hand_detector": "https://huggingface.co/spaces/rolpotamias/WiLoR/resolve/main/pretrained_models/detector.pt",
+    "droid_checkpoint": "https://drive.google.com/file/d/1PpqVt1H4maBa_GbPJp4NwxRsd9jk-elh/view",
+    "metric3d_checkpoint": "https://drive.google.com/file/d/1eT2gG-kwsVzNy5nJrbm4KC-9DbNKyLnr/view",
+    "spider_paper": "https://arxiv.org/html/2511.09484v3",
+    "spider": "https://github.com/facebookresearch/spider",
+    "spider_dexmachina": "https://github.com/facebookresearch/spider/blob/main/docs/workflows/workflow-dexmachina.md",
+    "maniptrans": "https://github.com/ManipTrans/ManipTrans",
+    "maniptrans_paper": "https://arxiv.org/abs/2503.21860",
+    "maniptrans_project": "https://maniptrans.github.io/",
+    "mediapipe_coordinates": "https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker?tab=Python"
+  },
+  "limitations": [
+    "Nonempty readable files are present_unvalidated: no checkpoint, MANO, or model was deserialized.",
+    "Missing optional moving-camera weights are reported but do not block the default static-camera branch.",
+    "Only literal stock environment names and explicitly listed environment roots are inspected; custom mappings require review.",
+    "No upstream setup script, network download, submodule update, installation, or simulation is executed.",
+    "This report does not certify Do As I Do or a robot controller as runnable, accurate, or physically executable."
+  ]
+}

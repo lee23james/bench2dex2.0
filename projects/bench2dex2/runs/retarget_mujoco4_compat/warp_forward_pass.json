@@ -1,0 +1,22 @@
+{
+  "stage": "warp",
+  "mujoco": "4.0.1",
+  "cases": [
+    {
+      "case": "pendulum",
+      "steps": 20,
+      "worlds": 4,
+      "max_cpu_gpu_qpos_difference": 4.1977704451356956e-08,
+      "finite": true
+    },
+    {
+      "case": "official_sharpa_whisk",
+      "steps": 5,
+      "worlds": 4,
+      "max_cpu_gpu_qpos_difference": 0.002217909290302557,
+      "finite": true
+    }
+  ],
+  "status": "passed",
+  "elapsed_s": 78.86208993999753
+}

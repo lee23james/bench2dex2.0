@@ -1,0 +1,8 @@
+{
+  "stage": "mpc",
+  "mujoco": "4.0.1",
+  "status": "failed",
+  "error": "",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/guagua/bench2dex2/scripts/probe_retarget_mujoco4.py\", line 67, in main\n    try:result.update({'warp':warp_probe,'ik':ik_probe,'ik_pipeline':ik_pipeline_probe,'mpc':mpc_probe}[a.stage]());result['status']='passed'\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/guagua/bench2dex2/scripts/probe_retarget_mujoco4.py\", line 52, in mpc_probe\n    if k in z:assert np.isfinite(z[k]).all()\n                     ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "elapsed_s": 5.422541029001877
+}

@@ -1,0 +1,21 @@
+{
+  "source": "/home/guagua/.codex/attachments/62c7d360-4ffa-4aeb-a6d0-e0f977dc0352/old_vs_new.mp4",
+  "source_sha256": "0624f8a3a7bf8a886a1e918b0b43bf6293ba466571bc321a2da8bd3902cf45c7",
+  "output": "/home/guagua/adadex-hoi/runs/requested_single/previous_right_only.mp4",
+  "frames": 245,
+  "fps": "30",
+  "size": [
+    640,
+    844
+  ],
+  "duration_s": 8.166666666666666,
+  "crop_xywh": [
+    640,
+    0,
+    640,
+    844
+  ],
+  "operation": "right half only; original frame order, speed, labels, overlay and 3D view retained; no method rerun",
+  "all_frames_decoded": true,
+  "actual_method": "WiLoR + Dyn-HaMR S1 + paper-guided hand depth alignment, with shared old articulated CAD/object motion; not independent full AdaDex"
+}

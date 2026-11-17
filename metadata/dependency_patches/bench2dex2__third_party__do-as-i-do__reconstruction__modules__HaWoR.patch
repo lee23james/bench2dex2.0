@@ -1,0 +1,80 @@
+diff --git a/lib/eval_utils/custom_utils.py b/lib/eval_utils/custom_utils.py
+index 9fcae18..5a4cfb7 100644
+--- a/lib/eval_utils/custom_utils.py
++++ b/lib/eval_utils/custom_utils.py
+@@ -73,8 +73,8 @@ def load_slam_cam(fpath):
+     print(f"Loading cameras from {fpath}...")
+     pred_cam = dict(np.load(fpath, allow_pickle=True))
+     pred_traj = pred_cam['traj']
+-    t_c2w_sla = torch.tensor(pred_traj[:, :3]) * pred_cam['scale']
+-    pred_camq = torch.tensor(pred_traj[:, 3:])
++    t_c2w_sla = torch.tensor(pred_traj[:, :3], dtype=torch.float32) * float(pred_cam['scale'])
++    pred_camq = torch.tensor(pred_traj[:, 3:], dtype=torch.float32)
+     R_c2w_sla = quaternion_to_matrix(pred_camq[:,[3,0,1,2]])
+     R_w2c_sla = R_c2w_sla.transpose(-1, -2)
+     t_w2c_sla = -torch.einsum("bij,bj->bi", R_w2c_sla, t_c2w_sla)
+@@ -96,4 +96,4 @@ def interpolate_bboxes(bboxes):
+         interp_func = interp1d(non_zero_indices, bboxes[non_zero_indices, i], kind='linear', fill_value="extrapolate")
+         interpolated_bboxes[zero_indices, i] = interp_func(zero_indices)
+     
+-    return interpolated_bboxes
+\ No newline at end of file
++    return interpolated_bboxes
+diff --git a/scripts/scripts_test_video/hawor_slam.py b/scripts/scripts_test_video/hawor_slam.py
+index c581d08..6da2b26 100644
+--- a/scripts/scripts_test_video/hawor_slam.py
++++ b/scripts/scripts_test_video/hawor_slam.py
+@@ -47,6 +47,7 @@ def split_list_by_interval(lst, interval=1000):
+ def hawor_slam(args, start_idx, end_idx):
+     # File and folders
+     seq_folder, img_folder = resolve_paths(args.video_path)
++    video_folder = seq_folder
+     os.makedirs(seq_folder, exist_ok=True)
+ 
+     imgfiles = natsorted(glob(f'{img_folder}/*.png'))
+diff --git a/scripts/scripts_test_video/hawor_video.py b/scripts/scripts_test_video/hawor_video.py
+index ca4394d..e974d04 100644
+--- a/scripts/scripts_test_video/hawor_video.py
++++ b/scripts/scripts_test_video/hawor_video.py
+@@ -304,7 +304,7 @@ def hawor_infiller(args, start_idx, end_idx, frame_chunks_all, static_camera=Fal
+ 
+             frame_start = frame_ck[0]
+             filling_net_start = max(0, frame_start + start_shift)
+-            filling_net_end = min(len(imgfiles)-1, filling_net_start + filling_length)
++            filling_net_end = min(len(imgfiles), filling_net_start + filling_length)
+             seq_valid = pred_valid[:, filling_net_start:filling_net_end]
+             filling_seq = {}
+             filling_seq['trans'] = pred_trans[:, filling_net_start:filling_net_end].numpy()
+@@ -364,4 +364,4 @@ def hawor_infiller(args, start_idx, end_idx, frame_chunks_all, static_camera=Fal
+     joblib.dump([pred_trans, pred_rot, pred_hand_pose, pred_betas, pred_valid], save_path)
+     return pred_trans, pred_rot, pred_hand_pose, pred_betas, pred_valid
+ 
+-    
+\ No newline at end of file
++    
+diff --git a/thirdparty/DROID-SLAM/setup.py b/thirdparty/DROID-SLAM/setup.py
+index fa45087..dc37a48 100644
+--- a/thirdparty/DROID-SLAM/setup.py
++++ b/thirdparty/DROID-SLAM/setup.py
+@@ -19,10 +19,8 @@ setup(
+                 'cxx': ['-O3'],
+                 'nvcc': ['-O3',
+                     # RTX 5090 (Blackwell, sm_120)
+-                    '-gencode=arch=compute_120,code=sm_120',
+ 
+                     # PTX fallback (CRITICAL for future GPUs)
+-                    '-gencode=arch=compute_120,code=compute_120',
+                 ]
+             }),
+     ],
+@@ -48,10 +46,8 @@ setup(
+                 'cxx': ['-O2'],
+                 'nvcc': ['-O2',
+                     # RTX 5090 (Blackwell, sm_120)
+-                    '-gencode=arch=compute_120,code=sm_120',
+ 
+                     # PTX fallback (CRITICAL for future GPUs)
+-                    '-gencode=arch=compute_120,code=compute_120',
+                 ]
+             }),
+     ],

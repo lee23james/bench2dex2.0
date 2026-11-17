@@ -1,0 +1,83 @@
+{
+  "positive_outside": true,
+  "spacing_target_m": 0.001,
+  "truncation_m": 0.012,
+  "padding_m": 0.015,
+  "bodies": {
+    "base": {
+      "grid_shape_zyx": [
+        60,
+        102,
+        141
+      ],
+      "structural_components": 5,
+      "excluded_faces": 0,
+      "inside_voxels": 80368,
+      "spacing_m": [
+        0.0009999999957425254,
+        0.000990099012851715,
+        0.0009915254239813757
+      ]
+    },
+    "arm": {
+      "grid_shape_zyx": [
+        49,
+        59,
+        158
+      ],
+      "structural_components": 6,
+      "excluded_faces": 0,
+      "inside_voxels": 40362,
+      "spacing_m": [
+        0.0009936305742924382,
+        0.0009896551727734764,
+        0.000979166685914
+      ]
+    },
+    "tray": {
+      "grid_shape_zyx": [
+        49,
+        102,
+        132
+      ],
+      "structural_components": 13,
+      "excluded_faces": 4444,
+      "inside_voxels": 16346,
+      "spacing_m": [
+        0.0009961832252167564,
+        0.000990099012851715,
+        0.0009854166655956457
+      ]
+    },
+    "hook_left": {
+      "grid_shape_zyx": [
+        53,
+        47,
+        46
+      ],
+      "structural_components": 5,
+      "excluded_faces": 0,
+      "inside_voxels": 1587,
+      "spacing_m": [
+        0.0009888888796170552,
+        0.0009836956558992034,
+        0.0009951922956567545
+      ]
+    },
+    "hook_right": {
+      "grid_shape_zyx": [
+        53,
+        47,
+        46
+      ],
+      "structural_components": 5,
+      "excluded_faces": 0,
+      "inside_voxels": 1587,
+      "spacing_m": [
+        0.0009888888796170552,
+        0.0009836956558992034,
+        0.0009951922956567545
+      ]
+    }
+  }
+}

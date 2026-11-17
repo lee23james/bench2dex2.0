@@ -1,0 +1,86 @@
+{
+  "source": "/home/guagua/bench2dex2/runs/20261112_temporal_identity/object_track.npz",
+  "source_sha256": "839aaa87c90062541c20c0e915b53a99ac997fbc37d744f0b8ae08e26bd7923f",
+  "camera_K": [
+    [
+      768.0,
+      0.0,
+      479.5
+    ],
+    [
+      0.0,
+      768.0,
+      269.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_T_world": [
+    [
+      0.9989880425664988,
+      0.038710093190484476,
+      -0.022900207299046613,
+      -0.0576361440483634
+    ],
+    [
+      -0.019299304994483183,
+      -0.09096361913536513,
+      -0.9956671917968002,
+      0.049203304226521014
+    ],
+    [
+      -0.0406254555160335,
+      0.9951015770658692,
+      -0.09012448992995489,
+      0.4093613835006348
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "fit_coordinate_rms_px": 6.345460453041433,
+  "observed_feature_rms_px_median": 9.905208540177101,
+  "heldout": [
+    {
+      "frame": 250,
+      "point_errors_px": {
+        "upper": 5.888850323031634,
+        "tray_top": 4.769415608663383,
+        "hook": 18.44243028924315
+      }
+    },
+    {
+      "frame": 350,
+      "point_errors_px": {
+        "upper": 5.857149832324289,
+        "tray_top": 6.688183310853591,
+        "hook": 17.863920174584923
+      }
+    },
+    {
+      "frame": 410,
+      "point_errors_px": {
+        "upper": 0.529795160850938,
+        "tray_top": 7.316571701401054,
+        "hook": 17.350134775337487
+      }
+    }
+  ],
+  "final_main_q_deg": [
+    64.70293363847753,
+    62.45468907179704
+  ],
+  "limitations": [
+    "Shared focal is inferred, not a camera measurement.",
+    "Static base and camera remain assumptions.",
+    "Manual correspondences and known asset dimensions are approximate.",
+    "Both hook angles remain NaN.",
+    "No contact or physics optimization in this refit."
+  ]
+}

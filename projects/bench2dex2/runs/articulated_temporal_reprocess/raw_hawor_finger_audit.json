@@ -1,0 +1,42 @@
+{
+  "comparisons": {
+    "full_hawor": {
+      "source": "runs/articulated_temporal_reprocess/hawor/hand_meshes_camera.npz",
+      "frames": 245,
+      "metrics": {
+        "left": {
+          "finger_rotation_step_deg_median_p95_max": [
+            0.34333273198345304,
+            2.383422460174149,
+            40.75202135300395
+          ],
+          "finger_angular_acceleration_deg_per_frame2_median_p95_max": [
+            0.29065054763477816,
+            2.675350127325162,
+            39.76884089057877
+          ],
+          "finger_steps_over_15deg": 8,
+          "palm_z_sign_changes_frames100_290": 0
+        },
+        "right": {
+          "finger_rotation_step_deg_median_p95_max": [
+            0.48754954704659303,
+            3.1707608499214075,
+            26.605122541550294
+          ],
+          "finger_angular_acceleration_deg_per_frame2_median_p95_max": [
+            0.30518826842520774,
+            5.558672367886908,
+            25.544924464538926
+          ],
+          "finger_steps_over_15deg": 12,
+          "palm_z_sign_changes_frames100_290": 1
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Motion metrics are not accuracy or contact truth.",
+    "A fast real finger motion can exceed an audit threshold."
+  ]
+}

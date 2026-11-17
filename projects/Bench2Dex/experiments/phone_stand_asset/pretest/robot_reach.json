@@ -1,0 +1,44 @@
+{
+  "robot": "Bench2Dex dual UR5 + Schunk",
+  "dt_s": 0.008333333333333333,
+  "task_stage": "initial combined grasp",
+  "simultaneous_contact_gate": false,
+  "gate_definition": "last 12 steps: left/base, right/arm, right/tray each >0.02 N summed contact norm",
+  "contact_parts": [
+    "base",
+    "arm",
+    "tray"
+  ],
+  "max_contact_N": [
+    60.36638641357422,
+    10.24785041809082,
+    0.0
+  ],
+  "last_contact_N": [
+    41.47129440307617,
+    6.9144206047058105,
+    0.0
+  ],
+  "tip_errors_mm": [
+    8.585746765136719,
+    4.5972819328308105,
+    10.552958488464355
+  ],
+  "tip_order": [
+    "left_hand_t",
+    "thtip",
+    "fftip"
+  ],
+  "main_joint_final_deg": [
+    4.421355247497559,
+    2.0855133533477783
+  ],
+  "max_base_planar_displacement_mm": 7.407812867313623,
+  "last_second_max_main_drift_deg": [
+    0.5905179977416992,
+    0.24434924125671387
+  ],
+  "object_drives": 0,
+  "stand_base_fixed": false,
+  "robot_base_fixed": true
+}

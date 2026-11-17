@@ -1,0 +1,45 @@
+{
+  "status": "coverage_pose_SO3_source_hash_video_and_depth_gate_passed_not_quality_acceptance",
+  "source_frame_count": 245,
+  "fps": 30,
+  "parts": {
+    "base": {
+      "finite_pose_frames": 245,
+      "failures": 0,
+      "post_filter_valid_mask_pixels_min": 5540,
+      "all_claimed_successes_pass_original_depth_filter_gate": true,
+      "generation_source_frame": 322,
+      "generated_faces": 420100,
+      "tracking_faces": 40000,
+      "mask_iou_median": 0.7821729150726855,
+      "paper_5percent_occlusion_proxy_satisfied": false
+    },
+    "arm": {
+      "finite_pose_frames": 245,
+      "failures": 0,
+      "post_filter_valid_mask_pixels_min": 1235,
+      "all_claimed_successes_pass_original_depth_filter_gate": true,
+      "generation_source_frame": 80,
+      "generated_faces": 236092,
+      "tracking_faces": 40000,
+      "mask_iou_median": 0.4166838205022643,
+      "paper_5percent_occlusion_proxy_satisfied": false
+    },
+    "tray": {
+      "finite_pose_frames": 245,
+      "failures": 0,
+      "post_filter_valid_mask_pixels_min": 3974,
+      "all_claimed_successes_pass_original_depth_filter_gate": true,
+      "generation_source_frame": 232,
+      "generated_faces": 323054,
+      "tracking_faces": 40000,
+      "mask_iou_median": 0.6698793822567918,
+      "paper_5percent_occlusion_proxy_satisfied": false
+    }
+  },
+  "SAM3_1_used": false,
+  "integrated_with_hand_optimization": false,
+  "hinge_constraints_recovered": false,
+  "baseline_promoted": false,
+  "depth_gate_audit": "/home/guagua/omnihoi-recon/runs/adaptive_contact_v2_sam3_control/object_diagnostics/depth_gate_audit.json"
+}

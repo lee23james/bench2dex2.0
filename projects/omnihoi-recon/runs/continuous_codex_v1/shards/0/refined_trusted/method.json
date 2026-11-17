@@ -1,0 +1,26 @@
+{
+  "status": "partial algorithm pilot, not full OmniHOI reproduction",
+  "implemented": [
+    "per-finger stop-gradient occlusion-order loss",
+    "palmar attraction with near-finger gate",
+    "full surface area-weighted penetration",
+    "alternating theta/beta then theta/root",
+    "Algorithm-1-style numerical crossing repair: odd/even crossings, all-vertex pixel metric, damped finite differences, line search and rollback"
+  ],
+  "not_implemented": [
+    "paper enclosed-area multiplier",
+    "temporal shared shape and joint sequence optimization"
+  ],
+  "source_frame_count": 62,
+  "contiguous_source_frames": true,
+  "temporal_smoothing_applied": false,
+  "extensions": [
+    "pose/beta/placement trust bounds",
+    "mask support/coverage priors",
+    "half-resolution image-stage rasterization",
+    "palmar selector from anatomical joint normal requires visual review",
+    "trusted variant adds projection priors in both stages and final rollback above 10px median/20px P95"
+  ],
+  "initial_variant": "trusted",
+  "not_a_final_result": true
+}

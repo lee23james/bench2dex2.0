@@ -1,0 +1,57 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def PhysicsScene "PhysicsScene"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+
+    def Xform "PhoneStand" (
+        prepend references = @phone_stand.usda@
+    )
+    {
+        double3 xformOp:translate = (0, 0, 0.0005)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Cube "Table" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        rel material:binding:physics = </World/TableMaterial>
+        color3f[] primvars:displayColor = [(0.58, 0.48, 0.36)]
+        double size = 1
+        float3 xformOp:scale = (0.6, 0.5, 0.04)
+        double3 xformOp:translate = (0.05, 0, -0.02)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Material "TableMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        float physics:dynamicFriction = 0.65
+        float physics:restitution = 0
+        float physics:staticFriction = 0.8
+    }
+
+    def DomeLight "Light"
+    {
+        float inputs:intensity = 650
+    }
+
+    def Camera "Camera"
+    {
+        float2 clippingRange = (0.01, 10)
+        matrix4d xformOp:transform = ( (0.8267128799608786, 0.5626240433067091, 2.7755575615628914e-17, 0), (-0.22499976140330305, 0.3306118943068942, 0.9165538078646903, -0), (0.5156752092889928, -0.757726838138928, 0.3999113867955454, 0), (0.31, -0.36, 0.26, 0.9999999999999999) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+}
+

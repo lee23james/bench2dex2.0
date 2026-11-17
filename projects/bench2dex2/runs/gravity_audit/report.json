@@ -1,0 +1,72 @@
+{
+  "schema": "bench2dex.gravity_audit.v1",
+  "official_entry": "/home/guagua/bench2dex2/third_party/do-as-i-do/reconstruction/scripts/predict_video_gravity.py",
+  "geocalib_up_camera": [
+    0.026011526584625244,
+    -0.9726946949958801,
+    -0.2306264191865921
+  ],
+  "previous_up_camera_median": [
+    0.09786841755562209,
+    -0.975770394370709,
+    -0.19568829887039718
+  ],
+  "previous_up_disagreement_deg_median_max": [
+    4.582530550496562,
+    4.582530550496562
+  ],
+  "per_frame_scatter_deg_median_p95": [
+    0.8764121669853646,
+    2.0300910363267697
+  ],
+  "sim_T_frozen_world": [
+    [
+      0.9997918811706415,
+      -0.0007886666348015795,
+      0.020385591730660974,
+      0.0
+    ],
+    [
+      -0.0007886666348015795,
+      0.9970113465332945,
+      0.0772512322801794,
+      0.0
+    ],
+    [
+      -0.020385591730660974,
+      -0.0772512322801794,
+      0.9968032277039359,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "gravity_sim_m_s2": [
+    0,
+    0,
+    -9.81
+  ],
+  "table_normal_sim": [
+    0.020385591730660974,
+    0.0772512322801794,
+    0.9968032277039359
+  ],
+  "table_origin_sim": [
+    0,
+    0,
+    0
+  ],
+  "camera_roundtrip_max_m": 1.942890293094024e-16,
+  "floor_policy": "Transform the entire assumed CAD table plane with the same S. Never flatten only the floor or move only the hand.",
+  "table_measurement": "Existing CAD z=0 is an assumed table plane; GeoCalib does not measure height or independently validate it.",
+  "status": "gravity_candidate_consistent",
+  "limitations": [
+    "Network confidence is not calibrated ground-truth probability.",
+    "Repeated frames are correlated.",
+    "A tilted transformed floor reflects disagreement with the assumed table; physical parameter sensitivity is still required."
+  ]
+}

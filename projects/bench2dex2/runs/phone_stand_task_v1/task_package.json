@@ -1,0 +1,54 @@
+{
+  "schema": "bench2dex.task_package.v1",
+  "snapshot_manifest": "snapshot/manifest.json",
+  "reference_motion": "reference_motion.npz",
+  "contact_candidates": "contact_annotations.json",
+  "contact_visual_review": "visual_contact_review.json",
+  "simulation_model": "simulation/replay.xml",
+  "frozen_hand_meshes": "snapshot/hands.npz",
+  "source_video": "snapshot/source.mov",
+  "coordinates": {
+    "length": "meter",
+    "angle": "radian",
+    "time": "source-video seconds",
+    "world": "frozen CAD world, z up; fixed base at origin",
+    "camera_transform": "snapshot/object_track.npz camera_T_world maps world to camera"
+  },
+  "joint_names": [
+    "lower_hinge",
+    "upper_hinge"
+  ],
+  "initial_q_rad": [
+    0.0,
+    0.0
+  ],
+  "target_q_rad": [
+    1.3176031708717346,
+    1.0521419644355774
+  ],
+  "target_reference_frames": [
+    298,
+    309
+  ],
+  "success_candidate": {
+    "joint_error_tolerance_deg": [
+      5,
+      5
+    ],
+    "hold_duration_s": 0.5,
+    "base_translation_tolerance_m": 0.005,
+    "status": "proposed threshold, not physically calibrated; fixed-base probe cannot validate base stability"
+  },
+  "unknown_parameters": [
+    "hook angles (nominal zero lock)",
+    "measured mass/inertia/friction",
+    "contact forces",
+    "true hidden finger poses"
+  ],
+  "release_review_frames": [
+    309,
+    315,
+    324
+  ],
+  "status": "frozen visual reconstruction plus conditional simulation reference"
+}

@@ -1,0 +1,24 @@
+{
+  "source_video": "/home/guagua/omnihoi-recon/runs/pilot_v1/comparison_refined_trusted/keyframe_comparison.mp4",
+  "output": "/home/guagua/omnihoi-recon/output/omnihoi_3d_only.mp4",
+  "decoded_frames": 270,
+  "fps": 30,
+  "duration_s": 9,
+  "source_frames": [
+    80,
+    120,
+    145,
+    160,
+    200,
+    240,
+    270,
+    300,
+    324
+  ],
+  "dense_reconstruction": false,
+  "views": [
+    "front",
+    "side"
+  ],
+  "operation": "Extracted only OmniHOI column 3D views; no pose changes or interpolation"
+}

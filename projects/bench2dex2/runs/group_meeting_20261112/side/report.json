@@ -1,0 +1,38 @@
+{
+  "source_video": "/home/guagua/bench2dex2/data/raw/phone_stand_side.qt",
+  "source_sha256": "014bcd7b558a5fa52b29362e92462f6d4a376b5fc6ec73dcf1d925de592eff84",
+  "frames": 591,
+  "fps": 30,
+  "method": "Official SAM2.1 tiny video propagation, anchored by prior inspected image-prediction masks; raw RGB decoded at source frames",
+  "anchors": [
+    0,
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240,
+    270,
+    300,
+    330,
+    360,
+    390,
+    420,
+    450,
+    480,
+    510,
+    540,
+    570,
+    590
+  ],
+  "oblique_object_anchor_frames": null,
+  "hand_missing_gate": "Zero when source tracker detected=false",
+  "limitations": [
+    "Predicted masks, not pixel ground truth.",
+    "Cropped wrists, finger occlusion and object boundaries may be inaccurate.",
+    "Masks from reviewed keyframes guide propagation; not independent semantic video understanding."
+  ],
+  "code_sha256": "e0b9451676dfd6890897dce302cdae7e31cdb7254dda3c26a41318eacfd0dd40"
+}

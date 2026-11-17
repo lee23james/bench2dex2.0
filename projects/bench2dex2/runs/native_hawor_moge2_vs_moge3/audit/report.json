@@ -1,0 +1,155 @@
+{
+  "status": "alignment_failed_not_tracker_rotation_or_frame_mismatch",
+  "per_model_geometry_checks": {
+    "v2": {
+      "object_joint_q_rad": true,
+      "camera_K": true,
+      "camera_T_world": true,
+      "base_rotation_unchanged": true,
+      "base_translation_changed": true
+    },
+    "v3_default": {
+      "object_joint_q_rad": true,
+      "camera_K": true,
+      "camera_T_world": true,
+      "base_rotation_unchanged": true,
+      "base_translation_changed": true
+    }
+  },
+  "summary": {
+    "native__baseline": {
+      "valid_frames": 245,
+      "total_frames": 245,
+      "object_reprojection_px_median_p95": [
+        4.568774744325571,
+        18.400736974459956
+      ],
+      "base_shift_mm_median_p95_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_height_mm_p05_p50_p95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_drift_span_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "relative_depth_abs_residual_mm_median_p95": null,
+      "hands": {
+        "left": {
+          "contact_distance_mm_median_p95": [
+            13.370955173658695,
+            20.835574516287846
+          ],
+          "sampled_sdf_penetration_mm_max": 4.649961367249489,
+          "frames_over_3mm_sampled_penetration": 213
+        },
+        "right": {
+          "contact_distance_mm_median_p95": [
+            21.367356699167207,
+            51.528101706715674
+          ],
+          "sampled_sdf_penetration_mm_max": 7.0288898423314095,
+          "frames_over_3mm_sampled_penetration": 82
+        }
+      }
+    },
+    "native__v2__left": {
+      "valid_frames": 245,
+      "total_frames": 245,
+      "object_reprojection_px_median_p95": [
+        26.200282102479136,
+        66.64233690378595
+      ],
+      "base_shift_mm_median_p95_max": [
+        44.50063022684635,
+        58.23113503806321,
+        178.42838984633457
+      ],
+      "base_height_mm_p05_p50_p95": [
+        -20.398573840534812,
+        -15.588729140163654,
+        -7.179377444221478
+      ],
+      "base_drift_span_xyz_mm": [
+        129.89882781696318,
+        85.458314942693,
+        58.153153363429844
+      ],
+      "relative_depth_abs_residual_mm_median_p95": [
+        37.70063124942688,
+        55.372076358685064
+      ],
+      "hands": {
+        "left": {
+          "contact_distance_mm_median_p95": [
+            1.067673127534173,
+            39.55986120582582
+          ],
+          "sampled_sdf_penetration_mm_max": 4.649975337088108,
+          "frames_over_3mm_sampled_penetration": 181
+        },
+        "right": {
+          "contact_distance_mm_median_p95": [
+            42.75186581780125,
+            68.0777746326369
+          ],
+          "sampled_sdf_penetration_mm_max": 4.82653034850955,
+          "frames_over_3mm_sampled_penetration": 3
+        }
+      }
+    },
+    "native__v3_default__left": {
+      "valid_frames": 245,
+      "total_frames": 245,
+      "object_reprojection_px_median_p95": [
+        27.092865844980075,
+        72.05868625668133
+      ],
+      "base_shift_mm_median_p95_max": [
+        47.878592050970155,
+        81.1979643448727,
+        204.01741468879666
+      ],
+      "base_height_mm_p05_p50_p95": [
+        -28.443935882536586,
+        -16.7720411888616,
+        -7.681508073910893
+      ],
+      "base_drift_span_xyz_mm": [
+        146.09097740082092,
+        96.110865408247,
+        65.4020606388711
+      ],
+      "relative_depth_abs_residual_mm_median_p95": [
+        42.71528067051368,
+        71.59316449435387
+      ],
+      "hands": {
+        "left": {
+          "contact_distance_mm_median_p95": [
+            1.5179705420922258,
+            59.15061762482585
+          ],
+          "sampled_sdf_penetration_mm_max": 4.649955313652754,
+          "frames_over_3mm_sampled_penetration": 172
+        },
+        "right": {
+          "contact_distance_mm_median_p95": [
+            46.074690541839416,
+            74.4100847295845
+          ],
+          "sampled_sdf_penetration_mm_max": 3.077986417338252,
+          "frames_over_3mm_sampled_penetration": 1
+        }
+      }
+    }
+  },
+  "diagnosis": "Same upstream joint motion, hand mesh and camera. Unconstrained per-frame hand-anchored pointmap object translation moves base down and away; failure worsens near hand release. Anchor mesh depth is not measured ground truth.",
+  "decision": "Retain original object trajectory. Reject native+MoGe object translations as replacements. Do not describe video decoding success as reconstruction quality acceptance."
+}

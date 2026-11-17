@@ -1,0 +1,27 @@
+experiment_name: astra_rgb
+policy_name: API_VLM
+with_tactile: false
+api_key_env: ASTRA_API_KEY
+base_url_env: ASTRA_BASE_URL
+model_env: ASTRA_MODEL
+port: 9010
+timeout_s: 120
+api_parameters:
+  max_tokens: 2048
+max_queries: 1000
+max_chunk_steps: 8
+max_delta_rad: 0.15
+image_max_side: 512
+camera_names:
+- cam_wrist_right
+- cam_wrist_left
+- cam_stereo_left
+- cam_stereo_right
+skill_path: policy/API_VLM/skills/control.md
+budget_multiplier: 1.0
+generalization_profile: none
+headless: true
+tactile_device: cuda:0
+tactile_resolution_step: 4
+tactile_max_distance_m: 0.015
+robot_key: multi_ur5_wuji_with_flange

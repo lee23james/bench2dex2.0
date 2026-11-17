@@ -1,0 +1,125 @@
+diff --git a/mujoco_warp/_src/io.py b/mujoco_warp/_src/io.py
+index 93e8ff18..cb037bb1 100644
+--- a/mujoco_warp/_src/io.py
++++ b/mujoco_warp/_src/io.py
+@@ -753,7 +753,11 @@ def put_model(mjm: mujoco.MjModel) -> types.Model:
+     eq_active0=wp.array(mjm.eq_active0, dtype=bool),
+     eq_solref=create_nmodel_batched_array(mjm.eq_solref, dtype=wp.vec2),
+     eq_solimp=create_nmodel_batched_array(mjm.eq_solimp, dtype=types.vec5),
+-    eq_data=create_nmodel_batched_array(mjm.eq_data, dtype=types.vec11),
++    # MuJoCo 4 adds a compiler/mj_setConst relpose-resolution flag at [11].
++    # Runtime equality parameters [0:11] retain their legacy layout. This
++    # pinned GPU backend does not run mj_setConst; preserve the CPU model's
++    # full data and transfer only the runtime parameter block.
++    eq_data=create_nmodel_batched_array(np.ascontiguousarray(mjm.eq_data[:, :11]), dtype=types.vec11),
+     tendon_adr=wp.array(mjm.tendon_adr, dtype=int),
+     tendon_num=wp.array(mjm.tendon_num, dtype=int),
+     tendon_limited=wp.array(mjm.tendon_limited, dtype=int),
+@@ -1257,8 +1261,22 @@ def put_data(
+   mujoco.mj_kinematics(mjm, mjd)
+ 
+   # calculate some fields that cannot be easily computed inline:
++  if hasattr(mjd, "qM"):
++    legacy_qM = mjd.qM
++  else:
++    # Native 4.x stores M in CSR. Reconstruct the ancestor-walk layout
++    # required by this pinned backend; CSR must never be merely renamed qM.
++    dense_M = np.zeros((mjm.nv, mjm.nv))
++    mujoco.mj_fullM(mjm, mjd, dense_M)
++    legacy_qM = np.zeros(mjm.nM)
++    for row in range(mjm.nv):
++      col, adr = row, int(mjm.dof_Madr[row])
++      while col >= 0:
++        legacy_qM[adr] = dense_M[row, col]
++        adr += 1
++        col = int(mjm.dof_parentid[col])
+   if mujoco.mj_isSparse(mjm):
+-    qM = np.expand_dims(mjd.qM, axis=0)
++    qM = np.expand_dims(legacy_qM, axis=0)
+     qLD = np.expand_dims(mjd.qLD, axis=0)
+     efc_J = np.zeros((mjd.nefc, mjm.nv))
+     mujoco.mju_sparse2dense(efc_J, mjd.efc_J, mjd.efc_J_rownnz, mjd.efc_J_rowadr, mjd.efc_J_colind)
+@@ -1266,19 +1284,26 @@ def put_data(
+     mujoco.mju_sparse2dense(
+       ten_J,
+       mjd.ten_J.reshape(-1),
+-      mjd.ten_J_rownnz,
+-      mjd.ten_J_rowadr,
+-      mjd.ten_J_colind.reshape(-1),
++      (mjd if hasattr(mjd, "ten_J_rownnz") else mjm).ten_J_rownnz,
++      (mjd if hasattr(mjd, "ten_J_rowadr") else mjm).ten_J_rowadr,
++      (mjd if hasattr(mjd, "ten_J_colind") else mjm).ten_J_colind.reshape(-1),
+     )
+   else:
+     qM = np.zeros((mjm.nv, mjm.nv))
+-    mujoco.mj_fullM(mjm, qM, mjd.qM)
+-    if (mjd.qM == 0.0).all() or (mjd.qLD == 0.0).all():
++    if hasattr(mjd, "qM"):
++      mujoco.mj_fullM(mjm, qM, mjd.qM)
++    else:
++      mujoco.mj_fullM(mjm, mjd, qM)
++    if (legacy_qM == 0.0).all() or (mjd.qLD == 0.0).all():
+       qLD = np.zeros((mjm.nv, mjm.nv))
+     else:
+       qLD = np.linalg.cholesky(qM)
+     efc_J = mjd.efc_J.reshape((mjd.nefc, mjm.nv))
+-    ten_J = mjd.ten_J.reshape((mjm.ntendon, mjm.nv))
++    if hasattr(mjm, "ten_J_rownnz"):
++      ten_J = np.zeros((mjm.ntendon, mjm.nv))
++      mujoco.mju_sparse2dense(ten_J, mjd.ten_J.reshape(-1), mjm.ten_J_rownnz, mjm.ten_J_rowadr, mjm.ten_J_colind)
++    else:
++      ten_J = mjd.ten_J.reshape((mjm.ntendon, mjm.nv))
+ 
+   # TODO(taylorhowell): sparse actuator_moment
+   actuator_moment = np.zeros((mjm.nu, mjm.nv))
+@@ -1646,8 +1671,24 @@ def get_data_into(
+   result.contact.geom[:] = d.contact.geom.numpy()[:nacon]
+   result.contact.efc_address[:] = contact_efc_address_ordered[:nacon]
+ 
++  if not hasattr(result, "qM"):
++    dense_M = np.zeros((mjm.nv, mjm.nv))
++    if mujoco.mj_isSparse(mjm):
++      legacy_M = d.qM.numpy()[0, 0]
++      for row in range(mjm.nv):
++        col, adr = row, int(mjm.dof_Madr[row])
++        while col >= 0:
++          dense_M[row, col] = dense_M[col, row] = legacy_M[adr]
++          adr += 1
++          col = int(mjm.dof_parentid[col])
++    else:
++      dense_M[:] = d.qM.numpy()[0]
++    for row in range(mjm.nv):
++      adr, count = int(mjm.M_rowadr[row]), int(mjm.M_rownnz[row])
++      result.M[adr:adr + count] = dense_M[row, mjm.M_colind[adr:adr + count]]
+   if mujoco.mj_isSparse(mjm):
+-    result.qM[:] = d.qM.numpy()[0, 0]
++    if hasattr(result, "qM"):
++      result.qM[:] = d.qM.numpy()[0, 0]
+     result.qLD[:] = d.qLD.numpy()[0, 0]
+     if nefc > 0:
+       efc_J = d.efc.J.numpy()[0, efc_idx, : mjm.nv]
+@@ -1658,7 +1699,8 @@ def get_data_into(
+     for i in range(mjm.nv):
+       j = i
+       while j >= 0:
+-        result.qM[adr] = qM[0, i, j]
++        if hasattr(result, "qM"):
++          result.qM[adr] = qM[0, i, j]
+         j = mjm.dof_parentid[j]
+         adr += 1
+     mujoco.mj_factorM(mjm, result)
+@@ -1684,7 +1726,13 @@ def get_data_into(
+ 
+   # tendon
+   result.ten_length[:] = d.ten_length.numpy()[0]
+-  result.ten_J[:] = d.ten_J.numpy()[0]
++  if hasattr(mjm, "ten_J_rownnz"):
++    dense_ten_J = d.ten_J.numpy()[0]
++    for row in range(mjm.ntendon):
++      adr, count = int(mjm.ten_J_rowadr[row]), int(mjm.ten_J_rownnz[row])
++      result.ten_J[adr:adr + count] = dense_ten_J[row, mjm.ten_J_colind[adr:adr + count]]
++  else:
++    result.ten_J[:] = d.ten_J.numpy()[0].reshape(result.ten_J.shape)
+   result.ten_wrapadr[:] = d.ten_wrapadr.numpy()[0]
+   result.ten_wrapnum[:] = d.ten_wrapnum.numpy()[0]
+   result.wrap_obj[:] = d.wrap_obj.numpy()[0]

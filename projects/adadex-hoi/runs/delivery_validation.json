@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-14",
+  "status": "first_component_comparison_completed; full articulated paper reconstruction not completed",
+  "selection": "retain_original_frozen_baseline; new candidates do not show overall improvement",
+  "method_scope": "245-frame HAND comparison with shared CAD trajectory; actual SAM3D two single-frame generations and 15-frame rigid pose-estimation pilot",
+  "frozen_baseline": {
+    "files_checked": 79,
+    "mismatches": []
+  },
+  "videos": {
+    "hand_comparison": {
+      "file": "runs/final_comparison/old_vs_new.mp4",
+      "frames": 245,
+      "fps": 30.0,
+      "duration_s": 8.166666666666666,
+      "dimensions": [
+        1280,
+        844
+      ],
+      "all_frames_decoded": true,
+      "timestamps_strictly_increasing": true,
+      "sha256": "0624f8a3a7bf8a886a1e918b0b43bf6293ba466571bc321a2da8bd3902cf45c7"
+    },
+    "hand_ablation": {
+      "file": "runs/final_comparison/wilor_depth_ablation.mp4",
+      "frames": 245,
+      "fps": 30.0,
+      "duration_s": 8.166666666666666,
+      "dimensions": [
+        1280,
+        844
+      ],
+      "all_frames_decoded": true,
+      "timestamps_strictly_increasing": true,
+      "sha256": "4c53e7266877568d56d341f52ceb6e1771709e0d878ab18930a144f743d8a242"
+    },
+    "object_shapes": {
+      "file": "runs/object_review/sam3d_vs_cad.mp4",
+      "frames": 180,
+      "fps": 30.0,
+      "duration_s": 6.0,
+      "dimensions": [
+        1280,
+        844
+      ],
+      "all_frames_decoded": true,
+      "timestamps_strictly_increasing": true,
+      "sha256": "8aa67dcb2f39824461a516f4d838e39b2ea90977c97a35f91f7a6691f4cebf16"
+    },
+    "rigid_pilot": {
+      "file": "runs/foundationpose_rigid_pilot/rigid_pilot.mp4",
+      "frames": 15,
+      "fps": 30.0,
+      "duration_s": 0.5,
+      "dimensions": [
+        960,
+        540
+      ],
+      "all_frames_decoded": true,
+      "timestamps_strictly_increasing": true,
+      "sha256": "bd8829c84c02732f63b8c32dfe62329868ec3854966e618055c621af08831b99"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "asset_id": "white_dual_hinge_stand_001",
+  "revision": "v5",
+  "arm_elevation_deg": 0.0,
+  "initial_joint_deg": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "tray_thickness_m": 0.002,
+  "tray_thickness_source": "Estimated, not measured",
+  "tray_folded_world_z_m": [
+    0.0102,
+    0.012199999999999999
+  ],
+  "base_top_z_m": 0.01,
+  "tray_base_nominal_gap_m": 0.00020000000000000052,
+  "tray_sleeve_collar_nominal_gap_m": 0.00020000000000000226,
+  "upper_hinge_tray_nominal_gap_m": 0.0003000000000000008,
+  "adjacent_body_contacts": "enabled",
+  "penetrations_over_1micron": [],
+  "checks": {
+    "horizontal_0deg_initial_state": true,
+    "no_initial_penetration": true,
+    "tray_above_base": true,
+    "tray_below_arm_collar": true
+  },
+  "limitations": "Estimated geometric thickness and fits support zero-degree folding; these are not caliper or mechanical tolerance measurements."
+}

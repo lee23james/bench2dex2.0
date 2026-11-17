@@ -1,0 +1,25 @@
+{
+  "model": "MoGe-2",
+  "selected_constant_focal_px": 757.166,
+  "camera_K_opencv": [
+    [
+      757.166,
+      0,
+      479.5
+    ],
+    [
+      0,
+      757.166,
+      269.5
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "camera_estimates_npz": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/camera_moge2_control/camera_estimates.npz",
+  "camera_estimates_sha256": "c0fa18ee11691f1e87309354185293cb0282307d5d966f046693358af7c10ef1",
+  "source": "Original138-frame inference cache and selected constantK; unchanged camera control",
+  "extra_object_translation_alignment": false
+}

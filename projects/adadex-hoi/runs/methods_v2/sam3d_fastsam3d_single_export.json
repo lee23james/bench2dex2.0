@@ -1,0 +1,18 @@
+{
+  "source": "/home/guagua/adadex-hoi/runs/methods_v2/videos/do_as_i_do_sam3d_fastsam3d_vs_previous.mp4",
+  "source_sha256": "7d5b6282f5fb88af675735f30a57a6f88d7bb3610d490bbf7dd0cbde292c7021",
+  "output": "/home/guagua/adadex-hoi/runs/methods_v2/videos/sam3d_fastsam3d_hoi_only.mp4",
+  "frames": 245,
+  "fps": "30",
+  "duration_s": 8.166666666666666,
+  "crop_xywh": [
+    640,
+    0,
+    640,
+    844
+  ],
+  "operation": "Extract existing real SAM3D/Fast-SAM3D branch from right panel; no new inference or geometry changes",
+  "hands": "Previous CAD-constrained fitted hands retained as controlled hand input",
+  "object": "Actual SAM3D generated stand mesh, actual Fast-SAM3D tracking; no old object mesh or trajectory used",
+  "all_frames_decoded": true
+}

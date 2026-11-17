@@ -1,0 +1,25 @@
+{
+  "array_checks": "passed",
+  "decoded_preview_frames": 43,
+  "manual_review_frames": [
+    0,
+    150,
+    173,
+    180,
+    210,
+    240,
+    300,
+    330,
+    360,
+    420,
+    450,
+    500,
+    590
+  ],
+  "observed_limitations": [
+    "Hand masks truncate at landmark wrist ROI.",
+    "At frame 173/180 no valid object mask is retained under hand occlusion.",
+    "Frame 330 visible arm/tray segmentation excludes background fragments after projected-ROI filtering."
+  ],
+  "mask_ground_truth_IoU": null
+}

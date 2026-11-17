@@ -1,0 +1,20 @@
+.venv/
+.venv-*/
+.cuda-build/
+third_party/
+weights/
+data/raw/*
+!data/raw/manifest.json
+runs/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Model parameters and licensed model archives remain local.
+*.pkl
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+# HaWoR carries CC BY-NC-ND; retain its local modification patch privately.
+docs/runtime_patches/hawor_cuda_and_pipeline.patch

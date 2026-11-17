@@ -1,0 +1,508 @@
+{
+  "schema": "bench2dex.handoff.v1",
+  "recorded_at_utc": "2026-11-14T12:36:31.235944+00:00",
+  "state_kind": "curated handoff, verify artifacts before new work",
+  "implementation_root": "/home/guagua/bench2dex2",
+  "desktop_planning_root": "/home/guagua/Documents/ChatGPT/bench2dex2.0",
+  "objective": "Human video -> simulation task -> S0 assisted teleoperation OR planner/RL data generation -> policy -> evaluation",
+  "scope": {
+    "first_task": "two-axis folding phone stand",
+    "scale_goal": "repeatable data production across multiple objects/tasks",
+    "s0_definition": "team term for assistance layer; specific algorithm not yet selected",
+    "robot": "not selected by user; official Sharpa is development reference"
+  },
+  "frozen_baseline": {
+    "status": "user_accepted_visual_reference",
+    "task_package": "runs/phone_stand_task_v1/task_package.json",
+    "snapshot_manifest": "runs/phone_stand_task_v1/snapshot/manifest.json",
+    "file_count_excluding_manifest": 79,
+    "hand_sha256": "8e4b898970b4fc40daf1db322d7a787bcd0de9510d36304b6669583508647f4b",
+    "source_frames": [
+      80,
+      324
+    ],
+    "frame_count": 245,
+    "full_video_frames": 410,
+    "fps": 30,
+    "units": {
+      "length": "m",
+      "angle": "rad"
+    },
+    "camera_transform": "camera_T_world maps world to camera",
+    "write_policy": "new experiments outside snapshot"
+  },
+  "milestones": {
+    "visual_reconstruction": "frozen_reference_regenerated_for_user_review_before_retargeting",
+    "trajectory_acceptance": "conditional",
+    "contact_annotation": "automatic_candidates_with_coarse_keyframe_review",
+    "mujoco_replay": "passed_kinematic_and_virtual_joint_servo_probe",
+    "mujoco4_retarget_compatibility": "passed_official_rigid_demo_short_tests_only",
+    "geocalib": "executed_32_frames_29_inliers_table_height_still_assumed",
+    "sam3d_fast_sam3d": "actual_generated_mesh_and_245_frame_tracking_completed_3_candidates_25_steps_rigid_failures_retained",
+    "phone_stand_robot_ik": "sharpa_bimanual_reference_generated_embodiment_limits_retained",
+    "hand_contact_driven_articulation": "fixed_base_retimed_phase_reference_passed_seeds7_11_free_base_failed",
+    "s0_assistance": "not_implemented",
+    "rl_training": "not_run",
+    "robot_episode_dataset": "not_generated",
+    "policy_training": "not_run",
+    "hardware_evaluation": "not_run",
+    "articulated_mpc": "native_mujoco4_cpu_rollout_implemented_and_executed_not_original_warp_optimizer",
+    "hoi_method_comparison": "completed_native_shape_six_stages_moge_v1_eight_anchor_variants_and_rigid_only_ablation",
+    "moge3_depth_comparison": "completed_245_frames_v1_v2_v3_two_token_budgets_actual_3_sparse_refinement_steps_no_baseline_replacement",
+    "moge3_camera_replacement": "completed_original138_frame_sampling_median_focal_and14_stages_each_of_two_controls_4videos245frames"
+  },
+  "important_limits": [
+    "Old replay is noncolliding/servo-driven. New contact branch has passive stand hinges and bounded Sharpa actuators; fixed-base only passed.",
+    "Hidden finger poses/contact forces and actual mass/friction remain uncertain.",
+    "Left hand can be 2.55mm below assumed table; coordinate/plane checks remain.",
+    "One heldout feature residual is about15.6px; post-release joint drift is about3deg.",
+    "Hooks unknown, replay nominal-zero locked; fixed base is an assumption.",
+    "MuJoCo4 profile retains old pinned Warp kernels; full tasks and new4 physics features not validated.",
+    "GeoCalib differs from old table normal by4.58deg; assumed table is transformed consistently, not independently measured.",
+    "Free-base local drift about51mm; full retimed bimanual drift79mm and tip-over.",
+    "Fixed-base continuous success uses task-specific phase IK blending and 2x execution duration; no arms/hardware validation."
+  ],
+  "paths": {
+    "framework": "docs/CURRENT_FRAMEWORK.md",
+    "reproduction": "docs/REPRODUCE_CURRENT_PIPELINE.md",
+    "roadmap": "docs/RESEARCH_ROADMAP.md",
+    "integration_plan": "docs/NEXT_INTEGRATION_PLAN.md",
+    "mujoco4_profile": "docs/MUJOCO4_RETARGETING_COMPATIBILITY.md",
+    "task_report": "runs/phone_stand_task_v1/README.md",
+    "reconstruction_report": "runs/articulated_temporal_reprocess/README.md",
+    "compatibility_results": "runs/retarget_mujoco4_compat/summary.json",
+    "contact_labels": "runs/phone_stand_task_v1/contact_annotations.json",
+    "contact_experiment": "docs/CONTACT_DYNAMICS_EXPERIMENT.md",
+    "gravity_audit": "runs/gravity_audit/report.json",
+    "contact_results": "runs/phone_stand_contact_dynamics/summary.json",
+    "contact_video": "runs/phone_stand_contact_dynamics/v2_fixed_hybrid_slow/comparison.mp4",
+    "contact_validation": "runs/phone_stand_contact_dynamics/validation.json",
+    "causal_ablation": "runs/phone_stand_contact_dynamics/causal_control_ablation.json",
+    "hoi_review": "runs/hoi_reconstruction_review/hoi_review.mp4",
+    "hoi_method_comparison": "docs/HOI_METHOD_COMPARISON.md",
+    "hoi_method_selection": "runs/hoi_method_comparison/selection.json",
+    "hoi_native_vs_current_video": "runs/hoi_method_comparison/native_vs_current.mp4",
+    "hoi_official_alignment_video": "runs/hoi_method_comparison/alignment_overlay.mp4",
+    "sam3d_fastsam3d_comparison": "/home/guagua/adadex-hoi/runs/methods_v2/videos/do_as_i_do_sam3d_fastsam3d_vs_previous.mp4",
+    "independent_adadex_video": "/home/guagua/adadex-hoi/runs/methods_v2/videos/adadex_reconstruction.mp4",
+    "hoi_v2_validation": "/home/guagua/adadex-hoi/runs/methods_v2/validation.json",
+    "hoi_v2_report": "/home/guagua/adadex-hoi/runs/methods_v2/README.md",
+    "selected_hoi_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/manifest.json",
+    "selected_hoi_review": "/home/guagua/adadex-hoi/runs/accepted_right_v1/README.md",
+    "selected_hoi_penetration_report": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/report.json",
+    "selected_hoi_penetration_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/selected_penetration_review.mp4",
+    "three_front_hoi_comparison": "/home/guagua/adadex-hoi/runs/three_front_comparison/README.md",
+    "moge3_comparison_report": "docs/MOGE3_DEPTH_COMPARISON.md",
+    "moge3_validation": "runs/moge3_depth_comparison/validation.json",
+    "moge3_depth_video": "runs/moge3_depth_comparison/videos/depth_comparison.mp4",
+    "true_camera_replacement_pipeline": "docs/CAMERA_REPLACEMENT_PIPELINE.md",
+    "true_camera_replacement_results": "runs/moge3_camera_replacement/README.md"
+  },
+  "environments": {
+    "vision": ".venv",
+    "hawor": ".venv-hawor",
+    "simulation": ".venv-sim",
+    "retarget_mj4": ".venv-retarget-mj4",
+    "retarget_mj34_fallback": ".venv-retarget-mj34",
+    "cuda_build": ".cuda-build",
+    "geocalib": ".venv-geocalib with explicit vision PYTHONPATH",
+    "moge3": ".venv-moge3: isolated NumPy2.2.6/Triton3.5.1/FlexGEMM with existing Torch2.7; direct inference validated"
+  },
+  "next_actions": [
+    {
+      "id": "HOI_REVIEW",
+      "status": "comparison_completed_baseline_selected_further_review_required",
+      "task": "Keep current CAD-constrained baseline; inspect hidden fingers and improve bounded/confidence-aware hand fitting. Read actual ablations before changing method.",
+      "output": "runs/hoi_method_comparison/selection.json",
+      "acceptance": "Visual agreement and explicit uncertainties; do not substitute robot task success for HOI quality."
+    },
+    {
+      "id": "G1",
+      "status": "executed_with_table_uncertainty",
+      "task": "GeoCalib and table diagnostics",
+      "entry": "third_party/do-as-i-do/reconstruction/scripts/predict_video_gravity.py",
+      "output_proposal": "runs/gravity_audit",
+      "acceptance": "gravity/confidence and consistent coordinate/plane diagnostics; do not overwrite baseline",
+      "output": "runs/gravity_audit"
+    },
+    {
+      "id": "R1",
+      "status": "prototype_executed",
+      "task": "Shared articulated stand plus selected robot hands; short IK reference adapter",
+      "inputs": [
+        "runs/phone_stand_task_v1/task_package.json",
+        "third_party/do-as-i-do/retargeting/retargeting/pipeline/solve_ik.py"
+      ],
+      "output_proposal": "runs/phone_stand_robot_ik",
+      "acceptance": "finite, bounded joints, aligned wrist/tips and continuous reference; robot embodiment explicitly recorded",
+      "output": "runs/phone_stand_contact_dynamics/ik_balanced_report.json"
+    },
+    {
+      "id": "D1",
+      "status": "fixed_base_retimed_continuous_passed",
+      "task": "Fixed-base right hand drives passive hinges through contacts",
+      "depends_on": [
+        "R1"
+      ],
+      "output_proposal": "runs/phone_stand_contact_dynamics",
+      "acceptance": "no stand actuators/runtime qpos overwrite; actual contacts and bounded controls; task outcome logged",
+      "output": "runs/phone_stand_contact_dynamics/v2_fixed_hybrid_slow/report.json"
+    },
+    {
+      "id": "D2",
+      "status": "executed_failed_stabilization",
+      "task": "Repair left-hand contact geometry/normal and free-base stability; MPC already implemented",
+      "depends_on": [
+        "D1"
+      ],
+      "acceptance": "no hidden supports, repeated resets, release stability and failure logs",
+      "output": "runs/phone_stand_contact_dynamics/v2_free_hybrid_slow/report.json"
+    },
+    {
+      "id": "V1",
+      "status": "planned_optional_comparison",
+      "task": "Part-wise SAM3D/Fast-SAM3D short comparison",
+      "acceptance": "auxiliary models/env verified; compare visible geometry/tracking and uncertainty against existing CAD/TAPIR"
+    },
+    {
+      "id": "DATA1",
+      "status": "planned",
+      "task": "Choose assistance/planning generator and export unified episodes",
+      "depends_on": [
+        "D2"
+      ],
+      "acceptance": "documented observations/actions, independent success checks and grouped dataset splits"
+    }
+  ],
+  "experiment_template": "docs/EXPERIMENT_RUN_TEMPLATE.json",
+  "resume_read_order": [
+    "HANDOFF.md",
+    "docs/handoff_state.json",
+    "docs/HOI_METHOD_COMPARISON.md",
+    "docs/CONTACT_DYNAMICS_EXPERIMENT.md",
+    "docs/RESEARCH_ROADMAP.md",
+    "docs/CURRENT_FRAMEWORK.md",
+    "docs/NEXT_INTEGRATION_PLAN.md"
+  ],
+  "contact_validation": {
+    "fixed_base_continuous_seed_list": [
+      7,
+      11
+    ],
+    "duration_scale": 2,
+    "fixed_base_local_seed_list": [
+      7,
+      11,
+      19
+    ],
+    "free_base": "failed_drift_and_tip_over",
+    "contact_tests_passed": 5,
+    "vision_tests_passed": 22,
+    "vision_subtests_passed": 2,
+    "frozen_files_verified": 79
+  },
+  "active_focus": {
+    "stage": "selected_human_and_retarget_multiview_review_completed",
+    "user_direction": "Inspect frozen human and Sharpa retarget from front, both oblique fronts, and side.",
+    "retargeting": "on_hold_by_user",
+    "review_directory": "runs/moge3_camera_replacement",
+    "review_manifest": "runs/moge3_camera_replacement/validation.json",
+    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
+    "latest_requested_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/oblique_right_human_to_sharpa.mp4"
+  },
+  "hoi_method_selection": {
+    "working_baseline": "existing frozen CAD + fitted human hands",
+    "raw_native": "not_selected_as_complete_HOI_due_depth_contact_errors",
+    "rigid_only": "not_selected_due_left_silhouette_and_right_contact_gap",
+    "moge_v1_alignment": "executed_245_frames_not_selected_as_unconstrained_replacement",
+    "primary_intervention_stage": "first_fit",
+    "retargeting": "still_on_hold",
+    "geometry_is_ground_truth": false
+  },
+  "independent_adadex_hoi_experiment": {
+    "date": "2026-11-14",
+    "root": "/home/guagua/adadex-hoi",
+    "report": "/home/guagua/adadex-hoi/README.md",
+    "comparison_video": "/home/guagua/adadex-hoi/runs/final_comparison/old_vs_new.mp4",
+    "status": "component_comparison_completed_not_full_paper_reproduction",
+    "selection": "retain_existing_baseline",
+    "scope": "245-frame hand comparison with shared articulated CAD; actual SAM3D two anchors and FoundationPose core rigid 15-frame pilot",
+    "remaining": "independent articulated part reconstruction and tracking; true RGB-D unavailable"
+  },
+  "focus_before_sam3d_adadex_v2": {
+    "stage": "hoi_method_comparison_completed_working_baseline_selected",
+    "user_direction": "Return to HOI reconstruction and inspect regenerated video before further retargeting.",
+    "retargeting": "on_hold_by_user",
+    "human_pose_refit_this_turn": true,
+    "review_directory": "runs/hoi_method_comparison",
+    "review_manifest": "runs/hoi_method_comparison/selection.json",
+    "pose_refit_scope": "rigid-only ablation executed; frozen reconstruction unchanged"
+  },
+  "independent_adadex_hoi_experiment_v2": {
+    "date": "2026-11-14",
+    "root": "/home/guagua/adadex-hoi",
+    "status": "two_actual_full_action_videos_completed_and_decoded",
+    "report": "/home/guagua/adadex-hoi/runs/methods_v2/README.md",
+    "validation": "/home/guagua/adadex-hoi/runs/methods_v2/validation.json",
+    "object_comparison": "/home/guagua/adadex-hoi/runs/methods_v2/videos/do_as_i_do_sam3d_fastsam3d_vs_previous.mp4",
+    "standalone_adadex": "/home/guagua/adadex-hoi/runs/methods_v2/videos/adadex_reconstruction.mp4",
+    "archive": "/home/guagua/adadex-hoi/results/hoi_methods_v2.zip",
+    "fast_real_predictions": 244,
+    "adadex_real_object_poses": 245,
+    "frames": 245,
+    "fps": 30,
+    "frozen_files_verified": 79,
+    "no_old_object_geometry_or_motion_in_new_branches": true,
+    "fast_old_hand_anchor_only": true,
+    "sampling": "3 candidates,25 steps full; separate25-candidate pilot",
+    "adadex_scope": "paper-guided monocular RGB reconstruction adaptation, not official bit-exact code or RL",
+    "selection": "retain frozen baseline; rigid unfolding failures retained",
+    "diagnostic_iou": {
+      "previous": 0.7236262490002029,
+      "fastsam3d": 0.5661898208647986,
+      "adadex": 0.2297524998618861
+    },
+    "next_method_if_requested": "part-wise articulated reconstruction and constrained tracking"
+  },
+  "latest_user_video_preference": {
+    "source": "/home/guagua/adadex-hoi/runs/final_comparison/old_vs_new.mp4",
+    "selected_panel": "right",
+    "standalone_export": "/home/guagua/adadex-hoi/runs/requested_single/previous_right_only.mp4",
+    "user_feedback": "Right-side result looks good; wants this same result alone, not comparison or newly changed reconstruction.",
+    "actual_method": "WiLoR/Dyn S1 + hand depth alignment, retaining old articulated CAD/object motion and CAD-based scale; not complete independent AdaDex.",
+    "baseline_snapshot_changed": false,
+    "status": "user_selected_and_frozen",
+    "frozen_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/selected_right.mp4"
+  },
+  "selected_hoi_visual_baseline": {
+    "schema": "hoi.selected_visual_baseline.v1",
+    "date": "2026-11-14",
+    "status": "user_selected_and_frozen_geometry_has_local_interpenetration",
+    "root": "/home/guagua/adadex-hoi/runs/accepted_right_v1",
+    "snapshot_manifest": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/manifest.json",
+    "hands": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/hands.npz",
+    "object_track": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/object_track.npz",
+    "asset": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/asset",
+    "video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/selected_right.mp4",
+    "frame_range": [
+      80,
+      324
+    ],
+    "frames": 245,
+    "fps": 30,
+    "method": "WiLoR/Dyn S1 + CAD-scaled paper-guided hand depth alignment with retained articulated CAD/object motion",
+    "penetration_report": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/report.json",
+    "penetration_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/selected_penetration_review.mp4",
+    "collision_free": false,
+    "visual_baseline_only": true
+  },
+  "three_front_hoi_comparison": {
+    "root": "/home/guagua/adadex-hoi/runs/three_front_comparison",
+    "report": "/home/guagua/adadex-hoi/runs/three_front_comparison/README.md",
+    "video": "/home/guagua/adadex-hoi/runs/three_front_comparison/videos/three_versions_front_penetration_slow.mp4",
+    "normal_speed_video": "/home/guagua/adadex-hoi/runs/three_front_comparison/videos/three_versions_front_penetration_30fps.mp4",
+    "methods": [
+      "01_native",
+      "02_current_fitted",
+      "03_selected_frozen"
+    ],
+    "frames": 245,
+    "view": "shared fixed world +X horizontal frontal orthographic; world +Z up",
+    "refit_performed": false,
+    "frozen_baseline_changed": false,
+    "metrics": {
+      "01_native": {
+        "frames_gt_1mm": 214,
+        "frames_gt_3mm": 213,
+        "maximum_sampled_mm": 7.326438459237111
+      },
+      "02_current_fitted": {
+        "frames_gt_1mm": 1,
+        "frames_gt_3mm": 0,
+        "maximum_sampled_mm": 1.0415687137388034
+      },
+      "03_selected_frozen": {
+        "frames_gt_1mm": 127,
+        "frames_gt_3mm": 92,
+        "maximum_sampled_mm": 7.259637327001847
+      }
+    }
+  },
+  "focus_before_moge3_depth_comparison": {
+    "stage": "three_versions_same_frontal_view_and_penetration_comparison_completed",
+    "user_direction": "Review original HaWoR, current fitted and selected frozen version under identical true front view; compare interpenetration.",
+    "retargeting": "on_hold_by_user",
+    "review_directory": "/home/guagua/adadex-hoi/runs/methods_v2",
+    "review_manifest": "/home/guagua/adadex-hoi/runs/methods_v2/validation.json",
+    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
+    "latest_requested_video": "/home/guagua/adadex-hoi/runs/three_front_comparison/videos/three_versions_front_penetration_slow.mp4"
+  },
+  "moge3_depth_comparison": {
+    "date": "2026-11-14",
+    "report": "docs/MOGE3_DEPTH_COMPARISON.md",
+    "source_frames": [
+      80,
+      324
+    ],
+    "frame_count": 245,
+    "models": [
+      "v1_2500_cached",
+      "v2_2500_full",
+      "v3_2500_3steps",
+      "v3_3600_3steps"
+    ],
+    "primary_reference": "selected_right",
+    "appendix_reference": "previous_fitted",
+    "candidate_scope": "Separate whole-object camera-ray translation proposals only; hands, CAD dimensions/joint angles/rotation and all camera parameters fixed. Original files unchanged.",
+    "baseline_changed": false,
+    "validated_video_count": 5,
+    "manifests_verified": [
+      79,
+      79
+    ],
+    "metric_scope": "Compatibility with frozen geometry, not RGB-D ground truth; selected reference already used v1 depth alignment.",
+    "decision": "Keep selected frozen reference. v3 improves some depth/reprojection compatibility vs v2, but larger temporal base excursions and penetration remain. No direct adoption.",
+    "metrics": "runs/moge3_depth_comparison/summary.json",
+    "csv": "runs/moge3_depth_comparison/metrics.csv",
+    "validation": "runs/moge3_depth_comparison/validation.json",
+    "resume_script": "scripts/run_moge3_depth_comparison.sh"
+  },
+  "focus_before_native_moge_comparison": {
+    "stage": "moge3_controlled_depth_comparison_completed_no_replacement",
+    "user_direction": "Keep human poses and CAD fixed; run MoGe-3 on same245 frames and compare relative depth, base drift, reprojection and contact distance.",
+    "retargeting": "on_hold_by_user",
+    "review_directory": "runs/moge3_depth_comparison",
+    "review_manifest": "runs/moge3_depth_comparison/validation.json",
+    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
+    "latest_requested_video": "runs/moge3_depth_comparison/videos/depth_comparison.mp4"
+  },
+  "native_hawor_moge_comparison": {
+    "root": "runs/native_hawor_moge2_vs_moge3",
+    "report": "runs/native_hawor_moge2_vs_moge3/README.md",
+    "validation": "runs/native_hawor_moge2_vs_moge3/validation.json",
+    "videos": [
+      "moge2_vs_moge3.mp4",
+      "native_hawor_moge2.mp4",
+      "native_hawor_moge3.mp4"
+    ],
+    "frames": 245,
+    "fps": 30,
+    "input": "Exact native hand mesh underlying user-linked01_native_hawor_mano.mp4",
+    "method": "Same native hand geometry, shared left hand depth anchor; model-dependent whole-object translation only. Same CAD shape/angles/scale and original review camera.",
+    "baseline_changed": false,
+    "script": "scripts/native_hawor_moge_compare.py",
+    "quality_status": "failed_object_translation_alignment_diagnostic_only",
+    "audit": "runs/native_hawor_moge2_vs_moge3/audit/report.json",
+    "decision": "Retain original stand trajectory; no baseline replacement. Video integrity is not reconstruction acceptance."
+  },
+  "retarget_selected_adadex": {
+    "date": "2026-11-14",
+    "root": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget",
+    "report": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/README.md",
+    "video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/human_to_sharpa_front.mp4",
+    "method": "AdaDex Appendix D interaction-mesh-inspired kinematic retargeting implementation",
+    "source_hands_sha256": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b",
+    "robot": "existing Sharpa bimanual floating hands,56 controlled DoFs; no arms",
+    "policy_trained": false,
+    "physical_rollout": false,
+    "solver_nonconverged_frames": 0,
+    "max_robot_object_proxy_overlap_mm": 16.240655912490237
+  },
+  "focus_before_true_camera_replacement": {
+    "stage": "native_moge_video_regression_audited_object_translation_failed",
+    "user_direction": "Retarget selected frozen version following AdaDex and inspect initial motion.",
+    "retargeting": "authorized_kinematic_preview_completed_policy_not_trained",
+    "review_directory": "runs/native_hawor_moge2_vs_moge3",
+    "review_manifest": "runs/native_hawor_moge2_vs_moge3/audit/report.json",
+    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
+    "latest_requested_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/human_to_sharpa_front.mp4"
+  },
+  "true_camera_replacement": {
+    "root": "runs/moge3_camera_replacement",
+    "source_frame_count": 410,
+    "camera_sampling_count": 138,
+    "display_frames": [
+      80,
+      324
+    ],
+    "display_frame_count": 245,
+    "focal_px": {
+      "old": 757.166,
+      "moge3": 751.04
+    },
+    "tokens": 2500,
+    "moge3_refine_steps": 3,
+    "camera_dependent_stage_count_per_branch": 14,
+    "branches": [
+      "moge2_control",
+      "moge3"
+    ],
+    "reused": [
+      "RGB",
+      "2D detector identity boxes",
+      "SAM3 masks",
+      "BootsTAPIR 2D tracks",
+      "CAD body-local meshes/SDF"
+    ],
+    "rerun": [
+      "HaWoR motion",
+      "masked DROID and Metric3D",
+      "infiller",
+      "independent MANO export",
+      "CAD camera calibration and LK",
+      "TAPIR body association and hinge/contact fit",
+      "SDF transforms and contact targets",
+      "two hand fitting stages"
+    ],
+    "extra_pointmap_translation": false,
+    "sam3d_in_this_CAD_branch": false,
+    "baseline_changed": false,
+    "decision": "Keep existing frozen baseline; true camera swap produces small differences with mixed diagnostics, no broad improvement established.",
+    "report": "runs/moge3_camera_replacement/README.md",
+    "validation": "runs/moge3_camera_replacement/validation.json",
+    "pipeline_document": "docs/CAMERA_REPLACEMENT_PIPELINE.md",
+    "videos": [
+      "camera_moge2_vs_moge3.mp4",
+      "moge2_control_native.mp4",
+      "moge3_native.mp4",
+      "original_vs_camera_moge3.mp4"
+    ]
+  },
+  "no_cad_realtime_tracking_research": {
+    "status": "researched_plan_only_not_implemented",
+    "report": "docs/NO_CAD_REALTIME_TRACKING_PLAN.md",
+    "config": "configs/no_cad_tracking_plan.json",
+    "source_manifest": "runs/no_cad_tracking_research/sources/manifest.json",
+    "recommendation": "Offline SAM3D generated part assets and explicit joint discovery; online M3T articulated tracker; offline HOI contact/collision refinement.",
+    "next": "P0 generated part geometry audit, then P1 kinematic identification before online benchmark",
+    "realtime_measured": false,
+    "baseline_changed": false
+  },
+  "selected_retarget_multiview": {
+    "root": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview",
+    "human": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/human_four_views.mp4",
+    "robot": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/sharpa_four_views.mp4",
+    "oblique_comparison": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/oblique_right_human_to_sharpa.mp4",
+    "frames": 245,
+    "validated_videos": 7,
+    "geometry_refitted": false
+  },
+  "frozen_moge3_astra_official_ik": {
+    "root": "runs/frozen_moge3_astra_retarget",
+    "method": "Official unmodified Do As I Do solve_ik, Sharpa bimanual, MuJoCo4.0.1",
+    "branches": [
+      "moge3",
+      "astra"
+    ],
+    "frames": 245,
+    "fps": 30,
+    "source_moge3_hand": "native HaWoR/MANO from true camera replacement",
+    "source_astra": "photo-estimated Blender asset and frozen original native hands",
+    "physical_mpc_executed": false,
+    "videos": [
+      "moge3_human_to_sharpa.mp4",
+      "astra_human_to_sharpa.mp4"
+    ],
+    "report": "runs/frozen_moge3_astra_retarget/README.md"
+  }
+}

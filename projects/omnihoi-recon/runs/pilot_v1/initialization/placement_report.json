@@ -1,0 +1,297 @@
+{
+  "method": "visible raster faceID+barycentric paired at SAME pointmap pixels",
+  "weights": "exp(-2.41 * distance_to_current_object / index_distal_length)",
+  "per_hand_scale_optimized": false,
+  "raw_pose_reestimated": true,
+  "frames": [
+    {
+      "source_frame_idx": 80,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.9660549523425755,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.0046514650512915635,
+      "weighted_residual_m": 0.011401713407147303,
+      "pixel_motion_p50_p95": [
+        80.99088957934848,
+        123.00207295840515
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025264674797654152
+    },
+    {
+      "source_frame_idx": 80,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.0055868804044596,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.019594293944767444,
+      "weighted_residual_m": 0.019923916085996467,
+      "pixel_motion_p50_p95": [
+        43.32046096730896,
+        169.65291830218627
+      ],
+      "barycentric_roundtrip_max_m": 2.9802322387695312e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.02506360411643982
+    },
+    {
+      "source_frame_idx": 120,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.0366696501702066,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.0036334494838395435,
+      "weighted_residual_m": 0.00973431820519213,
+      "pixel_motion_p50_p95": [
+        57.580008860294484,
+        75.95130303074961
+      ],
+      "barycentric_roundtrip_max_m": 2.9802322387695312e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.02546563930809498
+    },
+    {
+      "source_frame_idx": 120,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.6098145470837237,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.01607422457386843,
+      "weighted_residual_m": 0.01864878960015817,
+      "pixel_motion_p50_p95": [
+        69.6145511405685,
+        186.39419695600625
+      ],
+      "barycentric_roundtrip_max_m": 2.9802322387695312e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025525804609060287
+    },
+    {
+      "source_frame_idx": 145,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.9265476265682021,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.00477175515863339,
+      "weighted_residual_m": 0.007967887339723978,
+      "pixel_motion_p50_p95": [
+        56.65869150923315,
+        84.55713116457538
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025687485933303833
+    },
+    {
+      "source_frame_idx": 145,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.2021585891036335,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.013554982223359451,
+      "weighted_residual_m": 0.02322984686830684,
+      "pixel_motion_p50_p95": [
+        68.22771899106718,
+        120.53091285594991
+      ],
+      "barycentric_roundtrip_max_m": 2.9802322387695312e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025025758892297745
+    },
+    {
+      "source_frame_idx": 160,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.9336285917523319,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.004249444155566316,
+      "weighted_residual_m": 0.006581823731161099,
+      "pixel_motion_p50_p95": [
+        49.74907396480151,
+        68.78157782724756
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025726662948727608
+    },
+    {
+      "source_frame_idx": 160,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.0075350790522561,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.009066915388548567,
+      "weighted_residual_m": 0.01495333400929576,
+      "pixel_motion_p50_p95": [
+        64.18817928783807,
+        106.3721531537657
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.02492455206811428
+    },
+    {
+      "source_frame_idx": 200,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.8765618841540171,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.005046745830702266,
+      "weighted_residual_m": 0.00813528232762218,
+      "pixel_motion_p50_p95": [
+        54.29964627076655,
+        78.26574360026666
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.02566961757838726
+    },
+    {
+      "source_frame_idx": 200,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.0492023068661243,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.011022870352937648,
+      "weighted_residual_m": 0.021152624576107455,
+      "pixel_motion_p50_p95": [
+        74.21152800138172,
+        139.8949332425423
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025001375004649162
+    },
+    {
+      "source_frame_idx": 240,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.8948366859812128,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.005494097596426639,
+      "weighted_residual_m": 0.008947110878392998,
+      "pixel_motion_p50_p95": [
+        61.95513298838473,
+        93.7891094521408
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025683710351586342
+    },
+    {
+      "source_frame_idx": 240,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.1200113811492145,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.009914654168333795,
+      "weighted_residual_m": 0.021326266790184234,
+      "pixel_motion_p50_p95": [
+        44.306742950694215,
+        91.88646913856608
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.024954810738563538
+    },
+    {
+      "source_frame_idx": 270,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.8876587496262307,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.005083941532286203,
+      "weighted_residual_m": 0.008110204228865336,
+      "pixel_motion_p50_p95": [
+        62.350312313383924,
+        92.11297940072936
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025672350078821182
+    },
+    {
+      "source_frame_idx": 270,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.1637304883052584,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.010718844344611901,
+      "weighted_residual_m": 0.02512105725156849,
+      "pixel_motion_p50_p95": [
+        46.123173285927265,
+        102.25699678714696
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.024888625368475914
+    },
+    {
+      "source_frame_idx": 300,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.9377243444951675,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.005147410237424373,
+      "weighted_residual_m": 0.011196673500614642,
+      "pixel_motion_p50_p95": [
+        21.892190054107783,
+        65.11033868894245
+      ],
+      "barycentric_roundtrip_max_m": 2.9802322387695312e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.02541751228272915
+    },
+    {
+      "source_frame_idx": 300,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 1.1539730861587028,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.008633423772097665,
+      "weighted_residual_m": 0.0203245276781965,
+      "pixel_motion_p50_p95": [
+        40.34995473721192,
+        81.23724046970077
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.024881750345230103
+    },
+    {
+      "source_frame_idx": 324,
+      "hand": "left",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.24006517971351315,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.01662941354954183,
+      "weighted_residual_m": 0.009527043775389276,
+      "pixel_motion_p50_p95": [
+        81.59051206724277,
+        359.53260669291484
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.025009185075759888
+    },
+    {
+      "source_frame_idx": 324,
+      "hand": "right",
+      "correspondences": 4000,
+      "individual_scale_diagnostic_only": 0.9504808011902365,
+      "shared_scale_applied": true,
+      "unweighted_residual_m": 0.006856867406371607,
+      "weighted_residual_m": 0.007263167965319596,
+      "pixel_motion_p50_p95": [
+        32.4359411519839,
+        58.5519229444602
+      ],
+      "barycentric_roundtrip_max_m": 5.960464477539063e-08,
+      "pointmap_reprojection_warning": true,
+      "distal_phalanx_length_m": 0.02483944781124592
+    }
+  ],
+  "status": "diagnostic initialization; not yet contact-refined"
+}

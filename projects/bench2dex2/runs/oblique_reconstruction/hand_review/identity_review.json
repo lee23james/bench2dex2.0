@@ -1,0 +1,63 @@
+{
+  "source_video": "data/raw/phone_stand_oblique.mov",
+  "reviewed_original_frames": [
+    75,
+    80,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240,
+    270,
+    300,
+    315,
+    320
+  ],
+  "manual_phase_ranges": {
+    "approach_frames": [
+      72,
+      84
+    ],
+    "primary_interaction_frames": [
+      85,
+      309
+    ],
+    "withdrawal_frames": [
+      310,
+      330
+    ],
+    "static_after_frame": 333
+  },
+  "phase_source": "manual coarse visual review of this separate video; boundaries approximate, not measured contact events",
+  "identity_review": {
+    "slots": [
+      "left",
+      "right"
+    ],
+    "left": "image-left/lower supporting hand",
+    "right": "image-right/upper manipulating hand",
+    "global_slot_swap_needed": false,
+    "watch_directly_visible": false,
+    "watch_note": "Wrists are substantially cropped at video boundaries; no visible watch evidence claimed in the reviewed frames. Identity uses anatomy, continuity and per-video tracker review."
+  },
+  "primary_interaction_detection_counts": [
+    225,
+    225
+  ],
+  "primary_interaction_both_detection_fraction": 1.0,
+  "wrist_outside_frame_counts": [
+    109,
+    7
+  ],
+  "frames_with_any_landmark_outside_image": [
+    109,
+    65
+  ],
+  "limitations": [
+    "Detection coverage is not visibility of every landmark.",
+    "Occluded and cropped wrist positions can be inferred by the detector.",
+    "No 3D scale, contact or force validation follows from temporal identity.",
+    "Not synchronized with the side video; no stereo fusion."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "hoi.selected_visual_baseline.v1",
+  "date": "2026-11-14",
+  "status": "user_selected_and_frozen_geometry_has_local_interpenetration",
+  "root": "/home/guagua/adadex-hoi/runs/accepted_right_v1",
+  "snapshot_manifest": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/manifest.json",
+  "hands": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/hands.npz",
+  "object_track": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/object_track.npz",
+  "asset": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/asset",
+  "video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/selected_right.mp4",
+  "frame_range": [
+    80,
+    324
+  ],
+  "frames": 245,
+  "fps": 30,
+  "method": "WiLoR/Dyn S1 + CAD-scaled paper-guided hand depth alignment with retained articulated CAD/object motion",
+  "penetration_report": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/report.json",
+  "penetration_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/selected_penetration_review.mp4",
+  "collision_free": false,
+  "visual_baseline_only": true
+}

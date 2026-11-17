@@ -1,0 +1,53 @@
+{
+  "camera": {
+    "model": "MoGe-2",
+    "selected_constant_focal_px": 757.166,
+    "camera_K_opencv": [
+      [
+        757.166,
+        0,
+        479.5
+      ],
+      [
+        0,
+        757.166,
+        269.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "camera_estimates_npz": "/home/guagua/bench2dex2/runs/moge3_camera_replacement/camera_moge2_control/camera_estimates.npz",
+    "camera_estimates_sha256": "c0fa18ee11691f1e87309354185293cb0282307d5d966f046693358af7c10ef1",
+    "source": "Original138-frame inference cache and selected constantK; unchanged camera control",
+    "extra_object_translation_alignment": false
+  },
+  "camera_dependent_stages_rerun": [
+    "hawor_inference",
+    "hawor_slam",
+    "hawor_infiller",
+    "hawor_export",
+    "cad_calibration_lk",
+    "cad_tapir_preliminary",
+    "first_fit_sdf",
+    "first_fit_targets",
+    "first_hand_fit",
+    "cad_tapir_final",
+    "contact_initialization",
+    "final_sdf",
+    "final_targets",
+    "final_hand_fit"
+  ],
+  "reused_camera_independent_inputs": {
+    "RGB": "same410 extracted frames",
+    "detector_boxes_sha256": "bf9f28f2a92cc98607b457e5a57da5b3cceea3868b1ed8fdc07f672b25fb85d9",
+    "sam3_masks": "/home/guagua/bench2dex2/runs/official_components_reprocess/sam3/masks.npz",
+    "bootstapir_tracks": "/home/guagua/bench2dex2/runs/official_components_reprocess/bootstapir/tracks.npz",
+    "CAD": "same v5 body-local geometry and SDF fields; transforms recomputed"
+  },
+  "extra_pointmap_translation": false,
+  "sam3d_in_this_CAD_branch": false,
+  "preliminary_stage": "TAPIR association/contact fit with newly exported adapter, then first fit/final TAPIR/contact fit. Identical recipe for both camera controls; not a byte-for-byte replay of incremental historical caches."
+}
