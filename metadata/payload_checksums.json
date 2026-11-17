@@ -6,8 +6,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 6685,
-    "sha256": "aeb8347d79fd86a514337fac757a2972c5e4eeefb520f7c4a14b67f032cec115"
+    "bytes": 7085,
+    "sha256": "5e1a8212b8e8c19bf7dddd9565167890993749c7843b8a16e52cdddcdbd9138d"
   },
   {
     "path": "artifacts/research-artifacts.tar.gz.part000",
@@ -68,6 +68,26 @@
     "path": "artifacts/research-artifacts.tar.gz.part011",
     "bytes": 6175050,
     "sha256": "6afc5ce6b6cf05e5f4de0de97a0b660b8697788de97774e0d9cae14a903b7064"
+  },
+  {
+    "path": "latest-evaluation/checkpoint_summary.csv",
+    "bytes": 2971,
+    "sha256": "5c32ede45dd18e900d84b57a8eb654aa23ea4b0143d6836590e548b2cb88adb8"
+  },
+  {
+    "path": "latest-evaluation/evaluation_config.json",
+    "bytes": 1822,
+    "sha256": "085eacbacc394337e202bd730cdd373d3be8c7e11079b4971d27df91bd2abf1a"
+  },
+  {
+    "path": "latest-evaluation/per_motion_results.csv",
+    "bytes": 111961,
+    "sha256": "7d6eaa3cbd1974b8d1c59860ad052cd0b1cbea41996ca1f05f04346d97f6dcea"
+  },
+  {
+    "path": "latest-evaluation/snapshot.json",
+    "bytes": 565,
+    "sha256": "fae2e0ed084d02e99c8f73ab82c9573bd454646cc7e8a82f2720267c98d033eb"
   },
   {
     "path": "metadata/active_work.json",
@@ -10138,6 +10158,11 @@
     "path": "projects/wm-learning/02_world_model/wm_resumed_on_B.pt",
     "bytes": 20789,
     "sha256": "cf4b6d5175eb064d73267479c04959d4e936a171a43de44f03bb0be155e23a7e"
+  },
+  {
+    "path": "refresh_evaluation.py",
+    "bytes": 3137,
+    "sha256": "c781d33a3cd8f9bffcfd6060ac30625e5b98763ba7be861c67dc7624a59c5304"
   },
   {
     "path": "restore.py",
