@@ -1,0 +1,7 @@
+# Keep credentials and generated interpreter caches out of future snapshots.
+.env
+.env.*
+!.env.example
+!.env.template
+__pycache__/
+*.pyc

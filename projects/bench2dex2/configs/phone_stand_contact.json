@@ -1,0 +1,22 @@
+{
+  "robot": "official Do As I Do Sharpa bimanual; floating 6-DoF wrist stages, no arms",
+  "sim_dt": 0.0016666666666666668,
+  "reference_dt": 0.03333333333333333,
+  "gravity_audit": "runs/gravity_audit/report.json",
+  "joint_friction_nm": [0.65, 0.18],
+  "friction_scale": 1.0,
+  "contact_friction": 1.0,
+  "wrist_translation": {"kp": 2000, "kv": 90, "force_limit": 60, "speed_limit": 0.5},
+  "wrist_rotation": {"kp": 40, "kv": 5, "force_limit": 5, "speed_limit": 4},
+  "finger": {"kp": 2.5, "kv": 0.10, "force_limit": 0.65, "speed_limit": 6},
+  "robot_joint_limit_solref": [0.004, 1],
+  "robot_joint_limit_margin_rad": 0.003,
+  "ik_substeps": 8,
+  "ik_tip_cost": 30,
+  "ik_wrist_position_cost": 2,
+  "ik_wrist_rotation_cost": 0.15,
+  "fingertip_surface_offset_m": 0.008,
+  "mpc": {"samples": 24, "iterations": 2, "horizon_frames": 6, "threads": 8, "seed": 7, "translation_noise_m": 0.008, "rotation_noise_rad": 0.08, "finger_noise_rad": 0.12},
+  "acceptance": {"joint_error_deg": 5, "hold_s": 0.5, "base_translation_m": 0.005, "base_tilt_deg": 5, "max_penetration_m": 0.003, "max_hand_object_contact_n": 60, "max_robot_joint_limit_error_rad": 0.05},
+  "parameter_status": "Developer assumptions, not measured hardware or stand limits. Optional robot gravity feedforward stays inside bounded actuators. No weld, mocap or object assist."
+}

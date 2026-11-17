@@ -1,0 +1,288 @@
+
+=================================================================
+MOTION END TERMINATION
+=================================================================
+def motion_end(env: ManagerBasedRlEnv, command_name: str) -> torch.Tensor:
+  command = cast(MotionCommand, env.command_manager.get_term(command_name))
+  next_time_steps = command.time_steps + 1
+  return torch.isin(next_time_steps, command.motion.motion_ends)
+
+
+=================================================================
+ANCHOR POSITION TERMINATION
+=================================================================
+def bad_anchor_pos_z_only(
+  env: ManagerBasedRlEnv, command_name: str, threshold: float
+) -> torch.Tensor:
+  command = cast(MotionCommand, env.command_manager.get_term(command_name))
+  return (
+    torch.abs(command.anchor_pos_w[:, -1] - command.robot_anchor_pos_w[:, -1])
+    > threshold
+  )
+
+
+=================================================================
+ANCHOR ORIENTATION TERMINATION
+=================================================================
+def bad_anchor_ori(
+  env: ManagerBasedRlEnv, asset_cfg: SceneEntityCfg, command_name: str, threshold: float
+) -> torch.Tensor:
+  asset: Entity = env.scene[asset_cfg.name]
+
+  command = cast(MotionCommand, env.command_manager.get_term(command_name))
+  motion_projected_gravity_b = quat_apply_inverse(
+    command.anchor_quat_w, asset.data.gravity_vec_w
+  )
+
+  robot_projected_gravity_b = quat_apply_inverse(
+    command.robot_anchor_quat_w, asset.data.gravity_vec_w
+  )
+
+  return (
+    motion_projected_gravity_b[:, 2] - robot_projected_gravity_b[:, 2]
+  ).abs() > threshold
+
+
+=================================================================
+ENV METHOD: reset
+=================================================================
+  def reset(
+    self,
+    *,
+    seed: int | None = None,
+    env_ids: torch.Tensor | None = None,
+    options: dict[str, Any] | None = None,
+  ) -> tuple[types.VecEnvObs, dict]:
+    del options  # Unused.
+    if env_ids is None:
+      env_ids = torch.arange(self.num_envs, dtype=torch.int64, device=self.device)
+    if seed is not None:
+      self.seed(seed)
+    self.extras["log"] = dict()
+    self._reset_idx(env_ids)
+    self.scene.write_data_to_sim(env_ids=env_ids)
+    self.sim.forward()
+    # Scoped to env_ids so a partial reset does not advance stateful commands in the
+    # other envs.
+    self.command_manager.compute(dt=0.0, env_ids=env_ids)
+    self.sim.sense()
+    # Scoped to env_ids: only the reset envs' history/delay buffers receive
+    # the post-reset frame; other envs' observation timelines are untouched.
+    self.obs_buf = self.observation_manager.compute(
+      update_history=True, env_ids=env_ids
+    )
+    self.recorder_manager.record_post_reset(env_ids)
+    return self.obs_buf, self.extras
+
+
+=================================================================
+ENV METHOD: step
+=================================================================
+  def step(self, action: torch.Tensor) -> types.VecEnvStepReturn:
+    """Run one environment step: apply actions, simulate, compute RL signals.
+
+    When ``auto_reset=True`` (default), environments that terminate or time out are
+    reset in place and the returned observation is the post-reset state. When
+    ``auto_reset=False``, the reset is skipped and the returned observation is the
+    terminal state; the caller must call ``reset(env_ids=...)`` for done envs before
+    the next ``step()``.
+
+    **Forward-call placement.** MuJoCo's ``mj_step`` runs forward kinematics *before*
+    integration, so after stepping, derived quantities (``xpos``, ``xquat``,
+    ``site_xpos``, ``cvel``, ``sensordata``) lag ``qpos``/``qvel`` by one physics
+    substep. Rather than calling ``sim.forward()`` twice (once after the decimation
+    loop and once after the reset block), this method calls it **once**, right
+    before observation computation. This single call refreshes derived quantities
+    for *all* envs: non-reset envs pick up post-decimation kinematics, reset envs
+    pick up post-reset kinematics.
+
+    The tradeoff is that termination, reward, and step/interval event managers see
+    derived quantities that are stale by one physics substep (the last ``mj_step``
+    ran ``mj_forward`` from *pre*-integration ``qpos``). In practice, the staleness
+    is negligible for reward shaping, termination checks, and event perturbations.
+    Critically, the staleness is *consistent*: every env, every step, always sees
+    the same lag, so the MDP is well-defined and the value function can learn the
+    correct mapping.
+
+    **Auto-reset parity.** Auto-reset reproduces the explicit ``reset()`` flow:
+    events fire on the terminal state before the reset, and freshly reset envs
+    advance commands with ``dt=0`` so their timers start full.
+
+    .. note::
+
+      Events and reset-path resamples all run *before* ``forward()``, so state
+      they write (e.g. a velocity push) is refreshed automatically and visible
+      in this step's observations. Command updates run *after*
+      the call, so a command that writes sim state must refresh derived
+      quantities itself (see ``MotionCommand._update_command``). In all cases,
+      do not read derived quantities (``root_link_pose_w``, ``body_link_vel_w``,
+      etc.) in the same function that writes state (``write_root_state_to_sim``,
+      ``write_joint_state_to_sim``, etc.). See :ref:`faq` for details.
+    """
+    if not self.cfg.auto_reset and torch.any(self._manual_reset_pending):
+      pending_ids = self._manual_reset_pending.nonzero(as_tuple=False).squeeze(-1)
+      raise RuntimeError(
+        f"Environments {pending_ids.cpu().tolist()} must be reset via "
+        "reset(env_ids=...) before calling step() again when auto_reset=False."
+      )
+
+    self.extras["log"] = dict()
+    self.action_manager.process_action(action.to(self.device))
+
+    for _ in range(self.cfg.decimation):
+      self._sim_step_counter += 1
+      self.action_manager.apply_action()
+      self.scene.write_data_to_sim()
+      self.sim.step()
+      self.scene.update(dt=self.physics_dt)
+      self.metrics_manager.compute_substep()
+
+    # Update env counters.
+    self.episode_length_buf += 1
+    self.common_step_counter += 1
+
+    # Check terminations and compute rewards.
+    # NOTE: Derived quantities (xpos, xquat, ...) are stale by one physics
+    # substep here. See the docstring above for why this is acceptable.
+    self.reset_buf = self.termination_manager.compute()
+    self.reset_terminated = self.termination_manager.terminated
+    self.reset_time_outs = self.termination_manager.time_outs
+
+    self.reward_buf = self.reward_manager.compute(dt=self.step_dt)
+    self.metrics_manager.compute()
+
+    # Events fire before auto-reset, on the terminal state, matching the
+    # explicit flow. Staleness and forward() rules are the same as for
+    # termination/reward (see docstring above).
+    if "step" in self.event_manager.available_modes:
+      self.event_manager.apply(mode="step", dt=self.step_dt)
+    if "interval" in self.event_manager.available_modes:
+      self.event_manager.apply(mode="interval", dt=self.step_dt)
+
+    # Reset envs that terminated/timed-out and log the episode info.
+    reset_env_ids = self.reset_buf.nonzero(as_tuple=False).squeeze(-1)
+    if self.cfg.auto_reset and len(reset_env_ids) > 0:
+      self.recorder_manager.record_pre_reset(reset_env_ids)
+      self._reset_idx(reset_env_ids)
+      self.scene.write_data_to_sim(env_ids=reset_env_ids)
+
+    # Single forward() call: recompute derived quantities from current
+    # qpos/qvel for every env. For non-reset envs this resolves the
+    # one-substep staleness left by mj_step; for reset envs it picks up
+    # the freshly written reset state.
+    self.sim.forward()
+
+    # Pass dt=0 for freshly reset envs so their command timers start full,
+    # matching reset().
+    if self.cfg.auto_reset and len(reset_env_ids) > 0:
+      command_dt = self._command_dt
+      command_dt.fill_(self.step_dt)
+      command_dt[reset_env_ids] = 0.0
+      self.command_manager.compute(dt=command_dt)
+    else:
+      self.command_manager.compute(dt=self.step_dt)
+
+    self.sim.sense()
+    self.obs_buf = self.observation_manager.compute(update_history=True)
+
+    if self.cfg.auto_reset and len(reset_env_ids) > 0:
+      self.recorder_manager.record_post_reset(reset_env_ids)
+    elif len(reset_env_ids) > 0:
+      self._manual_reset_pending[reset_env_ids] = True
+
+    self.recorder_manager.record_post_step()
+
+    return (
+      self.obs_buf,
+      self.reward_buf,
+      self.reset_terminated,
+      self.reset_time_outs,
+      self.extras,
+    )
+
+
+=================================================================
+ENV METHOD: _reset_idx
+=================================================================
+  def _reset_idx(self, env_ids: torch.Tensor | None = None) -> None:
+    self.curriculum_manager.compute(env_ids=env_ids)
+    self.sim.reset(env_ids)
+    self.scene.reset(env_ids)
+
+    if "reset" in self.event_manager.available_modes:
+      env_step_count = self._sim_step_counter // self.cfg.decimation
+      self.event_manager.apply(
+        mode="reset", env_ids=env_ids, global_env_step_count=env_step_count
+      )
+
+    # NOTE: This is order sensitive.
+    # observation manager.
+    info = self.observation_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # action manager.
+    info = self.action_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # rewards manager.
+    info = self.reward_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # metrics manager.
+    info = self.metrics_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # curriculum manager.
+    info = self.curriculum_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # command manager.
+    info = self.command_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # event manager.
+    info = self.event_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # termination manager.
+    info = self.termination_manager.reset(env_ids)
+    self.extras["log"].update(info)
+    # reset the episode length buffer.
+    self.episode_length_buf[env_ids] = 0
+    self._manual_reset_pending[env_ids] = False
+
+
+=================================================================
+ENV METHOD: get_observations
+=================================================================
+  def get_observations(self) -> dict:
+    return self.observation_manager.compute()
+
+
+=================================================================
+RL WRAPPER METHOD: reset
+=================================================================
+  def reset(self) -> tuple[TensorDict, dict]:
+    obs_dict, extras = self.env.reset()
+    return TensorDict(obs_dict, batch_size=[self.num_envs]), extras
+
+
+=================================================================
+RL WRAPPER METHOD: step
+=================================================================
+  def step(
+    self, actions: torch.Tensor
+  ) -> tuple[TensorDict, torch.Tensor, torch.Tensor, dict]:
+    if self.clip_actions is not None:
+      actions = torch.clamp(actions, -self.clip_actions, self.clip_actions)
+    obs_dict, rew, terminated, truncated, extras = self.env.step(actions)
+    term_or_trunc = terminated | truncated
+    assert isinstance(rew, torch.Tensor)
+    assert isinstance(term_or_trunc, torch.Tensor)
+    dones = term_or_trunc.to(dtype=torch.long)
+    if not self.cfg.is_finite_horizon:
+      extras["time_outs"] = truncated
+    return (
+      TensorDict(obs_dict, batch_size=[self.num_envs]),
+      rew,
+      dones,
+      extras,
+    )
+
+
+===== CONFIG FIELDS =====
+auto_reset exists: True
+auto_reset default: True

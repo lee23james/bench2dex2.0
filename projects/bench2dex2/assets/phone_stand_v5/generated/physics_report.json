@@ -1,0 +1,360 @@
+{
+  "engine": "MuJoCo 3.3.7",
+  "dt_s": 0.002,
+  "base": "free in all pose and task-path tests; fixed only for isolated torque diagnostics",
+  "adjacent_body_contacts": "enabled, no body-pair exclusions",
+  "mass_and_friction": "estimated, uncalibrated",
+  "folded_pose_basis": "user-specified horizontal 0 degrees; photo-aligned topology; estimated thin plate",
+  "robot_contact_execution": "not tested",
+  "poses": {
+    "folded": {
+      "duration_s": 1.2000000000000008,
+      "initial_joint_deg": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_joint_deg": [
+        -2.269139497649349e-05,
+        0.0026037942161330307,
+        0.009160896397802648,
+        0.009162141455386356
+      ],
+      "peak_joint_drift_deg": [
+        3.227989038956425e-05,
+        0.0026037942161330307,
+        0.009160896397802648,
+        0.009162141455386356
+      ],
+      "peak_base_planar_drift_m": 0.00010808357151890913,
+      "base_tilt_deg": 0.14684052170395,
+      "initial_contacts": [],
+      "maximum_penetration_m": 0.00018532713249020706,
+      "finite": true
+    },
+    "raised": {
+      "duration_s": 1.2000000000000008,
+      "initial_joint_deg": [
+        60,
+        0,
+        0,
+        0
+      ],
+      "final_joint_deg": [
+        59.99819671687686,
+        0.0006994454435100181,
+        0.0032031634845156995,
+        0.00320320479431065
+      ],
+      "peak_joint_drift_deg": [
+        0.0018032831231353723,
+        0.0006994454435100181,
+        0.0032031634845156995,
+        0.00320320479431065
+      ],
+      "peak_base_planar_drift_m": 6.534926748631555e-06,
+      "base_tilt_deg": 0.0039796282711234,
+      "initial_contacts": [],
+      "maximum_penetration_m": 8.859999602853046e-05,
+      "finite": true
+    },
+    "tray_open": {
+      "duration_s": 1.2000000000000008,
+      "initial_joint_deg": [
+        60,
+        70,
+        0,
+        0
+      ],
+      "final_joint_deg": [
+        59.99761243492605,
+        69.99779452386534,
+        -4.7448856947871195e-05,
+        -4.791699460377744e-05
+      ],
+      "peak_joint_drift_deg": [
+        0.002387565073945524,
+        0.0022054761346628933,
+        7.214786350822213e-05,
+        7.310899092622498e-05
+      ],
+      "peak_base_planar_drift_m": 1.941096207962598e-05,
+      "base_tilt_deg": 0.008539597488211328,
+      "initial_contacts": [],
+      "maximum_penetration_m": 8.859999602853046e-05,
+      "finite": true
+    },
+    "open": {
+      "duration_s": 1.2000000000000008,
+      "initial_joint_deg": [
+        60,
+        70,
+        90,
+        90
+      ],
+      "final_joint_deg": [
+        59.997587500692404,
+        69.99767094950613,
+        90.00003946485525,
+        90.00003984400612
+      ],
+      "peak_joint_drift_deg": [
+        0.002412499307590615,
+        0.002329050493860722,
+        5.7669961754256834e-05,
+        5.768190149291996e-05
+      ],
+      "peak_base_planar_drift_m": 1.9530017635084688e-05,
+      "base_tilt_deg": 0.008365082483039257,
+      "initial_contacts": [],
+      "maximum_penetration_m": 8.859999602853046e-05,
+      "finite": true
+    }
+  },
+  "direction_tests": [
+    {
+      "joint": "lower_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": 0.8325,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": 6.699037054419532,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    },
+    {
+      "joint": "lower_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": -0.8325,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": -1.1522729902060203,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    },
+    {
+      "joint": "upper_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": 0.24499999999999997,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": 9.090830430920658,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    },
+    {
+      "joint": "upper_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": -0.24499999999999997,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": -10.085036949118875,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    },
+    {
+      "joint": "hook_left_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": 0.007699999999999999,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": 15.0831537552356,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    },
+    {
+      "joint": "hook_left_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": -0.007699999999999999,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": -12.218075167102736,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    },
+    {
+      "joint": "hook_right_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": 0.007699999999999999,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": 15.0831537552356,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    },
+    {
+      "joint": "hook_right_hinge",
+      "base": "fixed diagnostic only",
+      "torque_nm": -0.007699999999999999,
+      "duration_s": 0.07000000000000005,
+      "motion_deg": -12.218075167102736,
+      "expected": "positive opens; negative folds",
+      "sign_matches": true
+    }
+  ],
+  "task_path": {
+    "sampled_poses": 174,
+    "penetration_threshold_m": 0.0001,
+    "failures": [],
+    "note": "Geometric sampling with free-base transform held at its initial pose; not robot execution."
+  },
+  "stop_tests": [
+    {
+      "joint": "lower_hinge",
+      "boundary_deg": 0,
+      "outward_torque_nm": -0.8325,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.047510560001444054,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    },
+    {
+      "joint": "lower_hinge",
+      "boundary_deg": 100.0,
+      "outward_torque_nm": 0.8325,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.04292059451570651,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    },
+    {
+      "joint": "upper_hinge",
+      "boundary_deg": 0,
+      "outward_torque_nm": -0.24499999999999997,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.08969176868861904,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    },
+    {
+      "joint": "upper_hinge",
+      "boundary_deg": 100.0,
+      "outward_torque_nm": 0.24499999999999997,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.0774959278616052,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    },
+    {
+      "joint": "hook_left_hinge",
+      "boundary_deg": 0,
+      "outward_torque_nm": -0.007699999999999999,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.4736796513101542,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    },
+    {
+      "joint": "hook_left_hinge",
+      "boundary_deg": 90,
+      "outward_torque_nm": 0.007699999999999999,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.6054704591128797,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    },
+    {
+      "joint": "hook_right_hinge",
+      "boundary_deg": 0,
+      "outward_torque_nm": -0.007699999999999999,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.47367965131015294,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    },
+    {
+      "joint": "hook_right_hinge",
+      "boundary_deg": 90,
+      "outward_torque_nm": 0.007699999999999999,
+      "duration_s": 0.10000000000000007,
+      "maximum_overshoot_deg": 0.6054704591128797,
+      "within_1deg": true,
+      "status": "checks modeled stop only; actual stop angle unmeasured"
+    }
+  ],
+  "hook_independence_tests": [
+    {
+      "torqued_joint": "hook_left_hinge",
+      "driven_motion_deg": 13.52240461496792,
+      "other_hook_drift_deg": -0.03954936911629193,
+      "no_automatic_following": true
+    },
+    {
+      "torqued_joint": "hook_right_hinge",
+      "driven_motion_deg": 13.52240461496792,
+      "other_hook_drift_deg": -0.03954936911629193,
+      "no_automatic_following": true
+    }
+  ],
+  "grasp_access": {
+    "patches": [
+      {
+        "pose": "folded",
+        "body": "arm",
+        "probe_radius_m": 0.008,
+        "target_probe_center_body_m": [
+          0.075,
+          0.0175,
+          0.002
+        ],
+        "target_probe_center_world_m": [
+          0.087,
+          0.0175,
+          0.0225
+        ],
+        "lateral_approach_length_m": 0.07,
+        "minimum_surface_clearance_m": 0.0005000003874301561,
+        "limiting_geom": "arm_1",
+        "clear": true
+      },
+      {
+        "pose": "folded",
+        "body": "tray",
+        "probe_radius_m": 0.008,
+        "target_probe_center_body_m": [
+          0.035,
+          -0.043500000000000004,
+          0.0088
+        ],
+        "target_probe_center_world_m": [
+          0.087,
+          -0.043500000000000004,
+          0.011699999999999997
+        ],
+        "lateral_approach_length_m": 0.07,
+        "minimum_surface_clearance_m": 0.0004999998509883016,
+        "limiting_geom": "tray_1",
+        "clear": true
+      },
+      {
+        "pose": "raised",
+        "body": "tray",
+        "probe_radius_m": 0.008,
+        "target_probe_center_body_m": [
+          0.02,
+          0.043500000000000004,
+          0.0088
+        ],
+        "target_probe_center_world_m": [
+          0.0646210235533031,
+          0.043500000000000004,
+          0.09404228634059948
+        ],
+        "lateral_approach_length_m": 0.07,
+        "minimum_surface_clearance_m": 0.0004999998509882878,
+        "limiting_geom": "tray_1",
+        "clear": true
+      }
+    ],
+    "initial_two_contact_center_span_m": 0.06194868844455063,
+    "assumed_available_gripper_opening_m": 0.08,
+    "initial_combined_grasp_candidate_clear": true,
+    "tray_regrasp_candidate_clear": true,
+    "limits": "16 mm spherical fingertip envelopes and lateral rays only. No complete hand, wrist, reachability, force closure or contact execution validation."
+  },
+  "acceptance": {
+    "finite_poses": true,
+    "pose_hold_under_estimates": true,
+    "collision_clear_task_path": true,
+    "all_four_axes_both_directions": true,
+    "candidate_grasp_access": true,
+    "modeled_stops_hold": true,
+    "four_passive_joints": true,
+    "hooks_independent_in_model": true,
+    "horizontal_folded_initial_state": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "isolated_environments": [".venv-refine", ".venv-moge3"],
+  "system_site_packages": false,
+  "torch": "2.7.0+cu128",
+  "render_backend": "nvdiffrast, independently built for Python3.10 and CUDA12.8",
+  "render_build": "scripts/build_render.py; uses existing CUDA12.8 compiler read-only, headers/libraries from new venv",
+  "moge3_override": {
+    "numpy": "2.2.6",
+    "triton": "3.5.1",
+    "reason": "prior machine-validated eager FlexGEMM kernels require Tensor dtype.itemsize; Torch metadata still pins Triton3.3",
+    "scope": "direct eager inference, not torch.compile or training"
+  },
+  "sam3_1": {
+    "repo": "facebook/sam3.1",
+    "revision": "daa63191845a41281374e725f4c9e51c7a824460",
+    "access_check": "HEAD returned401, no local HF token",
+    "pilot": "explicit shared-SAM3 observation control; not silently called SAM3.1",
+    "license_acceptance": "requires user authorization; not attempted"
+  },
+  "old_environments_modified": false
+}

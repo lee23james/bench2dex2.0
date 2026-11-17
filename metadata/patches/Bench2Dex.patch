@@ -1,0 +1,155 @@
+diff --git a/.gitignore b/.gitignore
+index 0a4036d..bce0346 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -75,6 +75,7 @@ teleop/manus_bin/ManusSDK/lib/*.so
+ teleop/manus_bin/*.out
+ codex_output.md
+ policy/GR00T_n15/.env
++policy/API_VLM/.env
+ 
+ CLAUDE.md
+ show_/
+@@ -95,4 +96,4 @@ output/
+ output_zdj/
+ outputs/
+ .codex
+-docs/
+\ No newline at end of file
++docs/
+diff --git a/README.md b/README.md
+index a212dc7..c79db53 100644
+--- a/README.md
++++ b/README.md
+@@ -67,7 +67,7 @@ python -m pip install \
+   --index-url https://download.pytorch.org/whl/cu128
+ 
+ # Install the remaining Bench2Dex Python packages
+-python -m pip install numpy==1.26.4 Flask h5py
++python -m pip install numpy==1.26.0 Flask h5py
+ 
+ # Clone Isaac Lab v2.3.2
+ git clone --branch v2.3.2 --depth 1 https://github.com/isaac-sim/IsaacLab.git
+diff --git a/requirements.txt b/requirements.txt
+index a933cee..4c8059b 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -29,8 +29,8 @@ Flask >= 3.0
+ matplotlib >= 3.8
+ 
+ # ---------- teleop ----------
+-pinocchio >= 2.7            # arm IK (CLIK)
+-dex-retargeting >= 0.4      # hand retargeting (DexPilot)
++pin >= 2.7                  # Pinocchio robotics library for arm IK (CLIK)
++dex-retargeting >= 0.4, < 0.5  # hand retargeting (DexPilot); 0.5 requires NumPy 2
+ scipy >= 1.11               # rotation utilities
+ 
+ # ---------- offline label generation ----------
+diff --git a/run_policy.py b/run_policy.py
+index 50f5774..72c636b 100644
+--- a/run_policy.py
++++ b/run_policy.py
+@@ -36,6 +36,7 @@ import os
+ import sys
+ import threading
+ from collections import deque
++from contextlib import ExitStack
+ 
+ import numpy as np
+ 
+@@ -152,9 +153,21 @@ parser.add_argument("--remote-host", type=str, default="127.0.0.1",
+                     help="Remote policy server host when --policy-type REMOTE.")
+ parser.add_argument("--remote-port", type=int, default=9000,
+                     help="Remote policy server port when --policy-type REMOTE.")
++parser.add_argument("--remote-timeout-s", type=float, default=30.0)
++parser.add_argument("--api-observations", action="store_true",
++                    help="Send runtime joint names/limits and real camera calibration to an API policy.")
++parser.add_argument("--enable-tactile", action="store_true",
++                    help="Attach measured TacMap depth to API observations (requires tactile assets).")
++parser.add_argument("--tactile-device", default="cuda:0")
++parser.add_argument("--tactile-resolution-step", type=int, default=4)
++parser.add_argument("--tactile-max-distance", type=float, default=0.015)
+ AppLauncher.add_app_launcher_args(parser)
+ add_logging_arguments(parser)
+ args_cli = parser.parse_args()
++if args_cli.api_observations and args_cli.policy_type.upper() != "REMOTE":
++    parser.error("--api-observations requires --policy-type REMOTE")
++if args_cli.enable_tactile and (not args_cli.api_observations or args_cli.policy_type.upper() != "REMOTE"):
++    parser.error("--enable-tactile requires --api-observations and --policy-type REMOTE")
+ configure_logging(args_cli.log_level)
+ 
+ # Camera stack must be on for RGB rendering
+@@ -579,7 +592,7 @@ def _load_dp_policy(args: argparse.Namespace):
+ 
+ 
+ def _load_remote_policy(args: argparse.Namespace):
+-    client = RemotePolicyClient(args.remote_host, args.remote_port)
++    client = RemotePolicyClient(args.remote_host, args.remote_port, timeout_s=args.remote_timeout_s)
+     print(f"[policy] Connected to remote policy server at {args.remote_host}:{args.remote_port}", flush=True)
+     return client
+ 
+@@ -1006,7 +1019,12 @@ def _start_stdin_skip_listener() -> None:
+ 
+ 
+ 
+-def _run_episode(
++def _run_episode(*args, **kwargs):
++    with ExitStack() as sensor_cleanup:
++        return _run_episode_impl(*args, _sensor_cleanup=sensor_cleanup, **kwargs)
++
++
++def _run_episode_impl(
+     sim,
+     runtime,
+     camera_cfgs,
+@@ -1024,6 +1042,7 @@ def _run_episode(
+     perturbation_axis=None,
+     robot_key=None,
+     task_instruction: str | None = None,
++    _sensor_cleanup=None,
+ ):
+     """Run one policy episode. Returns EpisodeResult or None if sim shut down."""
+     from benchmark.metrics import EpisodeResult
+@@ -1073,6 +1092,20 @@ def _run_episode(
+     )
+     print(f"[ep {episode_idx}] Camera rig IDs: {camera_rig.camera_ids}", flush=True)
+ 
++    tactile_rig = None
++    if args.enable_tactile:
++        from collector.tacmap_rig import TacMapRig, build_tacmap_raycast_targets
++        targets, body_types = build_tacmap_raycast_targets(
++            runtime.get("object_prim_paths", {}), runtime.get("object_body_types", {})
++        )
++        tactile_rig = TacMapRig(
++            compute_device=args.tactile_device, robot_key=robot_key,
++            object_prim_paths=targets, object_body_types=body_types,
++            robot_prim_path=str(runtime.get("robot_pose", {}).get("prim_path", "/World/Objects/GlobalRobot")),
++            resolution_step=args.tactile_resolution_step, max_distance=args.tactile_max_distance,
++        )
++        _sensor_cleanup.callback(tactile_rig.close)
++
+     _log_memory(f"ep {episode_idx} before initialize_scene_runtime_state/sim.reset", args.device)
+     try:
+         groups, controlled_articulations, _, _, articulation_hold_targets = (
+@@ -1132,6 +1165,8 @@ def _run_episode(
+ 
+     camera_rig.set_robot_articulation(robot_art)
+     camera_rig.initialize_after_reset()
++    if tactile_rig is not None:
++        tactile_rig.initialize_after_reset(robot_art)
+ 
+     # Reindex active DOF info to match the runtime joint order from Isaac Sim.
+     # The URDF parse order may differ from the articulation joint order.
+@@ -1315,6 +1350,12 @@ def _run_episode(
+                             robot_state=_latest_metric_robot_state,
+                         )
+                     if obs is not None:
++                        if args.api_observations:
++                            from policy.API_VLM.observations import enrich_observation
++                            obs = enrich_observation(
++                                obs, frames, robot_art, _active_dof_info, _joint_limits, robot_key,
++                                tactile_rig.capture(dt=physics_dt) if tactile_rig is not None else None,
++                            )
+                         _last_obs = obs
+             elif _last_obs is not None and rgb_ok:
+                 _last_obs = _refresh_observation_joint_state(

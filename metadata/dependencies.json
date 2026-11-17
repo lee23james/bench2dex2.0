@@ -1,0 +1,642 @@
+[
+  {
+    "path": "bench2dex2/third_party/utils3d-moge",
+    "head": "62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/EasternJournalist/utils3d-moge.git (fetch)",
+      "origin\thttps://github.com/EasternJournalist/utils3d-moge.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 62f09d5) 62f09d5 rename package to `utils3d_moge`",
+      "  main                       62f09d5 [origin/main] rename package to `utils3d_moge`"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/MoGe",
+    "head": "74fbce054ebed49800de42d0ad0e83495065719a",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/microsoft/MoGe.git (fetch)",
+      "origin\thttps://github.com/microsoft/MoGe.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 74fbce0) 74fbce0 V3 (#158)",
+      "  main                       74fbce0 [origin/main] V3 (#158)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/sam2",
+    "head": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/facebookresearch/sam2.git (fetch)",
+      "origin\thttps://github.com/facebookresearch/sam2.git (push)"
+    ],
+    "branches": [
+      "* main 2b90b9f [origin/main] remove `.pin_memory()` in `obj_pos` of `SAM2Base` to resolve and error in MPS (#495)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do",
+    "head": "824591b808c342b20079c3b4198a8c2bdf88c74e",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/malik-group/do-as-i-do.git (fetch)",
+      "origin\thttps://github.com/malik-group/do-as-i-do.git (push)"
+    ],
+    "branches": [
+      "* main 824591b [origin/main] Bundle MANO + IK reference assets for whisking replay demo"
+    ],
+    "status": [
+      " m reconstruction/modules/HaWoR",
+      " M reconstruction/scripts/run_sam3_video.py"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "patch": "metadata/dependency_patches/bench2dex2__third_party__do-as-i-do.patch",
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do/reconstruction/modules/Fast-SAM3D",
+    "head": "823d4784dbf73a9a58ca8b2384dee1eaf8fc1c6b",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/malik-group/Fast-SAM3D.git (fetch)",
+      "origin\thttps://github.com/malik-group/Fast-SAM3D.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 823d478) 823d478 pipeline.yaml: use HF id Ruicheng/moge-vitl for MoGe",
+      "  main                       823d478 [origin/main] pipeline.yaml: use HF id Ruicheng/moge-vitl for MoGe"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam3",
+    "head": "b8e18f5f021fb27c4f6eeb1a8f4ecfa3fa0bec39",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/malik-group/sam3.git (fetch)",
+      "origin\thttps://github.com/malik-group/sam3.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at b8e18f5) b8e18f5 do-as-i-do: sam3 @ upstream 757bbb0 + our changes",
+      "  main                       b8e18f5 [origin/main] do-as-i-do: sam3 @ upstream 757bbb0 + our changes"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do/reconstruction/modules/tapnet",
+    "head": "f2f8888a803051ea42cd79c89cfca6c25dfeae77",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/malik-group/tapnet.git (fetch)",
+      "origin\thttps://github.com/malik-group/tapnet.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at f2f8888) f2f8888 do-as-i-do: tapnet @ upstream 96d3f84 + our changes",
+      "  main                       f2f8888 [origin/main] do-as-i-do: tapnet @ upstream 96d3f84 + our changes"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR",
+    "head": "2c3fa0c06e54a1b192c1ff692eaa89d526cd6317",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/malik-group/HaWoR.git (fetch)",
+      "origin\thttps://github.com/malik-group/HaWoR.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 2c3fa0c) 2c3fa0c do-as-i-do: HaWoR @ upstream de90272 + our changes",
+      "  main                       2c3fa0c [origin/main] do-as-i-do: HaWoR @ upstream de90272 + our changes"
+    ],
+    "status": [
+      " M lib/eval_utils/custom_utils.py",
+      " M scripts/scripts_test_video/hawor_slam.py",
+      " M scripts/scripts_test_video/hawor_video.py",
+      " M thirdparty/DROID-SLAM/setup.py",
+      " m thirdparty/DROID-SLAM/thirdparty/lietorch"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "patch": "metadata/dependency_patches/bench2dex2__third_party__do-as-i-do__reconstruction__modules__HaWoR.patch",
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/thirdparty/DROID-SLAM/thirdparty/eigen",
+    "head": "24e0c2a125d2b37b35719124d1f758777c150ca8",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://gitlab.com/libeigen/eigen.git (fetch)",
+      "origin\thttps://gitlab.com/libeigen/eigen.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 24e0c2a12) 24e0c2a12 use omp_get_max_threads if setNbThreads is not set",
+      "  master                       97ae35a45 [origin/master] Tests: Scale the geo_parametrizedline tolerances to the operands"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do/reconstruction/modules/HaWoR/thirdparty/DROID-SLAM/thirdparty/lietorch",
+    "head": "0fa9ce8ffca86d985eca9e189a99690d6f3d4df6",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/princeton-vl/lietorch (fetch)",
+      "origin\thttps://github.com/princeton-vl/lietorch (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 0fa9ce8) 0fa9ce8 FromVec broadcasting, increase torch version",
+      "  master                     e7df865 [origin/master] Update pyproject.toml"
+    ],
+    "status": [
+      " M lietorch/src/lietorch_cpu.cpp",
+      " M lietorch/src/lietorch_gpu.cu"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "patch": "metadata/dependency_patches/bench2dex2__third_party__do-as-i-do__reconstruction__modules__HaWoR__thirdparty__DROID-SLAM__thirdparty__lietorch.patch",
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/do-as-i-do/reconstruction/modules/sam-3d-objects",
+    "head": "875b010016f4c86936985b74ffcd7230e6979d02",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/malik-group/sam-3d-objects.git (fetch)",
+      "origin\thttps://github.com/malik-group/sam-3d-objects.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 875b010) 875b010 do-as-i-do: sam-3d-objects @ upstream 81a8237 + our changes",
+      "  main                       875b010 [origin/main] do-as-i-do: sam-3d-objects @ upstream 81a8237 + our changes"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/mujoco_warp_compat",
+    "head": "5d5a6450a7699e695f1767efd7715251713da2ac",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/google-deepmind/mujoco_warp.git (fetch)",
+      "origin\thttps://github.com/google-deepmind/mujoco_warp.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 5d5a6450) 5d5a6450 collection of updates that should be no ops (#817)",
+      "  main                        727a5aad [origin/main] Remove redundant search direction flag clear (#1952)"
+    ],
+    "status": [
+      " M mujoco_warp/_src/io.py"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "patch": "metadata/dependency_patches/bench2dex2__third_party__mujoco_warp_compat.patch",
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/FlexGEMM",
+    "head": "b2fadb29d41846c7981ade6801ffc689fae119cf",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/JeffreyXiang/FlexGEMM.git (fetch)",
+      "origin\thttps://github.com/JeffreyXiang/FlexGEMM.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at b2fadb2) b2fadb2 Merge pull request #28 from EasternJournalist/dev/all_triton",
+      "  main                       6dd94a8 [origin/main] Merge autotune cache on install instead of overwriting"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/GeoCalib",
+    "head": "1dedb29f94fc11b896c5f572005978aeebccd67f",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/cvg/GeoCalib.git (fetch)",
+      "origin\thttps://github.com/cvg/GeoCalib.git (push)"
+    ],
+    "branches": [
+      "* main 1dedb29 [origin/main] Use verbatim CC BY 4.0 text in weights license."
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "bench2dex2/third_party/pytorch3d",
+    "head": "8698dfb41d95aae8bba89445bb34cedc7c2538f6",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/facebookresearch/pytorch3d.git (fetch)",
+      "origin\thttps://github.com/facebookresearch/pytorch3d.git (push)"
+    ],
+    "branches": [
+      "* main 8698dfb [origin/main] Check coplanarity independently for each box face (#2057)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "omnihoi-recon/third_party/utils3d-moge",
+    "head": "62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+    "branch": "",
+    "remotes": [
+      "origin\t/home/guagua/bench2dex2/third_party/utils3d-moge (fetch)",
+      "origin\t/home/guagua/bench2dex2/third_party/utils3d-moge (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 62f09d5) 62f09d5 rename package to `utils3d_moge`",
+      "  main                       62f09d5 [origin/main] rename package to `utils3d_moge`"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "omnihoi-recon/third_party/MoGe",
+    "head": "74fbce054ebed49800de42d0ad0e83495065719a",
+    "branch": "",
+    "remotes": [
+      "origin\t/home/guagua/bench2dex2/third_party/MoGe (fetch)",
+      "origin\t/home/guagua/bench2dex2/third_party/MoGe (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 74fbce0) 74fbce0 V3 (#158)",
+      "  main                       74fbce0 [origin/main] V3 (#158)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "omnihoi-recon/third_party/sam3",
+    "head": "eef6839bcfc3458dd52ea80535dc6bd62aea86b1",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/facebookresearch/sam3.git (fetch)",
+      "origin\thttps://github.com/facebookresearch/sam3.git (push)"
+    ],
+    "branches": [
+      "* main eef6839 [origin/main] Upgrade packages to Pyrefly R1545.3 (landing group 168)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "omnihoi-recon/third_party/FlexGEMM",
+    "head": "b2fadb29d41846c7981ade6801ffc689fae119cf",
+    "branch": "",
+    "remotes": [
+      "origin\t/home/guagua/bench2dex2/third_party/FlexGEMM (fetch)",
+      "origin\t/home/guagua/bench2dex2/third_party/FlexGEMM (push)"
+    ],
+    "branches": [
+      "* (no branch) b2fadb2 Merge pull request #28 from EasternJournalist/dev/all_triton"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "omnihoi-recon/third_party/nvdiffrast",
+    "head": "253ac4fcea7de5f396371124af597e6cc957bfae",
+    "branch": "",
+    "remotes": [
+      "origin\t/home/guagua/adadex-hoi/third_party/nvdiffrast (fetch)",
+      "origin\t/home/guagua/adadex-hoi/third_party/nvdiffrast (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 253ac4f) 253ac4f Major update to documentation",
+      "  main                       253ac4f [origin/main] Major update to documentation"
+    ],
+    "status": [
+      "?? _nvdiffrast_c.cpython-310-x86_64-linux-gnu.so",
+      "?? build/lib.linux-x86_64-cpython-311/_nvdiffrast_c.cpython-311-x86_64-linux-gnu.so",
+      "?? build/lib.linux-x86_64-cpython-311/nvdiffrast/__init__.py",
+      "?? build/lib.linux-x86_64-cpython-311/nvdiffrast/torch/__init__.py",
+      "?? build/lib.linux-x86_64-cpython-311/nvdiffrast/torch/ops.py",
+      "?? build/temp.linux-x86_64-cpython-311/.ninja_deps",
+      "?? build/temp.linux-x86_64-cpython-311/.ninja_log",
+      "?? build/temp.linux-x86_64-cpython-311/build.ninja",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/antialias.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/common.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/Buffer.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/CudaRaster.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/RasterImpl.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/RasterImpl_kernel.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/interpolate.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/rasterize.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/texture.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/texture_kernel.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_antialias.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_bindings.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_interpolate.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_rasterize.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_texture.o",
+      "?? nvdiffrast.egg-info/PKG-INFO",
+      "?? nvdiffrast.egg-info/SOURCES.txt",
+      "?? nvdiffrast.egg-info/dependency_links.txt",
+      "?? nvdiffrast.egg-info/requires.txt",
+      "?? nvdiffrast.egg-info/top_level.txt",
+      "?? nvdiffrast/__pycache__/__init__.cpython-310.pyc",
+      "?? nvdiffrast/torch/__pycache__/__init__.cpython-310.pyc",
+      "?? nvdiffrast/torch/__pycache__/ops.cpython-310.pyc"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "omnihoi-recon/third_party/WiLoR",
+    "head": "fcb911312a38fa8badd30d9656a167485d61b8f9",
+    "branch": "",
+    "remotes": [
+      "origin\t/home/guagua/adadex-hoi/third_party/WiLoR (fetch)",
+      "origin\t/home/guagua/adadex-hoi/third_party/WiLoR (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at fcb9113) fcb9113 Delete wilor/.DS_Store",
+      "  main                       fcb9113 [origin/main] Delete wilor/.DS_Store"
+    ],
+    "status": [
+      " M wilor/models/backbones/__pycache__/__init__.cpython-310.pyc",
+      " M wilor/models/backbones/__pycache__/vit.cpython-310.pyc",
+      " M wilor/models/heads/__pycache__/__init__.cpython-310.pyc",
+      " M wilor/models/heads/__pycache__/refinement_net.cpython-310.pyc",
+      "?? wilor/configs/__pycache__/__init__.cpython-310.pyc",
+      "?? wilor/datasets/__pycache__/utils.cpython-310.pyc",
+      "?? wilor/datasets/__pycache__/vitdet_dataset.cpython-310.pyc",
+      "?? wilor/models/__pycache__/__init__.cpython-310.pyc",
+      "?? wilor/models/__pycache__/discriminator.cpython-310.pyc",
+      "?? wilor/models/__pycache__/losses.cpython-310.pyc",
+      "?? wilor/models/__pycache__/mano_wrapper.cpython-310.pyc",
+      "?? wilor/models/__pycache__/wilor.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/__init__.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/geometry.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/mesh_renderer.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/pose_utils.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/pylogger.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/render_openpose.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/renderer.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/skeleton_renderer.cpython-310.pyc"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/Dyn-HaMR",
+    "head": "fa9cd7412c205fd15ee4139c8caacf79bf6167e6",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/ZhengdiYu/Dyn-HaMR.git (fetch)",
+      "origin\thttps://github.com/ZhengdiYu/Dyn-HaMR.git (push)"
+    ],
+    "branches": [
+      "* main fa9cd74 [origin/main] Update HMP download link in prepare.sh"
+    ],
+    "status": [
+      " M dyn-hamr/optim/losses.py"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "patch": "metadata/dependency_patches/adadex-hoi__third_party__Dyn-HaMR.patch",
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/MoGe",
+    "head": "74fbce054ebed49800de42d0ad0e83495065719a",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/microsoft/MoGe.git (fetch)",
+      "origin\thttps://github.com/microsoft/MoGe.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 74fbce0) 74fbce0 V3 (#158)",
+      "  main                       74fbce0 [origin/main] V3 (#158)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/FoundationPose-plus-plus",
+    "head": "58aa7154de23ae86d542366858fc6bcca3b747b0",
+    "branch": "master",
+    "remotes": [
+      "origin\thttps://github.com/teal024/FoundationPose-plus-plus.git (fetch)",
+      "origin\thttps://github.com/teal024/FoundationPose-plus-plus.git (push)"
+    ],
+    "branches": [
+      "* master 58aa715 [origin/master] add citation"
+    ],
+    "status": [
+      " M FoundationPose/Utils.py",
+      "?? FoundationPose/weights"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "patch": "metadata/dependency_patches/adadex-hoi__third_party__FoundationPose-plus-plus.patch",
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/FoundationPose",
+    "head": "a1b694b83e633c2cb6115b9063d940a687759392",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/NVlabs/FoundationPose.git (fetch)",
+      "origin\thttps://github.com/NVlabs/FoundationPose.git (push)"
+    ],
+    "branches": [
+      "* main a1b694b [origin/main] Local Conda install: fix mycpp import, streamline dependencies, refresh readme (#407)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/nvdiffrast",
+    "head": "253ac4fcea7de5f396371124af597e6cc957bfae",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/NVlabs/nvdiffrast.git (fetch)",
+      "origin\thttps://github.com/NVlabs/nvdiffrast.git (push)"
+    ],
+    "branches": [
+      "* main 253ac4f [origin/main] Major update to documentation"
+    ],
+    "status": [
+      "?? build/lib.linux-x86_64-cpython-311/_nvdiffrast_c.cpython-311-x86_64-linux-gnu.so",
+      "?? build/lib.linux-x86_64-cpython-311/nvdiffrast/__init__.py",
+      "?? build/lib.linux-x86_64-cpython-311/nvdiffrast/torch/__init__.py",
+      "?? build/lib.linux-x86_64-cpython-311/nvdiffrast/torch/ops.py",
+      "?? build/temp.linux-x86_64-cpython-311/.ninja_deps",
+      "?? build/temp.linux-x86_64-cpython-311/.ninja_log",
+      "?? build/temp.linux-x86_64-cpython-311/build.ninja",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/antialias.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/common.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/Buffer.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/CudaRaster.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/RasterImpl.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/cudaraster/impl/RasterImpl_kernel.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/interpolate.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/rasterize.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/texture.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/common/texture_kernel.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_antialias.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_bindings.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_interpolate.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_rasterize.o",
+      "?? build/temp.linux-x86_64-cpython-311/csrc/torch/torch_texture.o",
+      "?? nvdiffrast.egg-info/PKG-INFO",
+      "?? nvdiffrast.egg-info/SOURCES.txt",
+      "?? nvdiffrast.egg-info/dependency_links.txt",
+      "?? nvdiffrast.egg-info/requires.txt",
+      "?? nvdiffrast.egg-info/top_level.txt"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/utils3d",
+    "head": "9a4eb15e4021b67b12c460c7057d642626897ec8",
+    "branch": "",
+    "remotes": [
+      "origin\thttps://github.com/EasternJournalist/utils3d.git (fetch)",
+      "origin\thttps://github.com/EasternJournalist/utils3d.git (push)"
+    ],
+    "branches": [
+      "* (HEAD detached at 9a4eb15) 9a4eb15 Merge pull request #3 from JeffreyXiang/main",
+      "  main                       eeafc27 [origin/main] feat: improve depth handling and visibility calculations in rasterization"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/WiLoR",
+    "head": "fcb911312a38fa8badd30d9656a167485d61b8f9",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/rolpotamias/WiLoR.git (fetch)",
+      "origin\thttps://github.com/rolpotamias/WiLoR.git (push)"
+    ],
+    "branches": [
+      "* main fcb9113 [origin/main] Delete wilor/.DS_Store"
+    ],
+    "status": [
+      " M wilor/models/backbones/__pycache__/__init__.cpython-310.pyc",
+      " M wilor/models/backbones/__pycache__/vit.cpython-310.pyc",
+      " M wilor/models/heads/__pycache__/__init__.cpython-310.pyc",
+      " M wilor/models/heads/__pycache__/refinement_net.cpython-310.pyc",
+      "?? wilor/configs/__pycache__/__init__.cpython-310.pyc",
+      "?? wilor/datasets/__pycache__/utils.cpython-310.pyc",
+      "?? wilor/datasets/__pycache__/vitdet_dataset.cpython-310.pyc",
+      "?? wilor/models/__pycache__/__init__.cpython-310.pyc",
+      "?? wilor/models/__pycache__/discriminator.cpython-310.pyc",
+      "?? wilor/models/__pycache__/losses.cpython-310.pyc",
+      "?? wilor/models/__pycache__/mano_wrapper.cpython-310.pyc",
+      "?? wilor/models/__pycache__/wilor.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/__init__.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/geometry.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/mesh_renderer.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/pose_utils.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/pylogger.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/render_openpose.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/renderer.cpython-310.pyc",
+      "?? wilor/utils/__pycache__/skeleton_renderer.cpython-310.pyc"
+    ],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/GeoCalib",
+    "head": "1dedb29f94fc11b896c5f572005978aeebccd67f",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/cvg/GeoCalib.git (fetch)",
+      "origin\thttps://github.com/cvg/GeoCalib.git (push)"
+    ],
+    "branches": [
+      "* main 1dedb29 [origin/main] Use verbatim CC BY 4.0 text in weights license."
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/pytorch3d",
+    "head": "8698dfb41d95aae8bba89445bb34cedc7c2538f6",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/facebookresearch/pytorch3d.git (fetch)",
+      "origin\thttps://github.com/facebookresearch/pytorch3d.git (push)"
+    ],
+    "branches": [
+      "* main 8698dfb [origin/main] Check coplanarity independently for each box face (#2057)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  },
+  {
+    "path": "adadex-hoi/third_party/dinov2",
+    "head": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "branch": "main",
+    "remotes": [
+      "origin\thttps://github.com/facebookresearch/dinov2.git (fetch)",
+      "origin\thttps://github.com/facebookresearch/dinov2.git (push)"
+    ],
+    "branches": [
+      "* main 7764ea0 [origin/main] Safely load weights from specified URLs (#598)"
+    ],
+    "status": [],
+    "stashes": [],
+    "deleted": [],
+    "untracked_policy": "build products not restored from GitHub; offline archive retains source files"
+  }
+]

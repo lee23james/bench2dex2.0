@@ -1,0 +1,808 @@
+diff --git a/HANDOFF.md b/HANDOFF.md
+index 9d3b4e9..4d8f397 100644
+--- a/HANDOFF.md
++++ b/HANDOFF.md
+@@ -1,11 +1,27 @@
+ # 接手入口：Bench2Dex2手机支架与规模化数据路线
+ 
++## 最新优先事项：真正的相机组件替换已完成
++
++用户纠正了此前实验含义：需要替换原版MoGe-2相机估计并重跑下游，不能额外加入物体平移。请先读[真实Pipeline](docs/CAMERA_REPLACEMENT_PIPELINE.md)和[本轮结果](runs/moge3_camera_replacement/README.md)。两条分支各实际运行14阶段，MoGe-3相机751.040 px，旧相机对照757.166 px；4份视频各245帧。相机替换影响原生手约1.8 mm，关节角变化不到1度，有限诊断无全面改善，未替换冻结视觉基线。SAM3D是独立物体生成/刚体跟踪实验，不是CAD主线的依赖；本轮未运行MoGe-3条件下的SAM3D。下面为此前实验记录，不要混为同一轮。
++
++## 最新更新：MoGe-3冻结比较已完成（2026-11-14）
++
++先读[MoGe-3实验](docs/MOGE3_DEPTH_COMPARISON.md)、`runs/moge3_depth_comparison/validation.json`与机器可读状态。本轮主参考是 `/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/`，旧HaWoR拟合版是附表；两套79文件均未改变。两套v3（2500/3600 tokens，实际3步细化）、全量v2、已有v1均覆盖源帧80–324共245帧。v3部分深度/重投影改善，但候选底座时间峰峰值增大，穿透未解决；不采用独立平移替换冻结版。重定向继续暂停。下面较早阶段说明只作历史记录，最新baseline与focus以 `docs/handoff_state.json` 为准。
++
+ ## 先确认目录
+ 
+ 实际实现仓库：`/home/guagua/bench2dex2`。桌面目录`/home/guagua/Documents/ChatGPT/bench2dex2.0`是另一个目录。命令使用明确工作目录，不要从空的规划目录推断文件不存在。
+ 
+ GitHub发布的是精选结果与代码，受限模型/参数和完整冻结快照保留本地。接手公开副本时先读[发布范围](results/README.md)，不能把文档中的本地产物路径当作已随Git下载的输入。
+ 
++## 用户最新要求：先退回HOI
++
++用户认为当前retarget外观异常，要求先重新生成并查看人手—物体重建，再改善HOI后继续重定向。当前优先级切换到`runs/hoi_reconstruction_review/`。本轮重新渲染冻结的人手与支架，不重新拟合参数；保留此前机器人实验作对照，不继续推进。检查重点为腕掌朝向、手部深度、遮挡手指可信度与手物接触。
++
++## 最新HOI对照结论
++
++本轮已完成6阶段原生/形状适配/拟合消融，245帧官方MoGe-v1 pointmap、8组左右锚/相机约定对照，和锁住全部指关节的刚体拟合。先读[实验与选择](docs/HOI_METHOD_COMPARISON.md)及`runs/hoi_method_comparison/selection.json`。保持现有冻结CAD＋拟合手作工作基线，不以raw、rigid_only或无约束pointmap平移替换。主要姿态干预来自first_fit；这不代表原生就准确。retarget仍暂停，优先检查遮挡指位与有置信度的姿态修正。
++
+ ## 按顺序读取
+ 
+ 1. [研究总架构](docs/RESEARCH_ROADMAP.md)：学长主线、两条数据生成分支、我们的局部方法及里程碑。
+@@ -22,20 +38,22 @@ GitHub发布的是精选结果与代码，受限模型/参数和完整冻结快
+ 
+ ## 当前真实进度
+ 
+-视觉手物参考已由用户接受并冻结；任务轨迹有条件通过，接触标签主要是候选。MuJoCo视频中的手骨架不碰撞不施力；物体动态探针由关节伺服驱动。它们不是机器人执行示范。
++视觉参考及79文件冻结快照保持不变。旧任务包的骨架/支架伺服回放仅是历史参考；新物理分支在`runs/phone_stand_contact_dynamics/`。
++
++已运行GeoCalib 32帧、保留29帧；向上方向与旧CAD相差4.58°。新分支统一变换手、对象、相机和假定桌面，桌面高度仍未独立标定。
+ 
+-MuJoCo4兼容实验已完成：原固定Warp核心算法保持，Python数据转换适配后，刚体示例IK、GPU前向/回读及12步MPC通过；3.4对照也通过。没有完成手机支架铰接状态维度、机器人双手和奖励的适配。
++已接官方Sharpa双手和Mink IK、56个有限力执行器、掌指碰撞及收紧后的关节限位；共享支架两轴无执行器，初始化后无qpos覆写、外力或weld。新增原生MuJoCo4 CPU采样MPC，尚未把该铰接任务接到原Warp优化器。
+ 
+-SAM3D/Fast-SAM3D主权重已下载，不等于已执行；辅助模型/环境还需核查。GeoCalib当前未接。S0、RL、policy训练和实机评估均未做。
++固定底座局部任务源帧200–324通过3个seed；分阶段IK参考加两倍物理时长，源帧80–324连续任务通过seed7/11。它们使用估算物理参数和世界安装的腕部轴，没有机器人手臂或硬件验证。原速连续任务的110N峰值被拒绝。自由底座局部任务漂移约51mm，连续任务约79mm并倾覆，尚未证明左手稳定作用。
+ 
+-## 下一轮建议执行的顺序
++先读[本轮复现与限制](docs/CONTACT_DYNAMICS_EXPERIMENT.md)、`runs/phone_stand_contact_dynamics/summary.json`和`measured_results.md`。SAM3D/Fast-SAM3D仍未执行；S0、RL、policy及实机评估均未做。
+ 
+-1. **重力/桌面诊断**：在独立环境安装并运行官方GeoCalib脚本，保存约32帧估计和与现有相机方向的差异；先做候选报告，不覆盖冻结坐标。桌面高度另查。
+-2. **机器人参考接口**：读取冻结TaskPackage，加入共享的一个两轴支架和双手模型；修改自由刚体对象维度假设，先做短片段IK对照。确认手腕/指尖/关节/时间的坐标与语义。
+-3. **右手接触驱动子任务**：固定底座、启用手碰撞和有限力控制、取消支架代驱动。记录实际接触与关节变化，再扩到自由底座的双手任务。
+-4. **独立支路**：SAM3D分部件形状、Fast-SAM3D分部件跟踪短测；与已有CAD/TAPIR基线比较后决定是否纳入。
++## 下一轮执行顺序
+ 
+-详细输入、改动与验收见NEXT_INTEGRATION_PLAN.md。未取得数据前不要将以上任务状态改成passed。
++1. **左手稳定诊断**：使用有效scene和实际接触日志，检查左掌/指的接触位置、法向和底座反力；不能通过锁底座/隐形weld回避失败。
++2. **自由底座子任务**：构造能抵抗右手反力的左手接触目标，在相同重置条件下做左手碰撞开关对照，再做质量/摩擦敏感性。
++3. **连续任务**：把固定底座已通过的减速任务迁移到自由底座；检查末端保持、松手稳定和种子重复性。
++4. **泛化与部署**：移除手工相位切换、加入手臂可达性，再考虑批量episode和S0/规划数据生成。SAM3D部件比较保留独立支路。
+ 
+ ## 保持这些约定
+ 
+@@ -52,4 +70,4 @@ SAM3D/Fast-SAM3D主权重已下载，不等于已执行；辅助模型/环境还
+ 
+ ## 可直接给其他模型的接手提示
+ 
+-> 工作目录为 /home/guagua/bench2dex2。请先读 HANDOFF.md、docs/handoff_state.json、docs/RESEARCH_ROADMAP.md，再读对应代码与报告。我们的总目标是人手视频到仿真任务，再通过S0辅助遥操或规划/RL生成机器人数据，训练policy并evaluation。当前冻结了手机支架视觉参考，完成MuJoCo4刚体兼容短测，但手机支架机器人接触驱动和训练尚未做。请保留冻结快照，按下一项任务建立独立实验，实际运行、检查结果后更新状态；不要把计划、下载或一次回放当作已完成物理示范。
++> 工作目录为 /home/guagua/bench2dex2。请先读 HANDOFF.md、docs/handoff_state.json、docs/RESEARCH_ROADMAP.md，再读对应代码与报告。我们的总目标是人手视频到仿真任务，再通过S0辅助遥操或规划/RL生成机器人数据，训练policy并evaluation。当前冻结了手机支架视觉参考，完成MuJoCo4刚体兼容短测，且已接GeoCalib、Sharpa双手、有限力碰撞和原生MuJoCo4铰接MPC。固定底座减速任务通过两次种子重跑，自由底座稳定仍失败；训练未做。请额外阅读docs/CONTACT_DYNAMICS_EXPERIMENT.md，优先处理左手稳定作用。请保留冻结快照，按下一项任务建立独立实验，实际运行、检查结果后更新状态；不要把计划、下载或一次回放当作已完成物理示范。
+diff --git a/README.md b/README.md
+index 81a0d1e..6b7250c 100644
+--- a/README.md
++++ b/README.md
+@@ -1,6 +1,14 @@
+ # Bench2Dex2：手机支架手物重建与仿真任务参考
+ 
+-实际实现目录：`/home/guagua/bench2dex2`。当前已完成单目视频手物重建、两轴支架轨迹/接触优化、版本冻结、接触候选标注及MuJoCo4.0.1回放。官方刚体示例的MuJoCo4重定向兼容检查已通过；手机支架机器人重定向、接触驱动MPC、RL和policy训练尚未运行。
++**最新：真正替换相机估计已完成。** [Pipeline与SAM3/SAM3D分工](docs/CAMERA_REPLACEMENT_PIPELINE.md) · [MoGe-2/3相机重跑结果](runs/moge3_camera_replacement/README.md)。原138帧相机采样方式不变，MoGe-3焦距751.040 px替代757.166 px；两条控制分支均实际重跑HaWoR/SLAM/MANO、CAD标定/两轴和接触拟合。此次没有新增物体pointmap平移。结果与原版接近，尚无全面改善，冻结基线保留。
++
++**2026-11-14最新实验：[MoGe-3同批245帧受控比较](docs/MOGE3_DEPTH_COMPARISON.md)。** 最新用户选定的WiLoR/Dyn深度对齐人手与旧HaWoR拟合人手均保持冻结；官方v3实际3步细化已跑完。部分深度/重投影改善，底座候选仍漂移并有穿透，未替换基线，retarget仍暂停。报告包含5个视频、左右手锚及完整245帧/交互215帧数值；以下保留历史阶段记录。
++
++**当前优先级：先复核人手—物体HOI重建，暂停推进retarget。** [新生成的重建复核视频](runs/hoi_reconstruction_review/hoi_review.mp4)，原参数保持冻结。最新[原生/拟合/官方深度对齐对照与选择](docs/HOI_METHOD_COMPARISON.md)已完成，目前保留CAD约束拟合版作工作基线，继续检查遮挡指位。
++
++实际实现目录：`/home/guagua/bench2dex2`。当前已完成单目视频手物重建、两轴支架轨迹/接触优化、版本冻结、接触候选标注及MuJoCo4.0.1回放。官方刚体示例的MuJoCo4重定向兼容检查已通过；现已接入GeoCalib、Sharpa双手IK与原生MuJoCo4接触MPC，固定底座减速任务通过当前验收；自由底座双手稳定仍失败，RL和policy尚未运行。
++
++最新物理实验：[重力、双手IK与接触驱动复现记录](docs/CONTACT_DYNAMICS_EXPERIMENT.md)。
+ 
+ ## 先读这里
+ 
+@@ -14,6 +22,8 @@
+ 
+ ## 当前可查看的结果
+ 
++- [固定底座右手真实接触驱动视频（两倍物理时长）](runs/phone_stand_contact_dynamics/v2_fixed_hybrid_slow/comparison.mp4)
++- [自由底座双手失败对照](runs/phone_stand_contact_dynamics/v2_free_hybrid_slow/comparison.mp4)
+ - [最新手物三维对照视频](runs/articulated_temporal_reprocess/final/render/hand_object_meshes.mp4)
+ - [MuJoCo与原视频对照回放](runs/phone_stand_task_v1/simulation_replay.mp4)
+ - [接触关键帧复核图](runs/phone_stand_task_v1/contact_review_sheet.jpg)
+@@ -22,7 +32,7 @@
+ 
+ 流程为：视频与已有CAD → SAM3/BootsTAPIR/完整HaWoR链 → 分部件两轴与手部时序/接触/碰撞拟合 → 几何检查 → 冻结快照 → 接触候选与仿真参考。
+ 
+-当前轨迹验收为**有条件通过**。隐藏手指、接触力、质量/摩擦及相机/桌面仍有估计成分；仿真使用虚拟关节伺服器，视频中的手骨架不施力。不能将当前包称作物理真值或可直接执行的机器人示范。
++当前轨迹验收为**有条件通过**。隐藏手指、接触力、质量/摩擦及相机/桌面仍有估计成分；旧任务包回放使用虚拟关节伺服器，骨架不施力；新增contact_dynamics分支移除了支架执行器，仅由有限力机器人接触推动。不能将当前包称作物理真值或可直接执行的机器人示范。
+ 
+ ## 结构入口
+ 
+diff --git a/docs/CURRENT_FRAMEWORK.md b/docs/CURRENT_FRAMEWORK.md
+index b6f63d7..5342b19 100644
+--- a/docs/CURRENT_FRAMEWORK.md
++++ b/docs/CURRENT_FRAMEWORK.md
+@@ -1,8 +1,10 @@
+ # 当前框架与代码地图
+ 
++最新实际组件与数据流见[CAMERA_REPLACEMENT_PIPELINE.md](CAMERA_REPLACEMENT_PIPELINE.md)。已完成真正MoGe-2→3相机替换及双分支下游重跑；SAM3D与CAD线分开，旧额外pointmap平移是失败诊断。较早HOI组件对照见[HOI_METHOD_COMPARISON.md](HOI_METHOD_COMPARISON.md)；retarget仍暂停。
++
+ 当前实现根目录是 `/home/guagua/bench2dex2`。桌面工作目录 `/home/guagua/Documents/ChatGPT/bench2dex2.0` 是另一目录；本文描述前者的实际代码与产物。
+ 
+-当前框架把手机支架视频变成带置信度、接触候选与仿真回放的任务参考。已完成的是**视觉重建和任务参考准备**，以及官方刚体示例的MuJoCo4重定向兼容短测。手机支架的机器人重定向、接触力驱动优化、RL、policy训练、真实机器人执行尚未开展。
++当前框架把手机支架视频变成带置信度、接触候选与仿真回放的任务参考。已完成的是**视觉重建和任务参考准备**，以及官方刚体示例的MuJoCo4重定向兼容短测。新增GeoCalib与Sharpa双手接触动力学分支，固定底座减速任务通过当前验收；自由底座稳定、RL、policy和实机尚未通过。最新改动见[接触实验](CONTACT_DYNAMICS_EXPERIMENT.md)。
+ 
+ ## 数据如何流动
+ 
+@@ -24,7 +26,9 @@ flowchart TD
+  Q --> Z[冻结快照与校验清单]
+  Z --> K[轨迹验收 接触候选 任务包]
+  K --> R[MuJoCo回放与虚拟关节伺服动态探针]
+- R -.后续.-> B[机器人IK与接触驱动物理优化]
++ K --> G[GeoCalib统一坐标检查]
++ G --> B[Sharpa双手IK与有限力接触MPC]
++ B --> D[固定底座已通过 自由底座稳定待修正]
+ ```
+ 
+ SAM3输出可见掩码，不能直接确定隐藏指节。BootsTAPIR输出二维观测，部件三维点来自与CAD的对应。HaWoR/infiller输出模型估计，不能将填补后的手当作观测真值。接触标签也主要来自拟合几何和预设相位。
+@@ -80,6 +84,9 @@ bench2dex2/
+ |`check_dense_hand_object_alignment.py`|手顶点、边中点、面中心到闭合部件的穿透与接触距离检查|`dense_audit.json`|
+ |`render_hand_object_meshes.py`|原图、投影叠加、固定三维视角及GLB/HTML查看器|`final/render/`|
+ |`run_articulated_hawor_reprocess.sh`|串联当前完整HaWoR、部件拟合、手部拟合与检查|当前重建主驱动；依赖已有输入/scene|
++|`audit_phone_stand_gravity.py`|官方GeoCalib聚合、重力差异与完整坐标变换|`runs/gravity_audit/`|
++|`phone_stand_contact.py`|共享支架、双手IK、有限力碰撞、原生MuJoCo4 MPC与视频|`runs/phone_stand_contact_dynamics/`|
++|`summarize_contact_dynamics.py`|实测汇总、图表、源码hash与冻结文件校验|同目录`summary.json`、`measured_results.md`|
+ |`build_phone_stand_task.py`|freeze、analyze、replay三个阶段；保留原始冻结结果|`runs/phone_stand_task_v1/`|
+ 
+ 上表代码均位于`scripts/`。脚本目前针对手机支架实验，存在固定路径、锚帧200、源帧80–324、特定接触相位等假设；尚未整理成通用多任务SDK。
+@@ -107,6 +114,6 @@ bench2dex2/
+ 
+ ## 与官方Do As I Do的边界
+ 
+-已实际使用SAM3、BootsTAPIR、HaWoR detector/网络/infiller、DROID/Metric3D与独立MANO。相机内参继续采用MoGe-2估计，支架使用已有分部件CAD。SAM3D/Fast-SAM3D权重虽已下载，本任务没有执行其单刚体生成/跟踪。GeoCalib没有进入当前支架流程。
++已实际使用SAM3、BootsTAPIR、HaWoR detector/网络/infiller、DROID/Metric3D与独立MANO。相机内参继续采用MoGe-2估计，支架使用已有分部件CAD。SAM3D/Fast-SAM3D权重虽已下载，本任务没有执行其单刚体生成/跟踪。GeoCalib已在独立环境接入新接触分支。
+ 
+-当前MuJoCo几何回放与虚拟关节伺服探针尚未接机器人；手骨架在仿真视频中不碰撞、不施力。官方后续`retargeting/`采用mink IK与MuJoCo Warp采样式MPC，仓库固定MuJoCo3.4.0/特定Warp版本。独立`.venv-retarget-mj4`通过数据接口兼容层完成了示例IK、稠密/稀疏GPU及12步MPC测试；这不代表手机支架铰接适配或长时域任务已经完成。详见[MuJoCo4兼容记录](MUJOCO4_RETARGETING_COMPATIBILITY.md)。
++旧任务包的几何回放与虚拟伺服探针不施力；新增接触分支已使用Sharpa碰撞与有限力控制，且删除支架代驱动。官方后续`retargeting/`采用mink IK与MuJoCo Warp采样式MPC，仓库固定MuJoCo3.4.0/特定Warp版本。独立`.venv-retarget-mj4`通过数据接口兼容层完成了示例IK、稠密/稀疏GPU及12步MPC测试；新铰接任务使用原生CPU rollout适配，未沿用该固定Warp优化器；固定底座通过，自由底座失败。详见[MuJoCo4兼容记录](MUJOCO4_RETARGETING_COMPATIBILITY.md)。
+diff --git a/docs/NEXT_INTEGRATION_PLAN.md b/docs/NEXT_INTEGRATION_PLAN.md
+index e968397..5dfbc29 100644
+--- a/docs/NEXT_INTEGRATION_PLAN.md
++++ b/docs/NEXT_INTEGRATION_PLAN.md
+@@ -1,6 +1,6 @@
+ # 后续接入方案：物体模型、重力标定、接触驱动仿真
+ 
+-状态：根据当前代码核对形成的实施方案，尚未执行本文件中的新模型推理或接触驱动实验。冻结v1保持原样，新实验使用独立目录。
++最新状态：A和D的代码已接入并运行，固定底座减速任务通过，自由底座稳定未通过；见[实测与复现](CONTACT_DYNAMICS_EXPERIMENT.md)。以下保留接入前的方案与历史现状，不能据此判定新分支仍未运行。冻结v1保持原样，新实验使用独立目录。
+ 
+ ## 现状与原因
+ 
+diff --git a/docs/REPRODUCE_CURRENT_PIPELINE.md b/docs/REPRODUCE_CURRENT_PIPELINE.md
+index f76924c..852c9d6 100644
+--- a/docs/REPRODUCE_CURRENT_PIPELINE.md
++++ b/docs/REPRODUCE_CURRENT_PIPELINE.md
+@@ -1,3 +1,7 @@
++# 新增接触驱动分支
++
++GeoCalib、Sharpa双手IK和原生MuJoCo4铰接MPC的最新命令与实测见[CONTACT_DYNAMICS_EXPERIMENT.md](CONTACT_DYNAMICS_EXPERIMENT.md)。固定底座连续减速任务通过，自由底座稳定未通过。下文描述此前视觉冻结版及其伺服回放，历史的“未调用/未完成”限定于该版本。
++
+ # 手机支架当前流程：工作记录与复现
+ 
+ 本文件对应已冻结的`phone_stand_reconstruction_v1`与任务包`runs/phone_stand_task_v1`。结构解释见[CURRENT_FRAMEWORK.md](CURRENT_FRAMEWORK.md)。所有命令在`/home/guagua/bench2dex2`下运行。
+diff --git a/docs/RESEARCH_ROADMAP.md b/docs/RESEARCH_ROADMAP.md
+index a449c9b..e6cecd0 100644
+--- a/docs/RESEARCH_ROADMAP.md
++++ b/docs/RESEARCH_ROADMAP.md
+@@ -84,12 +84,13 @@ policy实际部署无法获得的真值状态可以用于仿真奖励/评估或t
+ - 冻结用户接受的视觉重建：79文件清单、245帧动作参考、接触候选与任务包。
+ - MuJoCo4.0.1几何回放、虚拟关节伺服动态探针。
+ - 原固定Warp的MuJoCo4数据接口适配；官方刚体示例IK与12步MPC短测及3.4对照。
++- GeoCalib 32帧重力检查、统一坐标变换，Sharpa双手IK、有限力碰撞及原生MuJoCo4铰接MPC；固定底座连续减速任务通过两次seed。详见[接触实验](CONTACT_DYNAMICS_EXPERIMENT.md)。
+ 
+ ### 当前没有完成
+ 
+-- GeoCalib重力检查；SAM3D/Fast-SAM3D分部件推理对照及完整环境验证。
+-- 手机支架的机器人双手IK、共享铰接物体的MPC状态/奖励适配。
+-- 手—物实际碰撞施力驱动支架；自由底座下的左手稳定作用。
++- 独立桌面高度/物理参数标定；SAM3D/Fast-SAM3D分部件推理对照及完整环境验证。
++- 无人工相位切换的起抓规划、机器人手臂可达性与实机模型适配。
++- 自由底座下可靠的左手稳定作用；当前局部漂移约51mm，连续任务倾覆。
+ - 可靠的逐指接触真值、真实质量/摩擦/惯量、真实相机/桌面标定。
+ - S0、RL训练、批量机器人数据、policy和实机evaluation。
+ 
+@@ -101,9 +102,9 @@ policy实际部署无法获得的真值状态可以用于仿真奖励/评估或t
+ |---|---|---|
+ |物体几何|先保留已有CAD；SAM3D分部件作候选对照|支架已有关节结构和尺寸先验；生成整件刚体不能表达机构|
+ |轨迹|按部件对应TAPIR，再约束为两个关节角|允许加入Fast-SAM3D部件姿态观测，最终仍受机构约束|
+-|重力/桌面|GeoCalib待接，现有坐标为估计|统一检查手/物/相机/重力；桌面高度单独诊断|
++|重力/桌面|GeoCalib已接，旧向上方向差4.58°|统一检查手/物/相机/重力；桌面高度单独诊断|
+ |手部|冻结视觉v1，保留置信度和旧版本|后续机器人使用它作参考；不反复为降低碰撞数值而破坏姿态|
+-|接触|当前是距离/速度/可见性候选及粗视觉复核|升级为仿真实际接触日志，区分观测、先验、拟合与物理接触|
++|接触|视觉候选之外，新增仿真实际接触/力日志|升级为仿真实际接触日志，区分观测、先验、拟合与物理接触|
+ |物理验证|先固定底座验证右手，再自由底座验证双手|移除支架代驱动，避免把参考跟踪伺服冒充手物交互|
+ |MuJoCo版本|优先4.0.1；保留3.4回退|固定其他核心组件；4短测通过不等于长时域或新物理特性全部支持|
+ 
+diff --git a/docs/handoff_state.json b/docs/handoff_state.json
+index b6ff7f4..61c338b 100644
+--- a/docs/handoff_state.json
++++ b/docs/handoff_state.json
+@@ -1,6 +1,6 @@
+ {
+   "schema": "bench2dex.handoff.v1",
+-  "recorded_at_utc": "2026-11-13T14:44:59.010935+00:00",
++  "recorded_at_utc": "2026-11-14T12:36:31.235944+00:00",
+   "state_kind": "curated handoff, verify artifacts before new work",
+   "implementation_root": "/home/guagua/bench2dex2",
+   "desktop_planning_root": "/home/guagua/Documents/ChatGPT/bench2dex2.0",
+@@ -32,28 +32,35 @@
+     "write_policy": "new experiments outside snapshot"
+   },
+   "milestones": {
+-    "visual_reconstruction": "passed_for_visual_reference_with_limits",
++    "visual_reconstruction": "frozen_reference_regenerated_for_user_review_before_retargeting",
+     "trajectory_acceptance": "conditional",
+     "contact_annotation": "automatic_candidates_with_coarse_keyframe_review",
+     "mujoco_replay": "passed_kinematic_and_virtual_joint_servo_probe",
+     "mujoco4_retarget_compatibility": "passed_official_rigid_demo_short_tests_only",
+-    "geocalib": "planned_not_run",
+-    "sam3d_fast_sam3d": "main_weights_downloaded_inference_not_run",
+-    "phone_stand_robot_ik": "planned_not_run",
+-    "hand_contact_driven_articulation": "planned_not_run",
++    "geocalib": "executed_32_frames_29_inliers_table_height_still_assumed",
++    "sam3d_fast_sam3d": "actual_generated_mesh_and_245_frame_tracking_completed_3_candidates_25_steps_rigid_failures_retained",
++    "phone_stand_robot_ik": "sharpa_bimanual_reference_generated_embodiment_limits_retained",
++    "hand_contact_driven_articulation": "fixed_base_retimed_phase_reference_passed_seeds7_11_free_base_failed",
+     "s0_assistance": "not_implemented",
+     "rl_training": "not_run",
+     "robot_episode_dataset": "not_generated",
+     "policy_training": "not_run",
+-    "hardware_evaluation": "not_run"
++    "hardware_evaluation": "not_run",
++    "articulated_mpc": "native_mujoco4_cpu_rollout_implemented_and_executed_not_original_warp_optimizer",
++    "hoi_method_comparison": "completed_native_shape_six_stages_moge_v1_eight_anchor_variants_and_rigid_only_ablation",
++    "moge3_depth_comparison": "completed_245_frames_v1_v2_v3_two_token_budgets_actual_3_sparse_refinement_steps_no_baseline_replacement",
++    "moge3_camera_replacement": "completed_original138_frame_sampling_median_focal_and14_stages_each_of_two_controls_4videos245frames"
+   },
+   "important_limits": [
+-    "Replay hand skeleton does not collide or apply forces; stand servo probe is not hand-driven validation.",
++    "Old replay is noncolliding/servo-driven. New contact branch has passive stand hinges and bounded Sharpa actuators; fixed-base only passed.",
+     "Hidden finger poses/contact forces and actual mass/friction remain uncertain.",
+     "Left hand can be 2.55mm below assumed table; coordinate/plane checks remain.",
+     "One heldout feature residual is about15.6px; post-release joint drift is about3deg.",
+     "Hooks unknown, replay nominal-zero locked; fixed base is an assumption.",
+-    "MuJoCo4 profile retains old pinned Warp kernels; full tasks and new4 physics features not validated."
++    "MuJoCo4 profile retains old pinned Warp kernels; full tasks and new4 physics features not validated.",
++    "GeoCalib differs from old table normal by4.58deg; assumed table is transformed consistently, not independently measured.",
++    "Free-base local drift about51mm; full retimed bimanual drift79mm and tip-over.",
++    "Fixed-base continuous success uses task-specific phase IK blending and 2x execution duration; no arms/hardware validation."
+   ],
+   "paths": {
+     "framework": "docs/CURRENT_FRAMEWORK.md",
+@@ -64,7 +71,32 @@
+     "task_report": "runs/phone_stand_task_v1/README.md",
+     "reconstruction_report": "runs/articulated_temporal_reprocess/README.md",
+     "compatibility_results": "runs/retarget_mujoco4_compat/summary.json",
+-    "contact_labels": "runs/phone_stand_task_v1/contact_annotations.json"
++    "contact_labels": "runs/phone_stand_task_v1/contact_annotations.json",
++    "contact_experiment": "docs/CONTACT_DYNAMICS_EXPERIMENT.md",
++    "gravity_audit": "runs/gravity_audit/report.json",
++    "contact_results": "runs/phone_stand_contact_dynamics/summary.json",
++    "contact_video": "runs/phone_stand_contact_dynamics/v2_fixed_hybrid_slow/comparison.mp4",
++    "contact_validation": "runs/phone_stand_contact_dynamics/validation.json",
++    "causal_ablation": "runs/phone_stand_contact_dynamics/causal_control_ablation.json",
++    "hoi_review": "runs/hoi_reconstruction_review/hoi_review.mp4",
++    "hoi_method_comparison": "docs/HOI_METHOD_COMPARISON.md",
++    "hoi_method_selection": "runs/hoi_method_comparison/selection.json",
++    "hoi_native_vs_current_video": "runs/hoi_method_comparison/native_vs_current.mp4",
++    "hoi_official_alignment_video": "runs/hoi_method_comparison/alignment_overlay.mp4",
++    "sam3d_fastsam3d_comparison": "/home/guagua/adadex-hoi/runs/methods_v2/videos/do_as_i_do_sam3d_fastsam3d_vs_previous.mp4",
++    "independent_adadex_video": "/home/guagua/adadex-hoi/runs/methods_v2/videos/adadex_reconstruction.mp4",
++    "hoi_v2_validation": "/home/guagua/adadex-hoi/runs/methods_v2/validation.json",
++    "hoi_v2_report": "/home/guagua/adadex-hoi/runs/methods_v2/README.md",
++    "selected_hoi_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/manifest.json",
++    "selected_hoi_review": "/home/guagua/adadex-hoi/runs/accepted_right_v1/README.md",
++    "selected_hoi_penetration_report": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/report.json",
++    "selected_hoi_penetration_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/selected_penetration_review.mp4",
++    "three_front_hoi_comparison": "/home/guagua/adadex-hoi/runs/three_front_comparison/README.md",
++    "moge3_comparison_report": "docs/MOGE3_DEPTH_COMPARISON.md",
++    "moge3_validation": "runs/moge3_depth_comparison/validation.json",
++    "moge3_depth_video": "runs/moge3_depth_comparison/videos/depth_comparison.mp4",
++    "true_camera_replacement_pipeline": "docs/CAMERA_REPLACEMENT_PIPELINE.md",
++    "true_camera_replacement_results": "runs/moge3_camera_replacement/README.md"
+   },
+   "environments": {
+     "vision": ".venv",
+@@ -72,46 +104,59 @@
+     "simulation": ".venv-sim",
+     "retarget_mj4": ".venv-retarget-mj4",
+     "retarget_mj34_fallback": ".venv-retarget-mj34",
+-    "cuda_build": ".cuda-build"
++    "cuda_build": ".cuda-build",
++    "geocalib": ".venv-geocalib with explicit vision PYTHONPATH",
++    "moge3": ".venv-moge3: isolated NumPy2.2.6/Triton3.5.1/FlexGEMM with existing Torch2.7; direct inference validated"
+   },
+   "next_actions": [
++    {
++      "id": "HOI_REVIEW",
++      "status": "comparison_completed_baseline_selected_further_review_required",
++      "task": "Keep current CAD-constrained baseline; inspect hidden fingers and improve bounded/confidence-aware hand fitting. Read actual ablations before changing method.",
++      "output": "runs/hoi_method_comparison/selection.json",
++      "acceptance": "Visual agreement and explicit uncertainties; do not substitute robot task success for HOI quality."
++    },
+     {
+       "id": "G1",
+-      "status": "planned",
++      "status": "executed_with_table_uncertainty",
+       "task": "GeoCalib and table diagnostics",
+       "entry": "third_party/do-as-i-do/reconstruction/scripts/predict_video_gravity.py",
+       "output_proposal": "runs/gravity_audit",
+-      "acceptance": "gravity/confidence and consistent coordinate/plane diagnostics; do not overwrite baseline"
++      "acceptance": "gravity/confidence and consistent coordinate/plane diagnostics; do not overwrite baseline",
++      "output": "runs/gravity_audit"
+     },
+     {
+       "id": "R1",
+-      "status": "planned",
++      "status": "prototype_executed",
+       "task": "Shared articulated stand plus selected robot hands; short IK reference adapter",
+       "inputs": [
+         "runs/phone_stand_task_v1/task_package.json",
+         "third_party/do-as-i-do/retargeting/retargeting/pipeline/solve_ik.py"
+       ],
+       "output_proposal": "runs/phone_stand_robot_ik",
+-      "acceptance": "finite, bounded joints, aligned wrist/tips and continuous reference; robot embodiment explicitly recorded"
++      "acceptance": "finite, bounded joints, aligned wrist/tips and continuous reference; robot embodiment explicitly recorded",
++      "output": "runs/phone_stand_contact_dynamics/ik_balanced_report.json"
+     },
+     {
+       "id": "D1",
+-      "status": "planned",
++      "status": "fixed_base_retimed_continuous_passed",
+       "task": "Fixed-base right hand drives passive hinges through contacts",
+       "depends_on": [
+         "R1"
+       ],
+       "output_proposal": "runs/phone_stand_contact_dynamics",
+-      "acceptance": "no stand actuators/runtime qpos overwrite; actual contacts and bounded controls; task outcome logged"
++      "acceptance": "no stand actuators/runtime qpos overwrite; actual contacts and bounded controls; task outcome logged",
++      "output": "runs/phone_stand_contact_dynamics/v2_fixed_hybrid_slow/report.json"
+     },
+     {
+       "id": "D2",
+-      "status": "planned",
+-      "task": "Free-base bimanual stabilization and articulated MPC",
++      "status": "executed_failed_stabilization",
++      "task": "Repair left-hand contact geometry/normal and free-base stability; MPC already implemented",
+       "depends_on": [
+         "D1"
+       ],
+-      "acceptance": "no hidden supports, repeated resets, release stability and failure logs"
++      "acceptance": "no hidden supports, repeated resets, release stability and failure logs",
++      "output": "runs/phone_stand_contact_dynamics/v2_free_hybrid_slow/report.json"
+     },
+     {
+       "id": "V1",
+@@ -133,8 +178,331 @@
+   "resume_read_order": [
+     "HANDOFF.md",
+     "docs/handoff_state.json",
++    "docs/HOI_METHOD_COMPARISON.md",
++    "docs/CONTACT_DYNAMICS_EXPERIMENT.md",
+     "docs/RESEARCH_ROADMAP.md",
+     "docs/CURRENT_FRAMEWORK.md",
+     "docs/NEXT_INTEGRATION_PLAN.md"
+-  ]
++  ],
++  "contact_validation": {
++    "fixed_base_continuous_seed_list": [
++      7,
++      11
++    ],
++    "duration_scale": 2,
++    "fixed_base_local_seed_list": [
++      7,
++      11,
++      19
++    ],
++    "free_base": "failed_drift_and_tip_over",
++    "contact_tests_passed": 5,
++    "vision_tests_passed": 22,
++    "vision_subtests_passed": 2,
++    "frozen_files_verified": 79
++  },
++  "active_focus": {
++    "stage": "selected_human_and_retarget_multiview_review_completed",
++    "user_direction": "Inspect frozen human and Sharpa retarget from front, both oblique fronts, and side.",
++    "retargeting": "on_hold_by_user",
++    "review_directory": "runs/moge3_camera_replacement",
++    "review_manifest": "runs/moge3_camera_replacement/validation.json",
++    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
++    "latest_requested_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/oblique_right_human_to_sharpa.mp4"
++  },
++  "hoi_method_selection": {
++    "working_baseline": "existing frozen CAD + fitted human hands",
++    "raw_native": "not_selected_as_complete_HOI_due_depth_contact_errors",
++    "rigid_only": "not_selected_due_left_silhouette_and_right_contact_gap",
++    "moge_v1_alignment": "executed_245_frames_not_selected_as_unconstrained_replacement",
++    "primary_intervention_stage": "first_fit",
++    "retargeting": "still_on_hold",
++    "geometry_is_ground_truth": false
++  },
++  "independent_adadex_hoi_experiment": {
++    "date": "2026-11-14",
++    "root": "/home/guagua/adadex-hoi",
++    "report": "/home/guagua/adadex-hoi/README.md",
++    "comparison_video": "/home/guagua/adadex-hoi/runs/final_comparison/old_vs_new.mp4",
++    "status": "component_comparison_completed_not_full_paper_reproduction",
++    "selection": "retain_existing_baseline",
++    "scope": "245-frame hand comparison with shared articulated CAD; actual SAM3D two anchors and FoundationPose core rigid 15-frame pilot",
++    "remaining": "independent articulated part reconstruction and tracking; true RGB-D unavailable"
++  },
++  "focus_before_sam3d_adadex_v2": {
++    "stage": "hoi_method_comparison_completed_working_baseline_selected",
++    "user_direction": "Return to HOI reconstruction and inspect regenerated video before further retargeting.",
++    "retargeting": "on_hold_by_user",
++    "human_pose_refit_this_turn": true,
++    "review_directory": "runs/hoi_method_comparison",
++    "review_manifest": "runs/hoi_method_comparison/selection.json",
++    "pose_refit_scope": "rigid-only ablation executed; frozen reconstruction unchanged"
++  },
++  "independent_adadex_hoi_experiment_v2": {
++    "date": "2026-11-14",
++    "root": "/home/guagua/adadex-hoi",
++    "status": "two_actual_full_action_videos_completed_and_decoded",
++    "report": "/home/guagua/adadex-hoi/runs/methods_v2/README.md",
++    "validation": "/home/guagua/adadex-hoi/runs/methods_v2/validation.json",
++    "object_comparison": "/home/guagua/adadex-hoi/runs/methods_v2/videos/do_as_i_do_sam3d_fastsam3d_vs_previous.mp4",
++    "standalone_adadex": "/home/guagua/adadex-hoi/runs/methods_v2/videos/adadex_reconstruction.mp4",
++    "archive": "/home/guagua/adadex-hoi/results/hoi_methods_v2.zip",
++    "fast_real_predictions": 244,
++    "adadex_real_object_poses": 245,
++    "frames": 245,
++    "fps": 30,
++    "frozen_files_verified": 79,
++    "no_old_object_geometry_or_motion_in_new_branches": true,
++    "fast_old_hand_anchor_only": true,
++    "sampling": "3 candidates,25 steps full; separate25-candidate pilot",
++    "adadex_scope": "paper-guided monocular RGB reconstruction adaptation, not official bit-exact code or RL",
++    "selection": "retain frozen baseline; rigid unfolding failures retained",
++    "diagnostic_iou": {
++      "previous": 0.7236262490002029,
++      "fastsam3d": 0.5661898208647986,
++      "adadex": 0.2297524998618861
++    },
++    "next_method_if_requested": "part-wise articulated reconstruction and constrained tracking"
++  },
++  "latest_user_video_preference": {
++    "source": "/home/guagua/adadex-hoi/runs/final_comparison/old_vs_new.mp4",
++    "selected_panel": "right",
++    "standalone_export": "/home/guagua/adadex-hoi/runs/requested_single/previous_right_only.mp4",
++    "user_feedback": "Right-side result looks good; wants this same result alone, not comparison or newly changed reconstruction.",
++    "actual_method": "WiLoR/Dyn S1 + hand depth alignment, retaining old articulated CAD/object motion and CAD-based scale; not complete independent AdaDex.",
++    "baseline_snapshot_changed": false,
++    "status": "user_selected_and_frozen",
++    "frozen_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/selected_right.mp4"
++  },
++  "selected_hoi_visual_baseline": {
++    "schema": "hoi.selected_visual_baseline.v1",
++    "date": "2026-11-14",
++    "status": "user_selected_and_frozen_geometry_has_local_interpenetration",
++    "root": "/home/guagua/adadex-hoi/runs/accepted_right_v1",
++    "snapshot_manifest": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/manifest.json",
++    "hands": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/hands.npz",
++    "object_track": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/object_track.npz",
++    "asset": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/asset",
++    "video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot/selected_right.mp4",
++    "frame_range": [
++      80,
++      324
++    ],
++    "frames": 245,
++    "fps": 30,
++    "method": "WiLoR/Dyn S1 + CAD-scaled paper-guided hand depth alignment with retained articulated CAD/object motion",
++    "penetration_report": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/report.json",
++    "penetration_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/penetration_review/selected_penetration_review.mp4",
++    "collision_free": false,
++    "visual_baseline_only": true
++  },
++  "three_front_hoi_comparison": {
++    "root": "/home/guagua/adadex-hoi/runs/three_front_comparison",
++    "report": "/home/guagua/adadex-hoi/runs/three_front_comparison/README.md",
++    "video": "/home/guagua/adadex-hoi/runs/three_front_comparison/videos/three_versions_front_penetration_slow.mp4",
++    "normal_speed_video": "/home/guagua/adadex-hoi/runs/three_front_comparison/videos/three_versions_front_penetration_30fps.mp4",
++    "methods": [
++      "01_native",
++      "02_current_fitted",
++      "03_selected_frozen"
++    ],
++    "frames": 245,
++    "view": "shared fixed world +X horizontal frontal orthographic; world +Z up",
++    "refit_performed": false,
++    "frozen_baseline_changed": false,
++    "metrics": {
++      "01_native": {
++        "frames_gt_1mm": 214,
++        "frames_gt_3mm": 213,
++        "maximum_sampled_mm": 7.326438459237111
++      },
++      "02_current_fitted": {
++        "frames_gt_1mm": 1,
++        "frames_gt_3mm": 0,
++        "maximum_sampled_mm": 1.0415687137388034
++      },
++      "03_selected_frozen": {
++        "frames_gt_1mm": 127,
++        "frames_gt_3mm": 92,
++        "maximum_sampled_mm": 7.259637327001847
++      }
++    }
++  },
++  "focus_before_moge3_depth_comparison": {
++    "stage": "three_versions_same_frontal_view_and_penetration_comparison_completed",
++    "user_direction": "Review original HaWoR, current fitted and selected frozen version under identical true front view; compare interpenetration.",
++    "retargeting": "on_hold_by_user",
++    "review_directory": "/home/guagua/adadex-hoi/runs/methods_v2",
++    "review_manifest": "/home/guagua/adadex-hoi/runs/methods_v2/validation.json",
++    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
++    "latest_requested_video": "/home/guagua/adadex-hoi/runs/three_front_comparison/videos/three_versions_front_penetration_slow.mp4"
++  },
++  "moge3_depth_comparison": {
++    "date": "2026-11-14",
++    "report": "docs/MOGE3_DEPTH_COMPARISON.md",
++    "source_frames": [
++      80,
++      324
++    ],
++    "frame_count": 245,
++    "models": [
++      "v1_2500_cached",
++      "v2_2500_full",
++      "v3_2500_3steps",
++      "v3_3600_3steps"
++    ],
++    "primary_reference": "selected_right",
++    "appendix_reference": "previous_fitted",
++    "candidate_scope": "Separate whole-object camera-ray translation proposals only; hands, CAD dimensions/joint angles/rotation and all camera parameters fixed. Original files unchanged.",
++    "baseline_changed": false,
++    "validated_video_count": 5,
++    "manifests_verified": [
++      79,
++      79
++    ],
++    "metric_scope": "Compatibility with frozen geometry, not RGB-D ground truth; selected reference already used v1 depth alignment.",
++    "decision": "Keep selected frozen reference. v3 improves some depth/reprojection compatibility vs v2, but larger temporal base excursions and penetration remain. No direct adoption.",
++    "metrics": "runs/moge3_depth_comparison/summary.json",
++    "csv": "runs/moge3_depth_comparison/metrics.csv",
++    "validation": "runs/moge3_depth_comparison/validation.json",
++    "resume_script": "scripts/run_moge3_depth_comparison.sh"
++  },
++  "focus_before_native_moge_comparison": {
++    "stage": "moge3_controlled_depth_comparison_completed_no_replacement",
++    "user_direction": "Keep human poses and CAD fixed; run MoGe-3 on same245 frames and compare relative depth, base drift, reprojection and contact distance.",
++    "retargeting": "on_hold_by_user",
++    "review_directory": "runs/moge3_depth_comparison",
++    "review_manifest": "runs/moge3_depth_comparison/validation.json",
++    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
++    "latest_requested_video": "runs/moge3_depth_comparison/videos/depth_comparison.mp4"
++  },
++  "native_hawor_moge_comparison": {
++    "root": "runs/native_hawor_moge2_vs_moge3",
++    "report": "runs/native_hawor_moge2_vs_moge3/README.md",
++    "validation": "runs/native_hawor_moge2_vs_moge3/validation.json",
++    "videos": [
++      "moge2_vs_moge3.mp4",
++      "native_hawor_moge2.mp4",
++      "native_hawor_moge3.mp4"
++    ],
++    "frames": 245,
++    "fps": 30,
++    "input": "Exact native hand mesh underlying user-linked01_native_hawor_mano.mp4",
++    "method": "Same native hand geometry, shared left hand depth anchor; model-dependent whole-object translation only. Same CAD shape/angles/scale and original review camera.",
++    "baseline_changed": false,
++    "script": "scripts/native_hawor_moge_compare.py",
++    "quality_status": "failed_object_translation_alignment_diagnostic_only",
++    "audit": "runs/native_hawor_moge2_vs_moge3/audit/report.json",
++    "decision": "Retain original stand trajectory; no baseline replacement. Video integrity is not reconstruction acceptance."
++  },
++  "retarget_selected_adadex": {
++    "date": "2026-11-14",
++    "root": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget",
++    "report": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/README.md",
++    "video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/human_to_sharpa_front.mp4",
++    "method": "AdaDex Appendix D interaction-mesh-inspired kinematic retargeting implementation",
++    "source_hands_sha256": "7f32cf41aecff6f0082b0973f844469914e8f689d4a00dd43eefe55d764f7b2b",
++    "robot": "existing Sharpa bimanual floating hands,56 controlled DoFs; no arms",
++    "policy_trained": false,
++    "physical_rollout": false,
++    "solver_nonconverged_frames": 0,
++    "max_robot_object_proxy_overlap_mm": 16.240655912490237
++  },
++  "focus_before_true_camera_replacement": {
++    "stage": "native_moge_video_regression_audited_object_translation_failed",
++    "user_direction": "Retarget selected frozen version following AdaDex and inspect initial motion.",
++    "retargeting": "authorized_kinematic_preview_completed_policy_not_trained",
++    "review_directory": "runs/native_hawor_moge2_vs_moge3",
++    "review_manifest": "runs/native_hawor_moge2_vs_moge3/audit/report.json",
++    "working_baseline": "/home/guagua/adadex-hoi/runs/accepted_right_v1/snapshot",
++    "latest_requested_video": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/human_to_sharpa_front.mp4"
++  },
++  "true_camera_replacement": {
++    "root": "runs/moge3_camera_replacement",
++    "source_frame_count": 410,
++    "camera_sampling_count": 138,
++    "display_frames": [
++      80,
++      324
++    ],
++    "display_frame_count": 245,
++    "focal_px": {
++      "old": 757.166,
++      "moge3": 751.04
++    },
++    "tokens": 2500,
++    "moge3_refine_steps": 3,
++    "camera_dependent_stage_count_per_branch": 14,
++    "branches": [
++      "moge2_control",
++      "moge3"
++    ],
++    "reused": [
++      "RGB",
++      "2D detector identity boxes",
++      "SAM3 masks",
++      "BootsTAPIR 2D tracks",
++      "CAD body-local meshes/SDF"
++    ],
++    "rerun": [
++      "HaWoR motion",
++      "masked DROID and Metric3D",
++      "infiller",
++      "independent MANO export",
++      "CAD camera calibration and LK",
++      "TAPIR body association and hinge/contact fit",
++      "SDF transforms and contact targets",
++      "two hand fitting stages"
++    ],
++    "extra_pointmap_translation": false,
++    "sam3d_in_this_CAD_branch": false,
++    "baseline_changed": false,
++    "decision": "Keep existing frozen baseline; true camera swap produces small differences with mixed diagnostics, no broad improvement established.",
++    "report": "runs/moge3_camera_replacement/README.md",
++    "validation": "runs/moge3_camera_replacement/validation.json",
++    "pipeline_document": "docs/CAMERA_REPLACEMENT_PIPELINE.md",
++    "videos": [
++      "camera_moge2_vs_moge3.mp4",
++      "moge2_control_native.mp4",
++      "moge3_native.mp4",
++      "original_vs_camera_moge3.mp4"
++    ]
++  },
++  "no_cad_realtime_tracking_research": {
++    "status": "researched_plan_only_not_implemented",
++    "report": "docs/NO_CAD_REALTIME_TRACKING_PLAN.md",
++    "config": "configs/no_cad_tracking_plan.json",
++    "source_manifest": "runs/no_cad_tracking_research/sources/manifest.json",
++    "recommendation": "Offline SAM3D generated part assets and explicit joint discovery; online M3T articulated tracker; offline HOI contact/collision refinement.",
++    "next": "P0 generated part geometry audit, then P1 kinematic identification before online benchmark",
++    "realtime_measured": false,
++    "baseline_changed": false
++  },
++  "selected_retarget_multiview": {
++    "root": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview",
++    "human": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/human_four_views.mp4",
++    "robot": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/sharpa_four_views.mp4",
++    "oblique_comparison": "/home/guagua/adadex-hoi/runs/accepted_right_v1/adadex_retarget/multiview/oblique_right_human_to_sharpa.mp4",
++    "frames": 245,
++    "validated_videos": 7,
++    "geometry_refitted": false
++  },
++  "frozen_moge3_astra_official_ik": {
++    "root": "runs/frozen_moge3_astra_retarget",
++    "method": "Official unmodified Do As I Do solve_ik, Sharpa bimanual, MuJoCo4.0.1",
++    "branches": [
++      "moge3",
++      "astra"
++    ],
++    "frames": 245,
++    "fps": 30,
++    "source_moge3_hand": "native HaWoR/MANO from true camera replacement",
++    "source_astra": "photo-estimated Blender asset and frozen original native hands",
++    "physical_mpc_executed": false,
++    "videos": [
++      "moge3_human_to_sharpa.mp4",
++      "astra_human_to_sharpa.mp4"
++    ],
++    "report": "runs/frozen_moge3_astra_retarget/README.md"
++  }
+ }
+diff --git a/scripts/fit_articulated_tapir.py b/scripts/fit_articulated_tapir.py
+index 8cce54a..ca97ad6 100644
+--- a/scripts/fit_articulated_tapir.py
++++ b/scripts/fit_articulated_tapir.py
+@@ -10,9 +10,10 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
+ from render_asset_mesh import load_parts, base_transform
+ 
+ def run():
+- p=argparse.ArgumentParser();p.add_argument('--hands',type=Path,default=ROOT/'runs/official_components_reprocess/refined_collision/hand_meshes_camera.npz');p.add_argument('--output',type=Path,default=ROOT/'runs/articulated_temporal_reprocess/object');a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
++ p=argparse.ArgumentParser();p.add_argument('--hands',type=Path,default=ROOT/'runs/official_components_reprocess/refined_collision/hand_meshes_camera.npz');p.add_argument('--object-track',type=Path,default=ROOT/'runs/oblique_reconstruction/object/object_track.npz');p.add_argument('--output',type=Path,default=ROOT/'runs/articulated_temporal_reprocess/object');a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
+  torch.set_num_threads(4);torch.manual_seed(2026)
+- old=dict(np.load(ROOT/'runs/oblique_reconstruction/object/object_track.npz'));tracks=np.load(ROOT/'runs/official_components_reprocess/bootstapir/tracks.npz');masks=np.load(ROOT/'runs/official_components_reprocess/sam3/masks.npz');hands=np.load(a.hands)
++ old=dict(np.load(a.object_track));tracks=np.load(ROOT/'runs/official_components_reprocess/bootstapir/tracks.npz');masks=np.load(ROOT/'runs/official_components_reprocess/sam3/masks.npz');hands=np.load(a.hands)
++ np.testing.assert_allclose(hands['camera_K'],np.broadcast_to(old['camera_K'],hands['camera_K'].shape),atol=1e-4)
+  ids=tracks['frame_indices'];assert np.array_equal(ids,hands['frame_indices'])
+  des=json.loads((ROOT/'assets/phone_stand_v5/design.json').read_text());spec=importlib.util.spec_from_file_location('fk',ROOT/'assets/phone_stand_v5/mechanism.py');fk=importlib.util.module_from_spec(spec);spec.loader.exec_module(fk)
+  parts=load_parts(ROOT/'assets/phone_stand_v5');names=['base','arm','tray'];meshes={n:trimesh.util.concatenate([p['mesh'] for p in parts if p['body']==n]) for n in names}
+diff --git a/scripts/refine_hawor_mesh.py b/scripts/refine_hawor_mesh.py
+index c72bda7..ee3c905 100644
+--- a/scripts/refine_hawor_mesh.py
++++ b/scripts/refine_hawor_mesh.py
+@@ -162,8 +162,10 @@ def run(a):
+     opt = torch.optim.Adam([{'params': [delta], 'lr': .008}, {'params': [translation], 'lr': .001}])
+     def geometry():
+         effective_delta=delta
+-        if a.lock_left_root:
+-            mask=torch.ones_like(delta);mask[:,0,0]=0
++        if a.lock_left_root or a.lock_finger_pose:
++            mask=torch.ones_like(delta)
++            if a.lock_left_root:mask[:,0,0]=0
++            if a.lock_finger_pose:mask[:,:,1:]=0
+             effective_delta=delta*mask
+         R = batch_rodrigues(effective_delta.reshape(-1, 3)).reshape(n, 2, 16, 3, 3) @ rot0
+         flat = R.reshape(-1, 16, 3, 3)
+@@ -325,7 +327,7 @@ def run(a):
+         input_sha256=hashlib.sha256(a.input.read_bytes()).hexdigest(), iterations=a.iterations,
+         elapsed_s=time.time()-start, seed=a.seed, device=str(device),
+         contact_weight=a.contact_weight, collision_weight=a.collision_weight,pose_accel_weight=a.pose_accel_weight,pose_speed_weight=a.pose_speed_weight,observation_masks=str(a.observation_masks),
+-        left_accel_weight=a.left_accel_weight,left_speed_weight=a.left_speed_weight,lock_left_root=a.lock_left_root,left_root_max_deg=a.left_root_max_deg,left_keypoint_weight=a.left_keypoint_weight,left_silhouette_weight=a.left_silhouette_weight,left_masks=str(a.left_masks),
++        left_accel_weight=a.left_accel_weight,left_speed_weight=a.left_speed_weight,lock_left_root=a.lock_left_root,lock_finger_pose=a.lock_finger_pose,left_root_max_deg=a.left_root_max_deg,left_keypoint_weight=a.left_keypoint_weight,left_silhouette_weight=a.left_silhouette_weight,left_masks=str(a.left_masks),
+         collision_margin_m=a.collision_margin, collision_field_spacing_xyz_m=spacing,
+         sdf_report=sdf_report, raw_parameter_mesh_roundtrip_max_error_m=roundtrip,
+         frame_count=n, source_frame_range=[int(idx[0]), int(idx[-1])],
+@@ -364,6 +366,7 @@ if __name__ == '__main__':
+     p.add_argument('--left-keypoint-weight',type=float,default=1.)
+     p.add_argument('--left-silhouette-weight',type=float,default=0.)
+     p.add_argument('--lock-left-root',action='store_true',help='Preserve per-frame raw-network left wrist rotation; requires matching initialization')
++    p.add_argument('--lock-finger-pose',action='store_true',help='HOI ablation: optimize only whole-hand rigid pose; preserve network finger joint rotations')
+     p.add_argument('--left-accel-weight',type=float,default=0.)
+     p.add_argument('--left-speed-weight',type=float,default=0.)
+     p.add_argument('--pose-accel-weight',type=float,default=0.)
+diff --git a/scripts/run_hawor_chain.py b/scripts/run_hawor_chain.py
+index 4c1b8d3..cea9cf5 100644
+--- a/scripts/run_hawor_chain.py
++++ b/scripts/run_hawor_chain.py
+@@ -14,7 +14,15 @@ os.chdir(REPO);sys.path.insert(0,str(REPO));os.environ.setdefault('TORCH_FORCE_N
+ torch.set_num_threads(4)
+ 
+ def main():
+- p=argparse.ArgumentParser();p.add_argument('stage',choices=['detect','inference','slam','infiller','export']);a=p.parse_args();OUT.mkdir(parents=True,exist_ok=True)
++ global OUT
++ p=argparse.ArgumentParser();p.add_argument('stage',choices=['detect','inference','slam','infiller','export']);p.add_argument('--output',type=Path,default=OUT);p.add_argument('--camera-config',type=Path);a=p.parse_args();OUT=a.output.resolve();OUT.mkdir(parents=True,exist_ok=True)
++ camera=json.loads(a.camera_config.resolve().read_text()) if a.camera_config else None
++ focal=float(camera['selected_constant_focal_px']) if camera else 757.166
++ if camera:
++  state_path=OUT/'camera_input.json'
++  if state_path.exists():assert json.loads(state_path.read_text())==camera,'Refuse camera change in an existing HaWoR cache'
++  else:state_path.write_text(json.dumps(camera,indent=2))
++ if camera:torch.manual_seed(2026);np.random.seed(2026)
+  frames=OUT/'extracted_images';frames.mkdir(exist_ok=True)
+  if not (frames/'0409.png').exists():
+   cap=cv2.VideoCapture(str(ROOT/'data/raw/phone_stand_oblique.mov'));i=0
+@@ -23,7 +31,7 @@ def main():
+    if not ok:break
+    cv2.imwrite(str(frames/f'{i:04d}.png'),im);i+=1
+   cap.release();assert i==410,i
+- args=argparse.Namespace(video_path=str(frames),checkpoint=str(REPO/'weights/hawor/checkpoints/hawor.ckpt'),infiller_weight=str(REPO/'weights/hawor/checkpoints/infiller.pt'),img_focal=757.166,static_camera=False)
++ args=argparse.Namespace(video_path=str(frames),checkpoint=str(REPO/'weights/hawor/checkpoints/hawor.ckpt'),infiller_weight=str(REPO/'weights/hawor/checkpoints/infiller.pt'),img_focal=focal,static_camera=False)
+  start,end=0,410;trackdir=OUT/f'tracks_{start}_{end}'
+  if a.stage=='detect':
+   from scripts.scripts_test_video.detect_track_video import detect_track_video
+@@ -101,7 +109,21 @@ def main():
+   # Export exact independently generated surfaces separately; conversion to the
+   # optimizer contract is verified by the later canonical MANO roundtrip.
+   old['vertices_camera_m']=np.stack(vertices,1);old['joints_camera_m']=np.stack(joints,1)
+-  K=old['camera_K'];uv=np.einsum('nij,nsvj->nsvi',K,old['joints_camera_m']);old['joints_image_xy_px']=uv[...,:2]/uv[...,2:3]
++  if camera:
++   common_K=np.array(camera['camera_K_opencv'],np.float32)
++   old['camera_K']=np.broadcast_to(common_K,(len(ids),3,3)).copy()
++   old['camera_K_used']=np.broadcast_to(common_K,(len(ids),2,3,3)).copy()
++   camera_samples=np.load(camera['camera_estimates_npz'])
++   raw=np.repeat(np.eye(3,dtype=np.float32)[None],len(ids),0)
++   for r,c in [(0,0),(1,1),(0,2),(1,2)]:raw[:,r,c]=np.interp(ids,camera_samples['frame_indices'],camera_samples['intrinsics_opencv_px'][:,r,c])
++   old['camera_K_interpolated_moge']=raw
++   old['camera_estimator']=np.array(camera['model'])
++   old['bundle_contract']=np.array('New camera-dependent HaWoR inference/SLAM/infiller and independent MANO export; detector/legacy auxiliary fields are not new 3D measurements.')
++  K=old['camera_K']
++  for s,name in enumerate(['left','right']):
++   for kind in ['vertices','joints']:
++    uv=np.einsum('nij,nvj->nvi',K,old[f'{name}_{kind}_camera_m']);old[f'{name}_{kind}_image_xy_px']=uv[...,:2]/uv[...,2:3]
++  uv=np.einsum('nij,nsvj->nsvi',K,old['joints_camera_m']);old['joints_image_xy_px']=uv[...,:2]/uv[...,2:3]
+   np.savez_compressed(OUT/'upstream_meshes_camera.npz',**old)
+   # The optimizer uses a canonical right-hand LBS representation with mirrored
+   # left geometry. Preserve independently generated upstream surfaces above,

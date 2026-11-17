@@ -1,0 +1,248 @@
+{
+  "stage": "mpc",
+  "mujoco": "3.4.0",
+  "output": "/home/guagua/bench2dex2/runs/retarget_mujoco34_compat/trial/sharpa/right/whisking/0/trajectory_mjwp.npz",
+  "arrays": {
+    "qpos_dist_max": [
+      3,
+      2
+    ],
+    "qpos_dist_min": [
+      3,
+      2
+    ],
+    "qpos_dist_median": [
+      3,
+      2
+    ],
+    "qpos_dist_mean": [
+      3,
+      2
+    ],
+    "qvel_dist_max": [
+      3,
+      2
+    ],
+    "qvel_dist_min": [
+      3,
+      2
+    ],
+    "qvel_dist_median": [
+      3,
+      2
+    ],
+    "qvel_dist_mean": [
+      3,
+      2
+    ],
+    "qpos_rew_max": [
+      3,
+      2
+    ],
+    "qpos_rew_min": [
+      3,
+      2
+    ],
+    "qpos_rew_median": [
+      3,
+      2
+    ],
+    "qpos_rew_mean": [
+      3,
+      2
+    ],
+    "qvel_rew_max": [
+      3,
+      2
+    ],
+    "qvel_rew_min": [
+      3,
+      2
+    ],
+    "qvel_rew_median": [
+      3,
+      2
+    ],
+    "qvel_rew_mean": [
+      3,
+      2
+    ],
+    "pen_penalty_max": [
+      3,
+      2
+    ],
+    "pen_penalty_min": [
+      3,
+      2
+    ],
+    "pen_penalty_median": [
+      3,
+      2
+    ],
+    "pen_penalty_mean": [
+      3,
+      2
+    ],
+    "drop_penalty_max": [
+      3,
+      2
+    ],
+    "drop_penalty_min": [
+      3,
+      2
+    ],
+    "drop_penalty_median": [
+      3,
+      2
+    ],
+    "drop_penalty_mean": [
+      3,
+      2
+    ],
+    "base_pos_max": [
+      3,
+      2
+    ],
+    "base_pos_min": [
+      3,
+      2
+    ],
+    "base_pos_median": [
+      3,
+      2
+    ],
+    "base_pos_mean": [
+      3,
+      2
+    ],
+    "base_rot_max": [
+      3,
+      2
+    ],
+    "base_rot_min": [
+      3,
+      2
+    ],
+    "base_rot_median": [
+      3,
+      2
+    ],
+    "base_rot_mean": [
+      3,
+      2
+    ],
+    "joint_max": [
+      3,
+      2
+    ],
+    "joint_min": [
+      3,
+      2
+    ],
+    "joint_median": [
+      3,
+      2
+    ],
+    "joint_mean": [
+      3,
+      2
+    ],
+    "obj_pos_max": [
+      3,
+      2
+    ],
+    "obj_pos_min": [
+      3,
+      2
+    ],
+    "obj_pos_median": [
+      3,
+      2
+    ],
+    "obj_pos_mean": [
+      3,
+      2
+    ],
+    "obj_rot_max": [
+      3,
+      2
+    ],
+    "obj_rot_min": [
+      3,
+      2
+    ],
+    "obj_rot_median": [
+      3,
+      2
+    ],
+    "obj_rot_mean": [
+      3,
+      2
+    ],
+    "improvement": [
+      3,
+      2
+    ],
+    "rew_max": [
+      3,
+      2
+    ],
+    "rew_min": [
+      3,
+      2
+    ],
+    "rew_median": [
+      3,
+      2
+    ],
+    "rew_mean": [
+      3,
+      2
+    ],
+    "trace_cost": [
+      3,
+      2,
+      16
+    ],
+    "opt_steps": [
+      3,
+      1
+    ],
+    "trace_ref": [
+      3,
+      1,
+      1,
+      20,
+      6,
+      3
+    ],
+    "qpos": [
+      3,
+      4,
+      35
+    ],
+    "qvel": [
+      3,
+      4,
+      34
+    ],
+    "time": [
+      3,
+      4
+    ],
+    "ctrl": [
+      3,
+      4,
+      28
+    ],
+    "warmup_progress": [
+      3
+    ],
+    "sim_step": [
+      3
+    ]
+  },
+  "scope": "Official rigid whisk MPC smoke:128 samples,2 iterations,12 sim steps,4-step warmup followed by8 regular steps; shortened timing for compatibility only, not a task quality benchmark",
+  "status": "passed",
+  "elapsed_s": 5.697786313001416
+}

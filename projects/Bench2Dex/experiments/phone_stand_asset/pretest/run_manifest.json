@@ -1,0 +1,76 @@
+{
+  "asset_version": "v5",
+  "asset_sha256": "b036e7b2f019d110d55252c23ca617558d0542435bc57e7acfa5afa75c921d3a",
+  "design_sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4",
+  "robot": "dual UR5 + Schunk",
+  "physics": "Isaac Sim 5.1 PhysX, dt=1/120 s",
+  "phases": [
+    {
+      "name": "approach",
+      "start_s": 0.0,
+      "end_s": 4.0
+    },
+    {
+      "name": "close",
+      "start_s": 4.0,
+      "end_s": 7.0
+    },
+    {
+      "name": "hold",
+      "start_s": 7.0,
+      "end_s": 8.0
+    }
+  ],
+  "initial_main_deg": [
+    9.585977386450395e-05,
+    0.08783598989248276
+  ],
+  "last_main_deg": [
+    4.421355247497559,
+    2.0855133533477783
+  ],
+  "success_angle_ranges_deg": null,
+  "success_angle_ranges_status": "pending agreement before next task run",
+  "stage_two_max_lower_offset_deg": null,
+  "stage_two_status": "not reached; combined grasp failed",
+  "base_max_slide_mm": 7.407812867313623,
+  "robot_post_release_delta_deg": null,
+  "robot_post_release_status": "release stage not executed",
+  "separate_asset_release_initial_deg": [
+    65.92449951171875,
+    60.859622955322266
+  ],
+  "separate_asset_release_delta_deg": [
+    -0.369842529296875,
+    0.001338958740234375
+  ],
+  "contact_channels": [
+    "left hand/base",
+    "right hand/arm",
+    "right hand/tray"
+  ],
+  "time_alignment": "row t=i*dt; targets apply during preceding transition, measured state and contact after integration; row 0 is first integrated sample",
+  "next_required_records": [
+    "agreed final angle ranges",
+    "stage-two lower-axis deviation from regrasp entry",
+    "one-second post-withdrawal drift"
+  ],
+  "hashes": {
+    "robot_reach_trace.npz": "54bb772e6e1e246b47f097ab94984e7bfc0aa04761debbfb40c77eb73952b891",
+    "steps.csv": "87dc668498b9ff8d700c0f47e3da4099d0ef602b4ec635f2c8bf6f1f7d4137d6",
+    "robot_reach.json": "ab46ae9509bceda3425276b72b74bf5d935d54e9345681e75c449418c74e6a96",
+    "robot_attempt.py": "52bf709700ab9cacc83146bbbbfdb88cc4c47842ed2e8881a2ac65f891614956"
+  },
+  "last_second_observed_ranges_deg": {
+    "lower": [
+      3.8308372497558594,
+      4.421355247497559
+    ],
+    "upper": [
+      1.8411641120910645,
+      2.0855133533477783
+    ]
+  },
+  "current_contact_coverage": "left/base, right/arm, right/tray; additional left/right object-pair channels absent",
+  "robot_video_provenance": "reconstructed from actual 52-joint samples; stand displayed as static final-pose reference"
+}

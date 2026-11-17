@@ -1,0 +1,75 @@
+{
+  "recorded_date": "2026-11-11",
+  "purpose": "Read-only environment and artifact inventory; no simulation rerun",
+  "environments": {
+    "bench2dex": {
+      "interpreter": "/home/guagua/miniforge3/envs/bench2dex/bin/python",
+      "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+      "packages": {
+        "numpy": "1.26.0",
+        "usd-core": "26.11",
+        "isaacsim": "5.1.0.0",
+        "isaaclab": "0.54.2",
+        "trimesh": "4.5.1",
+        "pillow": "11.3.0"
+      },
+      "isaaclab_module": "/home/guagua/bench2dex-offline/IsaacLab-v2.3.2/source/isaaclab/isaaclab/__init__.py"
+    },
+    "mjlab": {
+      "interpreter": "/home/guagua/miniforge3/envs/mjlab/bin/python",
+      "python": "3.11.17 (main, Oct 13 2026, 16:45:47) [GCC 15.3.0]",
+      "packages": {
+        "numpy": "2.4.6",
+        "mujoco": "3.16.0",
+        "trimesh": "5.1.1",
+        "pillow": "13.0.0"
+      },
+      "isaaclab_module": null
+    }
+  },
+  "artifacts": {
+    "design.json": {
+      "size_bytes": 9701,
+      "sha256": "0f26b0653a4169406ab6c24c089d48e6ef1ca2e3671012d5a464319095b443f4"
+    },
+    "build_asset.py": {
+      "size_bytes": 15035,
+      "sha256": "9d8c9ae83d96d65dea0d7247dad124003e1a5c0151bbba3b1a8320aa9c63e663"
+    },
+    "shape_geometry.py": {
+      "size_bytes": 14249,
+      "sha256": "6bd701ca09ec600334dafa1701547513ad0d29106855c13d9c13a15a856f3f79"
+    },
+    "mechanism.py": {
+      "size_bytes": 2025,
+      "sha256": "160a1fa95da812ba61848d52e609d28f96ce895e07abeee2f5fd7f1b3b2d7336"
+    },
+    "generated/phone_stand.usda": {
+      "size_bytes": 444300,
+      "sha256": "b036e7b2f019d110d55252c23ca617558d0542435bc57e7acfa5afa75c921d3a"
+    },
+    "generated/phone_stand_tabletop.usda": {
+      "size_bytes": 1636,
+      "sha256": "3216c9448332857047ee26be78b4a3f7d63eafac62832776ac52af67600b91b3"
+    },
+    "pretest/run_isaac.py": {
+      "size_bytes": 4162,
+      "sha256": "95119790ecb2433944539652f31a27b1c5392a24cd53c49c8a5b10f9d13450ac"
+    },
+    "pretest/robot_attempt.py": {
+      "size_bytes": 7515,
+      "sha256": "52bf709700ab9cacc83146bbbbfdb88cc4c47842ed2e8881a2ac65f891614956"
+    },
+    "pretest/run_manifest.json": {
+      "size_bytes": 2452,
+      "sha256": "ef93df745b191530c44228fc6fdc2a9d0ad1756362563f6a1e94b7f4a2642721"
+    },
+    "WORKFLOW_REPRODUCE.md": {
+      "size_bytes": 15611,
+      "sha256": "e5866856252a13b60b6abfb1a6530df32f94649c6febccdcfaee015ffa4871c0"
+    }
+  },
+  "isaac_gui_version": "6.0.0-rc.59+release.41464.5f2772bc.gl",
+  "historical_mujoco_337_interpreter_exists": false,
+  "version_caveat": "Historical logs say Isaac Lab 2.3.2. Current metadata says 0.54.2 while module path still contains IsaacLab-v2.3.2. Reconcile before claiming identical-environment reproduction. Current MuJoCo is 3.16.0, not historical 3.3.7."
+}

@@ -1,0 +1,382 @@
+{
+  "schema": "bench2dex.contact_candidates.v1",
+  "thresholds": {
+    "enter_distance_mm": 6,
+    "exit_distance_mm": 10,
+    "minimum_frames": 5,
+    "low_slip_threshold_mm_s": 50
+  },
+  "finger_events": [
+    {
+      "hand": "left",
+      "finger": "index",
+      "body": "base",
+      "start_frame": 80,
+      "end_frame": 117,
+      "start_s": 2.666667,
+      "end_s": 3.9,
+      "median_surface_distance_mm": 3.2221770647876706,
+      "median_body_relative_speed_mm_s": 69.70412884213111,
+      "visible_tip_fraction": 1.0,
+      "motion_label": "sliding_or_manipulating_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "left",
+      "finger": "index",
+      "body": "base",
+      "start_frame": 134,
+      "end_frame": 155,
+      "start_s": 4.466667,
+      "end_s": 5.166667,
+      "median_surface_distance_mm": 2.626999107510599,
+      "median_body_relative_speed_mm_s": 54.89330927293825,
+      "visible_tip_fraction": 0.7727272727272727,
+      "motion_label": "sliding_or_manipulating_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "left",
+      "finger": "index",
+      "body": "base",
+      "start_frame": 157,
+      "end_frame": 222,
+      "start_s": 5.233333,
+      "end_s": 7.4,
+      "median_surface_distance_mm": 3.5009653386712363,
+      "median_body_relative_speed_mm_s": 18.336764623826728,
+      "visible_tip_fraction": 0.25757575757575757,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "occluded_geometry_inference"
+    },
+    {
+      "hand": "left",
+      "finger": "index",
+      "body": "base",
+      "start_frame": 227,
+      "end_frame": 310,
+      "start_s": 7.566667,
+      "end_s": 10.333333,
+      "median_surface_distance_mm": 1.8179655920115696,
+      "median_body_relative_speed_mm_s": 13.434652412560263,
+      "visible_tip_fraction": 0.4642857142857143,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "occluded_geometry_inference"
+    },
+    {
+      "hand": "left",
+      "finger": "ring",
+      "body": "base",
+      "start_frame": 115,
+      "end_frame": 132,
+      "start_s": 3.833333,
+      "end_s": 4.4,
+      "median_surface_distance_mm": 1.600553352441601,
+      "median_body_relative_speed_mm_s": 29.851603957619474,
+      "visible_tip_fraction": 1.0,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "thumb",
+      "body": "tray",
+      "start_frame": 94,
+      "end_frame": 138,
+      "start_s": 3.133333,
+      "end_s": 4.6,
+      "median_surface_distance_mm": 3.0258151087315044,
+      "median_body_relative_speed_mm_s": 37.19140157601297,
+      "visible_tip_fraction": 0.9777777777777777,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "thumb",
+      "body": "tray",
+      "start_frame": 148,
+      "end_frame": 153,
+      "start_s": 4.933333,
+      "end_s": 5.1,
+      "median_surface_distance_mm": 7.660265039602528,
+      "median_body_relative_speed_mm_s": 135.37362634371001,
+      "visible_tip_fraction": 0.6666666666666666,
+      "motion_label": "sliding_or_manipulating_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "thumb",
+      "body": "tray",
+      "start_frame": 159,
+      "end_frame": 308,
+      "start_s": 5.3,
+      "end_s": 10.266667,
+      "median_surface_distance_mm": 4.900177176868007,
+      "median_body_relative_speed_mm_s": 21.963056113913694,
+      "visible_tip_fraction": 0.9933333333333333,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "index",
+      "body": "tray",
+      "start_frame": 96,
+      "end_frame": 144,
+      "start_s": 3.2,
+      "end_s": 4.8,
+      "median_surface_distance_mm": 5.408159049966374,
+      "median_body_relative_speed_mm_s": 26.300846183144664,
+      "visible_tip_fraction": 0.8979591836734694,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "index",
+      "body": "tray",
+      "start_frame": 148,
+      "end_frame": 309,
+      "start_s": 4.933333,
+      "end_s": 10.3,
+      "median_surface_distance_mm": 2.6268308873107302,
+      "median_body_relative_speed_mm_s": 40.03019370836042,
+      "visible_tip_fraction": 0.8518518518518519,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "middle",
+      "body": "tray",
+      "start_frame": 134,
+      "end_frame": 138,
+      "start_s": 4.466667,
+      "end_s": 4.6,
+      "median_surface_distance_mm": 5.182376058029127,
+      "median_body_relative_speed_mm_s": 43.14091284807028,
+      "visible_tip_fraction": 1.0,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "middle",
+      "body": "tray",
+      "start_frame": 252,
+      "end_frame": 280,
+      "start_s": 8.4,
+      "end_s": 9.333333,
+      "median_surface_distance_mm": 5.44173236828182,
+      "median_body_relative_speed_mm_s": 19.715834691289796,
+      "visible_tip_fraction": 0.9310344827586207,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "ring",
+      "body": "arm",
+      "start_frame": 96,
+      "end_frame": 128,
+      "start_s": 3.2,
+      "end_s": 4.266667,
+      "median_surface_distance_mm": 7.284939447633229,
+      "median_body_relative_speed_mm_s": 30.85008107953871,
+      "visible_tip_fraction": 1.0,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "ring",
+      "body": "tray",
+      "start_frame": 208,
+      "end_frame": 228,
+      "start_s": 6.933333,
+      "end_s": 7.6,
+      "median_surface_distance_mm": 7.036205664198711,
+      "median_body_relative_speed_mm_s": 39.02996035170282,
+      "visible_tip_fraction": 0.8571428571428571,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "visible_geometry_candidate"
+    },
+    {
+      "hand": "right",
+      "finger": "ring",
+      "body": "tray",
+      "start_frame": 238,
+      "end_frame": 251,
+      "start_s": 7.933333,
+      "end_s": 8.366667,
+      "median_surface_distance_mm": 4.012518010345127,
+      "median_body_relative_speed_mm_s": 46.54120951991213,
+      "visible_tip_fraction": 0.5714285714285714,
+      "motion_label": "low_slip_contact_candidate",
+      "review_status": "automatic_candidate_requires_visual_review",
+      "confidence": "occluded_geometry_inference"
+    }
+  ],
+  "hand_body_phases": [
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 80,
+      "end_frame": 132,
+      "source": "union of sustained fingertip proximity candidates",
+      "review_status": "unconfirmed"
+    },
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 134,
+      "end_frame": 155,
+      "source": "union of sustained fingertip proximity candidates",
+      "review_status": "unconfirmed"
+    },
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 157,
+      "end_frame": 222,
+      "source": "union of sustained fingertip proximity candidates",
+      "review_status": "unconfirmed"
+    },
+    {
+      "hand": "left",
+      "body": "base",
+      "start_frame": 227,
+      "end_frame": 310,
+      "source": "union of sustained fingertip proximity candidates",
+      "review_status": "unconfirmed"
+    },
+    {
+      "hand": "right",
+      "body": "arm",
+      "start_frame": 96,
+      "end_frame": 128,
+      "source": "union of sustained fingertip proximity candidates",
+      "review_status": "unconfirmed"
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 94,
+      "end_frame": 144,
+      "source": "union of sustained fingertip proximity candidates",
+      "review_status": "unconfirmed"
+    },
+    {
+      "hand": "right",
+      "body": "tray",
+      "start_frame": 148,
+      "end_frame": 309,
+      "source": "union of sustained fingertip proximity candidates",
+      "review_status": "unconfirmed"
+    }
+  ],
+  "object_motion_stages": [
+    {
+      "start_frame": 80,
+      "end_frame": 124,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 125,
+      "end_frame": 163,
+      "label": "articulation_motion"
+    },
+    {
+      "start_frame": 164,
+      "end_frame": 164,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 165,
+      "end_frame": 173,
+      "label": "articulation_motion"
+    },
+    {
+      "start_frame": 174,
+      "end_frame": 175,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 176,
+      "end_frame": 193,
+      "label": "articulation_motion"
+    },
+    {
+      "start_frame": 194,
+      "end_frame": 195,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 196,
+      "end_frame": 211,
+      "label": "articulation_motion"
+    },
+    {
+      "start_frame": 212,
+      "end_frame": 212,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 213,
+      "end_frame": 262,
+      "label": "articulation_motion"
+    },
+    {
+      "start_frame": 263,
+      "end_frame": 273,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 274,
+      "end_frame": 277,
+      "label": "articulation_motion"
+    },
+    {
+      "start_frame": 278,
+      "end_frame": 286,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 287,
+      "end_frame": 297,
+      "label": "articulation_motion"
+    },
+    {
+      "start_frame": 298,
+      "end_frame": 315,
+      "label": "approximately_holding"
+    },
+    {
+      "start_frame": 316,
+      "end_frame": 324,
+      "label": "articulation_motion"
+    }
+  ],
+  "limitations": [
+    "Frozen reconstruction was already fitted with contact hypotheses: these are not independent contact observations.",
+    "Nearest fingertip mesh locations only; palm/forearm contact not fully labeled.",
+    "Predicted masks only approximate visibility.",
+    "No force or physical contact ground truth."
+  ]
+}

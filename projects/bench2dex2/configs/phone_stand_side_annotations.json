@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "video": "data/raw/phone_stand_side.qt",
+  "annotation_source": "manual visual inspection by Codex of extracted original-resolution frames, 2026-11-12",
+  "coordinate_units": "pixels at original 960x540 resolution; no resize",
+  "camera_prior": {
+    "fx_px": 1200.0,
+    "fy_px": 1200.0,
+    "cx_px": 480.0,
+    "cy_px": 270.0,
+    "status": "assumed focal length, not camera calibration",
+    "distortion": "assumed zero",
+    "static_camera_and_base": true
+  },
+  "feature_definitions": {
+    "lower": "near-side lower hinge cap centre, model y=-0.022 m",
+    "upper": "near-side upper hinge cap centre, model y=-0.024 m",
+    "tray_top": "near-side top end of the tray edge, model local [-0.022,-0.035,0.0088] m",
+    "hook": "near hook screw/pivot centre, model tray local [0.074,-0.025,0.0048] m"
+  },
+  "limitations": [
+    "Known asset dimensions and cap/edge offsets are approximate; visible edge correspondence is imperfect.",
+    "Base is fixed as a reconstruction gauge/assumption; this output cannot measure base slip.",
+    "Hook rotations are not reconstructed. Their q entries remain NaN; rendering may use a separately marked nominal pose.",
+    "Occluded beginning of lift, missing keypoints and gaps are inferred by interpolation and excluded from observation-valid frames.",
+    "Initial folded main-axis zero is a manually identified pose prior, not a measured angle.",
+    "Focal length and static-camera assumptions leave absolute depth and out-of-plane accuracy unvalidated."
+  ],
+  "calibration": {
+    "initial_frame": 0,
+    "final_frame": 500,
+    "base_top_corners_px": [
+      [
+        371,
+        358
+      ],
+      [
+        584,
+        358
+      ],
+      [
+        573,
+        331
+      ],
+      [
+        385,
+        330
+      ]
+    ]
+  },
+  "keyframes": [
+    {
+      "frame": 0,
+      "points": {
+        "lower": [
+          383,
+          336
+        ],
+        "upper": [
+          600,
+          319
+        ]
+      },
+      "main_pose_prior_deg": [
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 120,
+      "points": {
+        "lower": [
+          383,
+          336
+        ],
+        "upper": [
+          600,
+          319
+        ]
+      },
+      "main_pose_prior_deg": [
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 140,
+      "points": {
+        "lower": [
+          383,
+          336
+        ],
+        "upper": [
+          600,
+          319
+        ]
+      },
+      "main_pose_prior_deg": [
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 200,
+      "points": {
+        "upper": [
+          600,
+          262
+        ]
+      }
+    },
+    {
+      "frame": 210,
+      "points": {
+        "upper": [
+          561,
+          198
+        ]
+      }
+    },
+    {
+      "frame": 220,
+      "points": {
+        "upper": [
+          503,
+          141
+        ],
+        "tray_top": [
+          532,
+          100
+        ]
+      }
+    },
+    {
+      "frame": 230,
+      "points": {
+        "upper": [
+          439,
+          111
+        ],
+        "tray_top": [
+          457,
+          61
+        ]
+      }
+    },
+    {
+      "frame": 240,
+      "points": {
+        "upper": [
+          391,
+          101
+        ],
+        "tray_top": [
+          398,
+          52
+        ],
+        "hook": [
+          430,
+          235
+        ]
+      }
+    },
+    {
+      "frame": 260,
+      "points": {
+        "upper": [
+          422,
+          106
+        ],
+        "tray_top": [
+          438,
+          59
+        ],
+        "hook": [
+          435,
+          246
+        ]
+      }
+    },
+    {
+      "frame": 280,
+      "points": {
+        "upper": [
+          434,
+          106
+        ],
+        "tray_top": [
+          451,
+          62
+        ],
+        "hook": [
+          439,
+          247
+        ]
+      }
+    },
+    {
+      "frame": 300,
+      "points": {
+        "upper": [
+          430,
+          106
+        ],
+        "tray_top": [
+          449,
+          60
+        ],
+        "hook": [
+          435,
+          248
+        ]
+      }
+    },
+    {
+      "frame": 320,
+      "points": {
+        "upper": [
+          442,
+          109
+        ],
+        "tray_top": [
+          459,
+          63
+        ],
+        "hook": [
+          464,
+          249
+        ]
+      }
+    },
+    {
+      "frame": 330,
+      "points": {
+        "upper": [
+          450,
+          117
+        ],
+        "tray_top": [
+          461,
+          64
+        ],
+        "hook": [
+          511,
+          239
+        ]
+      }
+    },
+    {
+      "frame": 340,
+      "points": {
+        "upper": [
+          480,
+          125
+        ],
+        "tray_top": [
+          476,
+          73
+        ],
+        "hook": [
+          557,
+          240
+        ]
+      }
+    },
+    {
+      "frame": 360,
+      "points": {
+        "upper": [
+          479,
+          126
+        ],
+        "tray_top": [
+          469,
+          76
+        ],
+        "hook": [
+          578,
+          226
+        ]
+      }
+    },
+    {
+      "frame": 380,
+      "points": {
+        "upper": [
+          472,
+          124
+        ],
+        "tray_top": [
+          458,
+          72
+        ],
+        "hook": [
+          571,
+          222
+        ]
+      }
+    },
+    {
+      "frame": 400,
+      "points": {
+        "upper": [
+          474,
+          127
+        ],
+        "tray_top": [
+          465,
+          74
+        ],
+        "hook": [
+          572,
+          224
+        ]
+      }
+    },
+    {
+      "frame": 420,
+      "points": {
+        "upper": [
+          474,
+          127
+        ],
+        "tray_top": [
+          465,
+          74
+        ],
+        "hook": [
+          572,
+          224
+        ]
+      }
+    },
+    {
+      "frame": 440,
+      "points": {
+        "lower": [
+          383,
+          335
+        ],
+        "upper": [
+          475,
+          127
+        ],
+        "tray_top": [
+          465,
+          74
+        ],
+        "hook": [
+          572,
+          224
+        ]
+      }
+    },
+    {
+      "frame": 460,
+      "points": {
+        "lower": [
+          383,
+          335
+        ],
+        "upper": [
+          475,
+          127
+        ],
+        "tray_top": [
+          465,
+          74
+        ],
+        "hook": [
+          572,
+          224
+        ]
+      }
+    },
+    {
+      "frame": 500,
+      "points": {
+        "lower": [
+          383,
+          335
+        ],
+        "upper": [
+          475,
+          127
+        ],
+        "tray_top": [
+          465,
+          74
+        ],
+        "hook": [
+          572,
+          224
+        ]
+      }
+    },
+    {
+      "frame": 580,
+      "points": {
+        "lower": [
+          383,
+          335
+        ],
+        "upper": [
+          475,
+          127
+        ],
+        "tray_top": [
+          465,
+          74
+        ],
+        "hook": [
+          572,
+          224
+        ]
+      }
+    }
+  ],
+  "folded_prior_intervals": [
+    {
+      "start_frame": 0,
+      "end_frame": 140,
+      "main_pose_prior_deg": [
+        0,
+        0
+      ],
+      "source": "visually stationary folded object, checked at frames 0/120/140"
+    }
+  ],
+  "heldout_validation_keyframes": [
+    {
+      "frame": 250,
+      "points": {
+        "upper": [
+          399,
+          103
+        ],
+        "tray_top": [
+          411,
+          53
+        ],
+        "hook": [
+          431,
+          240
+        ]
+      }
+    },
+    {
+      "frame": 350,
+      "points": {
+        "upper": [
+          483,
+          128
+        ],
+        "tray_top": [
+          477,
+          78
+        ],
+        "hook": [
+          583,
+          231
+        ]
+      }
+    },
+    {
+      "frame": 410,
+      "points": {
+        "upper": [
+          474,
+          127
+        ],
+        "tray_top": [
+          465,
+          74
+        ],
+        "hook": [
+          572,
+          224
+        ]
+      }
+    }
+  ]
+}

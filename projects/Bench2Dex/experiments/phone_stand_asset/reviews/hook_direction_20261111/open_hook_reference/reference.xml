@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="phone_stand">
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast">
+    <flag filterparent="disable" />
+  </option>
+  <default>
+    <geom friction=".8 .005 .0001" condim="3" solref=".004 1" solimp=".95 .99 .001" />
+  </default>
+  <visual>
+    <headlight ambient=".55 .55 .55" diffuse=".6 .6 .6" specular=".1 .1 .1" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="flat" rgb1=".95 .95 .95" width="64" height="64" />
+    <mesh name="base_0" file="base_0.stl" />
+    <mesh name="base_1" file="base_1.stl" />
+    <mesh name="base_2" file="base_2.stl" />
+    <mesh name="base_3" file="base_3.stl" />
+    <mesh name="base_4" file="base_4.stl" />
+    <mesh name="arm_0" file="arm_0.stl" />
+    <mesh name="arm_1" file="arm_1.stl" />
+    <mesh name="arm_2" file="arm_2.stl" />
+    <mesh name="arm_3" file="arm_3.stl" />
+    <mesh name="arm_4" file="arm_4.stl" />
+    <mesh name="arm_5" file="arm_5.stl" />
+    <mesh name="tray_0" file="tray_0.stl" />
+    <mesh name="tray_1" file="tray_1.stl" />
+    <mesh name="tray_2" file="tray_2.stl" />
+    <mesh name="tray_3" file="tray_3.stl" />
+    <mesh name="tray_4" file="tray_4.stl" />
+    <mesh name="tray_5" file="tray_5.stl" />
+    <mesh name="tray_6" file="tray_6.stl" />
+    <mesh name="tray_7" file="tray_7.stl" />
+    <mesh name="tray_8" file="tray_8.stl" />
+    <mesh name="tray_9" file="tray_9.stl" />
+    <mesh name="tray_10" file="tray_10.stl" />
+    <mesh name="tray_11" file="tray_11.stl" />
+    <mesh name="tray_12" file="tray_12.stl" />
+    <mesh name="tray_13" file="tray_13.stl" />
+    <mesh name="tray_14" file="tray_14.stl" />
+    <mesh name="tray_15" file="tray_15.stl" />
+    <mesh name="tray_16" file="tray_16.stl" />
+    <mesh name="tray_17" file="tray_17.stl" />
+    <mesh name="tray_18" file="tray_18.stl" />
+    <mesh name="tray_19" file="tray_19.stl" />
+    <mesh name="tray_20" file="tray_20.stl" />
+    <mesh name="tray_21" file="tray_21.stl" />
+    <mesh name="tray_22" file="tray_22.stl" />
+    <mesh name="tray_23" file="tray_23.stl" />
+    <mesh name="tray_24" file="tray_24.stl" />
+    <mesh name="tray_25" file="tray_25.stl" />
+    <mesh name="tray_26" file="tray_26.stl" />
+    <mesh name="tray_27" file="tray_27.stl" />
+  </asset>
+  <worldbody>
+    <light pos="0 -.3 .7" dir="0 0 -1" diffuse=".5 .5 .5" />
+    <geom name="floor" type="plane" size="1 1 .01" rgba=".85 .82 .76 1" />
+    <body name="base" quat="1.0 0.0 0.0 0.0" pos="0 0 0.0005">
+      <freejoint name="root" />
+      <inertial pos="0.052583089144329534 3.561523830828226e-19 0.005754862698547818" mass="0.32" fullinertia="0.00013281112158153088 0.0003366795778824698 0.0004574477067662521 1.993647709860515e-07 9.803091259806497e-06 9.846306265313253e-22" />
+      <geom name="base_0" type="mesh" mesh="base_0" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+      <geom name="base_1" type="mesh" mesh="base_1" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+      <geom name="base_2" type="mesh" mesh="base_2" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+      <geom name="base_3" type="mesh" mesh="base_3" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+      <geom name="base_4" type="mesh" mesh="base_4" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+      <body name="arm" quat="1.0 0.0 0.0 0.0" pos="0.012 0.0 0.02">
+        <joint name="lower_hinge" type="hinge" axis="0 -1 0" range="0 1.7453292519943295" frictionloss="0.65" damping="0.025" solreffriction=".002 1" solimpfriction=".9999 .9999 .001" />
+        <inertial pos="0.05383228589851554 0.0 1.8564219427858364e-19" mass="0.08" fullinertia="4.634775652430882e-06 0.0001210368194839398 0.00012339023162361042 6.511980096178443e-22 -1.2872747721431984e-22 3.408932580196748e-09" />
+        <geom name="arm_0" type="mesh" mesh="arm_0" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+        <geom name="arm_1" type="mesh" mesh="arm_1" rgba="0.84 0.85 0.84 1" group="0" contype="1" conaffinity="1" />
+        <geom name="arm_2" type="mesh" mesh="arm_2" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+        <geom name="arm_3" type="mesh" mesh="arm_3" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+        <geom name="arm_4" type="mesh" mesh="arm_4" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+        <geom name="arm_5" type="mesh" mesh="arm_5" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+        <body name="tray" quat="6.123233995736766e-17 -0.0 1.0 -0.0" pos="0.11 0 0">
+          <joint name="upper_hinge" type="hinge" axis="0 -1 0" range="0 1.7453292519943295" frictionloss="0.18" damping="0.025" solreffriction=".002 1" solimpfriction=".9999 .9999 .001" />
+          <inertial pos="0.02516503149741611 -5.090935297242314e-19 0.00705421615722704" mass="0.075" fullinertia="3.153921832447332e-05 7.606622072405821e-05 0.00010396229114625838 5.772283301276101e-11 -4.444610706713771e-06 -7.843411157244454e-23" />
+          <geom name="tray_0" type="mesh" mesh="tray_0" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_1" type="mesh" mesh="tray_1" rgba="0.9 0.91 0.9 1" group="3" contype="1" conaffinity="1" />
+          <geom name="tray_2" type="mesh" mesh="tray_2" rgba="0.9 0.91 0.9 1" group="3" contype="1" conaffinity="1" />
+          <geom name="tray_3" type="mesh" mesh="tray_3" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_4" type="mesh" mesh="tray_4" rgba="0.65 0.67 0.65 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_5" type="mesh" mesh="tray_5" rgba="0.77 0.78 0.76 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_6" type="mesh" mesh="tray_6" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_7" type="mesh" mesh="tray_7" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_8" type="mesh" mesh="tray_8" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_9" type="mesh" mesh="tray_9" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_10" type="mesh" mesh="tray_10" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_11" type="mesh" mesh="tray_11" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_12" type="mesh" mesh="tray_12" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_13" type="mesh" mesh="tray_13" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_14" type="mesh" mesh="tray_14" rgba="0.9 0.91 0.9 1" group="3" contype="1" conaffinity="1" />
+          <geom name="tray_15" type="mesh" mesh="tray_15" rgba="0.9 0.91 0.9 1" group="3" contype="1" conaffinity="1" />
+          <geom name="tray_16" type="mesh" mesh="tray_16" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_17" type="mesh" mesh="tray_17" rgba="0.55 0.57 0.57 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_18" type="mesh" mesh="tray_18" rgba="0.17 0.18 0.18 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_19" type="mesh" mesh="tray_19" rgba="0.65 0.67 0.65 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_20" type="mesh" mesh="tray_20" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_21" type="mesh" mesh="tray_21" rgba="0.9 0.91 0.9 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_22" type="mesh" mesh="tray_22" rgba="0.9 0.91 0.9 1" group="3" contype="1" conaffinity="1" />
+          <geom name="tray_23" type="mesh" mesh="tray_23" rgba="0.9 0.91 0.9 1" group="3" contype="1" conaffinity="1" />
+          <geom name="tray_24" type="mesh" mesh="tray_24" rgba="0.9 0.91 0.9 1" group="0" contype="1" conaffinity="1" />
+          <geom name="tray_25" type="mesh" mesh="tray_25" rgba="0.55 0.57 0.57 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_26" type="mesh" mesh="tray_26" rgba="0.17 0.18 0.18 1" group="0" contype="0" conaffinity="0" />
+          <geom name="tray_27" type="mesh" mesh="tray_27" rgba="0.65 0.67 0.65 1" group="0" contype="0" conaffinity="0" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <keyframe>
+    <key name="folded" qpos="0 0 0.0005 1 0 0 0 0.0 0.0" />
+    <key name="raised" qpos="0 0 0.0005 1 0 0 0 1.0471975511965976 0.0" />
+    <key name="open" qpos="0 0 0.0005 1 0 0 0 1.0471975511965976 1.2217304763960306" />
+  </keyframe>
+</mujoco>

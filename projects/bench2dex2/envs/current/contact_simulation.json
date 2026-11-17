@@ -1,0 +1,15 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "mujoco": "4.0.1",
+    "mink": "1.1.0",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "qpsolvers": "4.13.0",
+    "daqp": "0.11.2",
+    "imageio-ffmpeg": "0.8.1",
+    "opencv-python": "5.0.0.93"
+  },
+  "engine": "MuJoCo native CPU rollout, 8 worker MjData, no Warp required",
+  "launch": ".venv-retarget-mj4/bin/python scripts/phone_stand_contact.py"
+}
