@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "status": "proposed_policy_and_semantic_annotations",
+  "scene": "Isaac Lab 3.0 + Newton, Wuji Hand 2, fixed stand base, passive hinges",
+  "sources": {
+    "results/topo_wilor_base_visible/replay.npz": "54a0f1b03165c5234c90bbd107ac37a2dd5e279c2555f62368571ead06117192",
+    "results/topo_wilor_physics_base_visible/replay.npz": "37f0c66792d1b08643bb1ee0c45f48141e5967fd0025865201a40632cc237ba0"
+  },
+  "reference": "TopoRetarget + WiLoR; source frame IDs at 30 Hz",
+  "reference_windows_inclusive": [
+    {
+      "frames": [
+        37,
+        105
+      ],
+      "intent": "approach"
+    },
+    {
+      "frames": [
+        106,
+        136
+      ],
+      "intent": "seek_index_thumb_grasp_and_left_brace"
+    },
+    {
+      "frames": [
+        137,
+        155
+      ],
+      "intent": "begin_lift_toward_30_deg"
+    }
+  ],
+  "window_semantics": "Approximate demonstration timing. Continuous reward uses the live contact and hinge state.",
+  "desired_contacts": [
+    {
+      "role": "required_grasp",
+      "hand": "right",
+      "finger": "index_finger",
+      "link": "tray",
+      "region": "upper_edge_grasp_band"
+    },
+    {
+      "role": "required_grasp",
+      "hand": "right",
+      "finger": "thumb",
+      "link": "tray",
+      "region": "lower_edge_opposition_band"
+    },
+    {
+      "role": "optional_assist",
+      "hand": "right",
+      "fingers": [
+        "middle_finger",
+        "ring_finger",
+        "pinky"
+      ],
+      "link": "tray",
+      "region": "compatible_tray_grasp_area",
+      "optional_count_min": 0
+    },
+    {
+      "role": "brace",
+      "hand": "left",
+      "fingers": "any",
+      "link": "base",
+      "region": "exposed_upper_face",
+      "force_on_link_direction": "downward"
+    }
+  ],
+  "region_annotation": {
+    "status": "semantic regions defined; CAD patches pending multi-view check",
+    "reference_views": [
+      "overview",
+      "board_edge"
+    ],
+    "review_frames": [
+      106,
+      136,
+      145,
+      155
+    ],
+    "store_per_region": [
+      "link",
+      "mesh_hash",
+      "collision_shape_id",
+      "surface_patch_in_link_frame",
+      "outward_normal_in_link_frame",
+      "source_frames",
+      "visibility_or_unknown"
+    ],
+    "projection": "Select the labeled edge in reference views, map to the moving link mesh and verify by reprojection. Use the matched collision surface to score contact.",
+    "landmark_semantics": "Finger landmark positions below locate the robot, not the intended contact points. Force data are physical baseline samples, independent of desired labels."
+  },
+  "sample_keyframes": [
+    {
+      "source_frame": 106,
+      "reference_hinges_deg_lower_upper": [
+        0.0,
+        0.0
+      ],
+      "reference_fingertip_landmark_in_tray_mm": {
+        "index_finger": [
+          15.4,
+          5.1,
+          -6.8
+        ],
+        "thumb": [
+          -28.2,
+          13.7,
+          8.0
+        ]
+      },
+      "baseline_peak_force_on_tray_within_frame_N": {
+        "index_finger": 0.0,
+        "thumb": 0.41
+      }
+    },
+    {
+      "source_frame": 136,
+      "reference_hinges_deg_lower_upper": [
+        0.9,
+        0.1
+      ],
+      "reference_fingertip_landmark_in_tray_mm": {
+        "index_finger": [
+          7.2,
+          -6.3,
+          -9.2
+        ],
+        "thumb": [
+          -19.6,
+          11.5,
+          5.6
+        ]
+      },
+      "baseline_peak_force_on_tray_within_frame_N": {
+        "index_finger": 0.0,
+        "thumb": 0.724
+      }
+    },
+    {
+      "source_frame": 145,
+      "reference_hinges_deg_lower_upper": [
+        13.56,
+        4.0
+      ],
+      "reference_fingertip_landmark_in_tray_mm": {
+        "index_finger": [
+          -2.2,
+          -10.2,
+          -17.2
+        ],
+        "thumb": [
+          -19.9,
+          11.0,
+          6.7
+        ]
+      },
+      "baseline_peak_force_on_tray_within_frame_N": {
+        "index_finger": 0.0,
+        "thumb": 0.0
+      }
+    },
+    {
+      "source_frame": 154,
+      "reference_hinges_deg_lower_upper": [
+        29.0,
+        4.8
+      ],
+      "reference_fingertip_landmark_in_tray_mm": {
+        "index_finger": [
+          -9.1,
+          -10.3,
+          -15.9
+        ],
+        "thumb": [
+          -27.5,
+          8.6,
+          5.0
+        ]
+      },
+      "baseline_peak_force_on_tray_within_frame_N": {
+        "index_finger": 0.0,
+        "thumb": 0.0
+      }
+    },
+    {
+      "source_frame": 155,
+      "reference_hinges_deg_lower_upper": [
+        31.01,
+        5.56
+      ],
+      "reference_fingertip_landmark_in_tray_mm": {
+        "index_finger": [
+          -8.1,
+          -11.6,
+          -12.1
+        ],
+        "thumb": [
+          -27.1,
+          6.5,
+          8.0
+        ]
+      },
+      "baseline_peak_force_on_tray_within_frame_N": {
+        "index_finger": 0.0,
+        "thumb": 0.0
+      }
+    }
+  ],
+  "policy": {
+    "learning": "residual PPO",
+    "control_hz": 30,
+    "physics_hz": 120,
+    "nominal_right_wrist": "follow frozen reference; slow reference advance while actual hinge/contact lags",
+    "right_action": [
+      "index_closure",
+      "thumb_opposition",
+      "thumb_closure",
+      "middle_closure",
+      "ring_closure",
+      "pinky_closure"
+    ],
+    "action_application": "Map bounded finger residuals to nominal joint position targets; rate-limit and enforce joint limits.",
+    "left_controller": "Track approach to exposed base, then use bounded wrist-height feedback on downward force exerted on base.",
+    "observations": [
+      "finger_positions_and_velocities",
+      "current_wrist_tracking_error",
+      "pad_offsets_to_local_regions",
+      "per_pad_target_link_contact_point_and_force",
+      "hinge_angles_and_velocities",
+      "left_brace_force",
+      "reference_phase_and_preview",
+      "previous_action"
+    ],
+    "next_ablation": "Add 3 translation and 3 rotation residuals for right wrist if the edge is out of reach under the reference wrist."
+  },
+  "reward": {
+    "approach": "Separate smooth distance scores for index and thumb to their own edge bands.",
+    "grasp": "Each required pad scores a saturating, on-patch compressive normal load. Use the weaker score times a smooth opposition-direction score for pinch quality.",
+    "assistance": "Small capped bonus for optional contacts, weighted by the index-thumb pinch quality.",
+    "lift": "Give the largest task bonus for new positive lower-hinge progress while a physical pinch acts, up to the angle goal; score the resulting supported angle near the goal.",
+    "regularization": [
+      "action_slew",
+      "excess_force",
+      "joint_limit_proximity",
+      "excess_upper_hinge_motion"
+    ],
+    "joint_pose_imitation_weight": 0,
+    "target_lower_hinge_deg": 30,
+    "terminate_at_target": false
+  },
+  "collection_and_evaluation": {
+    "resets": "Start near folded pregrasp with valid clearance, then mix in states reached by actual Newton pinch rollouts; evaluate from folded approach.",
+    "paired_runs": [
+      "reference_zero_residual",
+      "right_finger_residual_ppo",
+      "optional_right_finger_and_wrist_residual_ppo"
+    ],
+    "shared_conditions": [
+      "reference_phase_controller",
+      "left_brace_controller",
+      "initial_states",
+      "friction",
+      "seed_set",
+      "time_budget"
+    ],
+    "primary_metrics": [
+      "new_lower_hinge_angle_with_valid_index_thumb_pinch",
+      "longest_valid_pinch_seconds",
+      "left_downward_contact_fraction_during_lift"
+    ],
+    "secondary_metrics": [
+      "peak_lower_hinge_deg",
+      "upper_hinge_excursion_deg",
+      "optional_finger_coverage",
+      "peak_contact_loads"
+    ]
+  },
+  "execution": {
+    "status": "trained_and_evaluated_in_newton",
+    "entrypoint": "policy_v0.sh",
+    "measurement": "30 Hz samples of tray-local contact point and force; proposed CAD bands are in policy_v0.py",
+    "comparison": "results/contact_policy_v0_comparison/metrics.json",
+    "selected_checkpoint": "results/contact_policy_v0_wrist_lift_reward/ppo/model_90.pt",
+    "selection_basis": "Reached the 30 degree target with index-thumb opposition and left bracing in the fixed-seed development evaluation.",
+    "paired_evaluation_command": "./policy_v0.sh eval --num-envs 48 --steps 230 --frame 117 --eval-frame 37 --wrist --lift-weight 3 --seed 43 --checkpoint results/contact_policy_v0_wrist_lift_reward/ppo/model_90.pt --output results/repeat_checkpoint90",
+    "scope": "Passive hinges and fixed base; no tabletop collider. Training begins near folded pregrasp; evaluation begins at folded approach. Rotation bands are measured against body-filtered contact reports."
+  }
+}

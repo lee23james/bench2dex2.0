@@ -1,0 +1,1878 @@
+{
+  "before83": {
+    "episodes": 48,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 48,
+    "early_pinch_with_left_press_3_samples": 39,
+    "end_within_5_degrees_both_axes": 43,
+    "end_within_5_degrees_and_early_pinch": 35,
+    "median_final_lower_upper_deg": [
+      77.55146789550781,
+      67.20947265625
+    ],
+    "right_global_peak_mm": 11.716144561767578,
+    "right_median_episode_peak_mm": 7.338085651397705,
+    "right_p95_step_depth_mm": 5.842739033699036,
+    "right_over_2_mm_step_fraction": 0.8072665056360708,
+    "thumb_tray_median_episode_peak_mm": 7.211838245391846,
+    "thumb_tray_over_2_mm_step_fraction": 0.6993256843800322,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 39,
+        "end_within_5_degrees_and_early_pinch": 35
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.16070887446403503,
+        "p95": 3.7133700251579285,
+        "fraction_above_2mm": 0.2067481884057971
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 2.650460720062256,
+        "p95": 4.007994794845581,
+        "fraction_above_2mm": 1.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 4.196929454803467,
+        "p95": 5.874910116195679,
+        "fraction_above_2mm": 0.9861111111111112
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 3.2123794555664062,
+        "p95": 4.1256043910980225,
+        "fraction_above_2mm": 0.94824016563147
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 3.593984365463257,
+        "p95": 6.066190600395203,
+        "fraction_above_2mm": 0.9524101307189542
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 3.157944679260254,
+        "p95": 6.341668939590455,
+        "fraction_above_2mm": 0.8058035714285714
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 4.111092424392687,
+        "fraction_above_2mm": 0.10946094609460946
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 48,
+      "median_time_s": 1.0666666666666667,
+      "median_reference_frame": 69.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        1.8393804967403413,
+        5.520883965492248
+      ],
+      "step_p99": [
+        2.4764947986602786,
+        6.142232809066777
+      ],
+      "global_max": [
+        4.196242332458496,
+        7.607743740081787
+      ]
+    }
+  },
+  "after83": {
+    "episodes": 48,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 48,
+    "early_pinch_with_left_press_3_samples": 45,
+    "end_within_5_degrees_both_axes": 41,
+    "end_within_5_degrees_and_early_pinch": 38,
+    "median_final_lower_upper_deg": [
+      81.10403442382812,
+      65.20787048339844
+    ],
+    "right_global_peak_mm": 12.569635391235352,
+    "right_median_episode_peak_mm": 7.234522819519043,
+    "right_p95_step_depth_mm": 4.389587950706482,
+    "right_over_2_mm_step_fraction": 0.43171296296296297,
+    "thumb_tray_median_episode_peak_mm": 3.917309284210205,
+    "thumb_tray_over_2_mm_step_fraction": 0.029639694041867955,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 30,
+        "end_within_5_degrees_and_early_pinch": 26
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 42,
+        "end_within_5_degrees_and_early_pinch": 35
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 44,
+        "end_within_5_degrees_and_early_pinch": 37
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 45,
+        "end_within_5_degrees_and_early_pinch": 38
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 45,
+        "end_within_5_degrees_and_early_pinch": 38
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.00923460815101862,
+        "p95": 0.8860616087913513,
+        "fraction_above_2mm": 0.00792572463768116
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.40930819511413574,
+        "p95": 0.5019538849592209,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.39446330070495605,
+        "p95": 1.9427629113197327,
+        "fraction_above_2mm": 0.04681504221028396
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.49822917580604553,
+        "p95": 2.1713560104370115,
+        "fraction_above_2mm": 0.06471183013144591
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.46889835596084595,
+        "p95": 2.260186553001404,
+        "fraction_above_2mm": 0.06678921568627451
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.0,
+        "p95": 0.95487306714058,
+        "fraction_above_2mm": 0.014508928571428572
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 0.0,
+        "fraction_above_2mm": 0.0007415647015202076
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 48,
+      "median_time_s": 2.3666666666666667,
+      "median_reference_frame": 108.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.290791320800782,
+        9.89884262084961
+      ],
+      "step_p99": [
+        11.081132717132574,
+        10.385578927993775
+      ],
+      "global_max": [
+        66.20643615722656,
+        41.20793914794922
+      ]
+    }
+  },
+  "before97": {
+    "episodes": 48,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 48,
+    "early_pinch_with_left_press_3_samples": 42,
+    "end_within_5_degrees_both_axes": 41,
+    "end_within_5_degrees_and_early_pinch": 35,
+    "median_final_lower_upper_deg": [
+      77.58460998535156,
+      67.25260162353516
+    ],
+    "right_global_peak_mm": 11.25879192352295,
+    "right_median_episode_peak_mm": 7.120962142944336,
+    "right_p95_step_depth_mm": 5.813072371482849,
+    "right_over_2_mm_step_fraction": 0.7996175523349437,
+    "thumb_tray_median_episode_peak_mm": 7.037262916564941,
+    "thumb_tray_over_2_mm_step_fraction": 0.6958031400966184,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 42,
+        "end_within_5_degrees_and_early_pinch": 35
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.1607365608215332,
+        "p95": 3.7118141651153564,
+        "fraction_above_2mm": 0.20652173913043478
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 2.649736166000366,
+        "p95": 4.007312965393067,
+        "fraction_above_2mm": 1.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 4.191291809082031,
+        "p95": 5.875303626060486,
+        "fraction_above_2mm": 0.9861111111111112
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 3.2040281295776367,
+        "p95": 4.116101837158203,
+        "fraction_above_2mm": 0.95
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 3.5938823223114014,
+        "p95": 6.038904547691345,
+        "fraction_above_2mm": 0.9540441176470589
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 3.0055508613586426,
+        "p95": 6.140723538398745,
+        "fraction_above_2mm": 0.7749255952380952
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 4.1835691452026325,
+        "fraction_above_2mm": 0.11458333333333333
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 48,
+      "median_time_s": 1.0666666666666667,
+      "median_reference_frame": 69.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        1.8536207139492036,
+        5.5096506357193
+      ],
+      "step_p99": [
+        2.5080138611793523,
+        6.113379397392273
+      ],
+      "global_max": [
+        4.385919094085693,
+        8.142000198364258
+      ]
+    }
+  },
+  "after97": {
+    "episodes": 48,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 48,
+    "early_pinch_with_left_press_3_samples": 48,
+    "end_within_5_degrees_both_axes": 34,
+    "end_within_5_degrees_and_early_pinch": 34,
+    "median_final_lower_upper_deg": [
+      80.89055633544922,
+      64.62234497070312
+    ],
+    "right_global_peak_mm": 11.772241592407227,
+    "right_median_episode_peak_mm": 7.406721115112305,
+    "right_p95_step_depth_mm": 4.547653627395631,
+    "right_over_2_mm_step_fraction": 0.44670893719806765,
+    "thumb_tray_median_episode_peak_mm": 3.910118579864502,
+    "thumb_tray_over_2_mm_step_fraction": 0.030042270531400968,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 31,
+        "end_within_5_degrees_and_early_pinch": 22
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 43,
+        "end_within_5_degrees_and_early_pinch": 31
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 48,
+        "end_within_5_degrees_and_early_pinch": 34
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 48,
+        "end_within_5_degrees_and_early_pinch": 34
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 48,
+        "end_within_5_degrees_and_early_pinch": 34
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.0095367431640625,
+        "p95": 0.8622388690710068,
+        "fraction_above_2mm": 0.006567028985507246
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.40950527787208557,
+        "p95": 0.5012950390577317,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.39439868927001953,
+        "p95": 1.8478711664676661,
+        "fraction_above_2mm": 0.04346123727486296
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.5005131959915161,
+        "p95": 2.368545901775359,
+        "fraction_above_2mm": 0.0741869918699187
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.472068190574646,
+        "p95": 2.1453914642333984,
+        "fraction_above_2mm": 0.06209150326797386
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.0,
+        "p95": 1.3741067707538608,
+        "fraction_above_2mm": 0.02418154761904762
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 0.0,
+        "fraction_above_2mm": 0.00539568345323741
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 48,
+      "median_time_s": 2.566666666666667,
+      "median_reference_frame": 114.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.269371223449708,
+        9.914712524414062
+      ],
+      "step_p99": [
+        11.070791091918945,
+        10.408798666000376
+      ],
+      "global_max": [
+        55.57961654663086,
+        87.45577239990234
+      ]
+    }
+  },
+  "stiff83": {
+    "episodes": 48,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 45,
+    "early_pinch_with_left_press_3_samples": 44,
+    "end_within_5_degrees_both_axes": 15,
+    "end_within_5_degrees_and_early_pinch": 14,
+    "median_final_lower_upper_deg": [
+      81.62174987792969,
+      66.90359497070312
+    ],
+    "right_global_peak_mm": 11.382229804992676,
+    "right_median_episode_peak_mm": 7.061933517456055,
+    "right_p95_step_depth_mm": 4.711242818832402,
+    "right_over_2_mm_step_fraction": 0.5041264090177133,
+    "thumb_tray_median_episode_peak_mm": 3.9356815814971924,
+    "thumb_tray_over_2_mm_step_fraction": 0.04398148148148148,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 43,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 11
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 44,
+        "early_pinch_with_left_press_3_samples": 40,
+        "end_within_5_degrees_and_early_pinch": 13
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 45,
+        "early_pinch_with_left_press_3_samples": 43,
+        "end_within_5_degrees_and_early_pinch": 13
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 45,
+        "early_pinch_with_left_press_3_samples": 43,
+        "end_within_5_degrees_and_early_pinch": 13
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 45,
+        "early_pinch_with_left_press_3_samples": 44,
+        "end_within_5_degrees_and_early_pinch": 14
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.0,
+        "p95": 0.6958970874547958,
+        "fraction_above_2mm": 0.004302536231884058
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.4088979661464691,
+        "p95": 0.4827536359429359,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.3917556405067444,
+        "p95": 1.6497047901153556,
+        "fraction_above_2mm": 0.04341785342132685
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.4894615411758423,
+        "p95": 2.064325952529907,
+        "fraction_above_2mm": 0.06002034587995931
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.4711443781852722,
+        "p95": 2.059983253479004,
+        "fraction_above_2mm": 0.05249183006535948
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.6776283979415894,
+        "p95": 2.4594437122344974,
+        "fraction_above_2mm": 0.08668154761904762
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 2.376016855239869,
+        "fraction_above_2mm": 0.07611438183347351
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 48,
+      "median_time_s": 5.6,
+      "median_reference_frame": 147.24041748046875
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.718328619003296,
+        10.333244895935058
+      ],
+      "step_p99": [
+        10.997475862503057,
+        10.93788670539856
+      ],
+      "global_max": [
+        51.57998275756836,
+        55.40541458129883
+      ]
+    }
+  },
+  "stiff_release83": {
+    "episodes": 48,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 48,
+    "early_pinch_with_left_press_3_samples": 42,
+    "end_within_5_degrees_both_axes": 36,
+    "end_within_5_degrees_and_early_pinch": 31,
+    "median_final_lower_upper_deg": [
+      80.75956726074219,
+      62.870811462402344
+    ],
+    "right_global_peak_mm": 12.361050605773926,
+    "right_median_episode_peak_mm": 6.960947513580322,
+    "right_p95_step_depth_mm": 4.178362131118774,
+    "right_over_2_mm_step_fraction": 0.4519927536231884,
+    "thumb_tray_median_episode_peak_mm": 3.7459282875061035,
+    "thumb_tray_over_2_mm_step_fraction": 0.025865539452495975,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 38,
+        "early_pinch_with_left_press_3_samples": 25,
+        "end_within_5_degrees_and_early_pinch": 17
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 42,
+        "early_pinch_with_left_press_3_samples": 33,
+        "end_within_5_degrees_and_early_pinch": 24
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 44,
+        "early_pinch_with_left_press_3_samples": 38,
+        "end_within_5_degrees_and_early_pinch": 28
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 40,
+        "end_within_5_degrees_and_early_pinch": 30
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 48,
+        "early_pinch_with_left_press_3_samples": 40,
+        "end_within_5_degrees_and_early_pinch": 30
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.0,
+        "p95": 0.6857578456401825,
+        "fraction_above_2mm": 0.0036231884057971015
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.40888524055480957,
+        "p95": 0.48220252692699433,
+        "fraction_above_2mm": 0.001838235294117647
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.3916473090648651,
+        "p95": 1.4747815132141113,
+        "fraction_above_2mm": 0.03619441571871768
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.49436837434768677,
+        "p95": 2.027082347869873,
+        "fraction_above_2mm": 0.05786802030456853
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.4631538689136505,
+        "p95": 1.9906677901744843,
+        "fraction_above_2mm": 0.04963235294117647
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.0,
+        "p95": 1.6170098185539248,
+        "fraction_above_2mm": 0.026413690476190476
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 0.807115814089775,
+        "fraction_above_2mm": 0.008071367884451997
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 48,
+      "median_time_s": 5.6,
+      "median_reference_frame": 147.24041748046875
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.735889005661011,
+        10.31011667251587
+      ],
+      "step_p99": [
+        10.882619848251393,
+        10.857641677856446
+      ],
+      "global_max": [
+        61.06399154663086,
+        65.03976440429688
+      ]
+    }
+  },
+  "stiff": {
+    "episodes": 24,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 23,
+    "early_pinch_with_left_press_3_samples": 23,
+    "end_within_5_degrees_both_axes": 10,
+    "end_within_5_degrees_and_early_pinch": 10,
+    "median_final_lower_upper_deg": [
+      81.2030029296875,
+      66.40813446044922
+    ],
+    "right_global_peak_mm": 12.329899787902832,
+    "right_median_episode_peak_mm": 8.715509414672852,
+    "right_p95_step_depth_mm": 5.209552764892578,
+    "right_over_2_mm_step_fraction": 0.5232487922705314,
+    "thumb_tray_median_episode_peak_mm": 3.8054919242858887,
+    "thumb_tray_over_2_mm_step_fraction": 0.04357890499194847,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 19,
+        "early_pinch_with_left_press_3_samples": 11,
+        "end_within_5_degrees_and_early_pinch": 5
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 23,
+        "early_pinch_with_left_press_3_samples": 14,
+        "end_within_5_degrees_and_early_pinch": 7
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 23,
+        "early_pinch_with_left_press_3_samples": 18,
+        "end_within_5_degrees_and_early_pinch": 8
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 23,
+        "early_pinch_with_left_press_3_samples": 22,
+        "end_within_5_degrees_and_early_pinch": 10
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 23,
+        "early_pinch_with_left_press_3_samples": 23,
+        "end_within_5_degrees_and_early_pinch": 10
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.0,
+        "p95": 0.6985005706548695,
+        "fraction_above_2mm": 0.004981884057971014
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.40890276432037354,
+        "p95": 0.4815836623311043,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.39222005009651184,
+        "p95": 1.3262421965599047,
+        "fraction_above_2mm": 0.03414634146341464
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.4833260178565979,
+        "p95": 2.1550372719764708,
+        "fraction_above_2mm": 0.06352459016393443
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.46970146894454956,
+        "p95": 1.9886923730373391,
+        "fraction_above_2mm": 0.0494281045751634
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.7186009287834167,
+        "p95": 2.4961577534675587,
+        "fraction_above_2mm": 0.1056547619047619
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 2.2220663547515875,
+        "fraction_above_2mm": 0.06599832915622389
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 24,
+      "median_time_s": 5.666666666666667,
+      "median_reference_frame": 147.72042846679688
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.780059814453125,
+        10.383590459823608
+      ],
+      "step_p99": [
+        11.054808473587027,
+        11.056276607513428
+      ],
+      "global_max": [
+        92.30469512939453,
+        27.363134384155273
+      ]
+    }
+  },
+  "preserve": {
+    "episodes": 24,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 22,
+    "early_pinch_with_left_press_3_samples": 18,
+    "end_within_5_degrees_both_axes": 7,
+    "end_within_5_degrees_and_early_pinch": 6,
+    "median_final_lower_upper_deg": [
+      84.32192993164062,
+      69.26849365234375
+    ],
+    "right_global_peak_mm": 11.292312622070312,
+    "right_median_episode_peak_mm": 6.147421836853027,
+    "right_p95_step_depth_mm": 4.245661020278931,
+    "right_over_2_mm_step_fraction": 0.4759460547504026,
+    "thumb_tray_median_episode_peak_mm": 4.0015668869018555,
+    "thumb_tray_over_2_mm_step_fraction": 0.03280998389694042,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 20,
+        "early_pinch_with_left_press_3_samples": 12,
+        "end_within_5_degrees_and_early_pinch": 3
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 21,
+        "early_pinch_with_left_press_3_samples": 14,
+        "end_within_5_degrees_and_early_pinch": 4
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 21,
+        "early_pinch_with_left_press_3_samples": 14,
+        "end_within_5_degrees_and_early_pinch": 4
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 22,
+        "early_pinch_with_left_press_3_samples": 16,
+        "end_within_5_degrees_and_early_pinch": 5
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 22,
+        "early_pinch_with_left_press_3_samples": 18,
+        "end_within_5_degrees_and_early_pinch": 6
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.03232748806476593,
+        "p95": 0.8056740045547486,
+        "fraction_above_2mm": 0.002717391304347826
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.4198784828186035,
+        "p95": 0.49699609130620953,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.39988893270492554,
+        "p95": 0.8204260021448122,
+        "fraction_above_2mm": 0.02666666666666667
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.463132381439209,
+        "p95": 2.0335140228271484,
+        "fraction_above_2mm": 0.05443548387096774
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.46144556999206543,
+        "p95": 1.6945936143398297,
+        "fraction_above_2mm": 0.04044117647058824
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.4273519515991211,
+        "p95": 1.7571113944053645,
+        "fraction_above_2mm": 0.033482142857142856
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 2.756540834903717,
+        "fraction_above_2mm": 0.09511343804537521
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 24,
+      "median_time_s": 5.75,
+      "median_reference_frame": 148.56045532226562
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.98395824432373,
+        10.42800235748291
+      ],
+      "step_p99": [
+        16.211326217651305,
+        11.06611461639404
+      ],
+      "global_max": [
+        182.2478485107422,
+        98.21617126464844
+      ]
+    }
+  },
+  "moderate_release": {
+    "episodes": 24,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 24,
+    "early_pinch_with_left_press_3_samples": 23,
+    "end_within_5_degrees_both_axes": 12,
+    "end_within_5_degrees_and_early_pinch": 12,
+    "median_final_lower_upper_deg": [
+      79.98143005371094,
+      62.31869888305664
+    ],
+    "right_global_peak_mm": 12.395031929016113,
+    "right_median_episode_peak_mm": 7.638898849487305,
+    "right_p95_step_depth_mm": 5.383489012718201,
+    "right_over_2_mm_step_fraction": 0.5566626409017713,
+    "thumb_tray_median_episode_peak_mm": 5.0962677001953125,
+    "thumb_tray_over_2_mm_step_fraction": 0.07578502415458938,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 20,
+        "early_pinch_with_left_press_3_samples": 2,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 16,
+        "end_within_5_degrees_and_early_pinch": 8
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 22,
+        "end_within_5_degrees_and_early_pinch": 11
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 23,
+        "end_within_5_degrees_and_early_pinch": 12
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 23,
+        "end_within_5_degrees_and_early_pinch": 12
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.0,
+        "p95": 1.4784553527832032,
+        "fraction_above_2mm": 0.018115942028985508
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.5256848931312561,
+        "p95": 0.890929713845253,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.5308941006660461,
+        "p95": 3.6395491600036505,
+        "fraction_above_2mm": 0.09565217391304348
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.6681333184242249,
+        "p95": 3.7337210178375244,
+        "fraction_above_2mm": 0.20374220374220375
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.608730137348175,
+        "p95": 2.6925937652587892,
+        "fraction_above_2mm": 0.11029411764705882
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.0,
+        "p95": 2.8779878020286547,
+        "fraction_above_2mm": 0.14434523809523808
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 1.2649622678756711,
+        "fraction_above_2mm": 0.021834061135371178
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 24,
+      "median_time_s": 2.3666666666666667,
+      "median_reference_frame": 108.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        7.918630123138428,
+        10.363237142562866
+      ],
+      "step_p99": [
+        9.855886602401728,
+        10.78091115951538
+      ],
+      "global_max": [
+        89.74515533447266,
+        20.72855567932129
+      ]
+    }
+  },
+  "stiff_release": {
+    "episodes": 24,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 24,
+    "early_pinch_with_left_press_3_samples": 24,
+    "end_within_5_degrees_both_axes": 15,
+    "end_within_5_degrees_and_early_pinch": 15,
+    "median_final_lower_upper_deg": [
+      80.53236389160156,
+      64.24078369140625
+    ],
+    "right_global_peak_mm": 12.227709770202637,
+    "right_median_episode_peak_mm": 7.247233867645264,
+    "right_p95_step_depth_mm": 4.160986423492432,
+    "right_over_2_mm_step_fraction": 0.4442431561996779,
+    "thumb_tray_median_episode_peak_mm": 3.880220651626587,
+    "thumb_tray_over_2_mm_step_fraction": 0.026167471819645734,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 22,
+        "early_pinch_with_left_press_3_samples": 14,
+        "end_within_5_degrees_and_early_pinch": 7
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 23,
+        "early_pinch_with_left_press_3_samples": 18,
+        "end_within_5_degrees_and_early_pinch": 10
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 22,
+        "end_within_5_degrees_and_early_pinch": 13
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 15
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 15
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.0,
+        "p95": 0.6944183796644211,
+        "fraction_above_2mm": 0.004528985507246377
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.40937018394470215,
+        "p95": 0.4847344532608986,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.391720712184906,
+        "p95": 1.7534984827041615,
+        "fraction_above_2mm": 0.04915730337078652
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.4968920350074768,
+        "p95": 2.0745872020721436,
+        "fraction_above_2mm": 0.061855670103092786
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.45915913581848145,
+        "p95": 1.968863219022751,
+        "fraction_above_2mm": 0.046977124183006536
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.0,
+        "p95": 1.4443821489810933,
+        "fraction_above_2mm": 0.020833333333333332
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 0.48309195041656494,
+        "fraction_above_2mm": 0.005780346820809248
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 24,
+      "median_time_s": 5.566666666666666,
+      "median_reference_frame": 147.0004119873047
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.747748374938965,
+        10.29250168800354
+      ],
+      "step_p99": [
+        11.078749418258665,
+        10.785622787475585
+      ],
+      "global_max": [
+        37.12656784057617,
+        14.058747291564941
+      ]
+    }
+  },
+  "both61": {
+    "episodes": 24,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 24,
+    "early_pinch_with_left_press_3_samples": 24,
+    "end_within_5_degrees_both_axes": 3,
+    "end_within_5_degrees_and_early_pinch": 3,
+    "median_final_lower_upper_deg": [
+      84.16728210449219,
+      72.63960266113281
+    ],
+    "right_global_peak_mm": 10.5647611618042,
+    "right_median_episode_peak_mm": 6.961489677429199,
+    "right_p95_step_depth_mm": 4.52203631401062,
+    "right_over_2_mm_step_fraction": 0.455012077294686,
+    "thumb_tray_median_episode_peak_mm": 4.069034099578857,
+    "thumb_tray_over_2_mm_step_fraction": 0.05092592592592592,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 9,
+        "end_within_5_degrees_and_early_pinch": 2
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 20,
+        "end_within_5_degrees_and_early_pinch": 3
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 3
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 3
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 3
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.009486193768680096,
+        "p95": 0.9524897575378418,
+        "fraction_above_2mm": 0.01177536231884058
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.409471333026886,
+        "p95": 0.5038712501525879,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.39890748262405396,
+        "p95": 2.2090160846710205,
+        "fraction_above_2mm": 0.05518394648829431
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.4965863525867462,
+        "p95": 2.1647716760635367,
+        "fraction_above_2mm": 0.06352459016393443
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.47017771005630493,
+        "p95": 2.1589061260223392,
+        "fraction_above_2mm": 0.05923202614379085
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.5486366748809814,
+        "p95": 2.5754608511924744,
+        "fraction_above_2mm": 0.10714285714285714
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 2.2741498470306367,
+        "fraction_above_2mm": 0.06107862248213125
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 24,
+      "median_time_s": 2.466666666666667,
+      "median_reference_frame": 111.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.114655017852783,
+        9.960015535354614
+      ],
+      "step_p99": [
+        10.937881278991698,
+        11.07788987159729
+      ],
+      "global_max": [
+        57.3135986328125,
+        33.33742904663086
+      ]
+    }
+  },
+  "both_release": {
+    "episodes": 24,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 24,
+    "early_pinch_with_left_press_3_samples": 24,
+    "end_within_5_degrees_both_axes": 21,
+    "end_within_5_degrees_and_early_pinch": 21,
+    "median_final_lower_upper_deg": [
+      81.46426391601562,
+      64.11111450195312
+    ],
+    "right_global_peak_mm": 10.873857498168945,
+    "right_median_episode_peak_mm": 6.796413421630859,
+    "right_p95_step_depth_mm": 4.337904572486877,
+    "right_over_2_mm_step_fraction": 0.43246779388083734,
+    "thumb_tray_median_episode_peak_mm": 3.913632869720459,
+    "thumb_tray_over_2_mm_step_fraction": 0.028079710144927536,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 22,
+        "early_pinch_with_left_press_3_samples": 11,
+        "end_within_5_degrees_and_early_pinch": 9
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 19,
+        "end_within_5_degrees_and_early_pinch": 17
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 21
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 21
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 24,
+        "early_pinch_with_left_press_3_samples": 24,
+        "end_within_5_degrees_and_early_pinch": 21
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.00947713851928711,
+        "p95": 0.8586536556482317,
+        "fraction_above_2mm": 0.006793478260869565
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.40886664390563965,
+        "p95": 0.5010821670293808,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.39420706033706665,
+        "p95": 1.9682182312011707,
+        "fraction_above_2mm": 0.046458492003046456
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.48816031217575073,
+        "p95": 2.315144073963164,
+        "fraction_above_2mm": 0.06827309236947791
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.46490317583084106,
+        "p95": 2.212459468841553,
+        "fraction_above_2mm": 0.06658496732026144
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.0,
+        "p95": 0.8098657965660082,
+        "fraction_above_2mm": 0.004464285714285714
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 0.0,
+        "fraction_above_2mm": 0.0
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 24,
+      "median_time_s": 2.3666666666666667,
+      "median_reference_frame": 108.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.390291213989258,
+        9.860475540161133
+      ],
+      "step_p99": [
+        11.413026857376098,
+        10.278336524963379
+      ],
+      "global_max": [
+        70.96758270263672,
+        46.03400421142578
+      ]
+    }
+  },
+  "before_video": {
+    "episodes": 1,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 1,
+    "early_pinch_with_left_press_3_samples": 1,
+    "end_within_5_degrees_both_axes": 0,
+    "end_within_5_degrees_and_early_pinch": 0,
+    "median_final_lower_upper_deg": [
+      76.54449462890625,
+      44.00077438354492
+    ],
+    "right_global_peak_mm": 7.548370838165283,
+    "right_median_episode_peak_mm": 7.548370838165283,
+    "right_p95_step_depth_mm": 5.73400077819824,
+    "right_over_2_mm_step_fraction": 0.7584541062801933,
+    "thumb_tray_median_episode_peak_mm": 7.256800174713135,
+    "thumb_tray_over_2_mm_step_fraction": 0.6835748792270532,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 0,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 1,
+        "early_pinch_with_left_press_3_samples": 0,
+        "end_within_5_degrees_and_early_pinch": 0
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 1,
+        "early_pinch_with_left_press_3_samples": 1,
+        "end_within_5_degrees_and_early_pinch": 0
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.168122336268425,
+        "p95": 3.62329490184784,
+        "fraction_above_2mm": 0.20652173913043478
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 2.6052281856536865,
+        "p95": 3.939375603199005,
+        "fraction_above_2mm": 1.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 4.188350677490234,
+        "p95": 5.842544436454773,
+        "fraction_above_2mm": 0.9861111111111112
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 3.290764808654785,
+        "p95": 4.162919545173645,
+        "fraction_above_2mm": 0.95
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 3.531972885131836,
+        "p95": 6.080761337280269,
+        "fraction_above_2mm": 0.8823529411764706
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 2.443812131881714,
+        "p95": 4.946171760559082,
+        "fraction_above_2mm": 0.6785714285714286
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.514178454875946,
+        "p95": 3.171147549152374,
+        "fraction_above_2mm": 0.3157894736842105
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 1,
+      "median_time_s": 1.0666666666666667,
+      "median_reference_frame": 69.0
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        1.7897427260875693,
+        5.409980010986328
+      ],
+      "step_p99": [
+        2.4594489336013794,
+        6.042237739562989
+      ],
+      "global_max": [
+        4.140807628631592,
+        6.413451671600342
+      ]
+    }
+  },
+  "after_video": {
+    "episodes": 1,
+    "last_reference_frame_min": 360.0,
+    "both_edges_contacted_at_same_step": 1,
+    "early_pinch_with_left_press_3_samples": 1,
+    "end_within_5_degrees_both_axes": 1,
+    "end_within_5_degrees_and_early_pinch": 1,
+    "median_final_lower_upper_deg": [
+      80.40065002441406,
+      68.76301574707031
+    ],
+    "right_global_peak_mm": 6.1607537269592285,
+    "right_median_episode_peak_mm": 6.1607537269592285,
+    "right_p95_step_depth_mm": 4.106333065032958,
+    "right_over_2_mm_step_fraction": 0.4033816425120773,
+    "thumb_tray_median_episode_peak_mm": 3.758157253265381,
+    "thumb_tray_over_2_mm_step_fraction": 0.016908212560386472,
+    "both_hands_entire_episode_within_half_mm_and_end_within_5_degrees": 0,
+    "depth_limited_pinch": {
+      "0.5": {
+        "at_least_one_edge_pinch": 1,
+        "early_pinch_with_left_press_3_samples": 1,
+        "end_within_5_degrees_and_early_pinch": 1
+      },
+      "1.0": {
+        "at_least_one_edge_pinch": 1,
+        "early_pinch_with_left_press_3_samples": 1,
+        "end_within_5_degrees_and_early_pinch": 1
+      },
+      "1.5": {
+        "at_least_one_edge_pinch": 1,
+        "early_pinch_with_left_press_3_samples": 1,
+        "end_within_5_degrees_and_early_pinch": 1
+      },
+      "2.0": {
+        "at_least_one_edge_pinch": 1,
+        "early_pinch_with_left_press_3_samples": 1,
+        "end_within_5_degrees_and_early_pinch": 1
+      },
+      "3.0": {
+        "at_least_one_edge_pinch": 1,
+        "early_pinch_with_left_press_3_samples": 1,
+        "end_within_5_degrees_and_early_pinch": 1
+      }
+    },
+    "phase_thumb_tray_depth_mm": {
+      "approach": {
+        "frames": [
+          37,
+          129
+        ],
+        "median": 0.010192394256591797,
+        "p95": 0.793084537982941,
+        "fraction_above_2mm": 0.0
+      },
+      "acquire": {
+        "frames": [
+          129,
+          137
+        ],
+        "median": 0.4091826379299164,
+        "p95": 0.5254789829254151,
+        "fraction_above_2mm": 0.0
+      },
+      "initial_lift": {
+        "frames": [
+          137,
+          155
+        ],
+        "median": 0.3898628354072571,
+        "p95": 1.473284900188446,
+        "fraction_above_2mm": 0.0392156862745098
+      },
+      "policy_transition": {
+        "frames": [
+          155,
+          175
+        ],
+        "median": 0.4756147563457489,
+        "p95": 1.1492262125015256,
+        "fraction_above_2mm": 0.0
+      },
+      "opening": {
+        "frames": [
+          175,
+          277
+        ],
+        "median": 0.47111737728118896,
+        "p95": 1.955260074138638,
+        "fraction_above_2mm": 0.049019607843137254
+      },
+      "holding": {
+        "frames": [
+          277,
+          333
+        ],
+        "median": 0.0,
+        "p95": 0.07006913423538208,
+        "fraction_above_2mm": 0.0
+      },
+      "withdrawal": {
+        "frames": [
+          333,
+          361
+        ],
+        "median": 0.0,
+        "p95": 0.0,
+        "fraction_above_2mm": 0.0
+      }
+    },
+    "thumb_tray_first_above_2mm": {
+      "episodes": 1,
+      "median_time_s": 5.5,
+      "median_reference_frame": 146.52040100097656
+    },
+    "index_thumb_tray_force_n": {
+      "order": [
+        "index",
+        "thumb"
+      ],
+      "step_p95": [
+        8.026452016830444,
+        9.749064111709593
+      ],
+      "step_p99": [
+        9.79729362487793,
+        10.177844467163085
+      ],
+      "global_max": [
+        26.48347282409668,
+        11.18676471710205
+      ]
+    }
+  }
+}
