@@ -1,0 +1,475 @@
+{
+  "snapshot": "ego_take_02_reconstruction_v1",
+  "snapshot_manifest_sha256": "110363855fa0177ed433f7643c89f6323c555ec8d7dc679210a86e9ebff55c47",
+  "upstream": {
+    "toporetarget_commit": "039c54022016a882ef8d3a6d34b4578aee7cb51f",
+    "wuji_description_commit": "829c9aa27cb12c3a49d5b8d63c9869dd8f656702",
+    "do_as_i_do_commit": "824591b808c342b20079c3b4198a8c2bdf88c74e",
+    "do_as_i_do_solve_ik_sha256": "cbf0775ce30db1b3d630adff52c5c9113bb6e21430dd63aed994d1510a228b7b",
+    "maniptrans_reference_commit": "a3d08cfe3c3a5868a7f057533bcaf759c5af4705"
+  },
+  "source_span": [
+    37,
+    360
+  ],
+  "mujoco": "4.0.1",
+  "qpos_order": [
+    "right_slide0",
+    "right_slide1",
+    "right_slide2",
+    "right_hinge0",
+    "right_hinge1",
+    "right_hinge2",
+    "r_thumb_cmc_flex",
+    "r_thumb_cmc_abd",
+    "r_thumb_mcp",
+    "r_thumb_ip",
+    "r_index_finger_mcp_flex",
+    "r_index_finger_mcp_abd",
+    "r_index_finger_pip",
+    "r_index_finger_dip",
+    "r_middle_finger_mcp_flex",
+    "r_middle_finger_mcp_abd",
+    "r_middle_finger_pip",
+    "r_middle_finger_dip",
+    "r_ring_finger_mcp_flex",
+    "r_ring_finger_mcp_abd",
+    "r_ring_finger_pip",
+    "r_ring_finger_dip",
+    "r_pinky_mcp_flex",
+    "r_pinky_mcp_abd",
+    "r_pinky_pip",
+    "r_pinky_dip",
+    "left_slide0",
+    "left_slide1",
+    "left_slide2",
+    "left_hinge0",
+    "left_hinge1",
+    "left_hinge2",
+    "l_thumb_cmc_flex",
+    "l_thumb_cmc_abd",
+    "l_thumb_mcp",
+    "l_thumb_ip",
+    "l_index_finger_mcp_flex",
+    "l_index_finger_mcp_abd",
+    "l_index_finger_pip",
+    "l_index_finger_dip",
+    "l_middle_finger_mcp_flex",
+    "l_middle_finger_mcp_abd",
+    "l_middle_finger_pip",
+    "l_middle_finger_dip",
+    "l_ring_finger_mcp_flex",
+    "l_ring_finger_mcp_abd",
+    "l_ring_finger_pip",
+    "l_ring_finger_dip",
+    "l_pinky_mcp_flex",
+    "l_pinky_mcp_abd",
+    "l_pinky_pip",
+    "l_pinky_dip",
+    "lower_hinge",
+    "upper_hinge"
+  ],
+  "scene_sha256": "755ecd22548e6b034928e7758fef6d3afe55d45f3b03edff586116dd34afce7b",
+  "hinge_probe": {
+    "lower_hinge": {
+      "applied_torque_nm": 0.95,
+      "final_joint_deg": [
+        100.14396501522356,
+        0.043608018172925186
+      ],
+      "tray_axis_height_increase_m": 0.10826361273122372
+    },
+    "upper_hinge": {
+      "applied_torque_nm": 0.4,
+      "final_joint_deg": [
+        0.00010802894184656702,
+        100.00374604798508
+      ],
+      "tray_axis_height_increase_m": 1.8915533429170184e-07
+    }
+  },
+  "videos": {
+    "kinematic": {
+      "frames": 324,
+      "fps": 30,
+      "seconds": 10.8,
+      "sha256": "a1660e34c5832ee6526550359471260abc5362dba274ed8a43ccf480a67ef043"
+    },
+    "dynamic": {
+      "frames": 324,
+      "fps": 30,
+      "seconds": 10.8,
+      "sha256": "d17f25ee5d0981e372d228cea1936905482dc3fc5a20f70a1e94420ed2e0c91e"
+    }
+  },
+  "results": {
+    "hawor/topo": {
+      "kinematic_tip_median_mm": 7.80315241859309,
+      "kinematic_penetration_p95_mm": 4.270725399003117,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 0.0,
+      "dynamic_tip_median_mm": 15.79457049697535,
+      "dynamic_penetration_p95_mm": 0.507184293593761,
+      "dynamic_contact_frame_fraction": 0.7561728395061729,
+      "dynamic_joint_mae_deg": [
+        49.950652151754774,
+        25.921865042848253
+      ],
+      "dynamic_final_joint_deg": [
+        -3.490863667554815e-05,
+        0.009873714125494268
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "topo",
+      "scope": "Official TopoRetarget QP and self collision pass; common position control for evaluation.",
+      "reconstruction": "hawor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 0.3746073559887009,
+      "optimization_executed": false,
+      "peak_sim_hinge_deg": [
+        -2.46789896247045e-05,
+        0.009873714125494268
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          48,
+          49
+        ]
+      },
+      "trajectory_sha256": "e660d7c87a0d49473e18fd198d7f2b3868237f7269ade45c3d8af24d2dc41aac"
+    },
+    "hawor/do_as_i_do": {
+      "kinematic_tip_median_mm": 0.021060924203013087,
+      "kinematic_penetration_p95_mm": 13.102035245011914,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 5.274859358568723,
+      "dynamic_tip_median_mm": 15.527012111865792,
+      "dynamic_penetration_p95_mm": 1.031894643574077,
+      "dynamic_contact_frame_fraction": 0.8734567901234568,
+      "dynamic_joint_mae_deg": [
+        49.950565034347456,
+        25.60567120690405
+      ],
+      "dynamic_final_joint_deg": [
+        -3.494318942899879e-05,
+        1.400298081338942
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "do_as_i_do",
+      "scope": "Official Do as I Do IK on Wuji 2; local CPU MPPI-style adaptation for the two passive hinges.",
+      "reconstruction": "hawor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 9.473646730009932,
+      "optimization_executed": true,
+      "peak_sim_hinge_deg": [
+        0.001867030751844253,
+        1.400298081338942
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          49,
+          49
+        ]
+      },
+      "trajectory_sha256": "0421fd7256087775e4ae51e01d82430bdf5628dbdfe47e2a898ab04491a539f6"
+    },
+    "hawor/maniptrans": {
+      "kinematic_tip_median_mm": 0.22517749258198336,
+      "kinematic_penetration_p95_mm": 12.121601042180599,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 4.339263688725143,
+      "dynamic_tip_median_mm": 8.157031326611902,
+      "dynamic_penetration_p95_mm": 0.40659293254220796,
+      "dynamic_contact_frame_fraction": 0.8395061728395061,
+      "dynamic_joint_mae_deg": [
+        49.950652692996826,
+        25.921662476560105
+      ],
+      "dynamic_final_joint_deg": [
+        -3.4908669193807124e-05,
+        0.011708642990122831
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "maniptrans",
+      "scope": "Wuji port of weighted landmark initialization; local fitted residual controller over the frozen initializer.",
+      "reconstruction": "hawor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 10.910909039987018,
+      "optimization_executed": true,
+      "peak_sim_hinge_deg": [
+        -2.46789896247045e-05,
+        0.011708642990122831
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          49,
+          49
+        ]
+      },
+      "trajectory_sha256": "828b9fb1e1234d7f968e6d866acb419d901fae102cbfb0d65f3e7f7fd307b8e6"
+    },
+    "hawor/omnihoi": {
+      "kinematic_tip_median_mm": 2.3939915530010794,
+      "kinematic_penetration_p95_mm": 13.073073892760084,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 6.775660027155875,
+      "dynamic_tip_median_mm": 11.018991493544258,
+      "dynamic_penetration_p95_mm": 0.6281382569945303,
+      "dynamic_contact_frame_fraction": 0.7993827160493827,
+      "dynamic_joint_mae_deg": [
+        49.95065023535414,
+        25.447195529318023
+      ],
+      "dynamic_final_joint_deg": [
+        -3.495694527171592e-05,
+        1.9314796761820376
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "omnihoi",
+      "scope": "Local \u00a73.2 contact-anchor approximation and CMA-ES physics search on the passive hinge scene.",
+      "reconstruction": "hawor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 7.216263711990905,
+      "optimization_executed": true,
+      "peak_sim_hinge_deg": [
+        0.00022572959067595488,
+        1.9314796761820376
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          49,
+          49
+        ]
+      },
+      "trajectory_sha256": "632196b090507c98b3ac118d2bcdaa03632c2ca45342b5980aa6deb4017185c5"
+    },
+    "wilor/topo": {
+      "kinematic_tip_median_mm": 8.765535611043179,
+      "kinematic_penetration_p95_mm": 6.377430298501736,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 0.0,
+      "dynamic_tip_median_mm": 18.428621149834918,
+      "dynamic_penetration_p95_mm": 0.0,
+      "dynamic_contact_frame_fraction": 0.0,
+      "dynamic_joint_mae_deg": [
+        49.95065214472943,
+        25.92186504285635
+      ],
+      "dynamic_final_joint_deg": [
+        -3.490862619523267e-05,
+        0.009873714122154691
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "topo",
+      "scope": "Official TopoRetarget QP and self collision pass; common position control for evaluation.",
+      "reconstruction": "wilor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 0.2966027320071589,
+      "optimization_executed": false,
+      "peak_sim_hinge_deg": [
+        -2.46789896247045e-05,
+        0.009873714122154691
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          0,
+          49
+        ]
+      },
+      "trajectory_sha256": "f842a53a0c5d3910d742956fa45de8ae49e3f8c80af46543ee33e15a10328ef6"
+    },
+    "wilor/do_as_i_do": {
+      "kinematic_tip_median_mm": 0.015471205256226866,
+      "kinematic_penetration_p95_mm": 10.468801175317594,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 6.62900153798753,
+      "dynamic_tip_median_mm": 21.357023851226856,
+      "dynamic_penetration_p95_mm": 1.1392676086634423,
+      "dynamic_contact_frame_fraction": 0.35802469135802467,
+      "dynamic_joint_mae_deg": [
+        49.95089462767704,
+        24.9076547407669
+      ],
+      "dynamic_final_joint_deg": [
+        -3.4957537858521384e-05,
+        1.9543436710231332
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "do_as_i_do",
+      "scope": "Official Do as I Do IK on Wuji 2; local CPU MPPI-style adaptation for the two passive hinges.",
+      "reconstruction": "wilor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 12.819186087988783,
+      "optimization_executed": true,
+      "peak_sim_hinge_deg": [
+        0.003310474198330872,
+        1.9543436710231332
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          33,
+          49
+        ]
+      },
+      "trajectory_sha256": "ea76943f6d738fc7d7698b1317ad1a3dda05101582c2257946a488d7b95181f2"
+    },
+    "wilor/maniptrans": {
+      "kinematic_tip_median_mm": 0.3151614024339265,
+      "kinematic_penetration_p95_mm": 12.193506529374638,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 5.933719246236293,
+      "dynamic_tip_median_mm": 25.65464819922491,
+      "dynamic_penetration_p95_mm": 0.2919799625066048,
+      "dynamic_contact_frame_fraction": 0.5123456790123457,
+      "dynamic_joint_mae_deg": [
+        49.95065343473291,
+        25.921865120720405
+      ],
+      "dynamic_final_joint_deg": [
+        -3.490862573691829e-05,
+        0.009873379004571227
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "maniptrans",
+      "scope": "Wuji port of weighted landmark initialization; local fitted residual controller over the frozen initializer.",
+      "reconstruction": "wilor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 12.360507859004429,
+      "optimization_executed": true,
+      "peak_sim_hinge_deg": [
+        -2.46789896247045e-05,
+        0.009873379004571227
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          11,
+          49
+        ]
+      },
+      "trajectory_sha256": "25a16285d7ca6877a7428a833ead278405ec9bd87869933b5aa853ef9ee65756"
+    },
+    "wilor/omnihoi": {
+      "kinematic_tip_median_mm": 2.9205071691030935,
+      "kinematic_penetration_p95_mm": 12.915584266822853,
+      "kinematic_hand_self_or_other_penetration_p95_mm": 5.1983935568984085,
+      "dynamic_tip_median_mm": 12.744333573574552,
+      "dynamic_penetration_p95_mm": 0.8371855401072456,
+      "dynamic_contact_frame_fraction": 0.2993827160493827,
+      "dynamic_joint_mae_deg": [
+        49.950873698426335,
+        25.146859764684663
+      ],
+      "dynamic_final_joint_deg": [
+        -3.496752740658698e-05,
+        2.3332108977615174
+      ],
+      "reference_final_joint_deg": [
+        80.00000000000003,
+        64.00000000000001
+      ],
+      "dynamic_terminal_within_10deg": false,
+      "method": "omnihoi",
+      "scope": "Local \u00a73.2 contact-anchor approximation and CMA-ES physics search on the passive hinge scene.",
+      "reconstruction": "wilor",
+      "source_span": [
+        37,
+        360
+      ],
+      "frames": 324,
+      "seconds": 7.714453756008879,
+      "optimization_executed": true,
+      "peak_sim_hinge_deg": [
+        0.0016142762992076706,
+        2.3332108977615174
+      ],
+      "hand_contact_during_lift_137_185": {
+        "right": [
+          0,
+          49
+        ],
+        "left": [
+          12,
+          49
+        ]
+      },
+      "trajectory_sha256": "27a39d25ec30bf633cb1dba4a2ecd5f377c4ea652f1fb2995c0882f3914e9feb"
+    }
+  }
+}

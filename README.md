@@ -1,6 +1,6 @@
 # Bench2Dex2：手机支架手物重建与仿真任务参考
 
-实际实现目录：`/home/guagua/bench2dex2`。当前已完成单目视频手物重建、两轴支架轨迹/接触优化、版本冻结、接触候选标注及MuJoCo4.0.1回放。官方刚体示例的MuJoCo4重定向兼容检查已通过；手机支架机器人重定向、接触驱动MPC、RL和policy训练尚未运行。
+实际实现目录：`/home/guagua/bench2dex2`。当前已完成单目视频手物重建、两轴支架轨迹/接触优化、版本冻结、接触候选标注及MuJoCo4.0.1回放。官方刚体示例已通过 MuJoCo 4 重定向兼容检查。最新 Wuji 实验已在 Isaac Lab 和 Newton 中完成双手参考重定向、接触引导的右手残差 PPO 训练和固定底座仿真评估。
 
 ## 先读这里
 
@@ -14,6 +14,7 @@
 
 ## 当前可查看的结果
 
+- [Wuji 手机支架残差 PPO 实验](runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/README.md)含训练与复跑说明、两组配对指标、最终策略回放和接触修正前后对照。
 - [最新手物三维对照视频](runs/articulated_temporal_reprocess/final/render/hand_object_meshes.mp4)
 - [MuJoCo与原视频对照回放](runs/phone_stand_task_v1/simulation_replay.mp4)
 - [接触关键帧复核图](runs/phone_stand_task_v1/contact_review_sheet.jpg)

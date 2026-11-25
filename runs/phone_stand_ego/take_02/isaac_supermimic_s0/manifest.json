@@ -1,0 +1,183 @@
+{
+  "source": "/home/user/bench2dex2/runs/phone_stand_ego/take_02/retarget_2x4_v1/topo/wilor/trajectory.npz",
+  "source_sha256": "f842a53a0c5d3910d742956fa45de8ae49e3f8c80af46543ee33e15a10328ef6",
+  "reference_sha256": "180a009e4079d40400b532b1c38dbaf68ef7ac042bc52e6293a09daa4f09ba81",
+  "roboskills_commit": "72add84d883ec83a14fc471c23474eea5f4150f7",
+  "supermimic_dex_commit": "c5c9f5ca2923d6c63641f9a3ff453b3b62ebaf6c",
+  "frame_span": [
+    37,
+    360
+  ],
+  "reference_phase_start_frames": [
+    140,
+    243
+  ],
+  "hand_usd": {
+    "left": "/home/user/bench2dex2/runs/phone_stand_ego/retarget_sources/toporetarget/toporetarget/assets/wuji-description/hand2/hand2_2/body/usd/left/wujihand2_2.usd",
+    "right": "/home/user/bench2dex2/runs/phone_stand_ego/retarget_sources/toporetarget/toporetarget/assets/wuji-description/hand2/hand2_2/body/usd/right/wujihand2_2.usd"
+  },
+  "joint_name_contract": "match names and verify axes against the loaded Isaac articulation before controlling it",
+  "physics_audit": {
+    "mujoco_version": "4.0.1",
+    "samples": 324,
+    "right_hand_stand_contacts_frames_137_185": 0,
+    "max_lower_hinge_deg": -2.46789896247045e-05,
+    "sample_tip_in_tray_frame": [
+      {
+        "tray": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              0.9999999999999997,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.9999999999999998,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.9999999999999997
+            ]
+          ],
+          "pixel": null
+        },
+        "right_thumb": {
+          "xyz": [
+            -0.13323621906506164,
+            0.10924543625596238,
+            -0.04872432719389553
+          ],
+          "rotation": [
+            [
+              -0.13941631501426127,
+              0.5680229001860557,
+              -0.8111184105739846
+            ],
+            [
+              -0.3906503387671307,
+              0.7211336695451943,
+              0.5721525526198491
+            ],
+            [
+              0.9099205481408643,
+              0.3966310823832462,
+              0.12136053954446764
+            ]
+          ],
+          "pixel": null
+        },
+        "right_index": {
+          "xyz": [
+            -0.05957112657074805,
+            0.12250658404162279,
+            -0.04638511489017682
+          ],
+          "rotation": [
+            [
+              -0.5567616565634288,
+              -0.5699670508020614,
+              -0.6042797520856924
+            ],
+            [
+              -0.7967368044963838,
+              0.16061196293262262,
+              0.5825927065487687
+            ],
+            [
+              -0.23500408962747107,
+              0.8058171990984861,
+              -0.5435363092705338
+            ]
+          ],
+          "pixel": null
+        }
+      },
+      {
+        "tray": {
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            [
+              0.9999999999999998,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.9999999999999998,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.9999999999999998
+            ]
+          ],
+          "pixel": null
+        },
+        "right_thumb": {
+          "xyz": [
+            -0.04813344785634136,
+            0.11233727004007643,
+            -0.07518698037485155
+          ],
+          "rotation": [
+            [
+              -0.10042347609586147,
+              0.6206853511075295,
+              -0.7776019678275944
+            ],
+            [
+              -0.5936032810827391,
+              0.5898381932545754,
+              0.5474724198222087
+            ],
+            [
+              0.7984674508936671,
+              0.5165661629440134,
+              0.3092072592366944
+            ]
+          ],
+          "pixel": null
+        },
+        "right_index": {
+          "xyz": [
+            -0.036167509847839924,
+            0.12996598594818562,
+            -0.031139964020613184
+          ],
+          "rotation": [
+            [
+              -0.42890039900423726,
+              -0.8359746474626998,
+              0.3423314717253174
+            ],
+            [
+              -0.5944149113792321,
+              0.5465292393037503,
+              0.5898955023697708
+            ],
+            [
+              -0.6802318434651722,
+              0.0495194849092731,
+              -0.7313224047916859
+            ]
+          ],
+          "pixel": null
+        }
+      }
+    ],
+    "warnings": {}
+  }
+}
