@@ -1,0 +1,154 @@
+{
+  "scene": "fixed Wuji Hand 2 / Newton MJWarp",
+  "reference": "TopoRetarget + WiLoR",
+  "seed": 97,
+  "train_start_frame": 37,
+  "physics_hz": 120,
+  "control_hz": 30,
+  "action_dim": 12,
+  "goal_deg": [
+    80.0,
+    64.0
+  ],
+  "tray_local_roi_m": {
+    "low": [
+      [
+        -0.024,
+        -0.029,
+        0.0048
+      ],
+      [
+        -0.027,
+        -0.006,
+        0.0085
+      ]
+    ],
+    "high": [
+      [
+        0.026,
+        0.01,
+        0.009
+      ],
+      [
+        0.001,
+        0.032,
+        0.013
+      ]
+    ]
+  },
+  "brace_z_m": [
+    0.008,
+    0.013
+  ],
+  "annotations_sha256": null,
+  "reference_end_frame": 360,
+  "reference_lead_limit_deg": null,
+  "grasp_wrist_lift_mm": 0.0,
+  "lift_reward_scale": 1.0,
+  "tabletop_collider": false,
+  "episode_steps": 414,
+  "full_motion": true,
+  "train_start_frames": [
+    37
+  ],
+  "pace_grasp": true,
+  "hold_brace": true,
+  "edge_reward_scale": 1.0,
+  "learning_rate_override": null,
+  "thumb_reference_sha256": "8f44cf4395afc546df9d2c2936b153ddcfd59204766d5a5d297e9e23fd6c395f",
+  "goal_release_mm": 24.0,
+  "stiff_tray": true,
+  "tray_profile": "stiff",
+  "thumb_penetration_weight": 0.0,
+  "penetration_weight": 0.0,
+  "penetration_reward_hand": "right",
+  "penetration_tolerance_mm": 0.5,
+  "penetration_axes": [
+    "control_step",
+    "environment",
+    "hand",
+    "stand_part",
+    "hand_group"
+  ],
+  "penetration_hands": [
+    "left",
+    "right"
+  ],
+  "penetration_parts": [
+    "base",
+    "arm",
+    "tray",
+    "hook_left",
+    "hook_right"
+  ],
+  "penetration_groups": [
+    "index_finger",
+    "thumb",
+    "middle_finger",
+    "ring_finger",
+    "pinky",
+    "other"
+  ],
+  "penetration_sample_hz": 120,
+  "start_checkpoint_sha256": "6da4cf7a2338808bef2265af5e506489e24de6d685d3a7f1828c0f99ab4976eb",
+  "finish_checkpoint_sha256": "03cad3abf52c2943dff11b64a30eacfa5ce0011de9425f7a65f4a5e808e566d8",
+  "policy_blend_frames": [
+    155,
+    175
+  ],
+  "eval_start_frame": 37,
+  "envs": 48,
+  "mode": "eval",
+  "lower_peak_deg": 86.61797332763672,
+  "upper_peak_abs_deg": 82.70940399169922,
+  "median_lower_peak_deg": 81.23472595214844,
+  "envs_reached_30_deg": 48,
+  "envs_held_30_deg_half_second": 0,
+  "envs_with_edge_pinch": 48,
+  "envs_with_pinch_above_2_deg": 48,
+  "peak_lower_while_pinching_deg": 40.49307632446289,
+  "edge_hits_index_thumb": [
+    615,
+    8862
+  ],
+  "peak_load_index_thumb_n": [
+    55.57961654663086,
+    87.45577239990234
+  ],
+  "min_distance_index_thumb_mm": [
+    0.0,
+    0.0
+  ],
+  "peak_left_brace_n": 1.914693832397461,
+  "left_brace_fraction_during_lift": 0.9448123620309051,
+  "final_median_deg": [
+    80.89055633544922,
+    64.62234497070312
+  ],
+  "full_hinge_mae_deg": [
+    3.589193105697632,
+    3.568902015686035
+  ],
+  "final_both_within_10_deg": 43,
+  "penetration_peak_mm": 11.772241592407227,
+  "penetration_control_step_p95_mm": 4.547653627395631,
+  "penetration_episode_peak_median_mm": 7.406721115112305,
+  "penetration_peak_by_hand_mm": [
+    3.9344089031219482,
+    11.772241592407227
+  ],
+  "penetration_control_step_p95_by_hand_mm": [
+    2.6748505592346192,
+    4.547653627395631
+  ],
+  "penetration_fraction_above_tolerance": 0.7992149758454107,
+  "penetration_worst": {
+    "step": 299,
+    "env": 31,
+    "phase": 275.200439453125,
+    "hand": "right",
+    "part": "arm",
+    "hand_group": "ring_finger"
+  },
+  "final_both_within_5_deg_and_entire_episode_within_depth_tolerance": 0
+}

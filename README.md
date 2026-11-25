@@ -26,6 +26,7 @@ python3 restore_sources.py --target "$HOME"
 | 实验 | 说明入口 | 主要 pipeline |
 |---|---|---|
 | Bench2Dex2 手机支架主线 | [交接状态](projects/bench2dex2/HANDOFF.md)、[框架地图](projects/bench2dex2/docs/CURRENT_FRAMEWORK.md)、[主流程复现](projects/bench2dex2/docs/REPRODUCE_CURRENT_PIPELINE.md) | SAM3 → BootsTAPIR → HaWoR/MANO → 两轴CAD/接触拟合 → 质量检查 |
+| Wuji 双手展开与残差 PPO | [环境与复跑命令](projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/README.md)、[训练与配对评估](projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/训练说明.md) | TopoRetarget + WiLoR 冻结参考 → Newton MJWarp 接触引导 → 右手残差修正 → 双轴展开与撤手 |
 | MoGe 相机替换/深度对照 | [真正相机替换](projects/bench2dex2/docs/CAMERA_REPLACEMENT_PIPELINE.md)、[深度对照](projects/bench2dex2/docs/MOGE3_DEPTH_COMPARISON.md) | 相机估计替换后重跑相机相关下游；与单独深度平移实验分开 |
 | 物理接触与官方 IK | [接触实验](projects/bench2dex2/docs/CONTACT_DYNAMICS_EXPERIMENT.md)、[最新IK报告](projects/bench2dex2/runs/frozen_moge3_astra_retarget/README.md) | GeoCalib → Sharpa/Mink IK → MuJoCo4 接触/MPC；官方IK另有独立入口 |
 | OmniHOI | [工程说明](projects/omnihoi-recon/README.md)、[连续版](projects/omnihoi-recon/CONTINUOUS_REPORT.md)、[自适应修订](projects/omnihoi-recon/ADAPTIVE_REVISION_REPORT.md) | MoGe-3/WiLoR → 初始化 → 连续/关键帧重建与接触优化 |

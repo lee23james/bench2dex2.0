@@ -588,6 +588,42 @@
     "role": "experiment observation/annotation/frozen output; not pretrained weights"
   },
   {
+    "path": "bench2dex2/runs/phone_stand_ego/take_02/isaac_supermimic_s0/reference.npz",
+    "included": true,
+    "bytes": 224700,
+    "role": "frozen Wuji wrist, fingertip and tray pose reference"
+  },
+  {
+    "path": "bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/stand_newton.usda",
+    "included": true,
+    "bytes": 443384,
+    "role": "fixed-base Newton phone stand scene with passive hinges"
+  },
+  {
+    "path": "bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/physics_comparison.mp4",
+    "included": true,
+    "bytes": 6128237,
+    "role": "time-aligned before and after contact-fix replay"
+  },
+  {
+    "path": "bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/wuji_trained_policy.mp4",
+    "included": true,
+    "bytes": 1198341,
+    "role": "representative final Newton rollout"
+  },
+  {
+    "path": "bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_repair_v1/reference.npz",
+    "included": true,
+    "bytes": 162052,
+    "role": "corrected Wuji thumb trajectory used by residual PPO"
+  },
+  {
+    "path": "bench2dex2/runs/phone_stand_ego/take_02/retarget_2x4_v1/topo/wilor/trajectory.npz",
+    "included": true,
+    "bytes": 299174,
+    "role": "frozen TopoRetarget and WiLoR joint trajectory"
+  },
+  {
     "path": "bench2dex2/runs/phone_stand_task_v1/contact_samples.npz",
     "included": true,
     "bytes": 347979,

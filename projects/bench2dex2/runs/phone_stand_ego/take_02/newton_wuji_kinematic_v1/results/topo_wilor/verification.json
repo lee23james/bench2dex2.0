@@ -1,0 +1,129 @@
+{
+  "isaac_lab": "3.0.0",
+  "newton": "1.6.1",
+  "physics_backend": "Newton MJWarp (FK only)",
+  "renderer": "Newton Warp",
+  "physics_steps": 0,
+  "device": "cuda:0",
+  "source": "/home/user/bench2dex2/runs/phone_stand_ego/take_02/retarget_2x4_v1/topo/wilor/trajectory.npz",
+  "source_sha256": "f842a53a0c5d3910d742956fa45de8ae49e3f8c80af46543ee33e15a10328ef6",
+  "pose_reference_sha256": "180a009e4079d40400b532b1c38dbaf68ef7ac042bc52e6293a09daa4f09ba81",
+  "assets": {
+    "left": {
+      "path": "/home/user/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/left_newton.usda",
+      "sha256": "146265ca87a18c2c76f04e2eeda5e9d72a6cd1a9aef46726c1233efbb510ba4a"
+    },
+    "right": {
+      "path": "/home/user/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/right_newton.usda",
+      "sha256": "466fe5a0e0a86ee9daa1487ae81a7d239af3643ffb7aca45a03ddfe6d2107866"
+    },
+    "stand": {
+      "path": "/home/user/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/stand_newton.usda",
+      "sha256": "1231e2042ad7f53f387491cb8457326c4bce0f6ccdf5e9089511724f175cf754"
+    }
+  },
+  "frames": 324,
+  "source_span": [
+    37,
+    360
+  ],
+  "fps": 30.0,
+  "replayed_joint_count": 54,
+  "joint_mapping": {
+    "left": {
+      "virtual_tx": "left_slide0",
+      "virtual_ty": "left_slide1",
+      "virtual_tz": "left_slide2",
+      "virtual_rx": "left_hinge0",
+      "virtual_ry": "left_hinge1",
+      "virtual_rz": "left_hinge2",
+      "l_thumb_cmc_flex": "l_thumb_cmc_flex",
+      "l_thumb_cmc_abd": "l_thumb_cmc_abd",
+      "l_thumb_mcp": "l_thumb_mcp",
+      "l_thumb_ip": "l_thumb_ip",
+      "l_index_finger_mcp_flex": "l_index_finger_mcp_flex",
+      "l_index_finger_mcp_abd": "l_index_finger_mcp_abd",
+      "l_index_finger_pip": "l_index_finger_pip",
+      "l_index_finger_dip": "l_index_finger_dip",
+      "l_middle_finger_mcp_flex": "l_middle_finger_mcp_flex",
+      "l_middle_finger_mcp_abd": "l_middle_finger_mcp_abd",
+      "l_middle_finger_pip": "l_middle_finger_pip",
+      "l_middle_finger_dip": "l_middle_finger_dip",
+      "l_ring_finger_mcp_flex": "l_ring_finger_mcp_flex",
+      "l_ring_finger_mcp_abd": "l_ring_finger_mcp_abd",
+      "l_ring_finger_pip": "l_ring_finger_pip",
+      "l_ring_finger_dip": "l_ring_finger_dip",
+      "l_pinky_mcp_flex": "l_pinky_mcp_flex",
+      "l_pinky_mcp_abd": "l_pinky_mcp_abd",
+      "l_pinky_pip": "l_pinky_pip",
+      "l_pinky_dip": "l_pinky_dip"
+    },
+    "right": {
+      "virtual_tx": "right_slide0",
+      "virtual_ty": "right_slide1",
+      "virtual_tz": "right_slide2",
+      "virtual_rx": "right_hinge0",
+      "virtual_ry": "right_hinge1",
+      "virtual_rz": "right_hinge2",
+      "r_thumb_cmc_flex": "r_thumb_cmc_flex",
+      "r_thumb_cmc_abd": "r_thumb_cmc_abd",
+      "r_thumb_mcp": "r_thumb_mcp",
+      "r_thumb_ip": "r_thumb_ip",
+      "r_index_finger_mcp_flex": "r_index_finger_mcp_flex",
+      "r_index_finger_mcp_abd": "r_index_finger_mcp_abd",
+      "r_index_finger_pip": "r_index_finger_pip",
+      "r_index_finger_dip": "r_index_finger_dip",
+      "r_middle_finger_mcp_flex": "r_middle_finger_mcp_flex",
+      "r_middle_finger_mcp_abd": "r_middle_finger_mcp_abd",
+      "r_middle_finger_pip": "r_middle_finger_pip",
+      "r_middle_finger_dip": "r_middle_finger_dip",
+      "r_ring_finger_mcp_flex": "r_ring_finger_mcp_flex",
+      "r_ring_finger_mcp_abd": "r_ring_finger_mcp_abd",
+      "r_ring_finger_pip": "r_ring_finger_pip",
+      "r_ring_finger_dip": "r_ring_finger_dip",
+      "r_pinky_mcp_flex": "r_pinky_mcp_flex",
+      "r_pinky_mcp_abd": "r_pinky_mcp_abd",
+      "r_pinky_pip": "r_pinky_pip",
+      "r_pinky_dip": "r_pinky_dip"
+    },
+    "stand": {
+      "lower_hinge": "lower_hinge",
+      "upper_hinge": "upper_hinge"
+    }
+  },
+  "joint_readback_matches_float32_input": true,
+  "final_hinge_deg": [
+    80.00000000000003,
+    64.00000000000001
+  ],
+  "fk_comparison": {
+    "left": {
+      "position_max_mm": 0.0,
+      "rotation_max_deg": 1.3336370687868314e-05
+    },
+    "right": {
+      "position_max_mm": 0.0,
+      "rotation_max_deg": 1.3872179782028061e-05
+    },
+    "tray": {
+      "position_max_mm": 2.8670928154286716e-05,
+      "rotation_max_deg": 1.1326587362040635e-05
+    }
+  },
+  "fingertip_comparison_mm": {
+    "left": {
+      "thumb": 0.00027352224283135073,
+      "index_finger": 0.00013109935424324896,
+      "middle_finger": 0.00026753101177734017,
+      "ring_finger": 0.00010415418012454285,
+      "pinky": 0.00010079670292381536
+    },
+    "right": {
+      "thumb": 0.0002985232266895486,
+      "index_finger": 9.530936984792491e-05,
+      "middle_finger": 0.00024007623555110692,
+      "ring_finger": 0.00010749005301407619,
+      "pinky": 8.719202205230938e-05
+    }
+  }
+}

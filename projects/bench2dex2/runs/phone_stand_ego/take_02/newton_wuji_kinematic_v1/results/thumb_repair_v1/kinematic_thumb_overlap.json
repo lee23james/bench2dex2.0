@@ -1,0 +1,41 @@
+{
+  "scope": "Kinematic reference, right thumb tactile pad and distal housing vs the rendered tray shell",
+  "method": "At each pose, check visible mesh vertices within the wide pad footprint, inset 1 mm, against the watertight CAD shell. An edge crosses both pad faces if its endpoints are inside the inset XY footprint on opposite sides of the full pad, and the intersection with the shell midplane lies inside the visible shell. These counts are lower bounds.",
+  "source_sha256": {
+    "/home/user/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_repair_v1/kinematic/replay.npz": "ccfbcc7727b91ea24288244ff715eceb02b3b52c732732f67ef14b6d192171e4",
+    "/home/user/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/right_newton.usda": "466fe5a0e0a86ee9daa1487ae81a7d239af3643ffb7aca45a03ddfe6d2107866",
+    "/home/user/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/stand_newton.usda": "1231e2042ad7f53f387491cb8457326c4bce0f6ccdf5e9089511724f175cf754"
+  },
+  "reference_frames": [
+    37,
+    360
+  ],
+  "sample_count": 324,
+  "thumb_fk_tip_max_error_mm": 0.00010002151981800527,
+  "wide_pad_collision_bounds_mm": [
+    [
+      -22.0,
+      -35.0,
+      7.799999713897705
+    ],
+    [
+      48.0,
+      35.0,
+      9.800000190734863
+    ]
+  ],
+  "python": "/home/user/bench2dex2/envs/isaac-lab-3.0/.port-smoke/bin/python",
+  "SPATIALINDEX_C_LIBRARY": "/home/user/bench2dex2/envs/isaac-5.1/.venv/lib/python3.11/site-packages/Rtree.libs/libspatialindex-567d5dd6.so",
+  "results": {
+    "r_thumb_tip_sensor_frame": {
+      "frames_with_vertex_in_visible_shell_count": 0,
+      "frames_with_vertex_in_visible_shell": [],
+      "frames_with_edge_crossing_both_pad_faces_and_visible_shell": []
+    },
+    "r_thumb_distal": {
+      "frames_with_vertex_in_visible_shell_count": 0,
+      "frames_with_vertex_in_visible_shell": [],
+      "frames_with_edge_crossing_both_pad_faces_and_visible_shell": []
+    }
+  }
+}

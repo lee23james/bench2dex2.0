@@ -11,8 +11,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 4764,
-    "sha256": "289d4c4642d3c2046dfe7be0029a045df929c396aa9979e00412cff754cbe6b9"
+    "bytes": 5197,
+    "sha256": "349f533b0dc4d3fb999f07c4718f6a184900931b6471fcfe8386545ac736c25a"
   },
   {
     "path": "REPRODUCE.md",
@@ -121,8 +121,8 @@
   },
   {
     "path": "metadata/reproduction_inputs.json",
-    "bytes": 41541,
-    "sha256": "a2dbd4a9200aa360593f42f1a7139b956d5fe563418d23cb9947f94e44efbec1"
+    "bytes": 42922,
+    "sha256": "e65e3a231a0e999366765ad505f15f69a8b60278ff3cefe302eaad79b6c2f665"
   },
   {
     "path": "metadata/scope.json",
@@ -13518,5 +13518,175 @@
     "path": "restore_sources.py",
     "bytes": 2327,
     "sha256": "1e2486758e285ab580e6a0fd5515a9a7cf5b52171f3fa6e66fc3e15df81ca291"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/isaac_supermimic_s0/manifest.json",
+    "bytes": 4707,
+    "sha256": "e1a7bc2c26a168a802882def8f8d618e5d767ac016da5c4a6badfb167bc85f93"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/isaac_supermimic_s0/reference.npz",
+    "bytes": 224700,
+    "sha256": "180a009e4079d40400b532b1c38dbaf68ef7ac042bc52e6293a09daa4f09ba81"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/stand_newton.usda",
+    "bytes": 443384,
+    "sha256": "1231e2042ad7f53f387491cb8457326c4bce0f6ccdf5e9089511724f175cf754"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/run.py",
+    "bytes": 9953,
+    "sha256": "f76af137e6690cfaf2d7b71a8080b7e87d03dd7f123e8b8ebac6fc4cf48c1c7c"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_two_finger_v1/task.py",
+    "bytes": 20624,
+    "sha256": "c11b44e768fe661ac1a139e7337d74ff1976b963321ebde55d80c5c5598071f8"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/contact_policy_v0.json",
+    "bytes": 8645,
+    "sha256": "0807f843a494401b2e9032ebf0cc9878afdf061bf659affd91d76a1bbcd21fbc"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/contact_profile.py",
+    "bytes": 3657,
+    "sha256": "c625be1f7b0731a3b7ff6207ce93f86efe7d921078efe0e4d334d5e1baa0e49b"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/penetration.py",
+    "bytes": 3482,
+    "sha256": "b89b8cc359baba5858fe07bb8ecb14ef4521ca7ea68b64a1288a5e5f2266edbe"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/policy_v0.py",
+    "bytes": 38188,
+    "sha256": "72877d570b5237cf847ceff2083177fa52e6b8737d36df671736b4ef929fab20"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/policy_v0.sh",
+    "bytes": 367,
+    "sha256": "a98999a73a3b2e13f131fdd3778c2f37d9bf2309cb285733118626d9d29d2b2b"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/repair_thumb.py",
+    "bytes": 5911,
+    "sha256": "4e3defea36c43ca9551f2bbb984dc658439f9b825df19acd58d4969849e78514"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/replay.py",
+    "bytes": 22567,
+    "sha256": "17b44472b0699a786ce67b9ea57c2f2c650996d150b6dc2a9345e8aa26476b85"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/penetration_audit_v1/audit_reference_thumb.py",
+    "bytes": 6751,
+    "sha256": "b70945a097ebfdd9a46ea255594d5b668bfa19670078923c1fb427061f14b6fb"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/README.md",
+    "bytes": 4370,
+    "sha256": "a4ddaae5585589a95be4f15391c8a1a05a3e383db16bd0dcae726f3f1104408e"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/after83/metrics.json",
+    "bytes": 3468,
+    "sha256": "fc3b93ce78be2c5469221506910c5112ce1d9c93a6ee9229ab6d25b88a2d23b6"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/after97/metrics.json",
+    "bytes": 3440,
+    "sha256": "112731eab92b404cd04f0423f0648be8943062a09c25dbf6d82a104973417cfa"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/after_video/metrics.json",
+    "bytes": 3444,
+    "sha256": "6752c5ee3df318115caa8597017c0e6fbc1eb1329c7ccd93a6bd04a69220ae94"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/before83/metrics.json",
+    "bytes": 3315,
+    "sha256": "459684938863e43e87469dc51db7a175937592c9e941c63d4e72c186e6182d92"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/before97/metrics.json",
+    "bytes": 3314,
+    "sha256": "2019a913bde0ea2b49f1007287ab1f12ddcc02cc1996466385b102a12ad275eb"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/compare.py",
+    "bytes": 7001,
+    "sha256": "77203e7c1485d7d3a1fe78510163f177d62adcd920901f0c13d4673487408491"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/comparison.json",
+    "bytes": 50518,
+    "sha256": "8f1f13ad257f1ca799dcc28b25a27238a0cde2200c69f0bb84be15420757af72"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/finish_train/metrics.json",
+    "bytes": 3232,
+    "sha256": "be306145d33959bece0fab33cc841b2684159f11b72a7eb5a58f9d862df75953"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/grasp_train/metrics.json",
+    "bytes": 3205,
+    "sha256": "b09fd880bcef3f86b3dfd66ffc4fc790813f24c0ff053e39e99d0e2c47147308"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/physics_comparison.mp4",
+    "bytes": 6128237,
+    "sha256": "9ebd800373b756ec9f350db28f5a5e5589325f1167071469e53cc4261502f4aa"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/wuji_trained_policy.mp4",
+    "bytes": 1198341,
+    "sha256": "28d9353c1c91c874bfcf0324d9eb54090abe9aed1210c0dfb732fc35fb74cc4d"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_execution_v1/训练说明.md",
+    "bytes": 6901,
+    "sha256": "582591f0ea0b48fad62ece4ca2214634a568eaae428d5fd3c8664f51c58e160d"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_repair_v1/compare.py",
+    "bytes": 4329,
+    "sha256": "16a2416cca56a6de0daeacfede1a6e1d4d890f4fb3871b8395d528447dffe7d7"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_repair_v1/comparison.json",
+    "bytes": 6890,
+    "sha256": "981467bb4a689ff60c65528980aff3c1741e1e39e6270d2044285d88c02a3428"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_repair_v1/kinematic_thumb_overlap.json",
+    "bytes": 2024,
+    "sha256": "23cebd19bc382ac8841dde1ac39870581995e522a65602e7ade3c892a0516688"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_repair_v1/reference.npz",
+    "bytes": 162052,
+    "sha256": "8f44cf4395afc546df9d2c2936b153ddcfd59204766d5a5d297e9e23fd6c395f"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/topo_wilor/verification.json",
+    "bytes": 4811,
+    "sha256": "61fc0b444a48e00be31b1231a15667c0bbe21d2c691982db2a1b93d19a45ada0"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/run.sh",
+    "bytes": 364,
+    "sha256": "2805b13147d46547852808eb0680f550284f397412694d837f4d100353c32a92"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/retarget_2x4_v1/results.json",
+    "bytes": 14089,
+    "sha256": "64e896de1943594e95831ba6dcae2d1ceb73dbc74e8c6da0ac6a2ab2cc537f33"
+  },
+  {
+    "path": "projects/bench2dex2/runs/phone_stand_ego/take_02/retarget_2x4_v1/topo/wilor/trajectory.npz",
+    "bytes": 299174,
+    "sha256": "f842a53a0c5d3910d742956fa45de8ae49e3f8c80af46543ee33e15a10328ef6"
   }
 ]
