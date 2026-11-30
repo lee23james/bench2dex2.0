@@ -1,0 +1,386 @@
+{
+  "fixtures": {
+    "index_finger": {
+      "footprint_tray_local_mm": [
+        0.9999999999999991,
+        -6.500000000000002,
+        7.799999788403511
+      ],
+      "nominal_roi_center_on_tray_mm": [
+        0.9999999999999991,
+        -9.500000000000002,
+        7.799999788403511
+      ],
+      "normal_tray_local": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "effective_normal_mass_kg": 0.009091266545972915,
+      "tray_source_geom_labels": [
+        "/World/envs/env_0/stand/tray/shape_1",
+        "/World/envs/env_0/stand/tray/shape_2",
+        "/World/envs/env_0/stand/tray/shape_6",
+        "/World/envs/env_0/stand/tray/shape_7",
+        "/World/envs/env_0/stand/tray/shape_9",
+        "/World/envs/env_0/stand/tray/shape_10",
+        "/World/envs/env_0/stand/tray/shape_12",
+        "/World/envs/env_0/stand/tray/shape_14"
+      ],
+      "tip_source_geom_labels": [
+        "/World/envs/env_0/right/r_index_finger_tip_sensor_frame/collisions/r_index_finger_tip_sensor_frame/mesh"
+      ]
+    },
+    "thumb": {
+      "footprint_tray_local_mm": [
+        -16.0,
+        13.000000000000002,
+        9.800000116229064
+      ],
+      "nominal_roi_center_on_tray_mm": [
+        -13.0,
+        13.000000000000002,
+        9.800000116229063
+      ],
+      "normal_tray_local": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "effective_normal_mass_kg": 0.0182135785128103,
+      "tray_source_geom_labels": [
+        "/World/envs/env_0/stand/tray/shape_1",
+        "/World/envs/env_0/stand/tray/shape_2",
+        "/World/envs/env_0/stand/tray/shape_6",
+        "/World/envs/env_0/stand/tray/shape_7",
+        "/World/envs/env_0/stand/tray/shape_9",
+        "/World/envs/env_0/stand/tray/shape_10",
+        "/World/envs/env_0/stand/tray/shape_12",
+        "/World/envs/env_0/stand/tray/shape_14"
+      ],
+      "tip_source_geom_labels": [
+        "/World/envs/env_0/right/r_thumb_tip_sensor_frame/collisions/r_thumb_tip_sensor_frame/mesh"
+      ]
+    }
+  },
+  "reference_orientation_frame": 137,
+  "method": "MJWarp fixed tray and original tray/fingertip contact meshes. Use their exact native contact properties, constrain fingertip to normal motion with its Jacobian-derived normal effective mass, apply known force and verify solved normal reaction.",
+  "clearance_before_load_mm": 0.5,
+  "solver_hz": 240,
+  "ramp_s": 0.25,
+  "settle_s": 0.75,
+  "steady_hold_s": 1.0,
+  "samples_npz": "normal_load/steady_samples.npz",
+  "sample_axes": [
+    "physics_substep",
+    "column",
+    "target_force"
+  ],
+  "cases": [
+    {
+      "profile": "stiff",
+      "digit": "index_finger",
+      "target_normal_n": 1.0,
+      "normal_reaction_n": {
+        "median": 1.0,
+        "max": 1.0000001192092896,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.13840991258621216,
+        "max": 0.13841037452220917
+      },
+      "max_slide_speed_m_s": 3.219575006596642e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "stiff",
+      "digit": "index_finger",
+      "target_normal_n": 2.0,
+      "normal_reaction_n": {
+        "median": 2.0,
+        "max": 2.0,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.2125157117843628,
+        "max": 0.2125157117843628
+      },
+      "max_slide_speed_m_s": 6.947855180072793e-09,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "stiff",
+      "digit": "index_finger",
+      "target_normal_n": 5.0,
+      "normal_reaction_n": {
+        "median": 5.000000476837158,
+        "max": 5.000000476837158,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.2989685535430908,
+        "max": 0.29896944761276245
+      },
+      "max_slide_speed_m_s": 8.649679017480594e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "stiff",
+      "digit": "index_finger",
+      "target_normal_n": 10.0,
+      "normal_reaction_n": {
+        "median": 10.0,
+        "max": 10.000000953674316,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.36077573895454407,
+        "max": 0.3607766628265381
+      },
+      "max_slide_speed_m_s": 1.457404010807295e-07,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "default",
+      "digit": "index_finger",
+      "target_normal_n": 1.0,
+      "normal_reaction_n": {
+        "median": 1.0,
+        "max": 1.0,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.7992051839828491,
+        "max": 0.7992051839828491
+      },
+      "max_slide_speed_m_s": 7.525344236647413e-10,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    },
+    {
+      "profile": "default",
+      "digit": "index_finger",
+      "target_normal_n": 2.0,
+      "normal_reaction_n": {
+        "median": 2.0,
+        "max": 2.0,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 1.4666095972061157,
+        "max": 1.4666095972061157
+      },
+      "max_slide_speed_m_s": 1.4747141285909038e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    },
+    {
+      "profile": "default",
+      "digit": "index_finger",
+      "target_normal_n": 5.0,
+      "normal_reaction_n": {
+        "median": 5.0,
+        "max": 5.0,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 3.666522979736328,
+        "max": 3.666522979736328
+      },
+      "max_slide_speed_m_s": 1.481818667770085e-09,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    },
+    {
+      "profile": "default",
+      "digit": "index_finger",
+      "target_normal_n": 10.0,
+      "normal_reaction_n": {
+        "median": 10.0,
+        "max": 10.0,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 7.333047389984131,
+        "max": 7.333047389984131
+      },
+      "max_slide_speed_m_s": 4.9457117512474724e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    },
+    {
+      "profile": "stiff",
+      "digit": "thumb",
+      "target_normal_n": 1.0,
+      "normal_reaction_n": {
+        "median": 1.0,
+        "max": 1.0000001192092896,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.07744506746530533,
+        "max": 0.07744506746530533
+      },
+      "max_slide_speed_m_s": 4.737573444657528e-09,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "stiff",
+      "digit": "thumb",
+      "target_normal_n": 2.0,
+      "normal_reaction_n": {
+        "median": 1.9999998807907104,
+        "max": 2.0000007152557373,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.13823434710502625,
+        "max": 0.13823622465133667
+      },
+      "max_slide_speed_m_s": 6.84763534763988e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "stiff",
+      "digit": "thumb",
+      "target_normal_n": 5.0,
+      "normal_reaction_n": {
+        "median": 4.999999523162842,
+        "max": 5.000000476837158,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.23498199880123138,
+        "max": 0.23498199880123138
+      },
+      "max_slide_speed_m_s": 3.671980053354673e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "stiff",
+      "digit": "thumb",
+      "target_normal_n": 10.0,
+      "normal_reaction_n": {
+        "median": 10.0,
+        "max": 10.000001907348633,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.2988148331642151,
+        "max": 0.2988148331642151
+      },
+      "max_slide_speed_m_s": 1.3920617902840604e-07,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.008999999612569809
+    },
+    {
+      "profile": "default",
+      "digit": "thumb",
+      "target_normal_n": 1.0,
+      "normal_reaction_n": {
+        "median": 0.9999999403953552,
+        "max": 1.0000001192092896,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.5427263975143433,
+        "max": 0.5427282452583313
+      },
+      "max_slide_speed_m_s": 2.3866752130174973e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    },
+    {
+      "profile": "default",
+      "digit": "thumb",
+      "target_normal_n": 2.0,
+      "normal_reaction_n": {
+        "median": 2.0,
+        "max": 2.000000238418579,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 0.7983856201171875,
+        "max": 0.7983875274658203
+      },
+      "max_slide_speed_m_s": 1.8814036550907076e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    },
+    {
+      "profile": "default",
+      "digit": "thumb",
+      "target_normal_n": 5.0,
+      "normal_reaction_n": {
+        "median": 5.0,
+        "max": 5.000000476837158,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 1.8301365375518799,
+        "max": 1.8301365375518799
+      },
+      "max_slide_speed_m_s": 5.5762172657125575e-09,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    },
+    {
+      "profile": "default",
+      "digit": "thumb",
+      "target_normal_n": 10.0,
+      "normal_reaction_n": {
+        "median": 10.0,
+        "max": 10.000000953674316,
+        "samples_within_tolerance_fraction": 1.0
+      },
+      "depth_mm": {
+        "median": 3.6602730751037598,
+        "max": 3.6602730751037598
+      },
+      "max_slide_speed_m_s": 1.1039405833912497e-08,
+      "samples": 240,
+      "last_loaded_contact_normal_abs_cosine_min": 1.0,
+      "measured_contact_solref_s": 0.019999999552965164
+    }
+  ],
+  "runtime": {
+    "torch": "2.7.0",
+    "newton": "1.6.1",
+    "mujoco-warp": "3.12.0",
+    "warp-lang": "1.19.0",
+    "rsl-rl-lib": "3.1.2"
+  },
+  "recommended_threshold": {
+    "profile": "stiff",
+    "10n_floor_worst_digit_median_mm": 0.36077573895454407,
+    "10n_worst_observed_max_mm": 0.3607766628265381,
+    "margin_mm": 1.0,
+    "rounding_mm": 0.5,
+    "rounding": "up to preserve the 1 mm margin",
+    "rounded_threshold_mm": 1.5,
+    "recommended_strict_mm": 1.5
+  }
+}

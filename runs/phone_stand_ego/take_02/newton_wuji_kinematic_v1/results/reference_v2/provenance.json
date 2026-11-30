@@ -1,0 +1,384 @@
+{
+  "input": "results/thumb_repair_v1/reference.npz",
+  "input_sha256": "8f44cf4395afc546df9d2c2936b153ddcfd59204766d5a5d297e9e23fd6c395f",
+  "frozen_source_sha256": "f842a53a0c5d3910d742956fa45de8ae49e3f8c80af46543ee33e15a10328ef6",
+  "reference_sha256": "926f39e94c7a772cb3f31764b8c7ff7ded73a68802374c403574c7c432713ed2",
+  "changed_joint_names": [
+    "r_ring_finger_mcp_flex",
+    "r_ring_finger_mcp_abd",
+    "r_ring_finger_pip",
+    "r_ring_finger_dip"
+  ],
+  "changed_frame_ranges": [
+    [
+      153,
+      178
+    ]
+  ],
+  "max_abs_change_deg_by_joint": {
+    "r_ring_finger_mcp_flex": 6.331488467078596,
+    "r_ring_finger_mcp_abd": 7.1707930243528795,
+    "r_ring_finger_pip": 1.464164315138203,
+    "r_ring_finger_dip": 1.6185005583793999
+  },
+  "max_abs_change_deg": 7.1707930243528795,
+  "core_frames": [
+    159,
+    172
+  ],
+  "cosine_blend_ranges": [
+    [
+      152,
+      159
+    ],
+    [
+      172,
+      179
+    ]
+  ],
+  "collision_geom_labels": {
+    "right_ring_finger": [
+      "/World/envs/env_0/right/r_ring_finger_proximal/collisions/r_ring_finger_proximal/mesh",
+      "/World/envs/env_0/right/r_ring_finger_proximal_abd/collisions/r_ring_finger_proximal_abd/mesh",
+      "/World/envs/env_0/right/r_ring_finger_middle/collisions/r_ring_finger_middle/mesh",
+      "/World/envs/env_0/right/r_ring_finger_distal/collisions/r_ring_finger_distal/mesh",
+      "/World/envs/env_0/right/r_ring_finger_tip_sensor_frame/collisions/r_ring_finger_tip_sensor_frame/mesh"
+    ],
+    "left_hook": [
+      "/World/envs/env_0/stand/hook_left/shape_1",
+      "/World/envs/env_0/stand/hook_left/shape_2",
+      "/World/envs/env_0/stand/hook_left/shape_3"
+    ]
+  },
+  "runtime": {
+    "torch": "2.7.0",
+    "newton": "1.6.1",
+    "mujoco-warp": "3.12.0",
+    "warp-lang": "1.19.0",
+    "rsl-rl-lib": "3.1.2"
+  },
+  "fit": {
+    "solver": "SLSQP with per-frame finite-difference Jacobians on compiled native convex geoms",
+    "minimum_hook_ik_margin_mm": 0.07,
+    "ring_other_stand_depth_limit_mm": 0.84,
+    "input_per_joint_full_motion_speed_caps_deg_s": [
+      231.67957268453645,
+      96.9275992434003,
+      167.64152902662696,
+      94.02358156716805
+    ],
+    "chosen_objective": 0.18489451349478697,
+    "multistart": [
+      {
+        "initial_offset_deg": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "iterations": 65,
+        "solver_success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.18616990626928703,
+        "clearance_residual_mm": -3.4785646585433483e-12,
+        "minimum_hook_clearance_mm": 0.06999999999652144,
+        "joint_limit_and_speed_constraints": true,
+        "feasible": true
+      },
+      {
+        "initial_offset_deg": [
+          12.0,
+          -8.0,
+          12.0,
+          3.0
+        ],
+        "iterations": 85,
+        "solver_success": false,
+        "message": "Iteration limit reached",
+        "objective": 1.4403324948118252,
+        "clearance_residual_mm": -6.290059401822045,
+        "minimum_hook_clearance_mm": 0.0679104970034448,
+        "joint_limit_and_speed_constraints": false,
+        "feasible": false
+      },
+      {
+        "initial_offset_deg": [
+          -18.0,
+          0.0,
+          -15.0,
+          -3.0
+        ],
+        "iterations": 60,
+        "solver_success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.27382812092441133,
+        "clearance_residual_mm": -1.3823719946515212e-10,
+        "minimum_hook_clearance_mm": 0.07000000038572061,
+        "joint_limit_and_speed_constraints": true,
+        "feasible": true
+      },
+      {
+        "initial_offset_deg": [
+          15.0,
+          11.0,
+          8.0,
+          2.0
+        ],
+        "iterations": 66,
+        "solver_success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.968439002287818,
+        "clearance_residual_mm": -5.086694954137272e-11,
+        "minimum_hook_clearance_mm": 0.06999999994913306,
+        "joint_limit_and_speed_constraints": true,
+        "feasible": true
+      },
+      {
+        "initial_offset_deg": [
+          -12.0,
+          -10.0,
+          -5.0,
+          -3.0
+        ],
+        "iterations": 62,
+        "solver_success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.2747039444431476,
+        "clearance_residual_mm": -1.3130274645334339e-11,
+        "minimum_hook_clearance_mm": 0.07000000044927636,
+        "joint_limit_and_speed_constraints": true,
+        "feasible": true
+      },
+      {
+        "initial_offset_deg": [
+          9.0,
+          0.0,
+          24.0,
+          10.0
+        ],
+        "iterations": 56,
+        "solver_success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.6743147017523742,
+        "clearance_residual_mm": -1.2447112784919057e-11,
+        "minimum_hook_clearance_mm": 0.0699999999875529,
+        "joint_limit_and_speed_constraints": true,
+        "feasible": true
+      },
+      {
+        "initial_offset_deg": [
+          -7.0,
+          0.0,
+          20.0,
+          0.0
+        ],
+        "iterations": 65,
+        "solver_success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.18489451349478697,
+        "clearance_residual_mm": -6.745767833216121e-11,
+        "minimum_hook_clearance_mm": 0.06999999993254233,
+        "joint_limit_and_speed_constraints": true,
+        "feasible": true
+      },
+      {
+        "initial_offset_deg": [
+          16.0,
+          0.0,
+          -17.0,
+          0.0
+        ],
+        "iterations": 36,
+        "solver_success": false,
+        "message": "Positive directional derivative for linesearch",
+        "objective": 0.7366556957415803,
+        "clearance_residual_mm": -11.222911797788234,
+        "minimum_hook_clearance_mm": -11.152911797788233,
+        "joint_limit_and_speed_constraints": false,
+        "feasible": false
+      },
+      {
+        "initial_offset_deg": [
+          -24.0,
+          0.0,
+          15.0,
+          0.0
+        ],
+        "iterations": 58,
+        "solver_success": true,
+        "message": "Optimization terminated successfully",
+        "objective": 0.27388621927968004,
+        "clearance_residual_mm": -8.484690727783573e-11,
+        "minimum_hook_clearance_mm": 0.07000000003312494,
+        "joint_limit_and_speed_constraints": true,
+        "feasible": true
+      }
+    ]
+  },
+  "kinematic_validation": {
+    "physics_steps": 0,
+    "depth_backend": "MJWarp PenetrationMonitor",
+    "scores": {
+      "core": {
+        "frame_range": [
+          159,
+          172
+        ],
+        "right_ring_left_hook_penetration_mm": {
+          "before": 10.399618148803711,
+          "after": 0.0
+        },
+        "right_ring_left_hook_min_signed_mm": {
+          "before": -10.399616108575021,
+          "after": 0.06999716668918225
+        },
+        "right_hand_peak": {
+          "before": {
+            "mm": 10.399618148803711,
+            "frame": 164,
+            "side": "right",
+            "stand_part": "hook_left",
+            "hand_group": "ring_finger"
+          },
+          "after": {
+            "mm": 6.568707466125488,
+            "frame": 159,
+            "side": "right",
+            "stand_part": "arm",
+            "hand_group": "index_finger"
+          }
+        },
+        "right_nonedited_groups_peak": {
+          "mm": 6.568707466125488,
+          "frame": 159,
+          "side": "right",
+          "stand_part": "arm",
+          "hand_group": "index_finger"
+        },
+        "both_hands_peak": {
+          "before": {
+            "mm": 10.399618148803711,
+            "frame": 164,
+            "side": "right",
+            "stand_part": "hook_left",
+            "hand_group": "ring_finger"
+          },
+          "after": {
+            "mm": 6.568707466125488,
+            "frame": 159,
+            "side": "right",
+            "stand_part": "arm",
+            "hand_group": "index_finger"
+          }
+        },
+        "right_hand_over_point9_frame_ranges": [
+          [
+            159,
+            163
+          ],
+          [
+            166,
+            169
+          ]
+        ]
+      },
+      "with_blends": {
+        "frame_range": [
+          152,
+          179
+        ],
+        "right_ring_left_hook_penetration_mm": {
+          "before": 10.399618148803711,
+          "after": 0.0
+        },
+        "right_ring_left_hook_min_signed_mm": {
+          "before": -10.399616108575021,
+          "after": 0.06999716668918225
+        },
+        "right_hand_peak": {
+          "before": {
+            "mm": 10.399618148803711,
+            "frame": 164,
+            "side": "right",
+            "stand_part": "hook_left",
+            "hand_group": "ring_finger"
+          },
+          "after": {
+            "mm": 6.568707466125488,
+            "frame": 159,
+            "side": "right",
+            "stand_part": "arm",
+            "hand_group": "index_finger"
+          }
+        },
+        "right_nonedited_groups_peak": {
+          "mm": 6.568707466125488,
+          "frame": 159,
+          "side": "right",
+          "stand_part": "arm",
+          "hand_group": "index_finger"
+        },
+        "both_hands_peak": {
+          "before": {
+            "mm": 10.399618148803711,
+            "frame": 164,
+            "side": "right",
+            "stand_part": "hook_left",
+            "hand_group": "ring_finger"
+          },
+          "after": {
+            "mm": 9.327798843383789,
+            "frame": 158,
+            "side": "left",
+            "stand_part": "hook_right",
+            "hand_group": "index_finger"
+          }
+        },
+        "right_hand_over_point9_frame_ranges": [
+          [
+            158,
+            163
+          ],
+          [
+            166,
+            169
+          ],
+          [
+            174,
+            174
+          ],
+          [
+            179,
+            179
+          ]
+        ]
+      }
+    },
+    "speed_deg_s": {
+      "r_ring_finger_mcp_flex": {
+        "original_full_peak_deg_s": 231.67957268453645,
+        "v2_repair_peak_deg_s": 90.84411958619009,
+        "v2_full_peak_deg_s": 231.67957268453645
+      },
+      "r_ring_finger_mcp_abd": {
+        "original_full_peak_deg_s": 96.9275992434003,
+        "v2_repair_peak_deg_s": 73.77468117249539,
+        "v2_full_peak_deg_s": 73.77468117249539
+      },
+      "r_ring_finger_pip": {
+        "original_full_peak_deg_s": 167.64152902662696,
+        "v2_repair_peak_deg_s": 111.18530324318938,
+        "v2_full_peak_deg_s": 167.64152902662696
+      },
+      "r_ring_finger_dip": {
+        "original_full_peak_deg_s": 94.02358156716805,
+        "v2_repair_peak_deg_s": 41.25427451509256,
+        "v2_full_peak_deg_s": 94.02358156716805
+      }
+    },
+    "clearance_nonnegative": true,
+    "speed_at_or_below_parent_peaks": true,
+    "whole_right_hand_target_mm": 0.9,
+    "whole_right_hand_target_met": false
+  }
+}

@@ -1,0 +1,5719 @@
+{
+  "method": "minimum signed convex mesh distance over Wuji digit collision pieces and tray collision pieces from the Newton MJWarp model (MuJoCo geomDistance); frame is active if distance <= threshold",
+  "physical_distance_unit": "mm",
+  "groups": [
+    "index_finger",
+    "thumb"
+  ],
+  "frames_inclusive": [
+    37,
+    360
+  ],
+  "thresholds": {
+    "1": {
+      "threshold_mm": 1.0,
+      "index_finger": {
+        "valid_frames": 14,
+        "frame_ranges": [
+          [
+            159,
+            161
+          ],
+          [
+            164,
+            172
+          ],
+          [
+            236,
+            236
+          ],
+          [
+            238,
+            238
+          ]
+        ],
+        "first_frame": 159,
+        "last_frame": 238,
+        "longest_contiguous_range": [
+          164,
+          172
+        ],
+        "longest_contiguous_frames": 9,
+        "nominal_seconds": 0.4666666666666667
+      },
+      "thumb": {
+        "valid_frames": 134,
+        "frame_ranges": [
+          [
+            113,
+            113
+          ],
+          [
+            117,
+            117
+          ],
+          [
+            139,
+            149
+          ],
+          [
+            168,
+            246
+          ],
+          [
+            248,
+            249
+          ],
+          [
+            251,
+            251
+          ],
+          [
+            269,
+            295
+          ],
+          [
+            297,
+            301
+          ],
+          [
+            303,
+            303
+          ],
+          [
+            305,
+            306
+          ],
+          [
+            310,
+            311
+          ],
+          [
+            314,
+            314
+          ],
+          [
+            320,
+            320
+          ]
+        ],
+        "first_frame": 113,
+        "last_frame": 320,
+        "longest_contiguous_range": [
+          168,
+          246
+        ],
+        "longest_contiguous_frames": 79,
+        "nominal_seconds": 4.466666666666667
+      },
+      "both": {
+        "valid_frames": 7,
+        "frame_ranges": [
+          [
+            168,
+            172
+          ],
+          [
+            236,
+            236
+          ],
+          [
+            238,
+            238
+          ]
+        ],
+        "first_frame": 168,
+        "last_frame": 238,
+        "longest_contiguous_range": [
+          168,
+          172
+        ],
+        "longest_contiguous_frames": 5,
+        "nominal_seconds": 0.23333333333333334
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 0,
+            "frame_ranges": [],
+            "first_frame": null,
+            "last_frame": null,
+            "longest_contiguous_range": null,
+            "longest_contiguous_frames": 0,
+            "nominal_seconds": 0.0
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 0,
+              "frame_ranges": [],
+              "first_frame": null,
+              "last_frame": null,
+              "longest_contiguous_range": null,
+              "longest_contiguous_frames": 0,
+              "nominal_seconds": 0.0
+            },
+            "thumb": {
+              "valid_frames": 11,
+              "frame_ranges": [
+                [
+                  139,
+                  149
+                ]
+              ],
+              "first_frame": 139,
+              "last_frame": 149,
+              "longest_contiguous_range": [
+                139,
+                149
+              ],
+              "longest_contiguous_frames": 11,
+              "nominal_seconds": 0.36666666666666664
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 7,
+            "frame_ranges": [
+              [
+                168,
+                172
+              ],
+              [
+                236,
+                236
+              ],
+              [
+                238,
+                238
+              ]
+            ],
+            "first_frame": 168,
+            "last_frame": 238,
+            "longest_contiguous_range": [
+              168,
+              172
+            ],
+            "longest_contiguous_frames": 5,
+            "nominal_seconds": 0.23333333333333334
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 14,
+              "frame_ranges": [
+                [
+                  159,
+                  161
+                ],
+                [
+                  164,
+                  172
+                ],
+                [
+                  236,
+                  236
+                ],
+                [
+                  238,
+                  238
+                ]
+              ],
+              "first_frame": 159,
+              "last_frame": 238,
+              "longest_contiguous_range": [
+                164,
+                172
+              ],
+              "longest_contiguous_frames": 9,
+              "nominal_seconds": 0.4666666666666667
+            },
+            "thumb": {
+              "valid_frames": 90,
+              "frame_ranges": [
+                [
+                  168,
+                  246
+                ],
+                [
+                  248,
+                  249
+                ],
+                [
+                  251,
+                  251
+                ],
+                [
+                  269,
+                  276
+                ]
+              ],
+              "first_frame": 168,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                168,
+                246
+              ],
+              "longest_contiguous_frames": 79,
+              "nominal_seconds": 3.0
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "threshold_mm": 2.0,
+      "index_finger": {
+        "valid_frames": 31,
+        "frame_ranges": [
+          [
+            119,
+            121
+          ],
+          [
+            124,
+            124
+          ],
+          [
+            130,
+            131
+          ],
+          [
+            157,
+            161
+          ],
+          [
+            163,
+            173
+          ],
+          [
+            236,
+            236
+          ],
+          [
+            238,
+            240
+          ],
+          [
+            283,
+            286
+          ],
+          [
+            351,
+            351
+          ]
+        ],
+        "first_frame": 119,
+        "last_frame": 351,
+        "longest_contiguous_range": [
+          163,
+          173
+        ],
+        "longest_contiguous_frames": 11,
+        "nominal_seconds": 1.0333333333333334
+      },
+      "thumb": {
+        "valid_frames": 211,
+        "frame_ranges": [
+          [
+            104,
+            156
+          ],
+          [
+            167,
+            251
+          ],
+          [
+            253,
+            253
+          ],
+          [
+            265,
+            335
+          ],
+          [
+            347,
+            347
+          ]
+        ],
+        "first_frame": 104,
+        "last_frame": 347,
+        "longest_contiguous_range": [
+          167,
+          251
+        ],
+        "longest_contiguous_frames": 85,
+        "nominal_seconds": 7.033333333333333
+      },
+      "both": {
+        "valid_frames": 21,
+        "frame_ranges": [
+          [
+            119,
+            121
+          ],
+          [
+            124,
+            124
+          ],
+          [
+            130,
+            131
+          ],
+          [
+            167,
+            173
+          ],
+          [
+            236,
+            236
+          ],
+          [
+            238,
+            240
+          ],
+          [
+            283,
+            286
+          ]
+        ],
+        "first_frame": 119,
+        "last_frame": 286,
+        "longest_contiguous_range": [
+          167,
+          173
+        ],
+        "longest_contiguous_frames": 7,
+        "nominal_seconds": 0.7
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 2,
+            "frame_ranges": [
+              [
+                130,
+                131
+              ]
+            ],
+            "first_frame": 130,
+            "last_frame": 131,
+            "longest_contiguous_range": [
+              130,
+              131
+            ],
+            "longest_contiguous_frames": 2,
+            "nominal_seconds": 0.06666666666666667
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 2,
+              "frame_ranges": [
+                [
+                  130,
+                  131
+                ]
+              ],
+              "first_frame": 130,
+              "last_frame": 131,
+              "longest_contiguous_range": [
+                130,
+                131
+              ],
+              "longest_contiguous_frames": 2,
+              "nominal_seconds": 0.06666666666666667
+            },
+            "thumb": {
+              "valid_frames": 26,
+              "frame_ranges": [
+                [
+                  129,
+                  154
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 154,
+              "longest_contiguous_range": [
+                129,
+                154
+              ],
+              "longest_contiguous_frames": 26,
+              "nominal_seconds": 0.8666666666666667
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 11,
+            "frame_ranges": [
+              [
+                167,
+                173
+              ],
+              [
+                236,
+                236
+              ],
+              [
+                238,
+                240
+              ]
+            ],
+            "first_frame": 167,
+            "last_frame": 240,
+            "longest_contiguous_range": [
+              167,
+              173
+            ],
+            "longest_contiguous_frames": 7,
+            "nominal_seconds": 0.36666666666666664
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 20,
+              "frame_ranges": [
+                [
+                  157,
+                  161
+                ],
+                [
+                  163,
+                  173
+                ],
+                [
+                  236,
+                  236
+                ],
+                [
+                  238,
+                  240
+                ]
+              ],
+              "first_frame": 157,
+              "last_frame": 240,
+              "longest_contiguous_range": [
+                163,
+                173
+              ],
+              "longest_contiguous_frames": 11,
+              "nominal_seconds": 0.6666666666666666
+            },
+            "thumb": {
+              "valid_frames": 100,
+              "frame_ranges": [
+                [
+                  155,
+                  156
+                ],
+                [
+                  167,
+                  251
+                ],
+                [
+                  253,
+                  253
+                ],
+                [
+                  265,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                167,
+                251
+              ],
+              "longest_contiguous_frames": 85,
+              "nominal_seconds": 3.3333333333333335
+            }
+          }
+        }
+      }
+    },
+    "5": {
+      "threshold_mm": 5.0,
+      "index_finger": {
+        "valid_frames": 99,
+        "frame_ranges": [
+          [
+            105,
+            142
+          ],
+          [
+            156,
+            175
+          ],
+          [
+            235,
+            246
+          ],
+          [
+            249,
+            250
+          ],
+          [
+            272,
+            290
+          ],
+          [
+            292,
+            295
+          ],
+          [
+            298,
+            299
+          ],
+          [
+            322,
+            322
+          ],
+          [
+            351,
+            351
+          ]
+        ],
+        "first_frame": 105,
+        "last_frame": 351,
+        "longest_contiguous_range": [
+          105,
+          142
+        ],
+        "longest_contiguous_frames": 38,
+        "nominal_seconds": 3.3
+      },
+      "thumb": {
+        "valid_frames": 229,
+        "frame_ranges": [
+          [
+            103,
+            157
+          ],
+          [
+            166,
+            253
+          ],
+          [
+            261,
+            338
+          ],
+          [
+            341,
+            348
+          ]
+        ],
+        "first_frame": 103,
+        "last_frame": 348,
+        "longest_contiguous_range": [
+          166,
+          253
+        ],
+        "longest_contiguous_frames": 88,
+        "nominal_seconds": 7.633333333333334
+      },
+      "both": {
+        "valid_frames": 90,
+        "frame_ranges": [
+          [
+            105,
+            142
+          ],
+          [
+            156,
+            157
+          ],
+          [
+            166,
+            175
+          ],
+          [
+            235,
+            246
+          ],
+          [
+            249,
+            250
+          ],
+          [
+            272,
+            290
+          ],
+          [
+            292,
+            295
+          ],
+          [
+            298,
+            299
+          ],
+          [
+            322,
+            322
+          ]
+        ],
+        "first_frame": 105,
+        "last_frame": 322,
+        "longest_contiguous_range": [
+          105,
+          142
+        ],
+        "longest_contiguous_frames": 38,
+        "nominal_seconds": 3.0
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 14,
+            "frame_ranges": [
+              [
+                129,
+                142
+              ]
+            ],
+            "first_frame": 129,
+            "last_frame": 142,
+            "longest_contiguous_range": [
+              129,
+              142
+            ],
+            "longest_contiguous_frames": 14,
+            "nominal_seconds": 0.4666666666666667
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 14,
+              "frame_ranges": [
+                [
+                  129,
+                  142
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 142,
+              "longest_contiguous_range": [
+                129,
+                142
+              ],
+              "longest_contiguous_frames": 14,
+              "nominal_seconds": 0.4666666666666667
+            },
+            "thumb": {
+              "valid_frames": 26,
+              "frame_ranges": [
+                [
+                  129,
+                  154
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 154,
+              "longest_contiguous_range": [
+                129,
+                154
+              ],
+              "longest_contiguous_frames": 26,
+              "nominal_seconds": 0.8666666666666667
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 31,
+            "frame_ranges": [
+              [
+                156,
+                157
+              ],
+              [
+                166,
+                175
+              ],
+              [
+                235,
+                246
+              ],
+              [
+                249,
+                250
+              ],
+              [
+                272,
+                276
+              ]
+            ],
+            "first_frame": 156,
+            "last_frame": 276,
+            "longest_contiguous_range": [
+              235,
+              246
+            ],
+            "longest_contiguous_frames": 12,
+            "nominal_seconds": 1.0333333333333334
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 39,
+              "frame_ranges": [
+                [
+                  156,
+                  175
+                ],
+                [
+                  235,
+                  246
+                ],
+                [
+                  249,
+                  250
+                ],
+                [
+                  272,
+                  276
+                ]
+              ],
+              "first_frame": 156,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                156,
+                175
+              ],
+              "longest_contiguous_frames": 20,
+              "nominal_seconds": 1.3
+            },
+            "thumb": {
+              "valid_frames": 107,
+              "frame_ranges": [
+                [
+                  155,
+                  157
+                ],
+                [
+                  166,
+                  253
+                ],
+                [
+                  261,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                166,
+                253
+              ],
+              "longest_contiguous_frames": 88,
+              "nominal_seconds": 3.566666666666667
+            }
+          }
+        }
+      }
+    },
+    "8": {
+      "threshold_mm": 8.0,
+      "index_finger": {
+        "valid_frames": 153,
+        "frame_ranges": [
+          [
+            100,
+            100
+          ],
+          [
+            104,
+            144
+          ],
+          [
+            155,
+            181
+          ],
+          [
+            186,
+            189
+          ],
+          [
+            196,
+            196
+          ],
+          [
+            214,
+            223
+          ],
+          [
+            234,
+            246
+          ],
+          [
+            248,
+            251
+          ],
+          [
+            270,
+            302
+          ],
+          [
+            311,
+            311
+          ],
+          [
+            313,
+            313
+          ],
+          [
+            317,
+            326
+          ],
+          [
+            328,
+            329
+          ],
+          [
+            347,
+            351
+          ]
+        ],
+        "first_frame": 100,
+        "last_frame": 351,
+        "longest_contiguous_range": [
+          104,
+          144
+        ],
+        "longest_contiguous_frames": 41,
+        "nominal_seconds": 5.1
+      },
+      "thumb": {
+        "valid_frames": 240,
+        "frame_ranges": [
+          [
+            102,
+            158
+          ],
+          [
+            166,
+            348
+          ]
+        ],
+        "first_frame": 102,
+        "last_frame": 348,
+        "longest_contiguous_range": [
+          166,
+          348
+        ],
+        "longest_contiguous_frames": 183,
+        "nominal_seconds": 8.0
+      },
+      "both": {
+        "valid_frames": 142,
+        "frame_ranges": [
+          [
+            104,
+            144
+          ],
+          [
+            155,
+            158
+          ],
+          [
+            166,
+            181
+          ],
+          [
+            186,
+            189
+          ],
+          [
+            196,
+            196
+          ],
+          [
+            214,
+            223
+          ],
+          [
+            234,
+            246
+          ],
+          [
+            248,
+            251
+          ],
+          [
+            270,
+            302
+          ],
+          [
+            311,
+            311
+          ],
+          [
+            313,
+            313
+          ],
+          [
+            317,
+            326
+          ],
+          [
+            328,
+            329
+          ],
+          [
+            347,
+            348
+          ]
+        ],
+        "first_frame": 104,
+        "last_frame": 348,
+        "longest_contiguous_range": [
+          104,
+          144
+        ],
+        "longest_contiguous_frames": 41,
+        "nominal_seconds": 4.733333333333333
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 16,
+            "frame_ranges": [
+              [
+                129,
+                144
+              ]
+            ],
+            "first_frame": 129,
+            "last_frame": 144,
+            "longest_contiguous_range": [
+              129,
+              144
+            ],
+            "longest_contiguous_frames": 16,
+            "nominal_seconds": 0.5333333333333333
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 16,
+              "frame_ranges": [
+                [
+                  129,
+                  144
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 144,
+              "longest_contiguous_range": [
+                129,
+                144
+              ],
+              "longest_contiguous_frames": 16,
+              "nominal_seconds": 0.5333333333333333
+            },
+            "thumb": {
+              "valid_frames": 26,
+              "frame_ranges": [
+                [
+                  129,
+                  154
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 154,
+              "longest_contiguous_range": [
+                129,
+                154
+              ],
+              "longest_contiguous_frames": 26,
+              "nominal_seconds": 0.8666666666666667
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 59,
+            "frame_ranges": [
+              [
+                155,
+                158
+              ],
+              [
+                166,
+                181
+              ],
+              [
+                186,
+                189
+              ],
+              [
+                196,
+                196
+              ],
+              [
+                214,
+                223
+              ],
+              [
+                234,
+                246
+              ],
+              [
+                248,
+                251
+              ],
+              [
+                270,
+                276
+              ]
+            ],
+            "first_frame": 155,
+            "last_frame": 276,
+            "longest_contiguous_range": [
+              166,
+              181
+            ],
+            "longest_contiguous_frames": 16,
+            "nominal_seconds": 1.9666666666666666
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 66,
+              "frame_ranges": [
+                [
+                  155,
+                  181
+                ],
+                [
+                  186,
+                  189
+                ],
+                [
+                  196,
+                  196
+                ],
+                [
+                  214,
+                  223
+                ],
+                [
+                  234,
+                  246
+                ],
+                [
+                  248,
+                  251
+                ],
+                [
+                  270,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                155,
+                181
+              ],
+              "longest_contiguous_frames": 27,
+              "nominal_seconds": 2.2
+            },
+            "thumb": {
+              "valid_frames": 115,
+              "frame_ranges": [
+                [
+                  155,
+                  158
+                ],
+                [
+                  166,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                166,
+                276
+              ],
+              "longest_contiguous_frames": 111,
+              "nominal_seconds": 3.8333333333333335
+            }
+          }
+        }
+      }
+    }
+  },
+  "tip_sensor_only_sensitivity": {
+    "1": {
+      "threshold_mm": 1.0,
+      "index_finger": {
+        "valid_frames": 1,
+        "frame_ranges": [
+          [
+            159,
+            159
+          ]
+        ],
+        "first_frame": 159,
+        "last_frame": 159,
+        "longest_contiguous_range": [
+          159,
+          159
+        ],
+        "longest_contiguous_frames": 1,
+        "nominal_seconds": 0.03333333333333333
+      },
+      "thumb": {
+        "valid_frames": 125,
+        "frame_ranges": [
+          [
+            113,
+            113
+          ],
+          [
+            117,
+            117
+          ],
+          [
+            139,
+            149
+          ],
+          [
+            168,
+            246
+          ],
+          [
+            249,
+            249
+          ],
+          [
+            269,
+            295
+          ],
+          [
+            297,
+            301
+          ]
+        ],
+        "first_frame": 113,
+        "last_frame": 301,
+        "longest_contiguous_range": [
+          168,
+          246
+        ],
+        "longest_contiguous_frames": 79,
+        "nominal_seconds": 4.166666666666667
+      },
+      "both": {
+        "valid_frames": 0,
+        "frame_ranges": [],
+        "first_frame": null,
+        "last_frame": null,
+        "longest_contiguous_range": null,
+        "longest_contiguous_frames": 0,
+        "nominal_seconds": 0.0
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 0,
+            "frame_ranges": [],
+            "first_frame": null,
+            "last_frame": null,
+            "longest_contiguous_range": null,
+            "longest_contiguous_frames": 0,
+            "nominal_seconds": 0.0
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 0,
+              "frame_ranges": [],
+              "first_frame": null,
+              "last_frame": null,
+              "longest_contiguous_range": null,
+              "longest_contiguous_frames": 0,
+              "nominal_seconds": 0.0
+            },
+            "thumb": {
+              "valid_frames": 11,
+              "frame_ranges": [
+                [
+                  139,
+                  149
+                ]
+              ],
+              "first_frame": 139,
+              "last_frame": 149,
+              "longest_contiguous_range": [
+                139,
+                149
+              ],
+              "longest_contiguous_frames": 11,
+              "nominal_seconds": 0.36666666666666664
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 0,
+            "frame_ranges": [],
+            "first_frame": null,
+            "last_frame": null,
+            "longest_contiguous_range": null,
+            "longest_contiguous_frames": 0,
+            "nominal_seconds": 0.0
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 1,
+              "frame_ranges": [
+                [
+                  159,
+                  159
+                ]
+              ],
+              "first_frame": 159,
+              "last_frame": 159,
+              "longest_contiguous_range": [
+                159,
+                159
+              ],
+              "longest_contiguous_frames": 1,
+              "nominal_seconds": 0.03333333333333333
+            },
+            "thumb": {
+              "valid_frames": 88,
+              "frame_ranges": [
+                [
+                  168,
+                  246
+                ],
+                [
+                  249,
+                  249
+                ],
+                [
+                  269,
+                  276
+                ]
+              ],
+              "first_frame": 168,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                168,
+                246
+              ],
+              "longest_contiguous_frames": 79,
+              "nominal_seconds": 2.933333333333333
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "threshold_mm": 2.0,
+      "index_finger": {
+        "valid_frames": 10,
+        "frame_ranges": [
+          [
+            120,
+            121
+          ],
+          [
+            124,
+            124
+          ],
+          [
+            130,
+            130
+          ],
+          [
+            157,
+            161
+          ],
+          [
+            164,
+            164
+          ]
+        ],
+        "first_frame": 120,
+        "last_frame": 164,
+        "longest_contiguous_range": [
+          157,
+          161
+        ],
+        "longest_contiguous_frames": 5,
+        "nominal_seconds": 0.3333333333333333
+      },
+      "thumb": {
+        "valid_frames": 200,
+        "frame_ranges": [
+          [
+            104,
+            156
+          ],
+          [
+            167,
+            251
+          ],
+          [
+            265,
+            303
+          ],
+          [
+            305,
+            306
+          ],
+          [
+            308,
+            311
+          ],
+          [
+            313,
+            314
+          ],
+          [
+            317,
+            325
+          ],
+          [
+            328,
+            330
+          ],
+          [
+            332,
+            333
+          ],
+          [
+            347,
+            347
+          ]
+        ],
+        "first_frame": 104,
+        "last_frame": 347,
+        "longest_contiguous_range": [
+          167,
+          251
+        ],
+        "longest_contiguous_frames": 85,
+        "nominal_seconds": 6.666666666666667
+      },
+      "both": {
+        "valid_frames": 4,
+        "frame_ranges": [
+          [
+            120,
+            121
+          ],
+          [
+            124,
+            124
+          ],
+          [
+            130,
+            130
+          ]
+        ],
+        "first_frame": 120,
+        "last_frame": 130,
+        "longest_contiguous_range": [
+          120,
+          121
+        ],
+        "longest_contiguous_frames": 2,
+        "nominal_seconds": 0.13333333333333333
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 1,
+            "frame_ranges": [
+              [
+                130,
+                130
+              ]
+            ],
+            "first_frame": 130,
+            "last_frame": 130,
+            "longest_contiguous_range": [
+              130,
+              130
+            ],
+            "longest_contiguous_frames": 1,
+            "nominal_seconds": 0.03333333333333333
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 1,
+              "frame_ranges": [
+                [
+                  130,
+                  130
+                ]
+              ],
+              "first_frame": 130,
+              "last_frame": 130,
+              "longest_contiguous_range": [
+                130,
+                130
+              ],
+              "longest_contiguous_frames": 1,
+              "nominal_seconds": 0.03333333333333333
+            },
+            "thumb": {
+              "valid_frames": 26,
+              "frame_ranges": [
+                [
+                  129,
+                  154
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 154,
+              "longest_contiguous_range": [
+                129,
+                154
+              ],
+              "longest_contiguous_frames": 26,
+              "nominal_seconds": 0.8666666666666667
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 0,
+            "frame_ranges": [],
+            "first_frame": null,
+            "last_frame": null,
+            "longest_contiguous_range": null,
+            "longest_contiguous_frames": 0,
+            "nominal_seconds": 0.0
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 6,
+              "frame_ranges": [
+                [
+                  157,
+                  161
+                ],
+                [
+                  164,
+                  164
+                ]
+              ],
+              "first_frame": 157,
+              "last_frame": 164,
+              "longest_contiguous_range": [
+                157,
+                161
+              ],
+              "longest_contiguous_frames": 5,
+              "nominal_seconds": 0.2
+            },
+            "thumb": {
+              "valid_frames": 99,
+              "frame_ranges": [
+                [
+                  155,
+                  156
+                ],
+                [
+                  167,
+                  251
+                ],
+                [
+                  265,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                167,
+                251
+              ],
+              "longest_contiguous_frames": 85,
+              "nominal_seconds": 3.3
+            }
+          }
+        }
+      }
+    },
+    "5": {
+      "threshold_mm": 5.0,
+      "index_finger": {
+        "valid_frames": 63,
+        "frame_ranges": [
+          [
+            105,
+            142
+          ],
+          [
+            156,
+            164
+          ],
+          [
+            236,
+            246
+          ],
+          [
+            249,
+            250
+          ],
+          [
+            285,
+            286
+          ],
+          [
+            351,
+            351
+          ]
+        ],
+        "first_frame": 105,
+        "last_frame": 351,
+        "longest_contiguous_range": [
+          105,
+          142
+        ],
+        "longest_contiguous_frames": 38,
+        "nominal_seconds": 2.1
+      },
+      "thumb": {
+        "valid_frames": 217,
+        "frame_ranges": [
+          [
+            103,
+            157
+          ],
+          [
+            166,
+            253
+          ],
+          [
+            265,
+            335
+          ],
+          [
+            346,
+            348
+          ]
+        ],
+        "first_frame": 103,
+        "last_frame": 348,
+        "longest_contiguous_range": [
+          166,
+          253
+        ],
+        "longest_contiguous_frames": 88,
+        "nominal_seconds": 7.233333333333333
+      },
+      "both": {
+        "valid_frames": 55,
+        "frame_ranges": [
+          [
+            105,
+            142
+          ],
+          [
+            156,
+            157
+          ],
+          [
+            236,
+            246
+          ],
+          [
+            249,
+            250
+          ],
+          [
+            285,
+            286
+          ]
+        ],
+        "first_frame": 105,
+        "last_frame": 286,
+        "longest_contiguous_range": [
+          105,
+          142
+        ],
+        "longest_contiguous_frames": 38,
+        "nominal_seconds": 1.8333333333333333
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 14,
+            "frame_ranges": [
+              [
+                129,
+                142
+              ]
+            ],
+            "first_frame": 129,
+            "last_frame": 142,
+            "longest_contiguous_range": [
+              129,
+              142
+            ],
+            "longest_contiguous_frames": 14,
+            "nominal_seconds": 0.4666666666666667
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 14,
+              "frame_ranges": [
+                [
+                  129,
+                  142
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 142,
+              "longest_contiguous_range": [
+                129,
+                142
+              ],
+              "longest_contiguous_frames": 14,
+              "nominal_seconds": 0.4666666666666667
+            },
+            "thumb": {
+              "valid_frames": 26,
+              "frame_ranges": [
+                [
+                  129,
+                  154
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 154,
+              "longest_contiguous_range": [
+                129,
+                154
+              ],
+              "longest_contiguous_frames": 26,
+              "nominal_seconds": 0.8666666666666667
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 15,
+            "frame_ranges": [
+              [
+                156,
+                157
+              ],
+              [
+                236,
+                246
+              ],
+              [
+                249,
+                250
+              ]
+            ],
+            "first_frame": 156,
+            "last_frame": 250,
+            "longest_contiguous_range": [
+              236,
+              246
+            ],
+            "longest_contiguous_frames": 11,
+            "nominal_seconds": 0.5
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 22,
+              "frame_ranges": [
+                [
+                  156,
+                  164
+                ],
+                [
+                  236,
+                  246
+                ],
+                [
+                  249,
+                  250
+                ]
+              ],
+              "first_frame": 156,
+              "last_frame": 250,
+              "longest_contiguous_range": [
+                236,
+                246
+              ],
+              "longest_contiguous_frames": 11,
+              "nominal_seconds": 0.7333333333333333
+            },
+            "thumb": {
+              "valid_frames": 103,
+              "frame_ranges": [
+                [
+                  155,
+                  157
+                ],
+                [
+                  166,
+                  253
+                ],
+                [
+                  265,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                166,
+                253
+              ],
+              "longest_contiguous_frames": 88,
+              "nominal_seconds": 3.433333333333333
+            }
+          }
+        }
+      }
+    },
+    "8": {
+      "threshold_mm": 8.0,
+      "index_finger": {
+        "valid_frames": 98,
+        "frame_ranges": [
+          [
+            100,
+            100
+          ],
+          [
+            104,
+            144
+          ],
+          [
+            155,
+            165
+          ],
+          [
+            234,
+            246
+          ],
+          [
+            248,
+            251
+          ],
+          [
+            271,
+            276
+          ],
+          [
+            280,
+            290
+          ],
+          [
+            292,
+            295
+          ],
+          [
+            298,
+            299
+          ],
+          [
+            322,
+            322
+          ],
+          [
+            348,
+            351
+          ]
+        ],
+        "first_frame": 100,
+        "last_frame": 351,
+        "longest_contiguous_range": [
+          104,
+          144
+        ],
+        "longest_contiguous_frames": 41,
+        "nominal_seconds": 3.2666666666666666
+      },
+      "thumb": {
+        "valid_frames": 238,
+        "frame_ranges": [
+          [
+            102,
+            158
+          ],
+          [
+            166,
+            254
+          ],
+          [
+            257,
+            348
+          ]
+        ],
+        "first_frame": 102,
+        "last_frame": 348,
+        "longest_contiguous_range": [
+          257,
+          348
+        ],
+        "longest_contiguous_frames": 92,
+        "nominal_seconds": 7.933333333333334
+      },
+      "both": {
+        "valid_frames": 87,
+        "frame_ranges": [
+          [
+            104,
+            144
+          ],
+          [
+            155,
+            158
+          ],
+          [
+            234,
+            246
+          ],
+          [
+            248,
+            251
+          ],
+          [
+            271,
+            276
+          ],
+          [
+            280,
+            290
+          ],
+          [
+            292,
+            295
+          ],
+          [
+            298,
+            299
+          ],
+          [
+            322,
+            322
+          ],
+          [
+            348,
+            348
+          ]
+        ],
+        "first_frame": 104,
+        "last_frame": 348,
+        "longest_contiguous_range": [
+          104,
+          144
+        ],
+        "longest_contiguous_frames": 41,
+        "nominal_seconds": 2.9
+      },
+      "phases": {
+        "grasp": {
+          "frames_inclusive": [
+            129,
+            154
+          ],
+          "phase_frames": 26,
+          "both": {
+            "valid_frames": 16,
+            "frame_ranges": [
+              [
+                129,
+                144
+              ]
+            ],
+            "first_frame": 129,
+            "last_frame": 144,
+            "longest_contiguous_range": [
+              129,
+              144
+            ],
+            "longest_contiguous_frames": 16,
+            "nominal_seconds": 0.5333333333333333
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 16,
+              "frame_ranges": [
+                [
+                  129,
+                  144
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 144,
+              "longest_contiguous_range": [
+                129,
+                144
+              ],
+              "longest_contiguous_frames": 16,
+              "nominal_seconds": 0.5333333333333333
+            },
+            "thumb": {
+              "valid_frames": 26,
+              "frame_ranges": [
+                [
+                  129,
+                  154
+                ]
+              ],
+              "first_frame": 129,
+              "last_frame": 154,
+              "longest_contiguous_range": [
+                129,
+                154
+              ],
+              "longest_contiguous_frames": 26,
+              "nominal_seconds": 0.8666666666666667
+            }
+          }
+        },
+        "opening": {
+          "frames_inclusive": [
+            155,
+            276
+          ],
+          "phase_frames": 122,
+          "both": {
+            "valid_frames": 27,
+            "frame_ranges": [
+              [
+                155,
+                158
+              ],
+              [
+                234,
+                246
+              ],
+              [
+                248,
+                251
+              ],
+              [
+                271,
+                276
+              ]
+            ],
+            "first_frame": 155,
+            "last_frame": 276,
+            "longest_contiguous_range": [
+              234,
+              246
+            ],
+            "longest_contiguous_frames": 13,
+            "nominal_seconds": 0.9
+          },
+          "per_digit": {
+            "index_finger": {
+              "valid_frames": 34,
+              "frame_ranges": [
+                [
+                  155,
+                  165
+                ],
+                [
+                  234,
+                  246
+                ],
+                [
+                  248,
+                  251
+                ],
+                [
+                  271,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                234,
+                246
+              ],
+              "longest_contiguous_frames": 13,
+              "nominal_seconds": 1.1333333333333333
+            },
+            "thumb": {
+              "valid_frames": 113,
+              "frame_ranges": [
+                [
+                  155,
+                  158
+                ],
+                [
+                  166,
+                  254
+                ],
+                [
+                  257,
+                  276
+                ]
+              ],
+              "first_frame": 155,
+              "last_frame": 276,
+              "longest_contiguous_range": [
+                166,
+                254
+              ],
+              "longest_contiguous_frames": 89,
+              "nominal_seconds": 3.7666666666666666
+            }
+          }
+        }
+      }
+    }
+  },
+  "smallest_threshold_covering_grasp_and_opening_mm": null,
+  "distance_required_for_complete_phase_by_geometry": {
+    "grasp": {
+      "distance_mm": 15.218698616041761,
+      "frame": 151,
+      "digit": "index_finger"
+    },
+    "opening": {
+      "distance_mm": 21.354558905439468,
+      "frame": 228,
+      "digit": "index_finger"
+    }
+  },
+  "per_frame": [
+    {
+      "frame": 37,
+      "digit_distance_mm": [
+        96.28408743585622,
+        131.0564599915018
+      ],
+      "tip_sensor_distance_mm": [
+        97.52955405060453,
+        131.0564599915018
+      ]
+    },
+    {
+      "frame": 38,
+      "digit_distance_mm": [
+        97.37265546124135,
+        129.03249302183724
+      ],
+      "tip_sensor_distance_mm": [
+        97.879023429744,
+        129.22776245359762
+      ]
+    },
+    {
+      "frame": 39,
+      "digit_distance_mm": [
+        104.28162818180924,
+        144.32330426409885
+      ],
+      "tip_sensor_distance_mm": [
+        104.28162818180924,
+        144.32330426409885
+      ]
+    },
+    {
+      "frame": 40,
+      "digit_distance_mm": [
+        88.45813301008243,
+        122.35205073436549
+      ],
+      "tip_sensor_distance_mm": [
+        88.45813301008243,
+        122.35205073436549
+      ]
+    },
+    {
+      "frame": 41,
+      "digit_distance_mm": [
+        81.11073255279635,
+        107.37892352699744
+      ],
+      "tip_sensor_distance_mm": [
+        81.11073255279635,
+        107.37892352699744
+      ]
+    },
+    {
+      "frame": 42,
+      "digit_distance_mm": [
+        80.30559867413157,
+        104.68761537696128
+      ],
+      "tip_sensor_distance_mm": [
+        80.30559867413157,
+        104.68761537696128
+      ]
+    },
+    {
+      "frame": 43,
+      "digit_distance_mm": [
+        63.4109602768261,
+        89.34882201683584
+      ],
+      "tip_sensor_distance_mm": [
+        63.4109602768261,
+        89.37443371616807
+      ]
+    },
+    {
+      "frame": 44,
+      "digit_distance_mm": [
+        53.24702310253291,
+        81.53288036111695
+      ],
+      "tip_sensor_distance_mm": [
+        53.24702310253291,
+        81.53288036111695
+      ]
+    },
+    {
+      "frame": 45,
+      "digit_distance_mm": [
+        51.98491114211019,
+        74.84200499334098
+      ],
+      "tip_sensor_distance_mm": [
+        51.98491114211019,
+        74.89859281873181
+      ]
+    },
+    {
+      "frame": 46,
+      "digit_distance_mm": [
+        61.233584622951646,
+        69.1247915554385
+      ],
+      "tip_sensor_distance_mm": [
+        61.233584622951646,
+        69.17385188057516
+      ]
+    },
+    {
+      "frame": 47,
+      "digit_distance_mm": [
+        52.928033385149405,
+        59.224955699193664
+      ],
+      "tip_sensor_distance_mm": [
+        52.928033385149405,
+        59.38939854888586
+      ]
+    },
+    {
+      "frame": 48,
+      "digit_distance_mm": [
+        48.619822730981696,
+        55.501891700989574
+      ],
+      "tip_sensor_distance_mm": [
+        48.619822730981696,
+        55.501891700989574
+      ]
+    },
+    {
+      "frame": 49,
+      "digit_distance_mm": [
+        43.30634758311434,
+        46.579733558853825
+      ],
+      "tip_sensor_distance_mm": [
+        43.30634758311434,
+        46.79445505793447
+      ]
+    },
+    {
+      "frame": 50,
+      "digit_distance_mm": [
+        37.034932940800985,
+        40.74252327413553
+      ],
+      "tip_sensor_distance_mm": [
+        37.034932940800985,
+        41.03990908650065
+      ]
+    },
+    {
+      "frame": 51,
+      "digit_distance_mm": [
+        34.11797642747273,
+        36.954472409608115
+      ],
+      "tip_sensor_distance_mm": [
+        34.11797642747273,
+        37.348548870679615
+      ]
+    },
+    {
+      "frame": 52,
+      "digit_distance_mm": [
+        33.989754400493176,
+        34.920097362468624
+      ],
+      "tip_sensor_distance_mm": [
+        33.989754400493176,
+        35.467413879901684
+      ]
+    },
+    {
+      "frame": 53,
+      "digit_distance_mm": [
+        31.377660711924182,
+        33.04296160612037
+      ],
+      "tip_sensor_distance_mm": [
+        31.377660711924182,
+        33.71319762437358
+      ]
+    },
+    {
+      "frame": 54,
+      "digit_distance_mm": [
+        29.830514789922436,
+        32.00215435063333
+      ],
+      "tip_sensor_distance_mm": [
+        29.830514789922436,
+        32.6860767095185
+      ]
+    },
+    {
+      "frame": 55,
+      "digit_distance_mm": [
+        26.88206135212645,
+        29.126972126713152
+      ],
+      "tip_sensor_distance_mm": [
+        26.88206135212645,
+        29.92278146431495
+      ]
+    },
+    {
+      "frame": 56,
+      "digit_distance_mm": [
+        27.706948315256266,
+        29.17300193861402
+      ],
+      "tip_sensor_distance_mm": [
+        27.706948315256266,
+        29.83473785843815
+      ]
+    },
+    {
+      "frame": 57,
+      "digit_distance_mm": [
+        25.956970127475323,
+        26.243118771438343
+      ],
+      "tip_sensor_distance_mm": [
+        25.956970127475323,
+        26.892624099209836
+      ]
+    },
+    {
+      "frame": 58,
+      "digit_distance_mm": [
+        28.041946701235137,
+        27.54602990753612
+      ],
+      "tip_sensor_distance_mm": [
+        28.041946701235137,
+        28.105538392045506
+      ]
+    },
+    {
+      "frame": 59,
+      "digit_distance_mm": [
+        27.430540617369385,
+        24.7343061606258
+      ],
+      "tip_sensor_distance_mm": [
+        27.430540617369385,
+        25.331688409485835
+      ]
+    },
+    {
+      "frame": 60,
+      "digit_distance_mm": [
+        25.56834086593328,
+        22.41561758773459
+      ],
+      "tip_sensor_distance_mm": [
+        25.56834086593328,
+        22.944281711485576
+      ]
+    },
+    {
+      "frame": 61,
+      "digit_distance_mm": [
+        22.84216806636239,
+        20.683102297910537
+      ],
+      "tip_sensor_distance_mm": [
+        22.84216806636239,
+        21.135671349610046
+      ]
+    },
+    {
+      "frame": 62,
+      "digit_distance_mm": [
+        20.582504642848352,
+        19.092780135802894
+      ],
+      "tip_sensor_distance_mm": [
+        20.582504642848352,
+        19.409219185402822
+      ]
+    },
+    {
+      "frame": 63,
+      "digit_distance_mm": [
+        18.670319913629587,
+        19.236764115198877
+      ],
+      "tip_sensor_distance_mm": [
+        18.670319913629587,
+        19.236764115198877
+      ]
+    },
+    {
+      "frame": 64,
+      "digit_distance_mm": [
+        17.916314944967883,
+        18.729189716363745
+      ],
+      "tip_sensor_distance_mm": [
+        17.916314944967883,
+        18.729189716363745
+      ]
+    },
+    {
+      "frame": 65,
+      "digit_distance_mm": [
+        16.868652821400968,
+        18.178048465590383
+      ],
+      "tip_sensor_distance_mm": [
+        16.868652821400968,
+        18.178048465590383
+      ]
+    },
+    {
+      "frame": 66,
+      "digit_distance_mm": [
+        16.122679067948738,
+        17.916300037203168
+      ],
+      "tip_sensor_distance_mm": [
+        16.122679067948738,
+        17.916300037203168
+      ]
+    },
+    {
+      "frame": 67,
+      "digit_distance_mm": [
+        16.442672254167935,
+        18.568397641395677
+      ],
+      "tip_sensor_distance_mm": [
+        16.442672254167935,
+        18.568397641395677
+      ]
+    },
+    {
+      "frame": 68,
+      "digit_distance_mm": [
+        15.476639322179468,
+        17.85231185015111
+      ],
+      "tip_sensor_distance_mm": [
+        15.476639322179468,
+        17.85231185015111
+      ]
+    },
+    {
+      "frame": 69,
+      "digit_distance_mm": [
+        15.11408019450998,
+        18.436027004217596
+      ],
+      "tip_sensor_distance_mm": [
+        15.11408019450998,
+        18.436027004217596
+      ]
+    },
+    {
+      "frame": 70,
+      "digit_distance_mm": [
+        15.437301136054465,
+        18.463040695917567
+      ],
+      "tip_sensor_distance_mm": [
+        15.437301136054465,
+        18.463040695917567
+      ]
+    },
+    {
+      "frame": 71,
+      "digit_distance_mm": [
+        14.977200201127204,
+        18.05650035197915
+      ],
+      "tip_sensor_distance_mm": [
+        14.977200201127204,
+        18.05650035197915
+      ]
+    },
+    {
+      "frame": 72,
+      "digit_distance_mm": [
+        15.060117379390979,
+        18.605273255622706
+      ],
+      "tip_sensor_distance_mm": [
+        15.060117379390979,
+        18.605273255622706
+      ]
+    },
+    {
+      "frame": 73,
+      "digit_distance_mm": [
+        14.699573339448104,
+        17.98438152116829
+      ],
+      "tip_sensor_distance_mm": [
+        14.699573339448104,
+        17.98438152116829
+      ]
+    },
+    {
+      "frame": 74,
+      "digit_distance_mm": [
+        14.638680448466811,
+        18.327176404610903
+      ],
+      "tip_sensor_distance_mm": [
+        14.638680448466811,
+        18.327176404610903
+      ]
+    },
+    {
+      "frame": 75,
+      "digit_distance_mm": [
+        14.653482603303441,
+        18.120261419101418
+      ],
+      "tip_sensor_distance_mm": [
+        14.653482603303441,
+        18.120261419101418
+      ]
+    },
+    {
+      "frame": 76,
+      "digit_distance_mm": [
+        14.686814118799047,
+        19.181425443642894
+      ],
+      "tip_sensor_distance_mm": [
+        14.686814118799047,
+        19.181425443642894
+      ]
+    },
+    {
+      "frame": 77,
+      "digit_distance_mm": [
+        14.24607534790362,
+        18.81836643417232
+      ],
+      "tip_sensor_distance_mm": [
+        14.24607534790362,
+        18.81836643417232
+      ]
+    },
+    {
+      "frame": 78,
+      "digit_distance_mm": [
+        13.888450846354182,
+        18.97146453643626
+      ],
+      "tip_sensor_distance_mm": [
+        13.888450846354182,
+        18.97146453643626
+      ]
+    },
+    {
+      "frame": 79,
+      "digit_distance_mm": [
+        13.26883660235473,
+        19.017648671229693
+      ],
+      "tip_sensor_distance_mm": [
+        13.26883660235473,
+        19.017648671229693
+      ]
+    },
+    {
+      "frame": 80,
+      "digit_distance_mm": [
+        12.821352394021403,
+        18.543656483186385
+      ],
+      "tip_sensor_distance_mm": [
+        12.821352394021403,
+        18.543656483186385
+      ]
+    },
+    {
+      "frame": 81,
+      "digit_distance_mm": [
+        13.036282975995425,
+        19.510282586504797
+      ],
+      "tip_sensor_distance_mm": [
+        13.036282975995425,
+        19.510282586504797
+      ]
+    },
+    {
+      "frame": 82,
+      "digit_distance_mm": [
+        13.2175537763115,
+        19.946904183876637
+      ],
+      "tip_sensor_distance_mm": [
+        13.2175537763115,
+        19.946904183876637
+      ]
+    },
+    {
+      "frame": 83,
+      "digit_distance_mm": [
+        13.161239760128291,
+        19.859610137331313
+      ],
+      "tip_sensor_distance_mm": [
+        13.161239760128291,
+        19.859610137331313
+      ]
+    },
+    {
+      "frame": 84,
+      "digit_distance_mm": [
+        12.732708109628513,
+        19.625265955419675
+      ],
+      "tip_sensor_distance_mm": [
+        12.732708109628513,
+        19.625265955419675
+      ]
+    },
+    {
+      "frame": 85,
+      "digit_distance_mm": [
+        12.410486828856252,
+        20.225444512626176
+      ],
+      "tip_sensor_distance_mm": [
+        12.410486828856252,
+        20.225444512626176
+      ]
+    },
+    {
+      "frame": 86,
+      "digit_distance_mm": [
+        12.584203620762848,
+        20.380596970774405
+      ],
+      "tip_sensor_distance_mm": [
+        12.584203620762848,
+        20.380596970774405
+      ]
+    },
+    {
+      "frame": 87,
+      "digit_distance_mm": [
+        12.591468401001668,
+        21.163815304324594
+      ],
+      "tip_sensor_distance_mm": [
+        12.591468401001668,
+        21.163815304324594
+      ]
+    },
+    {
+      "frame": 88,
+      "digit_distance_mm": [
+        12.810642638467767,
+        20.85467944696547
+      ],
+      "tip_sensor_distance_mm": [
+        12.810642638467767,
+        20.85467944696547
+      ]
+    },
+    {
+      "frame": 89,
+      "digit_distance_mm": [
+        12.812712428883508,
+        20.095381512077022
+      ],
+      "tip_sensor_distance_mm": [
+        12.812712428883508,
+        20.095381512077022
+      ]
+    },
+    {
+      "frame": 90,
+      "digit_distance_mm": [
+        12.890142658138956,
+        20.0036394333395
+      ],
+      "tip_sensor_distance_mm": [
+        12.890142658138956,
+        20.0036394333395
+      ]
+    },
+    {
+      "frame": 91,
+      "digit_distance_mm": [
+        13.445549100714956,
+        19.510166518385862
+      ],
+      "tip_sensor_distance_mm": [
+        13.445549100714956,
+        19.574331315723516
+      ]
+    },
+    {
+      "frame": 92,
+      "digit_distance_mm": [
+        12.567345545747349,
+        18.733163827015108
+      ],
+      "tip_sensor_distance_mm": [
+        12.567345545747349,
+        18.733163827015108
+      ]
+    },
+    {
+      "frame": 93,
+      "digit_distance_mm": [
+        12.094239196494328,
+        18.08213466624701
+      ],
+      "tip_sensor_distance_mm": [
+        12.094239196494328,
+        18.08213466624701
+      ]
+    },
+    {
+      "frame": 94,
+      "digit_distance_mm": [
+        11.35360660498856,
+        17.24599727802991
+      ],
+      "tip_sensor_distance_mm": [
+        11.35360660498856,
+        17.24599727802991
+      ]
+    },
+    {
+      "frame": 95,
+      "digit_distance_mm": [
+        11.501972296075229,
+        15.369849690388103
+      ],
+      "tip_sensor_distance_mm": [
+        11.501972296075229,
+        15.369849690388103
+      ]
+    },
+    {
+      "frame": 96,
+      "digit_distance_mm": [
+        13.349956811693971,
+        17.40150404650281
+      ],
+      "tip_sensor_distance_mm": [
+        13.349956811693971,
+        17.40150404650281
+      ]
+    },
+    {
+      "frame": 97,
+      "digit_distance_mm": [
+        13.816203153924468,
+        17.021354617082128
+      ],
+      "tip_sensor_distance_mm": [
+        13.816203153924468,
+        17.021354617082128
+      ]
+    },
+    {
+      "frame": 98,
+      "digit_distance_mm": [
+        10.622653277628428,
+        14.384775645002767
+      ],
+      "tip_sensor_distance_mm": [
+        10.622653277628428,
+        14.384775645002767
+      ]
+    },
+    {
+      "frame": 99,
+      "digit_distance_mm": [
+        8.67397944444984,
+        13.735091562118559
+      ],
+      "tip_sensor_distance_mm": [
+        8.67397944444984,
+        13.735091562118559
+      ]
+    },
+    {
+      "frame": 100,
+      "digit_distance_mm": [
+        7.638824653004209,
+        9.151059004906651
+      ],
+      "tip_sensor_distance_mm": [
+        7.638824653004209,
+        9.151059004906651
+      ]
+    },
+    {
+      "frame": 101,
+      "digit_distance_mm": [
+        8.56983496749064,
+        9.726148328588769
+      ],
+      "tip_sensor_distance_mm": [
+        8.56983496749064,
+        9.726148328588769
+      ]
+    },
+    {
+      "frame": 102,
+      "digit_distance_mm": [
+        8.813258242528786,
+        5.837078975669693
+      ],
+      "tip_sensor_distance_mm": [
+        8.813258242528786,
+        5.837078975669693
+      ]
+    },
+    {
+      "frame": 103,
+      "digit_distance_mm": [
+        8.442279959223024,
+        4.50234637605025
+      ],
+      "tip_sensor_distance_mm": [
+        8.442279959223024,
+        4.50234637605025
+      ]
+    },
+    {
+      "frame": 104,
+      "digit_distance_mm": [
+        5.835051958625095,
+        1.9773020179448286
+      ],
+      "tip_sensor_distance_mm": [
+        5.835051958625095,
+        1.9773020179448286
+      ]
+    },
+    {
+      "frame": 105,
+      "digit_distance_mm": [
+        4.836888538714588,
+        1.1541891668585027
+      ],
+      "tip_sensor_distance_mm": [
+        4.836888538714588,
+        1.1541891668585027
+      ]
+    },
+    {
+      "frame": 106,
+      "digit_distance_mm": [
+        4.758767468129568,
+        1.146878224651999
+      ],
+      "tip_sensor_distance_mm": [
+        4.758767468129568,
+        1.146878224651999
+      ]
+    },
+    {
+      "frame": 107,
+      "digit_distance_mm": [
+        3.790358882423982,
+        1.0770427200686163
+      ],
+      "tip_sensor_distance_mm": [
+        3.790358882423982,
+        1.0770427200686163
+      ]
+    },
+    {
+      "frame": 108,
+      "digit_distance_mm": [
+        4.042744219388875,
+        1.0893124008838626
+      ],
+      "tip_sensor_distance_mm": [
+        4.042744219388875,
+        1.0893124008838626
+      ]
+    },
+    {
+      "frame": 109,
+      "digit_distance_mm": [
+        4.064759649148498,
+        1.1066442075448892
+      ],
+      "tip_sensor_distance_mm": [
+        4.064759649148498,
+        1.1066442075448892
+      ]
+    },
+    {
+      "frame": 110,
+      "digit_distance_mm": [
+        4.259616509134199,
+        1.1718293910583366
+      ],
+      "tip_sensor_distance_mm": [
+        4.259616509134199,
+        1.1718293910583366
+      ]
+    },
+    {
+      "frame": 111,
+      "digit_distance_mm": [
+        3.87544017093154,
+        1.192460721487307
+      ],
+      "tip_sensor_distance_mm": [
+        4.562536333383711,
+        1.192460721487307
+      ]
+    },
+    {
+      "frame": 112,
+      "digit_distance_mm": [
+        3.384704202583939,
+        1.120720771938684
+      ],
+      "tip_sensor_distance_mm": [
+        4.431267919561885,
+        1.120720771938684
+      ]
+    },
+    {
+      "frame": 113,
+      "digit_distance_mm": [
+        2.7800916096090136,
+        0.9805076175208038
+      ],
+      "tip_sensor_distance_mm": [
+        3.935049162410208,
+        0.9805076175208038
+      ]
+    },
+    {
+      "frame": 114,
+      "digit_distance_mm": [
+        3.1800240763806933,
+        1.0487258304624327
+      ],
+      "tip_sensor_distance_mm": [
+        3.8411053313030066,
+        1.0487258304624327
+      ]
+    },
+    {
+      "frame": 115,
+      "digit_distance_mm": [
+        3.263544239603286,
+        1.0674376119633906
+      ],
+      "tip_sensor_distance_mm": [
+        3.4674891860879846,
+        1.0674376119633906
+      ]
+    },
+    {
+      "frame": 116,
+      "digit_distance_mm": [
+        2.0907408130818164,
+        1.0449286515178124
+      ],
+      "tip_sensor_distance_mm": [
+        2.706470354587485,
+        1.0449286515178124
+      ]
+    },
+    {
+      "frame": 117,
+      "digit_distance_mm": [
+        2.1868879332462976,
+        0.995549718330457
+      ],
+      "tip_sensor_distance_mm": [
+        2.692784713034901,
+        0.995549718330457
+      ]
+    },
+    {
+      "frame": 118,
+      "digit_distance_mm": [
+        2.519501306411566,
+        1.0406207743903013
+      ],
+      "tip_sensor_distance_mm": [
+        2.7381747059734054,
+        1.0406207743903013
+      ]
+    },
+    {
+      "frame": 119,
+      "digit_distance_mm": [
+        1.9944736937361758,
+        1.115093641374212
+      ],
+      "tip_sensor_distance_mm": [
+        2.303366564676077,
+        1.115093641374212
+      ]
+    },
+    {
+      "frame": 120,
+      "digit_distance_mm": [
+        1.9562708141630607,
+        1.1013783751108706
+      ],
+      "tip_sensor_distance_mm": [
+        1.9757477637609018,
+        1.1013783751108706
+      ]
+    },
+    {
+      "frame": 121,
+      "digit_distance_mm": [
+        1.8487017053201926,
+        1.1129593434445206
+      ],
+      "tip_sensor_distance_mm": [
+        1.9167981048533071,
+        1.1129593434445206
+      ]
+    },
+    {
+      "frame": 122,
+      "digit_distance_mm": [
+        2.6345076425900684,
+        1.033240344632563
+      ],
+      "tip_sensor_distance_mm": [
+        2.6345076425900684,
+        1.033240344632563
+      ]
+    },
+    {
+      "frame": 123,
+      "digit_distance_mm": [
+        2.171048099672291,
+        1.013075490988419
+      ],
+      "tip_sensor_distance_mm": [
+        2.171048099672291,
+        1.013075490988419
+      ]
+    },
+    {
+      "frame": 124,
+      "digit_distance_mm": [
+        1.9117053261964148,
+        1.0344120123368938
+      ],
+      "tip_sensor_distance_mm": [
+        1.9117053261964148,
+        1.0344120123368938
+      ]
+    },
+    {
+      "frame": 125,
+      "digit_distance_mm": [
+        2.3747631529756266,
+        1.0485201009201863
+      ],
+      "tip_sensor_distance_mm": [
+        2.3747631529756266,
+        1.0485201009201863
+      ]
+    },
+    {
+      "frame": 126,
+      "digit_distance_mm": [
+        3.1511493050146013,
+        1.1420850737166208
+      ],
+      "tip_sensor_distance_mm": [
+        3.1511493050146013,
+        1.1420850737166208
+      ]
+    },
+    {
+      "frame": 127,
+      "digit_distance_mm": [
+        3.8259637795179464,
+        1.260577783841753
+      ],
+      "tip_sensor_distance_mm": [
+        3.8259637795179464,
+        1.260577783841753
+      ]
+    },
+    {
+      "frame": 128,
+      "digit_distance_mm": [
+        2.446745471078074,
+        1.1209231426031325
+      ],
+      "tip_sensor_distance_mm": [
+        2.446745471078074,
+        1.1209231426031325
+      ]
+    },
+    {
+      "frame": 129,
+      "digit_distance_mm": [
+        2.0988675649813735,
+        1.1223614336523524
+      ],
+      "tip_sensor_distance_mm": [
+        2.0988675649813735,
+        1.1223614336523524
+      ]
+    },
+    {
+      "frame": 130,
+      "digit_distance_mm": [
+        1.3753941124016338,
+        1.1010463685057756
+      ],
+      "tip_sensor_distance_mm": [
+        1.3753941124016338,
+        1.1010463685057756
+      ]
+    },
+    {
+      "frame": 131,
+      "digit_distance_mm": [
+        1.5171760842440547,
+        1.094545574666182
+      ],
+      "tip_sensor_distance_mm": [
+        2.0268521432617623,
+        1.094545574666182
+      ]
+    },
+    {
+      "frame": 132,
+      "digit_distance_mm": [
+        2.128469424396712,
+        1.1378970539400248
+      ],
+      "tip_sensor_distance_mm": [
+        2.8261146563890875,
+        1.1378970539400248
+      ]
+    },
+    {
+      "frame": 133,
+      "digit_distance_mm": [
+        2.400402078129919,
+        1.1682542481889195
+      ],
+      "tip_sensor_distance_mm": [
+        3.0978629109159534,
+        1.1682542481889195
+      ]
+    },
+    {
+      "frame": 134,
+      "digit_distance_mm": [
+        2.931308660917489,
+        1.2103978688686596
+      ],
+      "tip_sensor_distance_mm": [
+        3.1982173488383445,
+        1.2103978688686596
+      ]
+    },
+    {
+      "frame": 135,
+      "digit_distance_mm": [
+        3.74832437562693,
+        1.2278538146189315
+      ],
+      "tip_sensor_distance_mm": [
+        3.9402548476514827,
+        1.2278538146189315
+      ]
+    },
+    {
+      "frame": 136,
+      "digit_distance_mm": [
+        3.126760284492428,
+        1.138536465542724
+      ],
+      "tip_sensor_distance_mm": [
+        3.2040402921046733,
+        1.138536465542724
+      ]
+    },
+    {
+      "frame": 137,
+      "digit_distance_mm": [
+        4.721509584291228,
+        1.3050518242294356
+      ],
+      "tip_sensor_distance_mm": [
+        4.721509584291228,
+        1.3050518242294356
+      ]
+    },
+    {
+      "frame": 138,
+      "digit_distance_mm": [
+        4.778633521552053,
+        1.1937597019885002
+      ],
+      "tip_sensor_distance_mm": [
+        4.778633521552053,
+        1.1937597019885002
+      ]
+    },
+    {
+      "frame": 139,
+      "digit_distance_mm": [
+        4.034486775106542,
+        0.9286982495632986
+      ],
+      "tip_sensor_distance_mm": [
+        4.034486775106542,
+        0.9286982495632986
+      ]
+    },
+    {
+      "frame": 140,
+      "digit_distance_mm": [
+        2.7841668167831353,
+        0.91733743922946
+      ],
+      "tip_sensor_distance_mm": [
+        2.7841668167831353,
+        0.91733743922946
+      ]
+    },
+    {
+      "frame": 141,
+      "digit_distance_mm": [
+        4.391170962147816,
+        0.8299667013591897
+      ],
+      "tip_sensor_distance_mm": [
+        4.391170962147816,
+        0.8299667013591897
+      ]
+    },
+    {
+      "frame": 142,
+      "digit_distance_mm": [
+        4.478178584661325,
+        0.8559110271321712
+      ],
+      "tip_sensor_distance_mm": [
+        4.478178584661325,
+        0.8559110271321712
+      ]
+    },
+    {
+      "frame": 143,
+      "digit_distance_mm": [
+        5.998673622379882,
+        0.7680396828843415
+      ],
+      "tip_sensor_distance_mm": [
+        5.998673622379882,
+        0.7680396828843415
+      ]
+    },
+    {
+      "frame": 144,
+      "digit_distance_mm": [
+        5.951035690606348,
+        0.7994789466506637
+      ],
+      "tip_sensor_distance_mm": [
+        5.951035690606348,
+        0.7994789466506637
+      ]
+    },
+    {
+      "frame": 145,
+      "digit_distance_mm": [
+        8.983248928233804,
+        0.8334266427994573
+      ],
+      "tip_sensor_distance_mm": [
+        8.983248928233804,
+        0.8334266427994573
+      ]
+    },
+    {
+      "frame": 146,
+      "digit_distance_mm": [
+        9.132823268676457,
+        0.8111236346615718
+      ],
+      "tip_sensor_distance_mm": [
+        9.132823268676457,
+        0.8111236346615718
+      ]
+    },
+    {
+      "frame": 147,
+      "digit_distance_mm": [
+        8.05652868992666,
+        0.6670513985167283
+      ],
+      "tip_sensor_distance_mm": [
+        8.05652868992666,
+        0.6670513985167283
+      ]
+    },
+    {
+      "frame": 148,
+      "digit_distance_mm": [
+        9.564046863812907,
+        0.6615615042846628
+      ],
+      "tip_sensor_distance_mm": [
+        9.564046863812907,
+        0.6615615042846628
+      ]
+    },
+    {
+      "frame": 149,
+      "digit_distance_mm": [
+        9.710399366489028,
+        0.6461622259864978
+      ],
+      "tip_sensor_distance_mm": [
+        9.710399366489028,
+        0.6461622259864978
+      ]
+    },
+    {
+      "frame": 150,
+      "digit_distance_mm": [
+        14.095286027254916,
+        1.275047233032796
+      ],
+      "tip_sensor_distance_mm": [
+        14.095286027254916,
+        1.275047233032796
+      ]
+    },
+    {
+      "frame": 151,
+      "digit_distance_mm": [
+        15.218698616041761,
+        1.0842494741518562
+      ],
+      "tip_sensor_distance_mm": [
+        15.218698616041761,
+        1.0842494741518562
+      ]
+    },
+    {
+      "frame": 152,
+      "digit_distance_mm": [
+        13.568813873251454,
+        1.0947919850849415
+      ],
+      "tip_sensor_distance_mm": [
+        13.568813873251454,
+        1.0947919850849415
+      ]
+    },
+    {
+      "frame": 153,
+      "digit_distance_mm": [
+        13.060552821645995,
+        1.0170434849582968
+      ],
+      "tip_sensor_distance_mm": [
+        13.060552821645995,
+        1.0170434849582968
+      ]
+    },
+    {
+      "frame": 154,
+      "digit_distance_mm": [
+        10.43852149890778,
+        1.0671451787277104
+      ],
+      "tip_sensor_distance_mm": [
+        10.43852149890778,
+        1.0671451787277104
+      ]
+    },
+    {
+      "frame": 155,
+      "digit_distance_mm": [
+        6.700835771941606,
+        1.0572591520187762
+      ],
+      "tip_sensor_distance_mm": [
+        6.700835771941606,
+        1.0572591520187762
+      ]
+    },
+    {
+      "frame": 156,
+      "digit_distance_mm": [
+        2.487273672995767,
+        1.8843449767652742
+      ],
+      "tip_sensor_distance_mm": [
+        2.487273672995767,
+        1.8843449767652742
+      ]
+    },
+    {
+      "frame": 157,
+      "digit_distance_mm": [
+        1.9736993474709887,
+        2.8721982028845106
+      ],
+      "tip_sensor_distance_mm": [
+        1.9736993474709887,
+        2.8721982028845106
+      ]
+    },
+    {
+      "frame": 158,
+      "digit_distance_mm": [
+        1.3986959440758082,
+        7.773669518831873
+      ],
+      "tip_sensor_distance_mm": [
+        1.3986959440758082,
+        7.773669518831873
+      ]
+    },
+    {
+      "frame": 159,
+      "digit_distance_mm": [
+        -0.6291170074688053,
+        14.353144988698975
+      ],
+      "tip_sensor_distance_mm": [
+        0.5960150100064263,
+        14.353144988698975
+      ]
+    },
+    {
+      "frame": 160,
+      "digit_distance_mm": [
+        0.14203265460127595,
+        14.709365024257055
+      ],
+      "tip_sensor_distance_mm": [
+        1.5580464816139368,
+        14.709365024257055
+      ]
+    },
+    {
+      "frame": 161,
+      "digit_distance_mm": [
+        0.5823596056176649,
+        14.66993046877761
+      ],
+      "tip_sensor_distance_mm": [
+        1.8805419665497414,
+        14.66993046877761
+      ]
+    },
+    {
+      "frame": 162,
+      "digit_distance_mm": [
+        2.6325779483332785,
+        12.765722981669935
+      ],
+      "tip_sensor_distance_mm": [
+        3.4281349719193694,
+        12.765722981669935
+      ]
+    },
+    {
+      "frame": 163,
+      "digit_distance_mm": [
+        1.2582325509492178,
+        11.955584845120379
+      ],
+      "tip_sensor_distance_mm": [
+        2.627562671025843,
+        11.955584845120379
+      ]
+    },
+    {
+      "frame": 164,
+      "digit_distance_mm": [
+        -0.540414458694419,
+        11.235040817877696
+      ],
+      "tip_sensor_distance_mm": [
+        1.260261718030298,
+        11.235040817877696
+      ]
+    },
+    {
+      "frame": 165,
+      "digit_distance_mm": [
+        0.3227359104436923,
+        8.098779552325574
+      ],
+      "tip_sensor_distance_mm": [
+        6.274236263874096,
+        8.098779552325574
+      ]
+    },
+    {
+      "frame": 166,
+      "digit_distance_mm": [
+        -1.101475498372902,
+        2.98575949376181
+      ],
+      "tip_sensor_distance_mm": [
+        8.948316438337635,
+        2.98575949376181
+      ]
+    },
+    {
+      "frame": 167,
+      "digit_distance_mm": [
+        -2.953018207350298,
+        1.6152611540895716
+      ],
+      "tip_sensor_distance_mm": [
+        10.528792920565042,
+        1.6152611540895716
+      ]
+    },
+    {
+      "frame": 168,
+      "digit_distance_mm": [
+        -3.541289388845894,
+        0.6253646979887557
+      ],
+      "tip_sensor_distance_mm": [
+        10.302190074803459,
+        0.6253646979887557
+      ]
+    },
+    {
+      "frame": 169,
+      "digit_distance_mm": [
+        -2.8928822268605177,
+        0.4115447387740383
+      ],
+      "tip_sensor_distance_mm": [
+        12.051820316066165,
+        0.4115447387740383
+      ]
+    },
+    {
+      "frame": 170,
+      "digit_distance_mm": [
+        -0.023340829285681736,
+        0.4701855154261096
+      ],
+      "tip_sensor_distance_mm": [
+        14.74990710667031,
+        0.4701855154261096
+      ]
+    },
+    {
+      "frame": 171,
+      "digit_distance_mm": [
+        0.575422068773794,
+        0.4498178672223487
+      ],
+      "tip_sensor_distance_mm": [
+        12.589486785408543,
+        0.4498178672223487
+      ]
+    },
+    {
+      "frame": 172,
+      "digit_distance_mm": [
+        -0.29806506021124934,
+        0.4334526803954252
+      ],
+      "tip_sensor_distance_mm": [
+        11.225861797676213,
+        0.4334526803954252
+      ]
+    },
+    {
+      "frame": 173,
+      "digit_distance_mm": [
+        1.7080323032932778,
+        0.4657424044299242
+      ],
+      "tip_sensor_distance_mm": [
+        13.110151146835312,
+        0.4657424044299242
+      ]
+    },
+    {
+      "frame": 174,
+      "digit_distance_mm": [
+        2.2442946452932215,
+        0.5261747397080774
+      ],
+      "tip_sensor_distance_mm": [
+        12.508716269647278,
+        0.5261747397080774
+      ]
+    },
+    {
+      "frame": 175,
+      "digit_distance_mm": [
+        3.990384730480522,
+        0.6063508166707774
+      ],
+      "tip_sensor_distance_mm": [
+        13.907898717524564,
+        0.6063508166707774
+      ]
+    },
+    {
+      "frame": 176,
+      "digit_distance_mm": [
+        5.17266135910879,
+        0.6433474326107892
+      ],
+      "tip_sensor_distance_mm": [
+        16.52076191711655,
+        0.6433474326107892
+      ]
+    },
+    {
+      "frame": 177,
+      "digit_distance_mm": [
+        5.604307782711875,
+        0.6462309276191095
+      ],
+      "tip_sensor_distance_mm": [
+        16.677997837109054,
+        0.6462309276191095
+      ]
+    },
+    {
+      "frame": 178,
+      "digit_distance_mm": [
+        7.098466385359769,
+        0.657639166645574
+      ],
+      "tip_sensor_distance_mm": [
+        18.686220483455255,
+        0.657639166645574
+      ]
+    },
+    {
+      "frame": 179,
+      "digit_distance_mm": [
+        7.696814498273469,
+        0.6783696425077461
+      ],
+      "tip_sensor_distance_mm": [
+        18.914407344675272,
+        0.6783696425077461
+      ]
+    },
+    {
+      "frame": 180,
+      "digit_distance_mm": [
+        6.573771249417598,
+        0.6654290768316771
+      ],
+      "tip_sensor_distance_mm": [
+        16.797018710289194,
+        0.6654290768316771
+      ]
+    },
+    {
+      "frame": 181,
+      "digit_distance_mm": [
+        7.284605835122769,
+        0.6841307647554074
+      ],
+      "tip_sensor_distance_mm": [
+        17.455921122710706,
+        0.6841307647554074
+      ]
+    },
+    {
+      "frame": 182,
+      "digit_distance_mm": [
+        8.553497404624668,
+        0.7041485884681623
+      ],
+      "tip_sensor_distance_mm": [
+        19.981387338798797,
+        0.7041485884681623
+      ]
+    },
+    {
+      "frame": 183,
+      "digit_distance_mm": [
+        8.495453588174968,
+        0.7557073263906241
+      ],
+      "tip_sensor_distance_mm": [
+        19.44946345526656,
+        0.7557073263906241
+      ]
+    },
+    {
+      "frame": 184,
+      "digit_distance_mm": [
+        8.19585384307217,
+        0.7471154407682193
+      ],
+      "tip_sensor_distance_mm": [
+        19.78989334151308,
+        0.7471154407682193
+      ]
+    },
+    {
+      "frame": 185,
+      "digit_distance_mm": [
+        8.090435557695738,
+        0.8060502882510551
+      ],
+      "tip_sensor_distance_mm": [
+        18.571253886903428,
+        0.8060502882510551
+      ]
+    },
+    {
+      "frame": 186,
+      "digit_distance_mm": [
+        6.394243945038125,
+        0.8655270369900744
+      ],
+      "tip_sensor_distance_mm": [
+        13.69595958718767,
+        0.8655270369900744
+      ]
+    },
+    {
+      "frame": 187,
+      "digit_distance_mm": [
+        7.1614975738390845,
+        0.9129619383496574
+      ],
+      "tip_sensor_distance_mm": [
+        15.887209542711854,
+        0.9129619383496574
+      ]
+    },
+    {
+      "frame": 188,
+      "digit_distance_mm": [
+        7.522035060955373,
+        0.9064964489516747
+      ],
+      "tip_sensor_distance_mm": [
+        15.192252197188337,
+        0.9064964489516747
+      ]
+    },
+    {
+      "frame": 189,
+      "digit_distance_mm": [
+        7.978383941160681,
+        0.9449685035402189
+      ],
+      "tip_sensor_distance_mm": [
+        15.068674338302873,
+        0.9449685035402189
+      ]
+    },
+    {
+      "frame": 190,
+      "digit_distance_mm": [
+        8.172793751053739,
+        0.9286603500210654
+      ],
+      "tip_sensor_distance_mm": [
+        14.91928168811397,
+        0.9286603500210654
+      ]
+    },
+    {
+      "frame": 191,
+      "digit_distance_mm": [
+        8.145241769424596,
+        0.8942575299679498
+      ],
+      "tip_sensor_distance_mm": [
+        15.770314862592897,
+        0.8942575299679498
+      ]
+    },
+    {
+      "frame": 192,
+      "digit_distance_mm": [
+        8.305951480833574,
+        0.8408409160138235
+      ],
+      "tip_sensor_distance_mm": [
+        15.313927315028849,
+        0.8408409160138235
+      ]
+    },
+    {
+      "frame": 193,
+      "digit_distance_mm": [
+        9.387810111304626,
+        0.836921674636753
+      ],
+      "tip_sensor_distance_mm": [
+        16.43509326996033,
+        0.836921674636753
+      ]
+    },
+    {
+      "frame": 194,
+      "digit_distance_mm": [
+        8.999565404784251,
+        0.7652578478478865
+      ],
+      "tip_sensor_distance_mm": [
+        15.688211374584451,
+        0.7652578478478865
+      ]
+    },
+    {
+      "frame": 195,
+      "digit_distance_mm": [
+        8.866172012427917,
+        0.6580603830514961
+      ],
+      "tip_sensor_distance_mm": [
+        14.06942028697752,
+        0.6580603830514961
+      ]
+    },
+    {
+      "frame": 196,
+      "digit_distance_mm": [
+        7.401670248567983,
+        0.6080742527692161
+      ],
+      "tip_sensor_distance_mm": [
+        12.59807430429425,
+        0.6080742527692161
+      ]
+    },
+    {
+      "frame": 197,
+      "digit_distance_mm": [
+        8.199351684260495,
+        0.6528761090861414
+      ],
+      "tip_sensor_distance_mm": [
+        15.011353023244512,
+        0.6528761090861414
+      ]
+    },
+    {
+      "frame": 198,
+      "digit_distance_mm": [
+        8.910009138279847,
+        0.7000606913391952
+      ],
+      "tip_sensor_distance_mm": [
+        16.79244390305585,
+        0.7000606913391952
+      ]
+    },
+    {
+      "frame": 199,
+      "digit_distance_mm": [
+        10.356162867049157,
+        0.7845828724219505
+      ],
+      "tip_sensor_distance_mm": [
+        18.643364705592134,
+        0.7845828724219505
+      ]
+    },
+    {
+      "frame": 200,
+      "digit_distance_mm": [
+        10.51275211459342,
+        0.8100181901411573
+      ],
+      "tip_sensor_distance_mm": [
+        18.118196216373615,
+        0.8100181901411573
+      ]
+    },
+    {
+      "frame": 201,
+      "digit_distance_mm": [
+        10.498567062371263,
+        0.7541260964924845
+      ],
+      "tip_sensor_distance_mm": [
+        18.010767923860524,
+        0.7541260964924845
+      ]
+    },
+    {
+      "frame": 202,
+      "digit_distance_mm": [
+        10.908426021612312,
+        0.6901987052829681
+      ],
+      "tip_sensor_distance_mm": [
+        18.511460817212782,
+        0.6901987052829681
+      ]
+    },
+    {
+      "frame": 203,
+      "digit_distance_mm": [
+        10.52624389535365,
+        0.74861825111201
+      ],
+      "tip_sensor_distance_mm": [
+        17.49848439579104,
+        0.74861825111201
+      ]
+    },
+    {
+      "frame": 204,
+      "digit_distance_mm": [
+        11.649660234696906,
+        0.695767992708645
+      ],
+      "tip_sensor_distance_mm": [
+        19.028199125626923,
+        0.695767992708645
+      ]
+    },
+    {
+      "frame": 205,
+      "digit_distance_mm": [
+        11.42782214321187,
+        0.7642299909109276
+      ],
+      "tip_sensor_distance_mm": [
+        18.11746099851334,
+        0.7642299909109276
+      ]
+    },
+    {
+      "frame": 206,
+      "digit_distance_mm": [
+        12.444319553813123,
+        0.7383833192645536
+      ],
+      "tip_sensor_distance_mm": [
+        19.5812685981108,
+        0.7383833192645536
+      ]
+    },
+    {
+      "frame": 207,
+      "digit_distance_mm": [
+        11.823427906915054,
+        0.7485273600331276
+      ],
+      "tip_sensor_distance_mm": [
+        19.255856177686187,
+        0.7485273600331276
+      ]
+    },
+    {
+      "frame": 208,
+      "digit_distance_mm": [
+        12.238511191385154,
+        0.7876893838273633
+      ],
+      "tip_sensor_distance_mm": [
+        19.684633544268102,
+        0.7876893838273633
+      ]
+    },
+    {
+      "frame": 209,
+      "digit_distance_mm": [
+        11.219768308680099,
+        0.8007557367514353
+      ],
+      "tip_sensor_distance_mm": [
+        18.37988559081874,
+        0.8007557367514353
+      ]
+    },
+    {
+      "frame": 210,
+      "digit_distance_mm": [
+        10.958892047639225,
+        0.7752410530480592
+      ],
+      "tip_sensor_distance_mm": [
+        17.76765841211329,
+        0.7752410530480592
+      ]
+    },
+    {
+      "frame": 211,
+      "digit_distance_mm": [
+        11.436888775901291,
+        0.7588367212479854
+      ],
+      "tip_sensor_distance_mm": [
+        19.239222737326795,
+        0.7588367212479854
+      ]
+    },
+    {
+      "frame": 212,
+      "digit_distance_mm": [
+        11.35782725217393,
+        0.724632377572315
+      ],
+      "tip_sensor_distance_mm": [
+        19.146559683148475,
+        0.724632377572315
+      ]
+    },
+    {
+      "frame": 213,
+      "digit_distance_mm": [
+        8.449169465474712,
+        0.5709243757414891
+      ],
+      "tip_sensor_distance_mm": [
+        14.969469215106214,
+        0.5709243757414891
+      ]
+    },
+    {
+      "frame": 214,
+      "digit_distance_mm": [
+        6.117212959886599,
+        0.4905997098755019
+      ],
+      "tip_sensor_distance_mm": [
+        12.750480228199866,
+        0.4905997098755019
+      ]
+    },
+    {
+      "frame": 215,
+      "digit_distance_mm": [
+        6.501150540192705,
+        0.4706664077959357
+      ],
+      "tip_sensor_distance_mm": [
+        14.279589963385531,
+        0.4706664077959357
+      ]
+    },
+    {
+      "frame": 216,
+      "digit_distance_mm": [
+        6.871384369074473,
+        0.4665602045481217
+      ],
+      "tip_sensor_distance_mm": [
+        14.788629668347337,
+        0.4665602045481217
+      ]
+    },
+    {
+      "frame": 217,
+      "digit_distance_mm": [
+        5.8054503985434485,
+        0.46004542268124543
+      ],
+      "tip_sensor_distance_mm": [
+        14.096008098280414,
+        0.46004542268124543
+      ]
+    },
+    {
+      "frame": 218,
+      "digit_distance_mm": [
+        6.365519396992038,
+        0.4708145070170826
+      ],
+      "tip_sensor_distance_mm": [
+        15.172002776130535,
+        0.4708145070170826
+      ]
+    },
+    {
+      "frame": 219,
+      "digit_distance_mm": [
+        5.5811745716711165,
+        0.4925270237949007
+      ],
+      "tip_sensor_distance_mm": [
+        14.289023632229437,
+        0.4925270237949007
+      ]
+    },
+    {
+      "frame": 220,
+      "digit_distance_mm": [
+        5.633895113339875,
+        0.5250072588538028
+      ],
+      "tip_sensor_distance_mm": [
+        14.281245096755056,
+        0.5250072588538028
+      ]
+    },
+    {
+      "frame": 221,
+      "digit_distance_mm": [
+        6.2764006947859645,
+        0.5667601018247063
+      ],
+      "tip_sensor_distance_mm": [
+        14.787410167373121,
+        0.5667601018247063
+      ]
+    },
+    {
+      "frame": 222,
+      "digit_distance_mm": [
+        7.019909142081754,
+        0.5997354954168185
+      ],
+      "tip_sensor_distance_mm": [
+        15.029695664705494,
+        0.5997354954168185
+      ]
+    },
+    {
+      "frame": 223,
+      "digit_distance_mm": [
+        7.875031003960765,
+        0.6810915896172915
+      ],
+      "tip_sensor_distance_mm": [
+        15.047745411895377,
+        0.6810915896172915
+      ]
+    },
+    {
+      "frame": 224,
+      "digit_distance_mm": [
+        10.03805026174558,
+        0.847843955289867
+      ],
+      "tip_sensor_distance_mm": [
+        15.794104648597623,
+        0.847843955289867
+      ]
+    },
+    {
+      "frame": 225,
+      "digit_distance_mm": [
+        14.840869750409757,
+        0.8274892065401867
+      ],
+      "tip_sensor_distance_mm": [
+        19.370037256520757,
+        0.8274892065401867
+      ]
+    },
+    {
+      "frame": 226,
+      "digit_distance_mm": [
+        16.187172887018857,
+        0.7088986060761873
+      ],
+      "tip_sensor_distance_mm": [
+        19.787373883169007,
+        0.7088986060761873
+      ]
+    },
+    {
+      "frame": 227,
+      "digit_distance_mm": [
+        17.25468882260974,
+        0.5709855307677443
+      ],
+      "tip_sensor_distance_mm": [
+        19.357931623481747,
+        0.5709855307677443
+      ]
+    },
+    {
+      "frame": 228,
+      "digit_distance_mm": [
+        21.354558905439468,
+        0.4384996146840297
+      ],
+      "tip_sensor_distance_mm": [
+        22.710018776131697,
+        0.4384996146840297
+      ]
+    },
+    {
+      "frame": 229,
+      "digit_distance_mm": [
+        18.705818403989067,
+        0.4312051785402989
+      ],
+      "tip_sensor_distance_mm": [
+        19.3554920932873,
+        0.4312051785402989
+      ]
+    },
+    {
+      "frame": 230,
+      "digit_distance_mm": [
+        16.174898747778087,
+        0.38168814035374266
+      ],
+      "tip_sensor_distance_mm": [
+        16.174898747778087,
+        0.38168814035374266
+      ]
+    },
+    {
+      "frame": 231,
+      "digit_distance_mm": [
+        13.539387321372296,
+        0.3565467226286169
+      ],
+      "tip_sensor_distance_mm": [
+        13.539387321372296,
+        0.3565467226286169
+      ]
+    },
+    {
+      "frame": 232,
+      "digit_distance_mm": [
+        11.727024597372807,
+        0.2538136426229233
+      ],
+      "tip_sensor_distance_mm": [
+        11.727024597372807,
+        0.2538136426229233
+      ]
+    },
+    {
+      "frame": 233,
+      "digit_distance_mm": [
+        10.062256170205101,
+        0.2508815016359548
+      ],
+      "tip_sensor_distance_mm": [
+        10.062256170205101,
+        0.2508815016359548
+      ]
+    },
+    {
+      "frame": 234,
+      "digit_distance_mm": [
+        5.908825985111805,
+        0.5547291862132283
+      ],
+      "tip_sensor_distance_mm": [
+        7.021727399965941,
+        0.5547291862132283
+      ]
+    },
+    {
+      "frame": 235,
+      "digit_distance_mm": [
+        4.800476313696178,
+        0.4465136809908714
+      ],
+      "tip_sensor_distance_mm": [
+        5.875797922783691,
+        0.4465136809908714
+      ]
+    },
+    {
+      "frame": 236,
+      "digit_distance_mm": [
+        0.846011753274246,
+        0.6131843357336901
+      ],
+      "tip_sensor_distance_mm": [
+        2.08884341636305,
+        0.6131843357336901
+      ]
+    },
+    {
+      "frame": 237,
+      "digit_distance_mm": [
+        2.218502201965997,
+        0.6655674291021826
+      ],
+      "tip_sensor_distance_mm": [
+        3.7354860261212077,
+        0.6655674291021826
+      ]
+    },
+    {
+      "frame": 238,
+      "digit_distance_mm": [
+        0.9330155095927342,
+        0.6672376531051697
+      ],
+      "tip_sensor_distance_mm": [
+        2.7004768096252505,
+        0.6672376531051697
+      ]
+    },
+    {
+      "frame": 239,
+      "digit_distance_mm": [
+        1.8300616425372886,
+        0.8444254565557003
+      ],
+      "tip_sensor_distance_mm": [
+        3.783814345153513,
+        0.8444254565557003
+      ]
+    },
+    {
+      "frame": 240,
+      "digit_distance_mm": [
+        1.8480088603992373,
+        0.8465982728505294
+      ],
+      "tip_sensor_distance_mm": [
+        2.968496501873968,
+        0.8465982728505294
+      ]
+    },
+    {
+      "frame": 241,
+      "digit_distance_mm": [
+        3.2926958637049406,
+        0.7486919880101809
+      ],
+      "tip_sensor_distance_mm": [
+        3.2926958637049406,
+        0.7486919880101809
+      ]
+    },
+    {
+      "frame": 242,
+      "digit_distance_mm": [
+        3.632142091858238,
+        0.8333521152957748
+      ],
+      "tip_sensor_distance_mm": [
+        3.632142091858238,
+        0.8333521152957748
+      ]
+    },
+    {
+      "frame": 243,
+      "digit_distance_mm": [
+        2.903575189993095,
+        0.643628066279252
+      ],
+      "tip_sensor_distance_mm": [
+        2.903575189993095,
+        0.643628066279252
+      ]
+    },
+    {
+      "frame": 244,
+      "digit_distance_mm": [
+        2.968063295480992,
+        0.649024378413543
+      ],
+      "tip_sensor_distance_mm": [
+        2.968063295480992,
+        0.649024378413543
+      ]
+    },
+    {
+      "frame": 245,
+      "digit_distance_mm": [
+        2.8798521153786503,
+        0.5097468659430868
+      ],
+      "tip_sensor_distance_mm": [
+        2.8798521153786503,
+        0.5097468659430868
+      ]
+    },
+    {
+      "frame": 246,
+      "digit_distance_mm": [
+        4.191187272933875,
+        0.7202808963835928
+      ],
+      "tip_sensor_distance_mm": [
+        4.191187272933875,
+        0.7202808963835928
+      ]
+    },
+    {
+      "frame": 247,
+      "digit_distance_mm": [
+        8.572369462860067,
+        1.1961169928294693
+      ],
+      "tip_sensor_distance_mm": [
+        8.572369462860067,
+        1.1961169928294693
+      ]
+    },
+    {
+      "frame": 248,
+      "digit_distance_mm": [
+        7.7815709793135905,
+        0.7145468136949825
+      ],
+      "tip_sensor_distance_mm": [
+        7.7815709793135905,
+        1.1709724264762773
+      ]
+    },
+    {
+      "frame": 249,
+      "digit_distance_mm": [
+        3.24012269281888,
+        0.9746784728636867
+      ],
+      "tip_sensor_distance_mm": [
+        3.24012269281888,
+        0.9746784728636867
+      ]
+    },
+    {
+      "frame": 250,
+      "digit_distance_mm": [
+        4.849035978187935,
+        1.2118929333865798
+      ],
+      "tip_sensor_distance_mm": [
+        4.849035978187935,
+        1.2118929333865798
+      ]
+    },
+    {
+      "frame": 251,
+      "digit_distance_mm": [
+        5.374490364942373,
+        0.7214752694238917
+      ],
+      "tip_sensor_distance_mm": [
+        5.374490364942373,
+        1.1693443890735815
+      ]
+    },
+    {
+      "frame": 252,
+      "digit_distance_mm": [
+        9.02732152177938,
+        2.182539646056644
+      ],
+      "tip_sensor_distance_mm": [
+        9.02732152177938,
+        3.555183761546768
+      ]
+    },
+    {
+      "frame": 253,
+      "digit_distance_mm": [
+        9.896658433699653,
+        1.7949005389189612
+      ],
+      "tip_sensor_distance_mm": [
+        9.896658433699653,
+        3.2881586853094826
+      ]
+    },
+    {
+      "frame": 254,
+      "digit_distance_mm": [
+        16.34667275412492,
+        6.5401499668687135
+      ],
+      "tip_sensor_distance_mm": [
+        16.34667275412492,
+        7.9497133439164305
+      ]
+    },
+    {
+      "frame": 255,
+      "digit_distance_mm": [
+        18.387700088343443,
+        7.302282195666752
+      ],
+      "tip_sensor_distance_mm": [
+        18.387700088343443,
+        8.657271413281432
+      ]
+    },
+    {
+      "frame": 256,
+      "digit_distance_mm": [
+        18.256570943912408,
+        7.309854387379963
+      ],
+      "tip_sensor_distance_mm": [
+        18.524394252817356,
+        8.696974197217907
+      ]
+    },
+    {
+      "frame": 257,
+      "digit_distance_mm": [
+        16.913223616530797,
+        6.694051295659024
+      ],
+      "tip_sensor_distance_mm": [
+        18.73803063667137,
+        7.955309665717192
+      ]
+    },
+    {
+      "frame": 258,
+      "digit_distance_mm": [
+        15.147193922608944,
+        5.788852255894114
+      ],
+      "tip_sensor_distance_mm": [
+        16.835480995162804,
+        7.129611063738919
+      ]
+    },
+    {
+      "frame": 259,
+      "digit_distance_mm": [
+        16.46873727525964,
+        6.477656425335527
+      ],
+      "tip_sensor_distance_mm": [
+        19.52245775650413,
+        7.614513606486996
+      ]
+    },
+    {
+      "frame": 260,
+      "digit_distance_mm": [
+        14.847444269307411,
+        5.57057740918826
+      ],
+      "tip_sensor_distance_mm": [
+        16.793923410829073,
+        6.920990101961285
+      ]
+    },
+    {
+      "frame": 261,
+      "digit_distance_mm": [
+        13.57350970238719,
+        4.017516334247263
+      ],
+      "tip_sensor_distance_mm": [
+        14.613213154002064,
+        5.375723566658884
+      ]
+    },
+    {
+      "frame": 262,
+      "digit_distance_mm": [
+        13.989063549741276,
+        4.682978174691301
+      ],
+      "tip_sensor_distance_mm": [
+        15.110093369077664,
+        6.0918919089728
+      ]
+    },
+    {
+      "frame": 263,
+      "digit_distance_mm": [
+        12.546149872274032,
+        4.12964739575925
+      ],
+      "tip_sensor_distance_mm": [
+        13.726342601930547,
+        5.373129543348197
+      ]
+    },
+    {
+      "frame": 264,
+      "digit_distance_mm": [
+        12.609785999323664,
+        3.9446377099560235
+      ],
+      "tip_sensor_distance_mm": [
+        14.631964870861525,
+        5.305770731755081
+      ]
+    },
+    {
+      "frame": 265,
+      "digit_distance_mm": [
+        9.984122899745739,
+        1.0539361947105723
+      ],
+      "tip_sensor_distance_mm": [
+        10.610011442574189,
+        1.8835293127800254
+      ]
+    },
+    {
+      "frame": 266,
+      "digit_distance_mm": [
+        9.158346130303945,
+        1.0542556144856747
+      ],
+      "tip_sensor_distance_mm": [
+        10.979716762369787,
+        1.6496191666059623
+      ]
+    },
+    {
+      "frame": 267,
+      "digit_distance_mm": [
+        9.192482772122405,
+        1.055610012626662
+      ],
+      "tip_sensor_distance_mm": [
+        11.357756132538528,
+        1.397910671926234
+      ]
+    },
+    {
+      "frame": 268,
+      "digit_distance_mm": [
+        9.184577067115212,
+        1.1221396173381524
+      ],
+      "tip_sensor_distance_mm": [
+        10.423874922386664,
+        1.1221396173381524
+      ]
+    },
+    {
+      "frame": 269,
+      "digit_distance_mm": [
+        8.446024681914,
+        0.7899043426585916
+      ],
+      "tip_sensor_distance_mm": [
+        9.924169165855012,
+        0.7899043426585916
+      ]
+    },
+    {
+      "frame": 270,
+      "digit_distance_mm": [
+        6.606021181728758,
+        0.8046166281865218
+      ],
+      "tip_sensor_distance_mm": [
+        8.32580301856688,
+        0.8046166281865218
+      ]
+    },
+    {
+      "frame": 271,
+      "digit_distance_mm": [
+        5.919557258921303,
+        0.7301663163809552
+      ],
+      "tip_sensor_distance_mm": [
+        7.960610922963093,
+        0.7301663163809552
+      ]
+    },
+    {
+      "frame": 272,
+      "digit_distance_mm": [
+        4.960204196975119,
+        0.6233018782190506
+      ],
+      "tip_sensor_distance_mm": [
+        7.664505395968802,
+        0.6233018782190506
+      ]
+    },
+    {
+      "frame": 273,
+      "digit_distance_mm": [
+        3.2723056607858854,
+        0.7996302247550874
+      ],
+      "tip_sensor_distance_mm": [
+        7.135384739931738,
+        0.7996302247550874
+      ]
+    },
+    {
+      "frame": 274,
+      "digit_distance_mm": [
+        3.547053939583202,
+        0.7177732313420855
+      ],
+      "tip_sensor_distance_mm": [
+        7.0668766207169345,
+        0.7177732313420855
+      ]
+    },
+    {
+      "frame": 275,
+      "digit_distance_mm": [
+        3.210404647339357,
+        0.7851710138380529
+      ],
+      "tip_sensor_distance_mm": [
+        6.97769040784558,
+        0.7851710138380529
+      ]
+    },
+    {
+      "frame": 276,
+      "digit_distance_mm": [
+        3.79638490269469,
+        0.5999690534942428
+      ],
+      "tip_sensor_distance_mm": [
+        7.472891284803164,
+        0.5999690534942428
+      ]
+    },
+    {
+      "frame": 277,
+      "digit_distance_mm": [
+        4.5737086567406395,
+        0.6200748217021339
+      ],
+      "tip_sensor_distance_mm": [
+        8.007718310206416,
+        0.6200748217021339
+      ]
+    },
+    {
+      "frame": 278,
+      "digit_distance_mm": [
+        4.437742175588174,
+        0.6261808694450718
+      ],
+      "tip_sensor_distance_mm": [
+        8.086227575705509,
+        0.6261808694450718
+      ]
+    },
+    {
+      "frame": 279,
+      "digit_distance_mm": [
+        4.316481722556109,
+        0.5961036423881357
+      ],
+      "tip_sensor_distance_mm": [
+        8.099343326657928,
+        0.5961036423881357
+      ]
+    },
+    {
+      "frame": 280,
+      "digit_distance_mm": [
+        3.8730455726981226,
+        0.6844926148183208
+      ],
+      "tip_sensor_distance_mm": [
+        7.635072304650335,
+        0.6844926148183208
+      ]
+    },
+    {
+      "frame": 281,
+      "digit_distance_mm": [
+        3.723706788987684,
+        0.6104287197835668
+      ],
+      "tip_sensor_distance_mm": [
+        7.363893946903562,
+        0.6104287197835668
+      ]
+    },
+    {
+      "frame": 282,
+      "digit_distance_mm": [
+        2.796563862269332,
+        0.6913587141225972
+      ],
+      "tip_sensor_distance_mm": [
+        6.407176983906187,
+        0.6913587141225972
+      ]
+    },
+    {
+      "frame": 283,
+      "digit_distance_mm": [
+        1.8595559596431883,
+        0.7246302736115953
+      ],
+      "tip_sensor_distance_mm": [
+        5.280891477866103,
+        0.7246302736115953
+      ]
+    },
+    {
+      "frame": 284,
+      "digit_distance_mm": [
+        1.921213492980809,
+        0.725124003119931
+      ],
+      "tip_sensor_distance_mm": [
+        5.307609931209381,
+        0.725124003119931
+      ]
+    },
+    {
+      "frame": 285,
+      "digit_distance_mm": [
+        1.8112810575094016,
+        0.7003352724564752
+      ],
+      "tip_sensor_distance_mm": [
+        4.872734335399208,
+        0.7003352724564752
+      ]
+    },
+    {
+      "frame": 286,
+      "digit_distance_mm": [
+        1.7333858846538908,
+        0.7133644461978378
+      ],
+      "tip_sensor_distance_mm": [
+        4.725592756384499,
+        0.7133644461978378
+      ]
+    },
+    {
+      "frame": 287,
+      "digit_distance_mm": [
+        2.07214452408748,
+        0.7763760492180375
+      ],
+      "tip_sensor_distance_mm": [
+        5.004724528939755,
+        0.7763760492180375
+      ]
+    },
+    {
+      "frame": 288,
+      "digit_distance_mm": [
+        2.4082480097384744,
+        0.7707925836969899
+      ],
+      "tip_sensor_distance_mm": [
+        5.3958087243868205,
+        0.7707925836969899
+      ]
+    },
+    {
+      "frame": 289,
+      "digit_distance_mm": [
+        3.7859896605312047,
+        0.6381243692497744
+      ],
+      "tip_sensor_distance_mm": [
+        6.798049244299215,
+        0.6381243692497744
+      ]
+    },
+    {
+      "frame": 290,
+      "digit_distance_mm": [
+        3.3479403776679737,
+        0.8583218676277496
+      ],
+      "tip_sensor_distance_mm": [
+        6.45911264834768,
+        0.8583218676277496
+      ]
+    },
+    {
+      "frame": 291,
+      "digit_distance_mm": [
+        5.477450189662648,
+        0.8141786996268457
+      ],
+      "tip_sensor_distance_mm": [
+        8.424078379333015,
+        0.8141786996268457
+      ]
+    },
+    {
+      "frame": 292,
+      "digit_distance_mm": [
+        3.7190131560854773,
+        0.7865884109005252
+      ],
+      "tip_sensor_distance_mm": [
+        6.87520553286051,
+        0.7865884109005252
+      ]
+    },
+    {
+      "frame": 293,
+      "digit_distance_mm": [
+        4.541021069350004,
+        0.847823887412867
+      ],
+      "tip_sensor_distance_mm": [
+        7.554793307553978,
+        0.847823887412867
+      ]
+    },
+    {
+      "frame": 294,
+      "digit_distance_mm": [
+        4.612507832977679,
+        0.6146908165555378
+      ],
+      "tip_sensor_distance_mm": [
+        7.957186008575256,
+        0.6146908165555378
+      ]
+    },
+    {
+      "frame": 295,
+      "digit_distance_mm": [
+        4.911698116528344,
+        0.8418844064481381
+      ],
+      "tip_sensor_distance_mm": [
+        7.996538713505023,
+        0.8418844064481381
+      ]
+    },
+    {
+      "frame": 296,
+      "digit_distance_mm": [
+        6.168899034002816,
+        1.0437551648722048
+      ],
+      "tip_sensor_distance_mm": [
+        9.200746914566093,
+        1.0437551648722048
+      ]
+    },
+    {
+      "frame": 297,
+      "digit_distance_mm": [
+        5.187904666694317,
+        0.9350927457172022
+      ],
+      "tip_sensor_distance_mm": [
+        8.406673289607022,
+        0.9350927457172022
+      ]
+    },
+    {
+      "frame": 298,
+      "digit_distance_mm": [
+        4.439126557225695,
+        0.9679739351686293
+      ],
+      "tip_sensor_distance_mm": [
+        7.725648456258195,
+        0.9679739351686293
+      ]
+    },
+    {
+      "frame": 299,
+      "digit_distance_mm": [
+        4.4758739832954975,
+        0.942407876757157
+      ],
+      "tip_sensor_distance_mm": [
+        7.7272813297662495,
+        0.942407876757157
+      ]
+    },
+    {
+      "frame": 300,
+      "digit_distance_mm": [
+        5.178380917271403,
+        0.9150994423792473
+      ],
+      "tip_sensor_distance_mm": [
+        8.519065376380029,
+        0.9150994423792473
+      ]
+    },
+    {
+      "frame": 301,
+      "digit_distance_mm": [
+        6.429420899200654,
+        0.8142341100647054
+      ],
+      "tip_sensor_distance_mm": [
+        9.752967795377954,
+        0.8142341100647054
+      ]
+    },
+    {
+      "frame": 302,
+      "digit_distance_mm": [
+        7.4982431853926315,
+        1.125732434684434
+      ],
+      "tip_sensor_distance_mm": [
+        11.030802417099377,
+        1.125732434684434
+      ]
+    },
+    {
+      "frame": 303,
+      "digit_distance_mm": [
+        8.731554899890673,
+        0.9481182661332099
+      ],
+      "tip_sensor_distance_mm": [
+        12.300717123268859,
+        1.1057731519459186
+      ]
+    },
+    {
+      "frame": 304,
+      "digit_distance_mm": [
+        9.684532404357006,
+        1.0659830315885985
+      ],
+      "tip_sensor_distance_mm": [
+        13.227458284571776,
+        2.3181302291019903
+      ]
+    },
+    {
+      "frame": 305,
+      "digit_distance_mm": [
+        9.201097002268096,
+        0.9601508876200343
+      ],
+      "tip_sensor_distance_mm": [
+        13.303137809755162,
+        1.1227967648892514
+      ]
+    },
+    {
+      "frame": 306,
+      "digit_distance_mm": [
+        9.435010222963136,
+        0.9627102939435325
+      ],
+      "tip_sensor_distance_mm": [
+        13.837654642501642,
+        1.109589644002741
+      ]
+    },
+    {
+      "frame": 307,
+      "digit_distance_mm": [
+        9.514717189348632,
+        1.1114256659708108
+      ],
+      "tip_sensor_distance_mm": [
+        13.691699299390462,
+        2.4259341397580534
+      ]
+    },
+    {
+      "frame": 308,
+      "digit_distance_mm": [
+        9.125140612978674,
+        1.0512011579956388
+      ],
+      "tip_sensor_distance_mm": [
+        12.490899674625263,
+        1.912276357497884
+      ]
+    },
+    {
+      "frame": 309,
+      "digit_distance_mm": [
+        8.926205290829877,
+        1.0500171590947724
+      ],
+      "tip_sensor_distance_mm": [
+        12.245556845642794,
+        1.4872059482180118
+      ]
+    },
+    {
+      "frame": 310,
+      "digit_distance_mm": [
+        8.446521789040341,
+        0.9784312821288373
+      ],
+      "tip_sensor_distance_mm": [
+        11.556430689599871,
+        1.119783401729989
+      ]
+    },
+    {
+      "frame": 311,
+      "digit_distance_mm": [
+        7.496071588167909,
+        0.9773154168172002
+      ],
+      "tip_sensor_distance_mm": [
+        10.385342520849015,
+        1.1355039509281304
+      ]
+    },
+    {
+      "frame": 312,
+      "digit_distance_mm": [
+        8.071330098516572,
+        1.0539433630823711
+      ],
+      "tip_sensor_distance_mm": [
+        10.742839358869727,
+        2.181250474107481
+      ]
+    },
+    {
+      "frame": 313,
+      "digit_distance_mm": [
+        7.950389339408951,
+        1.0493731334441994
+      ],
+      "tip_sensor_distance_mm": [
+        10.899718320082304,
+        1.5657594341471441
+      ]
+    },
+    {
+      "frame": 314,
+      "digit_distance_mm": [
+        8.263327446104986,
+        0.9823201648111303
+      ],
+      "tip_sensor_distance_mm": [
+        11.334693928402862,
+        1.117448732663534
+      ]
+    },
+    {
+      "frame": 315,
+      "digit_distance_mm": [
+        8.704388920337403,
+        1.0781234940422322
+      ],
+      "tip_sensor_distance_mm": [
+        11.486131432936267,
+        2.3738424649487766
+      ]
+    },
+    {
+      "frame": 316,
+      "digit_distance_mm": [
+        8.572247898558842,
+        1.0483463070274506
+      ],
+      "tip_sensor_distance_mm": [
+        11.46124959512699,
+        2.0924190466448724
+      ]
+    },
+    {
+      "frame": 317,
+      "digit_distance_mm": [
+        7.522685987600638,
+        1.0479440777333495
+      ],
+      "tip_sensor_distance_mm": [
+        10.461296853949516,
+        1.27933270925152
+      ]
+    },
+    {
+      "frame": 318,
+      "digit_distance_mm": [
+        6.644274674307329,
+        1.1117865450547275
+      ],
+      "tip_sensor_distance_mm": [
+        9.630948202179043,
+        1.1117865450547275
+      ]
+    },
+    {
+      "frame": 319,
+      "digit_distance_mm": [
+        7.989087194834925,
+        1.0506512393622385
+      ],
+      "tip_sensor_distance_mm": [
+        10.751681721512696,
+        1.6865626622783205
+      ]
+    },
+    {
+      "frame": 320,
+      "digit_distance_mm": [
+        6.7854647527702925,
+        0.9430234279848582
+      ],
+      "tip_sensor_distance_mm": [
+        9.741717608319897,
+        1.1112757704878569
+      ]
+    },
+    {
+      "frame": 321,
+      "digit_distance_mm": [
+        5.241363031100241,
+        1.1184939244135683
+      ],
+      "tip_sensor_distance_mm": [
+        8.299753485412932,
+        1.1184939244135683
+      ]
+    },
+    {
+      "frame": 322,
+      "digit_distance_mm": [
+        4.581708202903839,
+        1.0574904897664328
+      ],
+      "tip_sensor_distance_mm": [
+        7.62179856616256,
+        1.0574904897664328
+      ]
+    },
+    {
+      "frame": 323,
+      "digit_distance_mm": [
+        5.1713316558471405,
+        1.1101022600874044
+      ],
+      "tip_sensor_distance_mm": [
+        8.106894782303108,
+        1.1101022600874044
+      ]
+    },
+    {
+      "frame": 324,
+      "digit_distance_mm": [
+        5.737585110555805,
+        1.047775670521278
+      ],
+      "tip_sensor_distance_mm": [
+        8.184890538572043,
+        1.2506562177447025
+      ]
+    },
+    {
+      "frame": 325,
+      "digit_distance_mm": [
+        6.560177182676185,
+        1.047888441408504
+      ],
+      "tip_sensor_distance_mm": [
+        8.986510077529466,
+        1.6100117077344287
+      ]
+    },
+    {
+      "frame": 326,
+      "digit_distance_mm": [
+        7.84171259519691,
+        1.1109131272111563
+      ],
+      "tip_sensor_distance_mm": [
+        10.341072251992522,
+        2.449026701624515
+      ]
+    },
+    {
+      "frame": 327,
+      "digit_distance_mm": [
+        8.221977070132928,
+        1.1707604307888695
+      ],
+      "tip_sensor_distance_mm": [
+        10.768264608885438,
+        2.5477365820632043
+      ]
+    },
+    {
+      "frame": 328,
+      "digit_distance_mm": [
+        7.487430124194331,
+        1.0446084790816654
+      ],
+      "tip_sensor_distance_mm": [
+        10.55650749795743,
+        1.5913739912354532
+      ]
+    },
+    {
+      "frame": 329,
+      "digit_distance_mm": [
+        7.540740275035462,
+        1.0477960608361245
+      ],
+      "tip_sensor_distance_mm": [
+        10.528253757466679,
+        1.6346118461595576
+      ]
+    },
+    {
+      "frame": 330,
+      "digit_distance_mm": [
+        8.220049229444303,
+        1.048886610230379
+      ],
+      "tip_sensor_distance_mm": [
+        11.411367584032606,
+        1.7069141906834093
+      ]
+    },
+    {
+      "frame": 331,
+      "digit_distance_mm": [
+        9.06866927535876,
+        1.0908867993644367
+      ],
+      "tip_sensor_distance_mm": [
+        12.325750860010956,
+        2.376746979749247
+      ]
+    },
+    {
+      "frame": 332,
+      "digit_distance_mm": [
+        8.674360772787207,
+        1.0470979707710923
+      ],
+      "tip_sensor_distance_mm": [
+        12.323367811780523,
+        1.5231474262311187
+      ]
+    },
+    {
+      "frame": 333,
+      "digit_distance_mm": [
+        8.830090793975705,
+        1.047242326636062
+      ],
+      "tip_sensor_distance_mm": [
+        12.594696391664899,
+        1.4802304966234352
+      ]
+    },
+    {
+      "frame": 334,
+      "digit_distance_mm": [
+        9.625291622110504,
+        1.121514288670612
+      ],
+      "tip_sensor_distance_mm": [
+        13.434679984828643,
+        2.433423804132016
+      ]
+    },
+    {
+      "frame": 335,
+      "digit_distance_mm": [
+        9.524886951300543,
+        1.160746875797063
+      ],
+      "tip_sensor_distance_mm": [
+        13.557478686853912,
+        2.49312019376877
+      ]
+    },
+    {
+      "frame": 336,
+      "digit_distance_mm": [
+        11.031133903258441,
+        4.441170983006041
+      ],
+      "tip_sensor_distance_mm": [
+        14.618836428525285,
+        5.731492018634305
+      ]
+    },
+    {
+      "frame": 337,
+      "digit_distance_mm": [
+        11.887252483885437,
+        4.02953896088509
+      ],
+      "tip_sensor_distance_mm": [
+        15.472214407344323,
+        5.334089332368249
+      ]
+    },
+    {
+      "frame": 338,
+      "digit_distance_mm": [
+        11.876983442719396,
+        4.693034799457672
+      ],
+      "tip_sensor_distance_mm": [
+        15.400541811192502,
+        5.983726850464869
+      ]
+    },
+    {
+      "frame": 339,
+      "digit_distance_mm": [
+        12.778013924413763,
+        5.248939093824927
+      ],
+      "tip_sensor_distance_mm": [
+        16.11018766646718,
+        6.544115843358641
+      ]
+    },
+    {
+      "frame": 340,
+      "digit_distance_mm": [
+        12.440667084129663,
+        5.160752880686162
+      ],
+      "tip_sensor_distance_mm": [
+        15.741386604375448,
+        6.466573126413162
+      ]
+    },
+    {
+      "frame": 341,
+      "digit_distance_mm": [
+        11.740499552364422,
+        4.205893965489428
+      ],
+      "tip_sensor_distance_mm": [
+        14.632139997941767,
+        5.496403154157772
+      ]
+    },
+    {
+      "frame": 342,
+      "digit_distance_mm": [
+        11.667885973970499,
+        4.444454424578614
+      ],
+      "tip_sensor_distance_mm": [
+        14.269124358642916,
+        5.738826320131227
+      ]
+    },
+    {
+      "frame": 343,
+      "digit_distance_mm": [
+        11.66083327125079,
+        4.529694908169986
+      ],
+      "tip_sensor_distance_mm": [
+        14.188258892520464,
+        5.824262494970832
+      ]
+    },
+    {
+      "frame": 344,
+      "digit_distance_mm": [
+        11.570117847939398,
+        3.943424715219557
+      ],
+      "tip_sensor_distance_mm": [
+        13.740757999185243,
+        5.24866069251427
+      ]
+    },
+    {
+      "frame": 345,
+      "digit_distance_mm": [
+        11.919752623069705,
+        4.071756849370694
+      ],
+      "tip_sensor_distance_mm": [
+        13.722194987184922,
+        5.394707541827912
+      ]
+    },
+    {
+      "frame": 346,
+      "digit_distance_mm": [
+        11.525681128575785,
+        3.481666566508527
+      ],
+      "tip_sensor_distance_mm": [
+        13.303549016159696,
+        4.793978054880274
+      ]
+    },
+    {
+      "frame": 347,
+      "digit_distance_mm": [
+        7.993095881046332,
+        1.1628234608810235
+      ],
+      "tip_sensor_distance_mm": [
+        9.922752808188614,
+        1.1628234608810235
+      ]
+    },
+    {
+      "frame": 348,
+      "digit_distance_mm": [
+        6.416503480823208,
+        3.206492452302148
+      ],
+      "tip_sensor_distance_mm": [
+        7.459458131469994,
+        3.206492452302148
+      ]
+    },
+    {
+      "frame": 349,
+      "digit_distance_mm": [
+        7.251377028463016,
+        8.187618779371814
+      ],
+      "tip_sensor_distance_mm": [
+        7.251377028463016,
+        8.187618779371814
+      ]
+    },
+    {
+      "frame": 350,
+      "digit_distance_mm": [
+        7.045485098981308,
+        11.609725725161693
+      ],
+      "tip_sensor_distance_mm": [
+        7.326699887251094,
+        11.609725725161693
+      ]
+    },
+    {
+      "frame": 351,
+      "digit_distance_mm": [
+        1.3403725719791013,
+        26.283427021897992
+      ],
+      "tip_sensor_distance_mm": [
+        2.99207718894302,
+        26.283427021897992
+      ]
+    },
+    {
+      "frame": 352,
+      "digit_distance_mm": [
+        13.012589127146112,
+        39.10228023299359
+      ],
+      "tip_sensor_distance_mm": [
+        13.964756161125083,
+        39.10228023299359
+      ]
+    },
+    {
+      "frame": 353,
+      "digit_distance_mm": [
+        9.004298434401194,
+        23.76530635374475
+      ],
+      "tip_sensor_distance_mm": [
+        10.212806469275028,
+        23.76530635374475
+      ]
+    },
+    {
+      "frame": 354,
+      "digit_distance_mm": [
+        18.44008179999822,
+        41.5835277310906
+      ],
+      "tip_sensor_distance_mm": [
+        19.56308931706687,
+        41.5835277310906
+      ]
+    },
+    {
+      "frame": 355,
+      "digit_distance_mm": [
+        35.45279346373673,
+        56.50518666602472
+      ],
+      "tip_sensor_distance_mm": [
+        36.35674679104681,
+        56.50518666602472
+      ]
+    },
+    {
+      "frame": 356,
+      "digit_distance_mm": [
+        47.143910648523175,
+        63.69309701509966
+      ],
+      "tip_sensor_distance_mm": [
+        51.75428505702982,
+        63.69309701509966
+      ]
+    },
+    {
+      "frame": 357,
+      "digit_distance_mm": [
+        73.13938672076257,
+        90.693352814139
+      ],
+      "tip_sensor_distance_mm": [
+        74.52696937363508,
+        90.693352814139
+      ]
+    },
+    {
+      "frame": 358,
+      "digit_distance_mm": [
+        84.74382776546634,
+        92.99402717573388
+      ],
+      "tip_sensor_distance_mm": [
+        86.29798951087595,
+        92.99402717573388
+      ]
+    },
+    {
+      "frame": 359,
+      "digit_distance_mm": [
+        103.35465869143583,
+        107.05674693938334
+      ],
+      "tip_sensor_distance_mm": [
+        104.45980318601016,
+        107.10019034850065
+      ]
+    },
+    {
+      "frame": 360,
+      "digit_distance_mm": [
+        149.3128783794493,
+        124.28636651988492
+      ],
+      "tip_sensor_distance_mm": [
+        152.5616135902128,
+        125.59665500402915
+      ]
+    }
+  ]
+}

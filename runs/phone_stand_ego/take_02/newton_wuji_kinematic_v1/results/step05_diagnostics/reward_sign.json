@@ -1,0 +1,503 @@
+{
+  "seed": 83,
+  "jitter_seed": 1083,
+  "environments": 48,
+  "steps_per_environment": 414,
+  "samples": 19872,
+  "mode": "B0 E0, original 24 mm release",
+  "legacy_eval_penetration_weights": {
+    "right_hand": 0.0,
+    "thumb_tray": 0.0
+  },
+  "continuation_thumb_tray_weight_on_same_trajectory": 0.007,
+  "reconstruction_max_abs_error": 2.384185791015625e-07,
+  "runtime": {
+    "torch": "2.7.0",
+    "newton": "1.6.1",
+    "mujoco-warp": "3.12.0",
+    "warp-lang": "1.19.0",
+    "rsl-rl-lib": "3.1.2"
+  },
+  "raw_columns": [
+    "phase",
+    "total",
+    "approach_improvement",
+    "approach_proximity",
+    "opposing_grip_and_cover",
+    "manipulating_tray_touch",
+    "hinge_tracking_improvement",
+    "hinge_tracking_error",
+    "hinge_tracking_near_target",
+    "action_slew_penalty",
+    "excess_tip_force_penalty",
+    "right_hand_penetration_penalty",
+    "thumb_tray_penetration_penalty",
+    "continuation_thumb_tray_penalty",
+    "continuation_total"
+  ],
+  "raw_array_axes": [
+    "control_step",
+    "episode",
+    "column"
+  ],
+  "raw_samples_npz": "reward_run/steps.npz",
+  "reference_sha256": "8f44cf4395afc546df9d2c2936b153ddcfd59204766d5a5d297e9e23fd6c395f",
+  "grasp_checkpoint_sha256": "6da4cf7a2338808bef2265af5e506489e24de6d685d3a7f1828c0f99ab4976eb",
+  "finish_checkpoint_sha256": "03cad3abf52c2943dff11b64a30eacfa5ce0011de9425f7a65f4a5e808e566d8",
+  "policy_blend_frames": [
+    155,
+    175
+  ],
+  "phase_definition": {
+    "approach": {
+      "start_inclusive": 37,
+      "end_exclusive": 129
+    },
+    "acquire": {
+      "start_inclusive": 129,
+      "end_exclusive": 137
+    },
+    "lift": {
+      "start_inclusive": 137,
+      "end_exclusive": 277
+    },
+    "finish": {
+      "start_inclusive": 277,
+      "end_exclusive": 361
+    }
+  },
+  "stages": {
+    "approach": {
+      "samples": 4416,
+      "statistics": {
+        "total": {
+          "mean": 0.04084989182212726,
+          "median": 0.02412654645740986,
+          "minimum": -0.29566437005996704,
+          "negative_steps": 1030,
+          "negative_fraction": 0.23324275362318841,
+          "risk_trigger": true,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        },
+        "approach_improvement": {
+          "mean": 0.02662261919443852,
+          "median": 0.0076579749584198,
+          "minimum": -0.3126811981201172,
+          "negative_steps": 1517,
+          "negative_fraction": 0.3435235507246377
+        },
+        "approach_proximity": {
+          "mean": 0.01628979578338084,
+          "median": 0.019338215701282024,
+          "minimum": 8.813172826194204e-06,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "opposing_grip_and_cover": {
+          "mean": 2.786305908491646e-05,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "manipulating_tray_touch": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_improvement": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_error": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_near_target": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "action_slew_penalty": {
+          "mean": -3.251502409662256e-05,
+          "median": -7.098219839463127e-06,
+          "minimum": -0.0010518532944843173,
+          "negative_steps": 4416,
+          "negative_fraction": 1.0
+        },
+        "excess_tip_force_penalty": {
+          "mean": -0.0020578712764903607,
+          "median": 0.0,
+          "minimum": -0.02373979426920414,
+          "negative_steps": 994,
+          "negative_fraction": 0.22509057971014493
+        },
+        "right_hand_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "thumb_tray_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "continuation_thumb_tray_penalty": {
+          "mean": -0.0003780517757437073,
+          "median": 0.0,
+          "minimum": -0.04177851974964142,
+          "negative_steps": 722,
+          "negative_fraction": 0.1634963768115942
+        },
+        "continuation_total": {
+          "mean": 0.04047184005710723,
+          "median": 0.024051369167864323,
+          "minimum": -0.29619264602661133,
+          "negative_steps": 1031,
+          "negative_fraction": 0.23346920289855072,
+          "risk_trigger": true,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        }
+      }
+    },
+    "acquire": {
+      "samples": 1606,
+      "statistics": {
+        "total": {
+          "mean": 0.0150082969283024,
+          "median": 0.01678707916289568,
+          "minimum": -0.02813778817653656,
+          "negative_steps": 179,
+          "negative_fraction": 0.11145703611457036,
+          "risk_trigger": false,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        },
+        "approach_improvement": {
+          "mean": -0.0014357360481176697,
+          "median": 0.0,
+          "minimum": -0.04113936424255371,
+          "negative_steps": 798,
+          "negative_fraction": 0.49688667496886674
+        },
+        "approach_proximity": {
+          "mean": 0.02796991414287282,
+          "median": 0.027887465432286263,
+          "minimum": 0.02745867148041725,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "opposing_grip_and_cover": {
+          "mean": 0.0006634653598107258,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "manipulating_tray_touch": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_improvement": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_error": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_near_target": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "action_slew_penalty": {
+          "mean": -4.56610909206749e-07,
+          "median": -2.9006818635934906e-07,
+          "minimum": -8.742768841329962e-06,
+          "negative_steps": 1606,
+          "negative_fraction": 1.0
+        },
+        "excess_tip_force_penalty": {
+          "mean": -0.01218888990187862,
+          "median": -0.010874219238758087,
+          "minimum": -0.022720301523804665,
+          "negative_steps": 1606,
+          "negative_fraction": 1.0
+        },
+        "right_hand_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "thumb_tray_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "continuation_thumb_tray_penalty": {
+          "mean": -3.948698268445825e-07,
+          "median": 0.0,
+          "minimum": -4.385189458844252e-05,
+          "negative_steps": 88,
+          "negative_fraction": 0.0547945205479452
+        },
+        "continuation_total": {
+          "mean": 0.015007902055196342,
+          "median": 0.01678707916289568,
+          "minimum": -0.02813778817653656,
+          "negative_steps": 179,
+          "negative_fraction": 0.11145703611457036,
+          "risk_trigger": false,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        }
+      }
+    },
+    "lift": {
+      "samples": 8527,
+      "statistics": {
+        "total": {
+          "mean": 0.1141238366792472,
+          "median": 0.08078952133655548,
+          "minimum": -1.5952485799789429,
+          "negative_steps": 821,
+          "negative_fraction": 0.09628239709159142,
+          "risk_trigger": false,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        },
+        "approach_improvement": {
+          "mean": -0.0010483561612472324,
+          "median": 0.0,
+          "minimum": -0.4079078137874603,
+          "negative_steps": 2424,
+          "negative_fraction": 0.2842734842265744
+        },
+        "approach_proximity": {
+          "mean": 0.011966190160562414,
+          "median": 0.004132450558245182,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "opposing_grip_and_cover": {
+          "mean": 0.0061417039805316915,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "manipulating_tray_touch": {
+          "mean": 0.02591222133324076,
+          "median": 0.028950577601790428,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_improvement": {
+          "mean": 0.06283259291102175,
+          "median": 0.0005795598262920976,
+          "minimum": -1.6308907270431519,
+          "negative_steps": 2846,
+          "negative_fraction": 0.33376333997889057
+        },
+        "hinge_tracking_error": {
+          "mean": -0.050111333413174884,
+          "median": -0.045931197702884674,
+          "minimum": -0.16147072613239288,
+          "negative_steps": 8527,
+          "negative_fraction": 1.0
+        },
+        "hinge_tracking_near_target": {
+          "mean": 0.06351952440687196,
+          "median": 0.06503603607416153,
+          "minimum": 0.020180782303214073,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "action_slew_penalty": {
+          "mean": -2.4591455327252873e-05,
+          "median": -2.314647872481146e-06,
+          "minimum": -0.0012402050197124481,
+          "negative_steps": 8527,
+          "negative_fraction": 1.0
+        },
+        "excess_tip_force_penalty": {
+          "mean": -0.005064115002328298,
+          "median": -0.003733789548277855,
+          "minimum": -0.15689995884895325,
+          "negative_steps": 6582,
+          "negative_fraction": 0.7719010202884954
+        },
+        "right_hand_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "thumb_tray_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "continuation_thumb_tray_penalty": {
+          "mean": -0.002987592032808442,
+          "median": 0.0,
+          "minimum": -0.1120000034570694,
+          "negative_steps": 3228,
+          "negative_fraction": 0.3785622141433095
+        },
+        "continuation_total": {
+          "mean": 0.11113624463924182,
+          "median": 0.08001768589019775,
+          "minimum": -1.5952485799789429,
+          "negative_steps": 867,
+          "negative_fraction": 0.10167702591767327,
+          "risk_trigger": false,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        }
+      }
+    },
+    "finish": {
+      "samples": 5323,
+      "statistics": {
+        "total": {
+          "mean": 0.06196078413110435,
+          "median": 0.06566394120454788,
+          "minimum": -0.617932915687561,
+          "negative_steps": 414,
+          "negative_fraction": 0.0777756904001503,
+          "risk_trigger": false,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        },
+        "approach_improvement": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "approach_proximity": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "opposing_grip_and_cover": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "manipulating_tray_touch": {
+          "mean": 0.004462934869265706,
+          "median": 0.0,
+          "minimum": 0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "hinge_tracking_improvement": {
+          "mean": 0.007058486762977676,
+          "median": 6.927763752173632e-05,
+          "minimum": -0.691896378993988,
+          "negative_steps": 2146,
+          "negative_fraction": 0.4031561149727597
+        },
+        "hinge_tracking_error": {
+          "mean": -0.02835387215889583,
+          "median": -0.019378887489438057,
+          "minimum": -0.162322998046875,
+          "negative_steps": 5323,
+          "negative_fraction": 1.0
+        },
+        "hinge_tracking_near_target": {
+          "mean": 0.07894112199416134,
+          "median": 0.08199363201856613,
+          "minimum": 0.02234594337642193,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "action_slew_penalty": {
+          "mean": -1.4689762120379044e-05,
+          "median": -3.7456385371115175e-07,
+          "minimum": -0.0014444062253460288,
+          "negative_steps": 5323,
+          "negative_fraction": 1.0
+        },
+        "excess_tip_force_penalty": {
+          "mean": -0.00013319782225934353,
+          "median": 0.0,
+          "minimum": -0.027122870087623596,
+          "negative_steps": 125,
+          "negative_fraction": 0.023482998309224123
+        },
+        "right_hand_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "thumb_tray_penetration_penalty": {
+          "mean": 0.0,
+          "median": 0.0,
+          "minimum": -0.0,
+          "negative_steps": 0,
+          "negative_fraction": 0.0
+        },
+        "continuation_thumb_tray_penalty": {
+          "mean": -0.0004982959442894433,
+          "median": 0.0,
+          "minimum": -0.10000917315483093,
+          "negative_steps": 511,
+          "negative_fraction": 0.0959984970881082
+        },
+        "continuation_total": {
+          "mean": 0.06146248819325093,
+          "median": 0.06564365327358246,
+          "minimum": -0.617932915687561,
+          "negative_steps": 430,
+          "negative_fraction": 0.08078151418373097,
+          "risk_trigger": false,
+          "minimum_alive_bias_for_nonnegative_mean": 0.0
+        }
+      }
+    }
+  },
+  "minimum_constant_bias_all_stage_means": {
+    "total": 0.0,
+    "continuation_total": 0.0
+  }
+}

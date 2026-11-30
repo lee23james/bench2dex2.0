@@ -1,8 +1,8 @@
 {
   "schema": "bench2dex.handoff.v1",
-  "recorded_at_utc": "2026-11-13T14:44:59.010935+00:00",
+  "recorded_at_utc": "2026-11-30T21:44:22.113Z",
   "state_kind": "curated handoff, verify artifacts before new work",
-  "implementation_root": "/home/guagua/bench2dex2",
+  "implementation_root": "/home/user/bench2dex2",
   "desktop_planning_root": "/home/guagua/Documents/ChatGPT/bench2dex2.0",
   "objective": "Human video -> simulation task -> S0 assisted teleoperation OR planner/RL data generation -> policy -> evaluation",
   "scope": {
@@ -64,7 +64,14 @@
     "task_report": "runs/phone_stand_task_v1/README.md",
     "reconstruction_report": "runs/articulated_temporal_reprocess/README.md",
     "compatibility_results": "runs/retarget_mujoco4_compat/summary.json",
-    "contact_labels": "runs/phone_stand_task_v1/contact_annotations.json"
+    "contact_labels": "runs/phone_stand_task_v1/contact_annotations.json",
+    "wuji_step05_report": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/summary.md",
+    "wuji_step05_solver_floor": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/solver_floor.json",
+    "wuji_step05_reference_feasibility": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/reference_feasibility.json",
+    "wuji_step05_reward_sign": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/reward_sign.json",
+    "wuji_reference_v2_report": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/summary.md",
+    "wuji_reference_v2_provenance": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/provenance.json",
+    "wuji_reference_v2_masks": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/contact_masks.json"
   },
   "environments": {
     "vision": ".venv",
@@ -75,6 +82,31 @@
     "cuda_build": ".cuda-build"
   },
   "next_actions": [
+    {
+      "id": "WUJI_MVP2",
+      "status": "awaiting_user_training_instruction",
+      "depends_on": [
+        "WUJI_REFERENCE_V2"
+      ],
+      "inputs": [
+        "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/summary.md",
+        "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/contact_masks.json"
+      ],
+      "task": "Run MVP-2 only after receiving explicit training instructions."
+    },
+    {
+      "id": "WUJI_REFERENCE_V2",
+      "status": "ring_repair_and_mask_preflight_complete_whole_hand_criterion_unmet",
+      "depends_on": [
+        "WUJI_STEP05"
+      ],
+      "output": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/summary.md"
+    },
+    {
+      "id": "WUJI_STEP05",
+      "status": "completed_on_fixed_base",
+      "output": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/summary.md"
+    },
     {
       "id": "G1",
       "status": "planned",
@@ -133,8 +165,87 @@
   "resume_read_order": [
     "HANDOFF.md",
     "docs/handoff_state.json",
+    "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/summary.md",
+    "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/summary.md",
     "docs/RESEARCH_ROADMAP.md",
     "docs/CURRENT_FRAMEWORK.md",
     "docs/NEXT_INTEGRATION_PLAN.md"
-  ]
+  ],
+  "active_focus": {
+    "stage": "wuji_reference_v2_preflight_completed_waiting_for_mvp2_instruction",
+    "branch": "refactor/residual-ppo-b1",
+    "user_direction": "The ring-only reference repair and offline mask preflight are complete. Await explicit MVP-2 training instructions.",
+    "working_baseline": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/thumb_repair_v1/reference.npz",
+    "review_directory": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2",
+    "review_manifest": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/summary.md",
+    "reference_candidate": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/reference.npz"
+  },
+  "wuji_residual_ppo": {
+    "step0_github_commit": "ce8d26acdd44c442838ec6a2d5364fb8b0dbc2da",
+    "step0_local_report": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/refactor_step0/comparison.md",
+    "current_step": "reference_v2",
+    "fixed_base": true,
+    "left_brace": "existing_script",
+    "step05_report": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/summary.md",
+    "step05_results": {
+      "solver_floor": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/solver_floor.json",
+      "reference_feasibility": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/reference_feasibility.json",
+      "reward_sign": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/step05_diagnostics/reward_sign.json"
+    },
+    "solver_floor": {
+      "stiff_10n_worst_median_mm": 0.36077573895454407,
+      "recommended_strict_threshold_mm": 1.5
+    },
+    "reference_feasibility": {
+      "passive_pinch_formed": false,
+      "passive_axis_max_deg": [
+        -0.00017653794617828662,
+        0.19184251142591002
+      ],
+      "hinge_pd_axis_max_error_deg": [
+        1.5669751167297363,
+        1.1270562410354614
+      ],
+      "hinge_pd_digit_frame_hits": {
+        "hit": 2,
+        "expected": 8,
+        "rate": 0.25
+      },
+      "hinge_pd_thumb_near_reference_hits": {
+        "expected_frames": 5,
+        "hit_frames": 0,
+        "hit_rate": 0,
+        "missed_frame_ranges": [
+          [
+            169,
+            173
+          ]
+        ]
+      },
+      "grasp_peak_without_known_ring_hook_pair_mm": 3.5118801593780518,
+      "grasp_frames_over_5mm_without_known_pair": 0,
+      "next_focus": "repair grasp geometry and index/thumb contact timing"
+    },
+    "reward_sign": {
+      "approach_risk_triggered": true,
+      "approach_negative_fraction": 0.23324275362318841,
+      "approach_mean": 0.04084989182212726,
+      "minimum_alive_bias_for_all_nonnegative_stage_means": 0
+    },
+    "reference_v2_status": "ring_clearance_passed_whole_hand_criterion_unmet",
+    "reference_v2": {
+      "summary": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/summary.md",
+      "reference": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/reference.npz",
+      "provenance": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/provenance.json",
+      "d2": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/d2_validation.json",
+      "contact_masks": "runs/phone_stand_ego/take_02/newton_wuji_kinematic_v1/results/reference_v2/contact_masks.json",
+      "ring_left_hook_peak_mm": 0,
+      "whole_hand_target_mm": 0.9,
+      "whole_hand_target_met": false,
+      "speed_check_passed": true,
+      "d2_non_ring_match_count_regressed": false,
+      "continuous_two_phase_mask_threshold_mm": null
+    },
+    "mvp2_status": "awaiting_user_training_instruction"
+  }
 }
