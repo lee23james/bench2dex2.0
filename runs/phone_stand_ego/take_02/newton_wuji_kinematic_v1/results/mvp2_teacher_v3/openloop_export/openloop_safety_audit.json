@@ -1,0 +1,2412 @@
+{
+  "top1": {
+    "suite": "E0",
+    "seed": 97,
+    "env": 23,
+    "episode_index": 23,
+    "shallow_pinch": false,
+    "final_within_5deg": true,
+    "e0_loose": false,
+    "strict_success": {
+      "1.5": false,
+      "2.0": false
+    },
+    "right_episode_peak_depth_mm": 1.6139392852783203,
+    "final_deg": [
+      81.8007583618164,
+      63.44877243041992
+    ],
+    "final_abs_error_deg": [
+      1.8007583618164062,
+      0.5512275695800781
+    ],
+    "fingertip_force_p99_n": 7.261255264282227,
+    "fingertip_force_max_n": 8.048952102661133,
+    "tracking_mae": {},
+    "physical_opposing_tip_pinch": true,
+    "right_episode_peak_collision": {
+      "frame": 351,
+      "hand_group": "ring_finger",
+      "stand_part": "hook_left"
+    },
+    "right_hand_tray_contact": true,
+    "right_hand_tray_contact_without_opposing_pinch": false,
+    "peak_right_hand_tray_normal_force_n": 8.244041442871094
+  },
+  "scope": "offline geometry, sampled kinematics and model limits",
+  "arm_ik": {
+    "status": "pending_target_arm_and_calibration",
+    "found_matching_target_arm_urdf": false,
+    "full_trajectory_ik_ran_on_target": false,
+    "searched": [
+      "/home/user/bench2dex2",
+      "/home/user",
+      "/opt",
+      "/usr/local/share"
+    ],
+    "candidate_demo_models": [
+      {
+        "label": "IsaacLab Franka example",
+        "path": "/home/user/bench2dex2/envs/isaac-lab-3.0/IsaacLab/source/isaaclab/isaaclab/controllers/config/data/lula_franka_gen.urdf"
+      },
+      {
+        "label": "RoboSkills Franka with 2F-85",
+        "path": "/home/user/bench2dex2/runs/phone_stand_ego/retarget_sources/roboskills/src/roboskills/tools/mujoco/franka/panda_2f85.xml"
+      },
+      {
+        "label": "Do As I Do UR3e example",
+        "path": "/home/user/bench2dex2/third_party/do-as-i-do/deployment/mujoco_replay/assets/universal_robots_ur3e/ur3e.xml"
+      }
+    ],
+    "required_inputs": [
+      "target arm URDF",
+      "T_base_stand homogeneous transform",
+      "r_mount in URDF or tool link and calibrated T_ee_r_mount"
+    ],
+    "checker": "check_arm_ik.py"
+  },
+  "desktop": {
+    "model": "runs/phone_stand_ego/take_02/newton_two_finger_v1/results/wuji_corrected_replay/stand_newton.usda",
+    "definition": "plane normal +Z of fixed stand/base through the minimum Z of native base collision meshes",
+    "z_table_stand_base_m": -2.1316931466536237e-10,
+    "stand_base_pose_world_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "base_collision_geoms": [
+      "/World/envs/env_0/stand/base/shape_0_54",
+      "/World/envs/env_0/stand/base/shape_1_55",
+      "/World/envs/env_0/stand/base/shape_3_56"
+    ],
+    "checked_right_collision_geoms": [
+      "/World/envs/env_0/right/r_mount/collisions/r_mount/mesh_27",
+      "/World/envs/env_0/right/r_wrist/collisions/r_wrist/mesh_28",
+      "/World/envs/env_0/right/r_index_finger_proximal/collisions/r_index_finger_proximal/mesh_29",
+      "/World/envs/env_0/right/r_index_finger_proximal_abd/collisions/r_index_finger_proximal_abd/mesh_30",
+      "/World/envs/env_0/right/r_index_finger_middle/collisions/r_index_finger_middle/mesh_31",
+      "/World/envs/env_0/right/r_index_finger_distal/collisions/r_index_finger_distal/mesh_32",
+      "/World/envs/env_0/right/r_index_finger_tip_sensor_frame/collisions/r_index_finger_tip_sensor_frame/mesh_33",
+      "/World/envs/env_0/right/r_middle_finger_proximal/collisions/r_middle_finger_proximal/mesh_34",
+      "/World/envs/env_0/right/r_middle_finger_proximal_abd/collisions/r_middle_finger_proximal_abd/mesh_35",
+      "/World/envs/env_0/right/r_middle_finger_middle/collisions/r_middle_finger_middle/mesh_36",
+      "/World/envs/env_0/right/r_middle_finger_distal/collisions/r_middle_finger_distal/mesh_37",
+      "/World/envs/env_0/right/r_middle_finger_tip_sensor_frame/collisions/r_middle_finger_tip_sensor_frame/mesh_38",
+      "/World/envs/env_0/right/r_pinky_proximal/collisions/r_pinky_proximal/mesh_39",
+      "/World/envs/env_0/right/r_pinky_proximal_abd/collisions/r_pinky_proximal_abd/mesh_40",
+      "/World/envs/env_0/right/r_pinky_middle/collisions/r_pinky_middle/mesh_41",
+      "/World/envs/env_0/right/r_pinky_distal/collisions/r_pinky_distal/mesh_42",
+      "/World/envs/env_0/right/r_pinky_tip_sensor_frame/collisions/r_pinky_tip_sensor_frame/mesh_43",
+      "/World/envs/env_0/right/r_ring_finger_proximal/collisions/r_ring_finger_proximal/mesh_44",
+      "/World/envs/env_0/right/r_ring_finger_proximal_abd/collisions/r_ring_finger_proximal_abd/mesh_45",
+      "/World/envs/env_0/right/r_ring_finger_middle/collisions/r_ring_finger_middle/mesh_46",
+      "/World/envs/env_0/right/r_ring_finger_distal/collisions/r_ring_finger_distal/mesh_47",
+      "/World/envs/env_0/right/r_ring_finger_tip_sensor_frame/collisions/r_ring_finger_tip_sensor_frame/mesh_48",
+      "/World/envs/env_0/right/r_thumb_proximal/collisions/r_thumb_proximal/mesh_49",
+      "/World/envs/env_0/right/r_thumb_proximal_abd/collisions/r_thumb_proximal_abd/mesh_50",
+      "/World/envs/env_0/right/r_thumb_middle/collisions/r_thumb_middle/mesh_51",
+      "/World/envs/env_0/right/r_thumb_distal/collisions/r_thumb_distal/mesh_52",
+      "/World/envs/env_0/right/r_thumb_tip_sensor_frame/collisions/r_thumb_tip_sensor_frame/mesh_53"
+    ],
+    "below_plane_numeric_tolerance_mm": 0.001
+  },
+  "variants": {
+    "normal_30hz": {
+      "samples": 311,
+      "duration_s": 10.333333333333334,
+      "wrist_kinematics": {
+        "linear_velocity_m_s": {
+          "mean": 0.05689352376379354,
+          "p95": 0.20488648050538455,
+          "source_frame_nearest_p95": 51.0,
+          "max": 0.4471928136766032,
+          "source_frame_at_max": 46.0,
+          "t_s_at_max": 0.16666666666666666
+        },
+        "angular_velocity_rad_s": {
+          "mean": 0.4625610982304312,
+          "p95": 1.4975129905354136,
+          "source_frame_nearest_p95": 164.0,
+          "max": 1.988511041872256,
+          "source_frame_at_max": 229.0,
+          "t_s_at_max": 6.266666666666667
+        },
+        "linear_acceleration_m_s2": {
+          "mean": 0.7080136533009682,
+          "p95": 2.091438630614465,
+          "source_frame_nearest_p95": 42.0,
+          "max": 6.502767318627332,
+          "source_frame_at_max": 351.0,
+          "t_s_at_max": 10.333333333333334
+        },
+        "angular_acceleration_rad_s2": {
+          "mean": 4.864518709631334,
+          "p95": 11.821068525097154,
+          "source_frame_nearest_p95": 97.0,
+          "max": 23.442709039325152,
+          "source_frame_at_max": 41.0,
+          "t_s_at_max": 0.0
+        },
+        "stand_base_frame_envelope_m": {
+          "x": {
+            "min": 0.07896431535482407,
+            "max": 0.3007356524467468,
+            "span": 0.22177133709192276
+          },
+          "y": {
+            "min": 0.10672193765640259,
+            "max": 0.21961486339569092,
+            "span": 0.11289292573928833
+          },
+          "z": {
+            "min": -0.01492525078356266,
+            "max": 0.08447692543268204,
+            "span": 0.0994021762162447
+          }
+        }
+      },
+      "finger_kinematics": {
+        "measured": {
+          "worst_position_margins": {
+            "mvp2_command_soft": {
+              "minimum_margin_rad": {
+                "value": 0.17095446586608887,
+                "source_frame": 200.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "mvp2_sim_hard": {
+              "minimum_margin_rad": {
+                "value": 0.17095446586608887,
+                "source_frame": 200.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "wuji_hand2_2_urdf": {
+              "minimum_margin_rad": {
+                "value": 0.17095453262329108,
+                "source_frame": 200.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            }
+          },
+          "max_speed_rad_s": {
+            "value": 3.7786471843719482,
+            "source_frame": 351.0,
+            "joint": "r_ring_finger_mcp_abd"
+          },
+          "max_acceleration_rad_s2": {
+            "value": 76.43901824951172,
+            "source_frame": 351.0,
+            "joint": "r_ring_finger_mcp_abd"
+          },
+          "wuji_urdf_speed_limit_ratio_max": 0.46592443703723163,
+          "wuji_urdf_speed_limit_exceed_samples": 0,
+          "per_joint": [
+            {
+              "name": "r_thumb_cmc_flex",
+              "max_abs_velocity_rad_s": 1.5816785097122192,
+              "velocity_peak_frame": 46.0,
+              "max_abs_acceleration_rad_s2": 18.23050308227539,
+              "acceleration_peak_frame": 231.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.48971128463745117,
+                "mvp2_sim_hard": 0.48971128463745117,
+                "wuji_hand2_2_urdf": 0.48971127605438225
+              }
+            },
+            {
+              "name": "r_thumb_cmc_abd",
+              "max_abs_velocity_rad_s": 3.03311824798584,
+              "velocity_peak_frame": 159.0,
+              "max_abs_acceleration_rad_s2": 55.33765411376953,
+              "acceleration_peak_frame": 165.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5890548825263977,
+                "mvp2_sim_hard": 0.5890549421310425,
+                "wuji_hand2_2_urdf": 0.589054943203926
+              }
+            },
+            {
+              "name": "r_thumb_mcp",
+              "max_abs_velocity_rad_s": 1.4402495622634888,
+              "velocity_peak_frame": 231.0,
+              "max_abs_acceleration_rad_s2": 17.357215881347656,
+              "acceleration_peak_frame": 233.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.9661515951156616,
+                "mvp2_sim_hard": 0.9661515951156616,
+                "wuji_hand2_2_urdf": 0.9661516618728638
+              }
+            },
+            {
+              "name": "r_thumb_ip",
+              "max_abs_velocity_rad_s": 2.138427734375,
+              "velocity_peak_frame": 230.0,
+              "max_abs_acceleration_rad_s2": 23.488183975219727,
+              "acceleration_peak_frame": 166.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6086466312408447,
+                "mvp2_sim_hard": 0.6086466312408447,
+                "wuji_hand2_2_urdf": 0.6086466979980469
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 2.1735730171203613,
+              "velocity_peak_frame": 167.0,
+              "max_abs_acceleration_rad_s2": 36.35096740722656,
+              "acceleration_peak_frame": 164.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.493552565574646,
+                "mvp2_sim_hard": 0.493552565574646,
+                "wuji_hand2_2_urdf": 0.4935526323318482
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 1.728528618812561,
+              "velocity_peak_frame": 164.0,
+              "max_abs_acceleration_rad_s2": 36.73332977294922,
+              "acceleration_peak_frame": 166.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.46368408203125,
+                "mvp2_sim_hard": 0.46368408203125,
+                "wuji_hand2_2_urdf": 0.46368405330181117
+              }
+            },
+            {
+              "name": "r_index_finger_pip",
+              "max_abs_velocity_rad_s": 3.3048996925354004,
+              "velocity_peak_frame": 229.0,
+              "max_abs_acceleration_rad_s2": 39.17715072631836,
+              "acceleration_peak_frame": 228.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.7141962051391602,
+                "mvp2_sim_hard": 0.7141962051391602,
+                "wuji_hand2_2_urdf": 0.7141961040496825
+              }
+            },
+            {
+              "name": "r_index_finger_dip",
+              "max_abs_velocity_rad_s": 2.154426097869873,
+              "velocity_peak_frame": 161.0,
+              "max_abs_acceleration_rad_s2": 24.01755714416504,
+              "acceleration_peak_frame": 164.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5661154985427856,
+                "mvp2_sim_hard": 0.5661154985427856,
+                "wuji_hand2_2_urdf": 0.5661155652999879
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 1.340315818786621,
+              "velocity_peak_frame": 227.0,
+              "max_abs_acceleration_rad_s2": 42.64205551147461,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.17095446586608887,
+                "mvp2_sim_hard": 0.17095446586608887,
+                "wuji_hand2_2_urdf": 0.17095453262329108
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 1.3966788053512573,
+              "velocity_peak_frame": 159.0,
+              "max_abs_acceleration_rad_s2": 15.46115779876709,
+              "acceleration_peak_frame": 41.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.45862582325935364,
+                "mvp2_sim_hard": 0.45862582325935364,
+                "wuji_hand2_2_urdf": 0.458625809431076
+              }
+            },
+            {
+              "name": "r_middle_finger_pip",
+              "max_abs_velocity_rad_s": 3.4147701263427734,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 66.01661682128906,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 1.2884767055511475,
+                "mvp2_sim_hard": 1.2884767055511475,
+                "wuji_hand2_2_urdf": 1.288476544857025
+              }
+            },
+            {
+              "name": "r_middle_finger_dip",
+              "max_abs_velocity_rad_s": 2.288534164428711,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 40.00423812866211,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5418554544448853,
+                "mvp2_sim_hard": 0.5418554544448853,
+                "wuji_hand2_2_urdf": 0.5418555212020875
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 2.071136474609375,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 43.613670349121094,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.2534313201904297,
+                "mvp2_sim_hard": 0.2534313201904297,
+                "wuji_hand2_2_urdf": 0.2534313869476319
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 3.7786471843719482,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 76.43901824951172,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5127403140068054,
+                "mvp2_sim_hard": 0.5127403140068054,
+                "wuji_hand2_2_urdf": 0.5127402852773666
+              }
+            },
+            {
+              "name": "r_ring_finger_pip",
+              "max_abs_velocity_rad_s": 1.5791406631469727,
+              "velocity_peak_frame": 173.0,
+              "max_abs_acceleration_rad_s2": 19.085363388061523,
+              "acceleration_peak_frame": 166.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.9197181463241577,
+                "mvp2_sim_hard": 0.9197181463241577,
+                "wuji_hand2_2_urdf": 0.91971804523468
+              }
+            },
+            {
+              "name": "r_ring_finger_dip",
+              "max_abs_velocity_rad_s": 1.1405243873596191,
+              "velocity_peak_frame": 190.0,
+              "max_abs_acceleration_rad_s2": 10.495884895324707,
+              "acceleration_peak_frame": 45.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6422975063323975,
+                "mvp2_sim_hard": 0.6422975063323975,
+                "wuji_hand2_2_urdf": 0.6422975730895997
+              }
+            },
+            {
+              "name": "r_pinky_mcp_flex",
+              "max_abs_velocity_rad_s": 1.2930870056152344,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 40.60309600830078,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.2378380298614502,
+                "mvp2_sim_hard": 0.2378380298614502,
+                "wuji_hand2_2_urdf": 0.2378380966186524
+              }
+            },
+            {
+              "name": "r_pinky_mcp_abd",
+              "max_abs_velocity_rad_s": 0.6655759215354919,
+              "velocity_peak_frame": 166.0,
+              "max_abs_acceleration_rad_s2": 15.323116302490234,
+              "acceleration_peak_frame": 41.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5328305959701538,
+                "mvp2_sim_hard": 0.5328305959701538,
+                "wuji_hand2_2_urdf": 0.5328306119441986
+              }
+            },
+            {
+              "name": "r_pinky_pip",
+              "max_abs_velocity_rad_s": 1.831467628479004,
+              "velocity_peak_frame": 224.0,
+              "max_abs_acceleration_rad_s2": 27.558971405029297,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.3432929515838623,
+                "mvp2_sim_hard": 0.3432929515838623,
+                "wuji_hand2_2_urdf": 0.3432928504943846
+              }
+            },
+            {
+              "name": "r_pinky_dip",
+              "max_abs_velocity_rad_s": 1.2281595468521118,
+              "velocity_peak_frame": 172.0,
+              "max_abs_acceleration_rad_s2": 17.506057739257812,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.8190910220146179,
+                "mvp2_sim_hard": 0.8190909028053284,
+                "wuji_hand2_2_urdf": 0.8190908522605895
+              }
+            }
+          ]
+        },
+        "target": {
+          "worst_position_margins": {
+            "mvp2_command_soft": {
+              "minimum_margin_rad": {
+                "value": 0.16028213500976562,
+                "source_frame": 195.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "mvp2_sim_hard": {
+              "minimum_margin_rad": {
+                "value": 0.16028213500976562,
+                "source_frame": 195.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "wuji_hand2_2_urdf": {
+              "minimum_margin_rad": {
+                "value": 0.16028220176696784,
+                "source_frame": 195.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            }
+          },
+          "max_speed_rad_s": {
+            "value": 5.338079452514648,
+            "source_frame": 351.0,
+            "joint": "r_middle_finger_pip"
+          },
+          "max_acceleration_rad_s2": {
+            "value": 103.19615173339844,
+            "source_frame": 351.0,
+            "joint": "r_middle_finger_pip"
+          },
+          "wuji_urdf_speed_limit_ratio_max": 0.4150917148145139,
+          "wuji_urdf_speed_limit_exceed_samples": 0,
+          "per_joint": [
+            {
+              "name": "r_thumb_cmc_flex",
+              "max_abs_velocity_rad_s": 1.7863926887512207,
+              "velocity_peak_frame": 45.0,
+              "max_abs_acceleration_rad_s2": 22.27889633178711,
+              "acceleration_peak_frame": 165.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.3208068609237671,
+                "mvp2_sim_hard": 0.3208068609237671,
+                "wuji_hand2_2_urdf": 0.32080685234069817
+              }
+            },
+            {
+              "name": "r_thumb_cmc_abd",
+              "max_abs_velocity_rad_s": 2.9466893672943115,
+              "velocity_peak_frame": 166.0,
+              "max_abs_acceleration_rad_s2": 71.622802734375,
+              "acceleration_peak_frame": 167.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5874429941177368,
+                "mvp2_sim_hard": 0.5874431133270264,
+                "wuji_hand2_2_urdf": 0.5874430696964263
+              }
+            },
+            {
+              "name": "r_thumb_mcp",
+              "max_abs_velocity_rad_s": 2.130347967147827,
+              "velocity_peak_frame": 231.0,
+              "max_abs_acceleration_rad_s2": 30.097387313842773,
+              "acceleration_peak_frame": 165.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.7820242047309875,
+                "mvp2_sim_hard": 0.7820242047309875,
+                "wuji_hand2_2_urdf": 0.7820242714881898
+              }
+            },
+            {
+              "name": "r_thumb_ip",
+              "max_abs_velocity_rad_s": 2.4700980186462402,
+              "velocity_peak_frame": 230.0,
+              "max_abs_acceleration_rad_s2": 26.968549728393555,
+              "acceleration_peak_frame": 165.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5738005042076111,
+                "mvp2_sim_hard": 0.5738005042076111,
+                "wuji_hand2_2_urdf": 0.5738005709648133
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 2.2878785133361816,
+              "velocity_peak_frame": 167.0,
+              "max_abs_acceleration_rad_s2": 63.61928176879883,
+              "acceleration_peak_frame": 41.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.46955156326293945,
+                "mvp2_sim_hard": 0.46955156326293945,
+                "wuji_hand2_2_urdf": 0.46955163002014166
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 2.03483510017395,
+              "velocity_peak_frame": 164.0,
+              "max_abs_acceleration_rad_s2": 47.00252914428711,
+              "acceleration_peak_frame": 165.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.4380369782447815,
+                "mvp2_sim_hard": 0.4380369782447815,
+                "wuji_hand2_2_urdf": 0.43803696441650386
+              }
+            },
+            {
+              "name": "r_index_finger_pip",
+              "max_abs_velocity_rad_s": 4.639362335205078,
+              "velocity_peak_frame": 229.0,
+              "max_abs_acceleration_rad_s2": 75.26904296875,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6706228256225586,
+                "mvp2_sim_hard": 0.6706228256225586,
+                "wuji_hand2_2_urdf": 0.6706227245330809
+              }
+            },
+            {
+              "name": "r_index_finger_dip",
+              "max_abs_velocity_rad_s": 2.4685583114624023,
+              "velocity_peak_frame": 229.0,
+              "max_abs_acceleration_rad_s2": 44.61646270751953,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5611348152160645,
+                "mvp2_sim_hard": 0.5611348152160645,
+                "wuji_hand2_2_urdf": 0.5611348819732667
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 2.3922462463378906,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 64.29295349121094,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.16028213500976562,
+                "mvp2_sim_hard": 0.16028213500976562,
+                "wuji_hand2_2_urdf": 0.16028220176696784
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 1.5683503150939941,
+              "velocity_peak_frame": 173.0,
+              "max_abs_acceleration_rad_s2": 32.92455291748047,
+              "acceleration_peak_frame": 41.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.4548191428184509,
+                "mvp2_sim_hard": 0.4548191428184509,
+                "wuji_hand2_2_urdf": 0.4548191140890121
+              }
+            },
+            {
+              "name": "r_middle_finger_pip",
+              "max_abs_velocity_rad_s": 5.338079452514648,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 103.19615173339844,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 1.2865164279937744,
+                "mvp2_sim_hard": 1.2865164279937744,
+                "wuji_hand2_2_urdf": 1.286516267299652
+              }
+            },
+            {
+              "name": "r_middle_finger_dip",
+              "max_abs_velocity_rad_s": 3.4732589721679688,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 62.707603454589844,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5382311344146729,
+                "mvp2_sim_hard": 0.5382311344146729,
+                "wuji_hand2_2_urdf": 0.5382312011718751
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 1.5619860887527466,
+              "velocity_peak_frame": 167.0,
+              "max_abs_acceleration_rad_s2": 24.03650665283203,
+              "acceleration_peak_frame": 238.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.24892234802246094,
+                "mvp2_sim_hard": 0.24892234802246094,
+                "wuji_hand2_2_urdf": 0.24892241477966315
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 1.2867454290390015,
+              "velocity_peak_frame": 165.0,
+              "max_abs_acceleration_rad_s2": 27.169466018676758,
+              "acceleration_peak_frame": 164.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5068677663803101,
+                "mvp2_sim_hard": 0.5068677663803101,
+                "wuji_hand2_2_urdf": 0.5068677376508712
+              }
+            },
+            {
+              "name": "r_ring_finger_pip",
+              "max_abs_velocity_rad_s": 1.8537416458129883,
+              "velocity_peak_frame": 171.0,
+              "max_abs_acceleration_rad_s2": 35.488922119140625,
+              "acceleration_peak_frame": 166.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.918198823928833,
+                "mvp2_sim_hard": 0.918198823928833,
+                "wuji_hand2_2_urdf": 0.9181987228393553
+              }
+            },
+            {
+              "name": "r_ring_finger_dip",
+              "max_abs_velocity_rad_s": 1.3570635318756104,
+              "velocity_peak_frame": 245.0,
+              "max_abs_acceleration_rad_s2": 20.949094772338867,
+              "acceleration_peak_frame": 246.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6398690938949585,
+                "mvp2_sim_hard": 0.6398690938949585,
+                "wuji_hand2_2_urdf": 0.6398691606521607
+              }
+            },
+            {
+              "name": "r_pinky_mcp_flex",
+              "max_abs_velocity_rad_s": 2.1845970153808594,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 48.43449401855469,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.2332019805908203,
+                "mvp2_sim_hard": 0.2332019805908203,
+                "wuji_hand2_2_urdf": 0.23320204734802252
+              }
+            },
+            {
+              "name": "r_pinky_mcp_abd",
+              "max_abs_velocity_rad_s": 0.7909072637557983,
+              "velocity_peak_frame": 166.0,
+              "max_abs_acceleration_rad_s2": 33.93592834472656,
+              "acceleration_peak_frame": 41.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5245928764343262,
+                "mvp2_sim_hard": 0.5245928764343262,
+                "wuji_hand2_2_urdf": 0.5245928477048873
+              }
+            },
+            {
+              "name": "r_pinky_pip",
+              "max_abs_velocity_rad_s": 2.053745985031128,
+              "velocity_peak_frame": 348.0,
+              "max_abs_acceleration_rad_s2": 39.11360549926758,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.33895301818847656,
+                "mvp2_sim_hard": 0.33895301818847656,
+                "wuji_hand2_2_urdf": 0.3389529170989989
+              }
+            },
+            {
+              "name": "r_pinky_dip",
+              "max_abs_velocity_rad_s": 1.3055146932601929,
+              "velocity_peak_frame": 172.0,
+              "max_abs_acceleration_rad_s2": 24.530044555664062,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.8151830434799194,
+                "mvp2_sim_hard": 0.8151829242706299,
+                "wuji_hand2_2_urdf": 0.8151828886270522
+              }
+            }
+          ]
+        }
+      },
+      "desktop_clearance": {
+        "measured": {
+          "min_collider_clearance_mm": -49.31447260614903,
+          "worst_collider_name": "/World/envs/env_0/right/r_mount/collisions/r_mount/mesh_27",
+          "worst_collider_source_frame": 43.0,
+          "r_mount_min_clearance_mm": -14.925250570393345,
+          "r_mount_worst_source_frame": 43.0,
+          "collider_below_table_frame_count": 109,
+          "collider_below_table_source_frames": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            229,
+            230,
+            231,
+            232
+          ],
+          "collider_below_table_frame_ranges": [
+            [
+              41.0,
+              145.0
+            ],
+            [
+              229.0,
+              232.0
+            ]
+          ],
+          "r_mount_below_table_frame_count": 19,
+          "r_mount_below_table_source_frames": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            97,
+            99,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            109,
+            110,
+            113,
+            114
+          ],
+          "r_mount_below_table_frame_ranges": [
+            [
+              41.0,
+              46.0
+            ],
+            [
+              97.0,
+              97.0
+            ],
+            [
+              99.0,
+              99.0
+            ],
+            [
+              101.0,
+              107.0
+            ],
+            [
+              109.0,
+              110.0
+            ],
+            [
+              113.0,
+              114.0
+            ]
+          ]
+        },
+        "target": {
+          "min_collider_clearance_mm": -49.31447260614903,
+          "worst_collider_name": "/World/envs/env_0/right/r_mount/collisions/r_mount/mesh_27",
+          "worst_collider_source_frame": 43.0,
+          "r_mount_min_clearance_mm": -14.925250570393345,
+          "r_mount_worst_source_frame": 43.0,
+          "collider_below_table_frame_count": 109,
+          "collider_below_table_source_frames": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            229,
+            230,
+            231,
+            232
+          ],
+          "collider_below_table_frame_ranges": [
+            [
+              41.0,
+              145.0
+            ],
+            [
+              229.0,
+              232.0
+            ]
+          ],
+          "r_mount_below_table_frame_count": 19,
+          "r_mount_below_table_source_frames": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            97,
+            99,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            109,
+            110,
+            113,
+            114
+          ],
+          "r_mount_below_table_frame_ranges": [
+            [
+              41.0,
+              46.0
+            ],
+            [
+              97.0,
+              97.0
+            ],
+            [
+              99.0,
+              99.0
+            ],
+            [
+              101.0,
+              107.0
+            ],
+            [
+              109.0,
+              110.0
+            ],
+            [
+              113.0,
+              114.0
+            ]
+          ]
+        }
+      }
+    },
+    "half_speed_30hz": {
+      "samples": 621,
+      "duration_s": 20.666666666666668,
+      "wrist_kinematics": {
+        "linear_velocity_m_s": {
+          "mean": 0.029773522390271496,
+          "p95": 0.10213928711492701,
+          "source_frame_nearest_p95": 234.0,
+          "max": 0.23596172784009303,
+          "source_frame_at_max": 46.0,
+          "t_s_at_max": 0.3333333333333333
+        },
+        "angular_velocity_rad_s": {
+          "mean": 0.2388017607666246,
+          "p95": 0.7535964308207527,
+          "source_frame_nearest_p95": 164.0,
+          "max": 1.0911889800211056,
+          "source_frame_at_max": 231.5,
+          "t_s_at_max": 12.7
+        },
+        "linear_acceleration_m_s2": {
+          "mean": 0.297864838063626,
+          "p95": 0.7763529219072239,
+          "source_frame_nearest_p95": 43.0,
+          "max": 2.1479890514814794,
+          "source_frame_at_max": 165.0,
+          "t_s_at_max": 8.266666666666667
+        },
+        "angular_acceleration_rad_s2": {
+          "mean": 1.8934041036816325,
+          "p95": 4.847673915226163,
+          "source_frame_nearest_p95": 157.0,
+          "max": 12.504832632142831,
+          "source_frame_at_max": 165.0,
+          "t_s_at_max": 8.266666666666667
+        },
+        "stand_base_frame_envelope_m": {
+          "x": {
+            "min": 0.07896431535482407,
+            "max": 0.3007356524467468,
+            "span": 0.22177133709192276
+          },
+          "y": {
+            "min": 0.10672193765640259,
+            "max": 0.21961486339569092,
+            "span": 0.11289292573928833
+          },
+          "z": {
+            "min": -0.01492525078356266,
+            "max": 0.08447692543268205,
+            "span": 0.09940217621624471
+          }
+        }
+      },
+      "finger_kinematics": {
+        "measured": {
+          "worst_position_margins": {
+            "mvp2_command_soft": {
+              "minimum_margin_rad": {
+                "value": 0.17095446586608887,
+                "source_frame": 200.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "mvp2_sim_hard": {
+              "minimum_margin_rad": {
+                "value": 0.17095446586608887,
+                "source_frame": 200.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "wuji_hand2_2_urdf": {
+              "minimum_margin_rad": {
+                "value": 0.17095453262329108,
+                "source_frame": 200.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            }
+          },
+          "max_speed_rad_s": {
+            "value": 2.057531830987942,
+            "source_frame": 351.0,
+            "joint": "r_ring_finger_mcp_abd"
+          },
+          "max_acceleration_rad_s2": {
+            "value": 44.8098823428154,
+            "source_frame": 178.0,
+            "joint": "r_middle_finger_pip"
+          },
+          "wuji_urdf_speed_limit_ratio_max": 0.2537030617740989,
+          "wuji_urdf_speed_limit_exceed_samples": 0,
+          "per_joint": [
+            {
+              "name": "r_thumb_cmc_flex",
+              "max_abs_velocity_rad_s": 0.801008207350003,
+              "velocity_peak_frame": 229.0,
+              "max_abs_acceleration_rad_s2": 7.835108041763306,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.48971128463745117,
+                "mvp2_sim_hard": 0.48971128463745117,
+                "wuji_hand2_2_urdf": 0.48971127605438225
+              }
+            },
+            {
+              "name": "r_thumb_cmc_abd",
+              "max_abs_velocity_rad_s": 1.6467442363500595,
+              "velocity_peak_frame": 158.5,
+              "max_abs_acceleration_rad_s2": 27.22145766019821,
+              "acceleration_peak_frame": 165.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5890548974275589,
+                "mvp2_sim_hard": 0.5890549570322037,
+                "wuji_hand2_2_urdf": 0.589054943203926
+              }
+            },
+            {
+              "name": "r_thumb_mcp",
+              "max_abs_velocity_rad_s": 0.7732454314827919,
+              "velocity_peak_frame": 230.5,
+              "max_abs_acceleration_rad_s2": 6.227641738951206,
+              "acceleration_peak_frame": 233.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.9661515951156616,
+                "mvp2_sim_hard": 0.9661515951156616,
+                "wuji_hand2_2_urdf": 0.9661516618728638
+              }
+            },
+            {
+              "name": "r_thumb_ip",
+              "max_abs_velocity_rad_s": 1.141061782836914,
+              "velocity_peak_frame": 230.5,
+              "max_abs_acceleration_rad_s2": 8.645457029342651,
+              "acceleration_peak_frame": 166.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6086466312408447,
+                "mvp2_sim_hard": 0.6086466312408447,
+                "wuji_hand2_2_urdf": 0.6086466979980469
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 1.1291795733962002,
+              "velocity_peak_frame": 167.0,
+              "max_abs_acceleration_rad_s2": 16.586190462112427,
+              "acceleration_peak_frame": 164.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.493552565574646,
+                "mvp2_sim_hard": 0.493552565574646,
+                "wuji_hand2_2_urdf": 0.4935526323318482
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 0.9944137930870056,
+              "velocity_peak_frame": 164.5,
+              "max_abs_acceleration_rad_s2": 14.977067633299157,
+              "acceleration_peak_frame": 248.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.4636840671300888,
+                "mvp2_sim_hard": 0.4636840671300888,
+                "wuji_hand2_2_urdf": 0.46368405330181117
+              }
+            },
+            {
+              "name": "r_index_finger_pip",
+              "max_abs_velocity_rad_s": 1.984090805053711,
+              "velocity_peak_frame": 229.5,
+              "max_abs_acceleration_rad_s2": 20.894314348697662,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.7141962051391602,
+                "mvp2_sim_hard": 0.7141962051391602,
+                "wuji_hand2_2_urdf": 0.7141961040496825
+              }
+            },
+            {
+              "name": "r_index_finger_dip",
+              "max_abs_velocity_rad_s": 1.1164430403486365,
+              "velocity_peak_frame": 161.0,
+              "max_abs_acceleration_rad_s2": 12.45550811290741,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5661154985427856,
+                "mvp2_sim_hard": 0.5661154985427856,
+                "wuji_hand2_2_urdf": 0.5661155652999879
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 1.2766081094741821,
+              "velocity_peak_frame": 177.5,
+              "max_abs_acceleration_rad_s2": 31.748583912849426,
+              "acceleration_peak_frame": 178.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.17095446586608887,
+                "mvp2_sim_hard": 0.17095446586608887,
+                "wuji_hand2_2_urdf": 0.17095453262329108
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 0.7199211013369887,
+              "velocity_peak_frame": 159.0,
+              "max_abs_acceleration_rad_s2": 7.22938108665403,
+              "acceleration_peak_frame": 245.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.45862582325935364,
+                "mvp2_sim_hard": 0.45862582325935364,
+                "wuji_hand2_2_urdf": 0.458625809431076
+              }
+            },
+            {
+              "name": "r_middle_finger_pip",
+              "max_abs_velocity_rad_s": 1.8510398268699646,
+              "velocity_peak_frame": 177.5,
+              "max_abs_acceleration_rad_s2": 44.8098823428154,
+              "acceleration_peak_frame": 178.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 1.2884766459465027,
+                "mvp2_sim_hard": 1.2884766459465027,
+                "wuji_hand2_2_urdf": 1.288476544857025
+              }
+            },
+            {
+              "name": "r_middle_finger_dip",
+              "max_abs_velocity_rad_s": 1.21276619236491,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 26.750917732715607,
+              "acceleration_peak_frame": 181.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5418554544448853,
+                "mvp2_sim_hard": 0.5418554544448853,
+                "wuji_hand2_2_urdf": 0.5418555212020875
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 1.1682931934143923,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 18.179422616958618,
+              "acceleration_peak_frame": 238.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.2534313201904297,
+                "mvp2_sim_hard": 0.2534313201904297,
+                "wuji_hand2_2_urdf": 0.2534313869476319
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 2.057531830987942,
+              "velocity_peak_frame": 351.0,
+              "max_abs_acceleration_rad_s2": 21.448991115079124,
+              "acceleration_peak_frame": 351.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5127402991056442,
+                "mvp2_sim_hard": 0.5127402991056442,
+                "wuji_hand2_2_urdf": 0.5127402852773666
+              }
+            },
+            {
+              "name": "r_ring_finger_pip",
+              "max_abs_velocity_rad_s": 1.0054761171340942,
+              "velocity_peak_frame": 245.5,
+              "max_abs_acceleration_rad_s2": 21.626222133636475,
+              "acceleration_peak_frame": 245.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.9197181463241577,
+                "mvp2_sim_hard": 0.9197181463241577,
+                "wuji_hand2_2_urdf": 0.91971804523468
+              }
+            },
+            {
+              "name": "r_ring_finger_dip",
+              "max_abs_velocity_rad_s": 0.958486944437027,
+              "velocity_peak_frame": 245.5,
+              "max_abs_acceleration_rad_s2": 13.533253222703934,
+              "acceleration_peak_frame": 245.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6422975063323975,
+                "mvp2_sim_hard": 0.6422975063323975,
+                "wuji_hand2_2_urdf": 0.6422975730895997
+              }
+            },
+            {
+              "name": "r_pinky_mcp_flex",
+              "max_abs_velocity_rad_s": 0.7404810190200806,
+              "velocity_peak_frame": 178.5,
+              "max_abs_acceleration_rad_s2": 10.674414038658142,
+              "acceleration_peak_frame": 187.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.2378380298614502,
+                "mvp2_sim_hard": 0.2378380298614502,
+                "wuji_hand2_2_urdf": 0.2378380966186524
+              }
+            },
+            {
+              "name": "r_pinky_mcp_abd",
+              "max_abs_velocity_rad_s": 0.34761757475766236,
+              "velocity_peak_frame": 166.0,
+              "max_abs_acceleration_rad_s2": 3.0977485701441765,
+              "acceleration_peak_frame": 42.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5328306257724762,
+                "mvp2_sim_hard": 0.5328306257724762,
+                "wuji_hand2_2_urdf": 0.5328306119441986
+              }
+            },
+            {
+              "name": "r_pinky_pip",
+              "max_abs_velocity_rad_s": 1.0206878185272217,
+              "velocity_peak_frame": 189.5,
+              "max_abs_acceleration_rad_s2": 19.216927886009216,
+              "acceleration_peak_frame": 178.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.3432929515838623,
+                "mvp2_sim_hard": 0.3432929515838623,
+                "wuji_hand2_2_urdf": 0.3432928504943846
+              }
+            },
+            {
+              "name": "r_pinky_dip",
+              "max_abs_velocity_rad_s": 0.6415518097178661,
+              "velocity_peak_frame": 172.0,
+              "max_abs_acceleration_rad_s2": 11.78179755806923,
+              "acceleration_peak_frame": 178.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.8190910220146179,
+                "mvp2_sim_hard": 0.8190909028053284,
+                "wuji_hand2_2_urdf": 0.8190908522605895
+              }
+            }
+          ]
+        },
+        "target": {
+          "worst_position_margins": {
+            "mvp2_command_soft": {
+              "minimum_margin_rad": {
+                "value": 0.16028213500976562,
+                "source_frame": 195.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "mvp2_sim_hard": {
+              "minimum_margin_rad": {
+                "value": 0.16028213500976562,
+                "source_frame": 195.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            },
+            "wuji_hand2_2_urdf": {
+              "minimum_margin_rad": {
+                "value": 0.16028220176696784,
+                "source_frame": 195.0,
+                "joint": "r_middle_finger_mcp_flex"
+              },
+              "outside_limit_samples": 0
+            }
+          },
+          "max_speed_rad_s": {
+            "value": 3.7045709788799286,
+            "source_frame": 181.5,
+            "joint": "r_middle_finger_pip"
+          },
+          "max_acceleration_rad_s2": {
+            "value": 105.67871332168579,
+            "source_frame": 178.0,
+            "joint": "r_middle_finger_pip"
+          },
+          "wuji_urdf_speed_limit_ratio_max": 0.30954952546914555,
+          "wuji_urdf_speed_limit_exceed_samples": 0,
+          "per_joint": [
+            {
+              "name": "r_thumb_cmc_flex",
+              "max_abs_velocity_rad_s": 0.940135270357132,
+              "velocity_peak_frame": 44.5,
+              "max_abs_acceleration_rad_s2": 11.719483137130737,
+              "acceleration_peak_frame": 247.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.3208068609237671,
+                "mvp2_sim_hard": 0.3208068609237671,
+                "wuji_hand2_2_urdf": 0.32080685234069817
+              }
+            },
+            {
+              "name": "r_thumb_cmc_abd",
+              "max_abs_velocity_rad_s": 1.9197533279657364,
+              "velocity_peak_frame": 165.5,
+              "max_abs_acceleration_rad_s2": 34.289537742733955,
+              "acceleration_peak_frame": 191.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5874430239200592,
+                "mvp2_sim_hard": 0.587443083524704,
+                "wuji_hand2_2_urdf": 0.5874430696964263
+              }
+            },
+            {
+              "name": "r_thumb_mcp",
+              "max_abs_velocity_rad_s": 1.1232779315514854,
+              "velocity_peak_frame": 231.0,
+              "max_abs_acceleration_rad_s2": 12.417957186698914,
+              "acceleration_peak_frame": 179.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.7820242047309875,
+                "mvp2_sim_hard": 0.7820242047309875,
+                "wuji_hand2_2_urdf": 0.7820242714881898
+              }
+            },
+            {
+              "name": "r_thumb_ip",
+              "max_abs_velocity_rad_s": 1.273469916202723,
+              "velocity_peak_frame": 230.0,
+              "max_abs_acceleration_rad_s2": 10.128799080848694,
+              "acceleration_peak_frame": 182.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5738005042076111,
+                "mvp2_sim_hard": 0.5738005042076111,
+                "wuji_hand2_2_urdf": 0.5738005709648133
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 1.3698005676269531,
+              "velocity_peak_frame": 229.5,
+              "max_abs_acceleration_rad_s2": 33.11109244823456,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.46955156326293945,
+                "mvp2_sim_hard": 0.46955156326293945,
+                "wuji_hand2_2_urdf": 0.46955163002014166
+              }
+            },
+            {
+              "name": "r_index_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 1.1620333697580507,
+              "velocity_peak_frame": 164.0,
+              "max_abs_acceleration_rad_s2": 19.031262025237083,
+              "acceleration_peak_frame": 165.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.4380369782447815,
+                "mvp2_sim_hard": 0.4380369782447815,
+                "wuji_hand2_2_urdf": 0.43803696441650386
+              }
+            },
+            {
+              "name": "r_index_finger_pip",
+              "max_abs_velocity_rad_s": 2.805303633213043,
+              "velocity_peak_frame": 229.5,
+              "max_abs_acceleration_rad_s2": 51.145099103450775,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6706228256225586,
+                "mvp2_sim_hard": 0.6706228256225586,
+                "wuji_hand2_2_urdf": 0.6706227245330809
+              }
+            },
+            {
+              "name": "r_index_finger_dip",
+              "max_abs_velocity_rad_s": 1.528400480747223,
+              "velocity_peak_frame": 229.5,
+              "max_abs_acceleration_rad_s2": 30.734051764011383,
+              "acceleration_peak_frame": 230.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5611348152160645,
+                "mvp2_sim_hard": 0.5611348152160645,
+                "wuji_hand2_2_urdf": 0.5611348819732667
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 2.539234757423401,
+              "velocity_peak_frame": 188.5,
+              "max_abs_acceleration_rad_s2": 68.17177534103394,
+              "acceleration_peak_frame": 186.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.16028213500976562,
+                "mvp2_sim_hard": 0.16028213500976562,
+                "wuji_hand2_2_urdf": 0.16028220176696784
+              }
+            },
+            {
+              "name": "r_middle_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 0.8600954990833998,
+              "velocity_peak_frame": 158.5,
+              "max_abs_acceleration_rad_s2": 5.747433705255389,
+              "acceleration_peak_frame": 42.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.45481912791728973,
+                "mvp2_sim_hard": 0.45481912791728973,
+                "wuji_hand2_2_urdf": 0.4548191140890121
+              }
+            },
+            {
+              "name": "r_middle_finger_pip",
+              "max_abs_velocity_rad_s": 3.7045709788799286,
+              "velocity_peak_frame": 181.5,
+              "max_abs_acceleration_rad_s2": 105.67871332168579,
+              "acceleration_peak_frame": 178.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 1.2865163683891296,
+                "mvp2_sim_hard": 1.2865163683891296,
+                "wuji_hand2_2_urdf": 1.286516267299652
+              }
+            },
+            {
+              "name": "r_middle_finger_dip",
+              "max_abs_velocity_rad_s": 2.393348515033722,
+              "velocity_peak_frame": 192.5,
+              "max_abs_acceleration_rad_s2": 63.59437108039856,
+              "acceleration_peak_frame": 178.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5382311344146729,
+                "mvp2_sim_hard": 0.5382311344146729,
+                "wuji_hand2_2_urdf": 0.5382312011718751
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_flex",
+              "max_abs_velocity_rad_s": 1.3014453649520874,
+              "velocity_peak_frame": 245.5,
+              "max_abs_acceleration_rad_s2": 38.09908926486969,
+              "acceleration_peak_frame": 246.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.24892234802246094,
+                "mvp2_sim_hard": 0.24892234802246094,
+                "wuji_hand2_2_urdf": 0.24892241477966315
+              }
+            },
+            {
+              "name": "r_ring_finger_mcp_abd",
+              "max_abs_velocity_rad_s": 0.7238726105440453,
+              "velocity_peak_frame": 165.0,
+              "max_abs_acceleration_rad_s2": 10.898801777511835,
+              "acceleration_peak_frame": 164.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.5068677514791489,
+                "mvp2_sim_hard": 0.5068677514791489,
+                "wuji_hand2_2_urdf": 0.5068677376508712
+              }
+            },
+            {
+              "name": "r_ring_finger_pip",
+              "max_abs_velocity_rad_s": 2.4484437704086304,
+              "velocity_peak_frame": 245.5,
+              "max_abs_acceleration_rad_s2": 59.80990827083588,
+              "acceleration_peak_frame": 246.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.918198823928833,
+                "mvp2_sim_hard": 0.918198823928833,
+                "wuji_hand2_2_urdf": 0.9181987228393553
+              }
+            },
+            {
+              "name": "r_ring_finger_dip",
+              "max_abs_velocity_rad_s": 1.8098562955856323,
+              "velocity_peak_frame": 245.5,
+              "max_abs_acceleration_rad_s2": 36.31530627608299,
+              "acceleration_peak_frame": 246.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.6398690938949585,
+                "mvp2_sim_hard": 0.6398690938949585,
+                "wuji_hand2_2_urdf": 0.6398691606521607
+              }
+            },
+            {
+              "name": "r_pinky_mcp_flex",
+              "max_abs_velocity_rad_s": 1.4149904251098633,
+              "velocity_peak_frame": 178.5,
+              "max_abs_acceleration_rad_s2": 29.050898551940918,
+              "acceleration_peak_frame": 179.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.2332019805908203,
+                "mvp2_sim_hard": 0.2332019805908203,
+                "wuji_hand2_2_urdf": 0.23320204734802252
+              }
+            },
+            {
+              "name": "r_pinky_mcp_abd",
+              "max_abs_velocity_rad_s": 0.42601291090250015,
+              "velocity_peak_frame": 165.5,
+              "max_abs_acceleration_rad_s2": 6.132289208471775,
+              "acceleration_peak_frame": 42.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.524592861533165,
+                "mvp2_sim_hard": 0.524592861533165,
+                "wuji_hand2_2_urdf": 0.5245928477048873
+              }
+            },
+            {
+              "name": "r_pinky_pip",
+              "max_abs_velocity_rad_s": 1.8320256471633911,
+              "velocity_peak_frame": 189.5,
+              "max_abs_acceleration_rad_s2": 44.664573669433594,
+              "acceleration_peak_frame": 179.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.33895301818847656,
+                "mvp2_sim_hard": 0.33895301818847656,
+                "wuji_hand2_2_urdf": 0.3389529170989989
+              }
+            },
+            {
+              "name": "r_pinky_dip",
+              "max_abs_velocity_rad_s": 1.1332131922245026,
+              "velocity_peak_frame": 187.5,
+              "max_abs_acceleration_rad_s2": 27.25955843925476,
+              "acceleration_peak_frame": 179.0,
+              "min_margin_rad": {
+                "mvp2_command_soft": 0.8151830583810806,
+                "mvp2_sim_hard": 0.8151829391717911,
+                "wuji_hand2_2_urdf": 0.8151828886270522
+              }
+            }
+          ]
+        }
+      },
+      "desktop_clearance": {
+        "measured": {
+          "min_collider_clearance_mm": -49.31447260614903,
+          "worst_collider_name": "/World/envs/env_0/right/r_mount/collisions/r_mount/mesh_27",
+          "worst_collider_source_frame": 43.0,
+          "r_mount_min_clearance_mm": -14.925250570393345,
+          "r_mount_worst_source_frame": 43.0,
+          "collider_below_table_frame_count": 217,
+          "collider_below_table_source_frames": [
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            43.0,
+            43.5,
+            44.0,
+            44.5,
+            45.0,
+            45.5,
+            46.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            60.0,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            65.0,
+            65.5,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            77.0,
+            77.5,
+            78.0,
+            78.5,
+            79.0,
+            79.5,
+            80.0,
+            80.5,
+            81.0,
+            81.5,
+            82.0,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            91.5,
+            92.0,
+            92.5,
+            93.0,
+            93.5,
+            94.0,
+            94.5,
+            95.0,
+            95.5,
+            96.0,
+            96.5,
+            97.0,
+            97.5,
+            98.0,
+            98.5,
+            99.0,
+            99.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            107.5,
+            108.0,
+            108.5,
+            109.0,
+            109.5,
+            110.0,
+            110.5,
+            111.0,
+            111.5,
+            112.0,
+            112.5,
+            113.0,
+            113.5,
+            114.0,
+            114.5,
+            115.0,
+            115.5,
+            116.0,
+            116.5,
+            117.0,
+            117.5,
+            118.0,
+            118.5,
+            119.0,
+            119.5,
+            120.0,
+            120.5,
+            121.0,
+            121.5,
+            122.0,
+            122.5,
+            123.0,
+            123.5,
+            124.0,
+            124.5,
+            125.0,
+            125.5,
+            126.0,
+            126.5,
+            127.0,
+            127.5,
+            128.0,
+            128.5,
+            129.0,
+            129.5,
+            130.0,
+            130.5,
+            131.0,
+            131.5,
+            132.0,
+            132.5,
+            133.0,
+            133.5,
+            134.0,
+            134.5,
+            135.0,
+            135.5,
+            136.0,
+            136.5,
+            137.0,
+            137.5,
+            138.0,
+            138.5,
+            139.0,
+            139.5,
+            140.0,
+            140.5,
+            141.0,
+            141.5,
+            142.0,
+            142.5,
+            143.0,
+            143.5,
+            144.0,
+            144.5,
+            145.0,
+            228.5,
+            229.0,
+            229.5,
+            230.0,
+            230.5,
+            231.0,
+            231.5,
+            232.0
+          ],
+          "collider_below_table_frame_ranges": [
+            [
+              41.0,
+              145.0
+            ],
+            [
+              228.5,
+              232.0
+            ]
+          ],
+          "r_mount_below_table_frame_count": 39,
+          "r_mount_below_table_source_frames": [
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            43.0,
+            43.5,
+            44.0,
+            44.5,
+            45.0,
+            45.5,
+            46.0,
+            46.5,
+            97.0,
+            97.5,
+            98.5,
+            99.0,
+            99.5,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            108.5,
+            109.0,
+            109.5,
+            110.0,
+            110.5,
+            113.0,
+            113.5,
+            114.0
+          ],
+          "r_mount_below_table_frame_ranges": [
+            [
+              41.0,
+              46.5
+            ],
+            [
+              97.0,
+              97.5
+            ],
+            [
+              98.5,
+              99.5
+            ],
+            [
+              100.5,
+              107.0
+            ],
+            [
+              108.5,
+              110.5
+            ],
+            [
+              113.0,
+              114.0
+            ]
+          ]
+        },
+        "target": {
+          "min_collider_clearance_mm": -49.31447260614903,
+          "worst_collider_name": "/World/envs/env_0/right/r_mount/collisions/r_mount/mesh_27",
+          "worst_collider_source_frame": 43.0,
+          "r_mount_min_clearance_mm": -14.925250570393345,
+          "r_mount_worst_source_frame": 43.0,
+          "collider_below_table_frame_count": 217,
+          "collider_below_table_source_frames": [
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            43.0,
+            43.5,
+            44.0,
+            44.5,
+            45.0,
+            45.5,
+            46.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            60.0,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            65.0,
+            65.5,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            77.0,
+            77.5,
+            78.0,
+            78.5,
+            79.0,
+            79.5,
+            80.0,
+            80.5,
+            81.0,
+            81.5,
+            82.0,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            91.5,
+            92.0,
+            92.5,
+            93.0,
+            93.5,
+            94.0,
+            94.5,
+            95.0,
+            95.5,
+            96.0,
+            96.5,
+            97.0,
+            97.5,
+            98.0,
+            98.5,
+            99.0,
+            99.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            107.5,
+            108.0,
+            108.5,
+            109.0,
+            109.5,
+            110.0,
+            110.5,
+            111.0,
+            111.5,
+            112.0,
+            112.5,
+            113.0,
+            113.5,
+            114.0,
+            114.5,
+            115.0,
+            115.5,
+            116.0,
+            116.5,
+            117.0,
+            117.5,
+            118.0,
+            118.5,
+            119.0,
+            119.5,
+            120.0,
+            120.5,
+            121.0,
+            121.5,
+            122.0,
+            122.5,
+            123.0,
+            123.5,
+            124.0,
+            124.5,
+            125.0,
+            125.5,
+            126.0,
+            126.5,
+            127.0,
+            127.5,
+            128.0,
+            128.5,
+            129.0,
+            129.5,
+            130.0,
+            130.5,
+            131.0,
+            131.5,
+            132.0,
+            132.5,
+            133.0,
+            133.5,
+            134.0,
+            134.5,
+            135.0,
+            135.5,
+            136.0,
+            136.5,
+            137.0,
+            137.5,
+            138.0,
+            138.5,
+            139.0,
+            139.5,
+            140.0,
+            140.5,
+            141.0,
+            141.5,
+            142.0,
+            142.5,
+            143.0,
+            143.5,
+            144.0,
+            144.5,
+            145.0,
+            228.5,
+            229.0,
+            229.5,
+            230.0,
+            230.5,
+            231.0,
+            231.5,
+            232.0
+          ],
+          "collider_below_table_frame_ranges": [
+            [
+              41.0,
+              145.0
+            ],
+            [
+              228.5,
+              232.0
+            ]
+          ],
+          "r_mount_below_table_frame_count": 39,
+          "r_mount_below_table_source_frames": [
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            43.0,
+            43.5,
+            44.0,
+            44.5,
+            45.0,
+            45.5,
+            46.0,
+            46.5,
+            97.0,
+            97.5,
+            98.5,
+            99.0,
+            99.5,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            108.5,
+            109.0,
+            109.5,
+            110.0,
+            110.5,
+            113.0,
+            113.5,
+            114.0
+          ],
+          "r_mount_below_table_frame_ranges": [
+            [
+              41.0,
+              46.5
+            ],
+            [
+              97.0,
+              97.5
+            ],
+            [
+              98.5,
+              99.5
+            ],
+            [
+              100.5,
+              107.0
+            ],
+            [
+              108.5,
+              110.5
+            ],
+            [
+              113.0,
+              114.0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "recorded_penetration": {
+    "peak_depth_mm": 1.6139392852783203,
+    "source_frame": 351,
+    "hand_group": "ring_finger",
+    "stand_part": "hook_left",
+    "nearest_geometry_pair_same_frame": {
+      "right_geom": "/World/envs/env_0/right/r_ring_finger_tip_sensor_frame/collisions/r_ring_finger_tip_sensor_frame/mesh_48",
+      "stand_geom": "/World/envs/env_0/stand/hook_left/shape_2_72",
+      "distance_mm_at_control_sample_fk": -1.612112861996067
+    },
+    "native_solver_original_observation": "per-control max over physics substeps grouped by hand and stand parts",
+    "geometry_pair_note": "FK nearest native geometry at archived qpos; exact substep geometry IDs are not archived",
+    "ranked_group_peaks": [
+      {
+        "part": "hook_left",
+        "group": "ring_finger",
+        "peak_depth_mm": 1.6139392852783203,
+        "source_frame": 351
+      },
+      {
+        "part": "tray",
+        "group": "index_finger",
+        "peak_depth_mm": 1.399495005607605,
+        "source_frame": 231
+      },
+      {
+        "part": "tray",
+        "group": "thumb",
+        "peak_depth_mm": 1.3839248418807983,
+        "source_frame": 230
+      },
+      {
+        "part": "arm",
+        "group": "middle_finger",
+        "peak_depth_mm": 1.1858139038085938,
+        "source_frame": 245
+      },
+      {
+        "part": "hook_left",
+        "group": "middle_finger",
+        "peak_depth_mm": 0.9075149893760681,
+        "source_frame": 196
+      },
+      {
+        "part": "arm",
+        "group": "index_finger",
+        "peak_depth_mm": 0.3129798173904419,
+        "source_frame": 161
+      }
+    ],
+    "p95_per_control_mm": 0.9080655872821808,
+    "max_abs_adjacent_change_mm": 0.8196431398391724,
+    "frames_at_max_adjacent_change": [
+      350,
+      351
+    ],
+    "peak_neighborhood": [
+      {
+        "frame": 349,
+        "peak_mm": 0.0
+      },
+      {
+        "frame": 350,
+        "peak_mm": 0.794296145439148
+      },
+      {
+        "frame": 351,
+        "peak_mm": 1.6139392852783203
+      }
+    ],
+    "samples_exceeding_2mm": 0
+  },
+  "ready_for_hardware_openloop": false,
+  "blocking_checks": [
+    "right hand and r_mount cross the stand-bottom desktop plane at both rates",
+    "no target-arm model and measured base alignment for reachability, collision and limits",
+    "device-specific Wuji calibration and firmware limits are unverified"
+  ],
+  "numeric_methods": {
+    "wrist": "30 Hz second-order central position differences, one-sided at endpoints; spatial rotation-log step rates averaged at sample times, finite-differenced acceleration",
+    "fingers": "30 Hz central differences, second-order one-sided at endpoints",
+    "desktop": "minimum exact convex-mesh support over 27 native colliders at each sample; right-hand measured and target finger angles at exported wrist pose"
+  }
+}

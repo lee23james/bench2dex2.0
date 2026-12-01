@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "obs_mode": "privileged_teacher",
+  "deploy_obs": [
+    {
+      "name": "right_joint_position",
+      "offset": [
+        0,
+        26
+      ],
+      "shape": [
+        26
+      ]
+    },
+    {
+      "name": "right_joint_velocity",
+      "offset": [
+        26,
+        52
+      ],
+      "shape": [
+        26
+      ]
+    },
+    {
+      "name": "previous_action",
+      "offset": [
+        52,
+        64
+      ],
+      "shape": [
+        12
+      ]
+    },
+    {
+      "name": "phase",
+      "offset": [
+        64,
+        65
+      ],
+      "shape": [
+        1
+      ]
+    },
+    {
+      "name": "offline_right_joint_reference",
+      "offset": [
+        65,
+        169
+      ],
+      "shape": [
+        4,
+        26
+      ]
+    },
+    {
+      "name": "offline_hinge_reference",
+      "offset": [
+        169,
+        177
+      ],
+      "shape": [
+        4,
+        2
+      ]
+    }
+  ],
+  "privileged_obs": [
+    {
+      "name": "live_hinge_position",
+      "offset": [
+        0,
+        2
+      ],
+      "shape": [
+        2
+      ]
+    },
+    {
+      "name": "live_hinge_velocity",
+      "offset": [
+        2,
+        4
+      ],
+      "shape": [
+        2
+      ]
+    },
+    {
+      "name": "live_tray_pose",
+      "offset": [
+        4,
+        11
+      ],
+      "shape": [
+        7
+      ]
+    },
+    {
+      "name": "right_tip_contact_forces",
+      "offset": [
+        11,
+        26
+      ],
+      "shape": [
+        5,
+        3
+      ]
+    },
+    {
+      "name": "right_hand_penetration",
+      "offset": [
+        26,
+        56
+      ],
+      "shape": [
+        5,
+        6
+      ]
+    },
+    {
+      "name": "left_brace_force",
+      "offset": [
+        56,
+        57
+      ],
+      "shape": [
+        1
+      ]
+    },
+    {
+      "name": "physics_randomization",
+      "offset": [
+        57,
+        64
+      ],
+      "shape": [
+        7
+      ]
+    }
+  ],
+  "group_order_actor": [
+    "deploy_obs",
+    "privileged_obs"
+  ],
+  "group_order_critic": [
+    "deploy_obs",
+    "privileged_obs"
+  ],
+  "right_joint_names": [
+    "virtual_tx",
+    "virtual_ty",
+    "virtual_tz",
+    "virtual_rx",
+    "virtual_ry",
+    "virtual_rz",
+    "r_index_finger_mcp_flex",
+    "r_index_finger_mcp_abd",
+    "r_index_finger_pip",
+    "r_index_finger_dip",
+    "r_middle_finger_mcp_flex",
+    "r_middle_finger_mcp_abd",
+    "r_middle_finger_pip",
+    "r_middle_finger_dip",
+    "r_pinky_mcp_flex",
+    "r_pinky_mcp_abd",
+    "r_pinky_pip",
+    "r_pinky_dip",
+    "r_ring_finger_mcp_flex",
+    "r_ring_finger_mcp_abd",
+    "r_ring_finger_pip",
+    "r_ring_finger_dip",
+    "r_thumb_cmc_flex",
+    "r_thumb_cmc_abd",
+    "r_thumb_mcp",
+    "r_thumb_ip"
+  ],
+  "reference_offsets_frames": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "hinge_names": [
+    "lower_hinge",
+    "upper_hinge"
+  ],
+  "fingertip_order": [
+    "index_finger",
+    "thumb",
+    "middle_finger",
+    "ring_finger",
+    "pinky"
+  ],
+  "physics_randomization_parameter_order": [
+    "sliding_friction_scale",
+    "finger_stiffness_scale",
+    "finger_damping_scale",
+    "lower_hinge_viscous_damping_scale",
+    "upper_hinge_viscous_damping_scale",
+    "lower_hinge_dry_friction_nm",
+    "upper_hinge_dry_friction_nm"
+  ],
+  "depth_axis_order": [
+    "stand_part",
+    "hand_group"
+  ],
+  "depth_stand_parts": [
+    "base",
+    "arm",
+    "tray",
+    "hook_left",
+    "hook_right"
+  ],
+  "depth_hand_groups": [
+    "index_finger",
+    "thumb",
+    "middle_finger",
+    "ring_finger",
+    "pinky",
+    "other"
+  ],
+  "phase_normalization": "(frame - 41) / 310",
+  "tray_quaternion_order": "xyzw",
+  "units": {
+    "joint_position": "rad for rotational and m for prismatic",
+    "joint_velocity": "rad/s for rotational and m/s for prismatic",
+    "hinge_position": "rad",
+    "tray_position": "m in env-local world axes",
+    "contact_force": "N in tray axes",
+    "penetration": "mm"
+  },
+  "reference_frames_inclusive": [
+    41,
+    351
+  ]
+}

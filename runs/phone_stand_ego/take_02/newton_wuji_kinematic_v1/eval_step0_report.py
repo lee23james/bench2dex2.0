@@ -15,7 +15,7 @@ def read_json(path):
     return json.loads(path.read_text())
 
 
-def aggregate(arrays, e0):
+def aggregate(arrays, e0, thresholds_mm=THRESHOLDS_MM):
     angles = np.rad2deg(arrays["angle_rad"])
     phase = arrays["phase"]
     pinch = (arrays["edge_hit"].all(-1) & (arrays["brace_force_n"] >= .25)
@@ -26,7 +26,7 @@ def aggregate(arrays, e0):
     final_open = (final_error <= 5.).all(-1)
     combined = shallow & final_open
     peak = arrays["right_peak_mm"].max(0)
-    strict = {str(limit): combined & (peak <= limit) for limit in THRESHOLDS_MM}
+    strict = {str(limit): combined & (peak <= limit) for limit in thresholds_mm}
     forces = arrays["fingertip_force_n"]
     tracking = {key: values.mean(0) for key, values in arrays.items()
                 if key.endswith(("_reference", "_command"))}

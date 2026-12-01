@@ -1,0 +1,235 @@
+{
+  "seed": 83,
+  "num_envs": 1024,
+  "nconmax": 512,
+  "actor_hidden_dims": [
+    512,
+    256,
+    128
+  ],
+  "critic_hidden_dims": [
+    512,
+    512,
+    256,
+    128
+  ],
+  "num_minibatches": 32,
+  "epochs": 4,
+  "lr": 0.0001,
+  "entropy_coefficient": 0.001,
+  "steps_per_env": 32,
+  "iteration_limit": 1500,
+  "wall_clock_limit_s": 10800,
+  "checkpoint_interval": 50,
+  "action_ema": 0.3,
+  "residual_head": "zero initialized",
+  "initial_log_std_exp": 0.55,
+  "grace_steps": 10,
+  "episode_step_limit": 414,
+  "hinge_tracking_sigma_deg": 10.0,
+  "fingertip_tracking_sigma_m": {
+    "index_thumb": 0.02,
+    "others_palm": 0.01
+  },
+  "joint_angle_sigma_deg": 15.0,
+  "r_con": "any part of the right hand contacting the tray via summed solver normal force",
+  "termination": {
+    "hinge_error_deg": 20.0,
+    "fingertip_error_m": 0.04,
+    "penetration_mm": 5.0
+  },
+  "reward_weights": {
+    "r_task": 1.0,
+    "r_imi": 0.15,
+    "r_bc": 0.1,
+    "r_con": 0.4,
+    "r_smooth": -0.01,
+    "penetration": 0.08,
+    "free_penetration_mm": 0.4,
+    "raw_action_overflow": -0.05,
+    "ema_action_amplitude": -0.01,
+    "r_miss": -0.15
+  },
+  "physics_randomization_per_world_at_startup": {
+    "sliding_friction_scale": [
+      0.85,
+      1.15
+    ],
+    "finger_pd_gain_scales": [
+      0.85,
+      1.15
+    ],
+    "stand_hinge_viscous_damping_scales": [
+      0.5,
+      2.0
+    ]
+  },
+  "curriculum": {
+    "full_pd_rsi_steps_while_active": 20,
+    "initial_kp_nm_per_rad": [
+      30,
+      10
+    ],
+    "decay_factor": 0.8,
+    "min_kp_nm_per_rad": 0.05,
+    "early_start_frame_max": 140,
+    "mean_completed_episode_lower_hinge_peak_min_deg": 40.0,
+    "r_task_gate": 0.8,
+    "miss_window_contact_hit_rate_gate": 0.5,
+    "cooldown_ppo_updates": 10,
+    "exclude_episodes_started_prior_to_current_kp": true,
+    "miss_window_contact_aggregation": "pooled valid contact samples across completed early-start cohort"
+  },
+  "fixed_base": true,
+  "left_hold_brace_script": true,
+  "right_scripts": [],
+  "reference": {
+    "reference_path": "results/reference_v2/reference.npz",
+    "reference_sha256": "926f39e94c7a772cb3f31764b8c7ff7ded73a68802374c403574c7c432713ed2",
+    "active_frames_inclusive": [
+      41,
+      351
+    ],
+    "contact_windows": {
+      "fps": 30.0,
+      "angular_speed_difference": "centered finite difference",
+      "min_abs_hinge_speed_deg_s": 2.0,
+      "max_filled_gap_frames": 15,
+      "raw_motion_frames": [
+        [
+          134,
+          200
+        ],
+        [
+          220,
+          227
+        ],
+        [
+          229,
+          272
+        ]
+      ],
+      "core_motion_frames": [
+        [
+          134,
+          200
+        ],
+        [
+          220,
+          272
+        ]
+      ],
+      "contact_reward_mask": {
+        "padding_before_after_frames": [
+          25,
+          5
+        ],
+        "frames_inclusive": [
+          [
+            109,
+            277
+          ]
+        ]
+      },
+      "contact_miss_mask": {
+        "padding_before_after_frames": [
+          5,
+          5
+        ],
+        "frames_inclusive": [
+          [
+            129,
+            205
+          ],
+          [
+            215,
+            277
+          ]
+        ]
+      }
+    }
+  },
+  "runtime": {
+    "torch": "2.7.0",
+    "newton": "1.6.1",
+    "mujoco-warp": "3.12.0",
+    "warp-lang": "1.19.0",
+    "rsl-rl-lib": "3.1.2"
+  },
+  "active_frames_inclusive": [
+    41,
+    351
+  ],
+  "timeout_priority": "reference or step horizon before failure",
+  "wrist_rotation_residual_rad": 0.1,
+  "rsi": {
+    "fixed_probability": 0.5,
+    "fixed_frame": 41,
+    "uniform_probability": 0.5,
+    "uniform_frames_inclusive": [
+      41,
+      160
+    ]
+  },
+  "stiff_stand": true,
+  "tray_profile": "stiff",
+  "contact_windows": {
+    "fps": 30.0,
+    "angular_speed_difference": "centered finite difference",
+    "min_abs_hinge_speed_deg_s": 2.0,
+    "max_filled_gap_frames": 15,
+    "raw_motion_frames": [
+      [
+        134,
+        200
+      ],
+      [
+        220,
+        227
+      ],
+      [
+        229,
+        272
+      ]
+    ],
+    "core_motion_frames": [
+      [
+        134,
+        200
+      ],
+      [
+        220,
+        272
+      ]
+    ],
+    "contact_reward_mask": {
+      "padding_before_after_frames": [
+        25,
+        5
+      ],
+      "frames_inclusive": [
+        [
+          109,
+          277
+        ]
+      ]
+    },
+    "contact_miss_mask": {
+      "padding_before_after_frames": [
+        5,
+        5
+      ],
+      "frames_inclusive": [
+        [
+          129,
+          205
+        ],
+        [
+          215,
+          277
+        ]
+      ]
+    }
+  },
+  "right_hand_tray_contact_threshold_n": 0.15
+}

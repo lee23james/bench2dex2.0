@@ -196,7 +196,13 @@ def main():
     bench.add_argument("--native-nconmax", action="store_true", help="Use Newton automatic contact capacity floor")
     sub.add_parser("diagnostics", help="Run the reference scan and MJWarp grid")
     sub.add_parser("report", help="Regenerate the JSON and Markdown summaries from completed runs")
+    teacher = sub.add_parser("teacher", help="Evaluate the single MVP-2 privileged Teacher with zero hinge assistance")
+    teacher.add_argument("teacher_args", nargs=argparse.REMAINDER)
     opts = parser.parse_args()
+    if opts.command == "teacher":
+        from mvp2_eval import main as teacher_main
+        teacher_main(opts.teacher_args)
+        return
     opts.output = opts.output.resolve()
     if not opts.output.is_relative_to(RESULTS):
         parser.error(f"Output must be inside {RESULTS}")
