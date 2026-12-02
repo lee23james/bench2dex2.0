@@ -1,0 +1,163 @@
+{
+  "source_sha256": "926f39e94c7a772cb3f31764b8c7ff7ded73a68802374c403574c7c432713ed2",
+  "candidate_sha256": "80b5aadcdd9bf5ee0d62cef216fe16f6beadff1952583be91e198383de527e0f",
+  "scope_frames": [
+    41,
+    351
+  ],
+  "collision_method": "same compiled native meshes + PenetrationMonitor MJWarp crosscheck",
+  "ring_joint_order": [
+    "r_ring_finger_mcp_flex",
+    "r_ring_finger_mcp_abd",
+    "r_ring_finger_pip",
+    "r_ring_finger_dip"
+  ],
+  "solver_blocks": [
+    {
+      "support_frames": [
+        154,
+        180
+      ],
+      "margin_target_frames": [
+        161,
+        164,
+        165,
+        168,
+        169,
+        172,
+        173
+      ],
+      "attempts": [
+        {
+          "initializer_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "solver_success": true,
+          "feasible": true,
+          "iterations": 98,
+          "min_margin_to_target_mm": 3.259281733392072e-12
+        }
+      ],
+      "max_abs_change_deg": 0.443050478032929
+    },
+    {
+      "support_frames": [
+        229,
+        251
+      ],
+      "margin_target_frames": [
+        236,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244
+      ],
+      "attempts": [
+        {
+          "initializer_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "solver_success": true,
+          "feasible": true,
+          "iterations": 91,
+          "min_margin_to_target_mm": -4.3629211354812014e-11
+        }
+      ],
+      "max_abs_change_deg": 1.7278392055492082
+    },
+    {
+      "support_frames": [
+        344,
+        358
+      ],
+      "margin_target_frames": [
+        351
+      ],
+      "attempts": [
+        {
+          "initializer_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "solver_success": true,
+          "feasible": true,
+          "iterations": 48,
+          "min_margin_to_target_mm": 5.424383164864821e-11
+        }
+      ],
+      "max_abs_change_deg": 1.411897267100489
+    }
+  ],
+  "frames_below_margin_before": [
+    161,
+    164,
+    165,
+    168,
+    169,
+    172,
+    173,
+    236,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    351
+  ],
+  "frames_below_margin_after": [],
+  "frames_penetrating_before": [
+    236,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    351
+  ],
+  "frames_penetrating_after": [],
+  "worst_before_signed_mm": -2.1165273364735997,
+  "worst_before_frame": 240,
+  "worst_after_signed_mm": 0.504998989673979,
+  "worst_after_frame": 161,
+  "original_active_speed_peaks_rad_s": [
+    1.5855289928544858,
+    1.2876110910691152,
+    1.9405496214219842,
+    1.2368756532669067
+  ],
+  "repaired_active_speed_peaks_rad_s": [
+    1.5855289928544891,
+    1.2683335510287777,
+    1.9405496214219842,
+    1.2368756532669067
+  ],
+  "original_full_source_speed_peaks_rad_s": [
+    4.043571352958679,
+    1.2876110910691152,
+    2.925896644592285,
+    1.6410210728645325
+  ],
+  "repaired_full_source_speed_peaks_rad_s": [
+    4.043571352958679,
+    1.2683335510287777,
+    2.925896644592285,
+    1.6140947733813298
+  ],
+  "index_thumb_tray_max_change_mm": 0.0,
+  "index_thumb_tray_sensor_max_change_mm": 0.0,
+  "all_non_ring_joint_channels_bitwise_unchanged": true
+}

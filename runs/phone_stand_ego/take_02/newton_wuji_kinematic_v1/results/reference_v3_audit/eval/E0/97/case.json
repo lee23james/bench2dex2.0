@@ -1,0 +1,2571 @@
+{
+  "suite": "E0",
+  "seed": 97,
+  "episodes": 48,
+  "control_steps": 311,
+  "reference_window": [
+    41,
+    351
+  ],
+  "fixed_base": true,
+  "jitter_seed": 1097,
+  "initial_wrist_jitter_m": [
+    [
+      0.0012231236323714256,
+      -0.0005380752845667303,
+      -0.0001530808222014457
+    ],
+    [
+      0.001219400903210044,
+      5.745148882851936e-05,
+      0.0009428272605873644
+    ],
+    [
+      -0.0006465662736445665,
+      0.00011317974713165313,
+      -0.0005168445059098303
+    ],
+    [
+      -0.0005421605310402811,
+      0.000673176720738411,
+      0.0010094409808516502
+    ],
+    [
+      0.00047421385534107685,
+      0.0011599477147683501,
+      -0.0006668121786788106
+    ],
+    [
+      4.6842096708132885e-06,
+      -0.001459610415622592,
+      -0.0014654392143711448
+    ],
+    [
+      0.00030030138441361487,
+      0.0003401305584702641,
+      0.0007146543939597905
+    ],
+    [
+      0.0010424385545775294,
+      -0.00029788658139295876,
+      -0.000681696052197367
+    ],
+    [
+      -1.2159436664660461e-05,
+      -0.0011556464014574885,
+      -0.0011859397636726499
+    ],
+    [
+      -0.0013141833478584886,
+      -0.00017485105490777642,
+      0.0010142026003450155
+    ],
+    [
+      0.0002288078103447333,
+      -0.00021861658024135977,
+      0.0012308970326557755
+    ],
+    [
+      -0.0005459246458485723,
+      0.000593344506341964,
+      -0.00019063299987465143
+    ],
+    [
+      0.0010123613756150007,
+      -0.0003973458369728178,
+      -0.000593796547036618
+    ],
+    [
+      -0.0006308461888693273,
+      -0.00046183259109966457,
+      -0.001125883311033249
+    ],
+    [
+      -0.001242261379957199,
+      -0.00029966927831992507,
+      -0.0011063020210713148
+    ],
+    [
+      0.0013784929178655148,
+      -0.000451866741059348,
+      -0.0008526789024472237
+    ],
+    [
+      -0.00032481702510267496,
+      0.001130773569457233,
+      0.00021734833717346191
+    ],
+    [
+      -0.0002992674708366394,
+      0.0002815767074935138,
+      -0.0008222046890296042
+    ],
+    [
+      -0.000774303509388119,
+      -0.0014201479498296976,
+      0.0012859120033681393
+    ],
+    [
+      0.0008397034252993762,
+      0.0013035745359957218,
+      0.00017930567264556885
+    ],
+    [
+      0.0014168675988912582,
+      -0.0014214669354259968,
+      -0.00042889363248832524
+    ],
+    [
+      0.0005515710799954832,
+      5.9737267292803153e-05,
+      -0.00038640754064545035
+    ],
+    [
+      -0.0003147109237033874,
+      9.230249997926876e-05,
+      0.0006867140182293952
+    ],
+    [
+      0.0008129362249746919,
+      0.0006098562153056264,
+      -0.00034750421764329076
+    ],
+    [
+      -0.0014094749931246042,
+      -0.00017056149954441935,
+      -0.0013063609367236495
+    ],
+    [
+      -0.0007547131972387433,
+      3.173321601934731e-05,
+      0.00020306825172156096
+    ],
+    [
+      0.00048110444913618267,
+      0.0011594798415899277,
+      0.001123942667618394
+    ],
+    [
+      -0.0007183899870142341,
+      -0.0014865704579278827,
+      0.0008591589285060763
+    ],
+    [
+      0.0013276591198518872,
+      0.0013934826711192727,
+      0.0012763894628733397
+    ],
+    [
+      -0.00018263545644003898,
+      -0.0014643060276284814,
+      -0.0004489392158575356
+    ],
+    [
+      7.142329559428617e-05,
+      -4.439851545612328e-05,
+      -0.0012410684721544385
+    ],
+    [
+      -0.0004987747524864972,
+      0.00047902052756398916,
+      -0.001131747500039637
+    ],
+    [
+      0.0006101669860072434,
+      -0.0006521095056086779,
+      0.0011959789553657174
+    ],
+    [
+      7.329261279664934e-05,
+      -0.0013256119564175606,
+      0.0014210189692676067
+    ],
+    [
+      -0.0014563733711838722,
+      3.896605994668789e-05,
+      0.00028807675698772073
+    ],
+    [
+      0.0003324290446471423,
+      -0.0004644321743398905,
+      0.001025733188726008
+    ],
+    [
+      -0.0014799332711845636,
+      -0.0012809234904125333,
+      0.0006032903329469264
+    ],
+    [
+      0.001257421332411468,
+      0.00021623307839035988,
+      -0.00037036443245597184
+    ],
+    [
+      -0.00018458167323842645,
+      -0.0004750599036924541,
+      -0.0014129462651908398
+    ],
+    [
+      0.0006741501856595278,
+      -0.001394520397298038,
+      0.0005174240795895457
+    ],
+    [
+      -0.0013221054105088115,
+      0.0012947252253070474,
+      0.0007348635699599981
+    ],
+    [
+      0.0010769518557935953,
+      0.0008588114869780838,
+      -0.0008489676401950419
+    ],
+    [
+      0.000389160995837301,
+      -0.0010784136829897761,
+      0.0005451074684970081
+    ],
+    [
+      -0.00014068561722524464,
+      -0.0010464275255799294,
+      0.0005843215622007847
+    ],
+    [
+      0.00029053312027826905,
+      0.0003947457007598132,
+      -0.0013758285203948617
+    ],
+    [
+      -0.000685986946336925,
+      -0.0011216327548027039,
+      -0.000454447406809777
+    ],
+    [
+      0.0014315630542114377,
+      -0.0012478417484089732,
+      -0.0009877135744318366
+    ],
+    [
+      0.0002599226718302816,
+      0.00048818637151271105,
+      -0.0003442541928961873
+    ]
+  ],
+  "evaluation_kp_nm_per_rad": [
+    0.0,
+    0.0
+  ],
+  "evaluation_kv_nm_s_per_rad": [
+    0.0,
+    0.0
+  ],
+  "native_hinge_actuators_verified_zero": true,
+  "left_hold_brace_script": true,
+  "right_scripts": [],
+  "training_checkpoint": {
+    "iteration": 1500,
+    "elapsed_s": 2344.618255059002,
+    "curriculum_scale": 0.0,
+    "curriculum_generation": 29,
+    "curriculum_kp_nm_per_rad": [
+      0.0,
+      0.0
+    ],
+    "curriculum_kv_nominal_for_worlds_nm_s_per_rad": [
+      0.0,
+      0.0
+    ]
+  },
+  "checkpoint_sha256": "872126820c7aed68e50b2cc2dbc94bb35c7b90c33ee202e03788583b4b4cb375",
+  "physics": {
+    "peak_active_contacts": 9698,
+    "peak_broadphase_pairs": 15024,
+    "global_contact_capacity": 24576,
+    "mjwarp_flags": [],
+    "overflow": false
+  },
+  "physics_randomization_per_episode": [
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.6499999761581421,
+      0.18000000715255737
+    ]
+  ],
+  "observation_mode": "privileged_teacher",
+  "qpos_order": [
+    "right_slide0",
+    "right_slide1",
+    "right_slide2",
+    "right_hinge0",
+    "right_hinge1",
+    "right_hinge2",
+    "r_thumb_cmc_flex",
+    "r_thumb_cmc_abd",
+    "r_thumb_mcp",
+    "r_thumb_ip",
+    "r_index_finger_mcp_flex",
+    "r_index_finger_mcp_abd",
+    "r_index_finger_pip",
+    "r_index_finger_dip",
+    "r_middle_finger_mcp_flex",
+    "r_middle_finger_mcp_abd",
+    "r_middle_finger_pip",
+    "r_middle_finger_dip",
+    "r_ring_finger_mcp_flex",
+    "r_ring_finger_mcp_abd",
+    "r_ring_finger_pip",
+    "r_ring_finger_dip",
+    "r_pinky_mcp_flex",
+    "r_pinky_mcp_abd",
+    "r_pinky_pip",
+    "r_pinky_dip",
+    "left_slide0",
+    "left_slide1",
+    "left_slide2",
+    "left_hinge0",
+    "left_hinge1",
+    "left_hinge2",
+    "l_thumb_cmc_flex",
+    "l_thumb_cmc_abd",
+    "l_thumb_mcp",
+    "l_thumb_ip",
+    "l_index_finger_mcp_flex",
+    "l_index_finger_mcp_abd",
+    "l_index_finger_pip",
+    "l_index_finger_dip",
+    "l_middle_finger_mcp_flex",
+    "l_middle_finger_mcp_abd",
+    "l_middle_finger_pip",
+    "l_middle_finger_dip",
+    "l_ring_finger_mcp_flex",
+    "l_ring_finger_mcp_abd",
+    "l_ring_finger_pip",
+    "l_ring_finger_dip",
+    "l_pinky_mcp_flex",
+    "l_pinky_mcp_abd",
+    "l_pinky_pip",
+    "l_pinky_dip",
+    "lower_hinge",
+    "upper_hinge"
+  ],
+  "policy_metrics": {
+    "episodes": 48,
+    "e0_loose": {
+      "n": 0,
+      "rate": 0.0
+    },
+    "strict_success": {
+      "1.5": {
+        "n": 0,
+        "rate": 0.0
+      },
+      "2.0": {
+        "n": 16,
+        "rate": 0.3333333333333333
+      }
+    },
+    "shallow_pinch": {
+      "n": 0,
+      "rate": 0.0
+    },
+    "final_within_5deg": {
+      "n": 48,
+      "rate": 1.0
+    },
+    "final_median_deg": [
+      81.62443542480469,
+      64.25624084472656
+    ],
+    "final_abs_error_median_deg": [
+      1.6244392395019531,
+      0.3548564910888672
+    ],
+    "right_episode_peak_depth_mm": {
+      "median": 2.118666887283325,
+      "p95": 3.143024146556854
+    },
+    "thumb_tray_control_samples_above_2mm_rate": 0.0,
+    "tip_force_n": {
+      "pooled_p99": 7.282578735351563,
+      "pooled_max": 8.067940711975098,
+      "by_fingertip": {
+        "index_finger": {
+          "p99": 3.1116133809089654,
+          "max": 5.146752834320068
+        },
+        "thumb": {
+          "p99": 7.844360885620117,
+          "max": 8.067940711975098
+        },
+        "middle_finger": {
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "ring_finger": {
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "pinky": {
+          "p99": 0.0,
+          "max": 0.0
+        }
+      }
+    },
+    "tracking_mae": {},
+    "physical_opposing_tip_pinch": {
+      "n": 48,
+      "rate": 1.0
+    },
+    "physical_pinch_and_terminal_open": {
+      "n": 48,
+      "rate": 1.0
+    },
+    "physical_pinch_and_terminal_open_depth_le_2_mm": 16,
+    "right_episode_peak_collision_counts": {
+      "ring_finger/hook_left": 46,
+      "middle_finger/arm": 2
+    },
+    "mean_raw_action_abs": 0.26393914222717285,
+    "raw_action_saturated_fraction": 0.0630414880314398,
+    "raw_action_saturated_fraction_through_frame_145": 0.02619047619047619,
+    "grasp_tip_world_error_median_mm": {
+      "index_finger": 6.484439034649018,
+      "thumb": 12.89125746608163
+    },
+    "lower_hinge_peak_median_deg": 81.77793884277344,
+    "lower_hinge_peak_at_least_40_deg": {
+      "n": 48,
+      "rate": 1.0
+    },
+    "historical_cad_strict_success": {
+      "1.5": {
+        "n": 0,
+        "rate": 0.0
+      },
+      "2.0": {
+        "n": 0,
+        "rate": 0.0
+      }
+    },
+    "right_hand_tray_contact": {
+      "n": 48,
+      "rate": 1.0
+    },
+    "right_hand_tray_contact_without_opposing_pinch": {
+      "n": 0,
+      "rate": 0.0,
+      "rate_among_contact_episodes": 0.0
+    }
+  },
+  "per_episode": [
+    {
+      "episode_index": 0,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.2624166011810303,
+      "final_deg": [
+        81.74395751953125,
+        64.34923553466797
+      ],
+      "final_abs_error_deg": [
+        1.74395751953125,
+        0.34923553466796875
+      ],
+      "fingertip_force_p99_n": 7.266647663116456,
+      "fingertip_force_max_n": 8.044599533081055,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.246259689331055
+    },
+    {
+      "episode_index": 1,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.4059255123138428,
+      "final_deg": [
+        81.65006256103516,
+        64.1170883178711
+      ],
+      "final_abs_error_deg": [
+        1.6500625610351562,
+        0.11708831787109375
+      ],
+      "fingertip_force_p99_n": 7.268082637786866,
+      "fingertip_force_max_n": 8.045121192932129,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.252609252929688
+    },
+    {
+      "episode_index": 2,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.8579984903335571,
+      "final_deg": [
+        81.66139221191406,
+        64.14654541015625
+      ],
+      "final_abs_error_deg": [
+        1.6613922119140625,
+        0.14654541015625
+      ],
+      "fingertip_force_p99_n": 7.2665601634979256,
+      "fingertip_force_max_n": 8.048295974731445,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.253657341003418
+    },
+    {
+      "episode_index": 3,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.12056040763855,
+      "final_deg": [
+        81.49088287353516,
+        63.820396423339844
+      ],
+      "final_abs_error_deg": [
+        1.4908828735351562,
+        0.17960357666015625
+      ],
+      "fingertip_force_p99_n": 7.2769045066833495,
+      "fingertip_force_max_n": 8.048201560974121,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 245,
+        "hand_group": "middle_finger",
+        "stand_part": "arm"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.247411727905273
+    },
+    {
+      "episode_index": 4,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.2256240844726562,
+      "final_deg": [
+        81.35281372070312,
+        64.3980484008789
+      ],
+      "final_abs_error_deg": [
+        1.352813720703125,
+        0.39804840087890625
+      ],
+      "fingertip_force_p99_n": 7.265385026931763,
+      "fingertip_force_max_n": 8.047146797180176,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.254215240478516
+    },
+    {
+      "episode_index": 5,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.190297842025757,
+      "final_deg": [
+        81.65846252441406,
+        64.32443237304688
+      ],
+      "final_abs_error_deg": [
+        1.6584625244140625,
+        0.324432373046875
+      ],
+      "fingertip_force_p99_n": 7.3410341167449955,
+      "fingertip_force_max_n": 8.045167922973633,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.720575332641602
+    },
+    {
+      "episode_index": 6,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.9426771402359009,
+      "final_deg": [
+        81.78192138671875,
+        64.2607650756836
+      ],
+      "final_abs_error_deg": [
+        1.78192138671875,
+        0.26076507568359375
+      ],
+      "fingertip_force_p99_n": 7.263432607650757,
+      "fingertip_force_max_n": 8.045182228088379,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.24778938293457
+    },
+    {
+      "episode_index": 7,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.1099298000335693,
+      "final_deg": [
+        81.65314483642578,
+        64.5586166381836
+      ],
+      "final_abs_error_deg": [
+        1.6531448364257812,
+        0.5586166381835938
+      ],
+      "fingertip_force_p99_n": 7.340713062286377,
+      "fingertip_force_max_n": 8.045604705810547,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.723902702331543
+    },
+    {
+      "episode_index": 8,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.8754026889801025,
+      "final_deg": [
+        81.52571105957031,
+        63.61369323730469
+      ],
+      "final_abs_error_deg": [
+        1.5257110595703125,
+        0.3863067626953125
+      ],
+      "fingertip_force_p99_n": 7.261700658798219,
+      "fingertip_force_max_n": 8.032966613769531,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.803595542907715
+    },
+    {
+      "episode_index": 9,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.963344097137451,
+      "final_deg": [
+        80.9508056640625,
+        63.36172866821289
+      ],
+      "final_abs_error_deg": [
+        0.9508056640625,
+        0.6382713317871094
+      ],
+      "fingertip_force_p99_n": 7.263301296234132,
+      "fingertip_force_max_n": 8.024737358093262,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.559432983398438
+    },
+    {
+      "episode_index": 10,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.0747268199920654,
+      "final_deg": [
+        81.19059753417969,
+        63.97914505004883
+      ],
+      "final_abs_error_deg": [
+        1.1905975341796875,
+        0.020854949951171875
+      ],
+      "fingertip_force_p99_n": 7.26910122871399,
+      "fingertip_force_max_n": 8.0339994430542,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.338834762573242
+    },
+    {
+      "episode_index": 11,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.7541124820709229,
+      "final_deg": [
+        81.62317657470703,
+        63.88314437866211
+      ],
+      "final_abs_error_deg": [
+        1.6231765747070312,
+        0.11685562133789062
+      ],
+      "fingertip_force_p99_n": 7.261398391723634,
+      "fingertip_force_max_n": 8.061573028564453,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.196423530578613
+    },
+    {
+      "episode_index": 12,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.2734594345092773,
+      "final_deg": [
+        81.7741928100586,
+        64.32611083984375
+      ],
+      "final_abs_error_deg": [
+        1.7741928100585938,
+        0.32611083984375
+      ],
+      "fingertip_force_p99_n": 7.269344997406007,
+      "fingertip_force_max_n": 8.036018371582031,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.337850570678711
+    },
+    {
+      "episode_index": 13,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.7648528814315796,
+      "final_deg": [
+        81.20684814453125,
+        63.356689453125
+      ],
+      "final_abs_error_deg": [
+        1.20684814453125,
+        0.643310546875
+      ],
+      "fingertip_force_p99_n": 7.340564765930176,
+      "fingertip_force_max_n": 8.04719066619873,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.733392715454102
+    },
+    {
+      "episode_index": 14,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.7708673477172852,
+      "final_deg": [
+        81.65373229980469,
+        63.81377029418945
+      ],
+      "final_abs_error_deg": [
+        1.6537322998046875,
+        0.18622970581054688
+      ],
+      "fingertip_force_p99_n": 7.269410314559938,
+      "fingertip_force_max_n": 8.028461456298828,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.214197158813477
+    },
+    {
+      "episode_index": 15,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 3.2397749423980713,
+      "final_deg": [
+        80.72625732421875,
+        64.3680648803711
+      ],
+      "final_abs_error_deg": [
+        0.72625732421875,
+        0.36806488037109375
+      ],
+      "fingertip_force_p99_n": 7.284538202285767,
+      "fingertip_force_max_n": 8.033256530761719,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.546545028686523
+    },
+    {
+      "episode_index": 16,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.9026581048965454,
+      "final_deg": [
+        81.45956420898438,
+        64.22972106933594
+      ],
+      "final_abs_error_deg": [
+        1.459564208984375,
+        0.2297210693359375
+      ],
+      "fingertip_force_p99_n": 7.2558448791503904,
+      "fingertip_force_max_n": 8.045273780822754,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.544178009033203
+    },
+    {
+      "episode_index": 17,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.103722333908081,
+      "final_deg": [
+        81.61182403564453,
+        64.47560119628906
+      ],
+      "final_abs_error_deg": [
+        1.6118240356445312,
+        0.4756011962890625
+      ],
+      "fingertip_force_p99_n": 7.267568511962891,
+      "fingertip_force_max_n": 8.045171737670898,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.25627613067627
+    },
+    {
+      "episode_index": 18,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.26013445854187,
+      "final_deg": [
+        81.73652648925781,
+        64.33741760253906
+      ],
+      "final_abs_error_deg": [
+        1.7365264892578125,
+        0.3374176025390625
+      ],
+      "fingertip_force_p99_n": 7.261638202667236,
+      "fingertip_force_max_n": 8.045660972595215,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.250177383422852
+    },
+    {
+      "episode_index": 19,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.591773748397827,
+      "final_deg": [
+        81.57749938964844,
+        64.251708984375
+      ],
+      "final_abs_error_deg": [
+        1.5774993896484375,
+        0.251708984375
+      ],
+      "fingertip_force_p99_n": 7.2671534538269045,
+      "fingertip_force_max_n": 8.061405181884766,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 241,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.199978828430176
+    },
+    {
+      "episode_index": 20,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.3691186904907227,
+      "final_deg": [
+        81.5905990600586,
+        63.47423553466797
+      ],
+      "final_abs_error_deg": [
+        1.5905990600585938,
+        0.5257644653320312
+      ],
+      "fingertip_force_p99_n": 7.262247581481934,
+      "fingertip_force_max_n": 8.047537803649902,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.251272201538086
+    },
+    {
+      "episode_index": 21,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.2216711044311523,
+      "final_deg": [
+        80.88446044921875,
+        64.86163330078125
+      ],
+      "final_abs_error_deg": [
+        0.88446044921875,
+        0.86163330078125
+      ],
+      "fingertip_force_p99_n": 7.269699115753174,
+      "fingertip_force_max_n": 8.036015510559082,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.097742080688477
+    },
+    {
+      "episode_index": 22,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.8651498556137085,
+      "final_deg": [
+        81.63166046142578,
+        64.20452117919922
+      ],
+      "final_abs_error_deg": [
+        1.6316604614257812,
+        0.20452117919921875
+      ],
+      "fingertip_force_p99_n": 7.33751823425293,
+      "fingertip_force_max_n": 8.049951553344727,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.723601341247559
+    },
+    {
+      "episode_index": 23,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.6139392852783203,
+      "final_deg": [
+        81.8007583618164,
+        63.44877243041992
+      ],
+      "final_abs_error_deg": [
+        1.8007583618164062,
+        0.5512275695800781
+      ],
+      "fingertip_force_p99_n": 7.261255264282227,
+      "fingertip_force_max_n": 8.048952102661133,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.244041442871094
+    },
+    {
+      "episode_index": 24,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.7626011371612549,
+      "final_deg": [
+        81.31165313720703,
+        63.34138870239258
+      ],
+      "final_abs_error_deg": [
+        1.3116531372070312,
+        0.6586112976074219
+      ],
+      "fingertip_force_p99_n": 7.266161279678345,
+      "fingertip_force_max_n": 8.048013687133789,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.252314567565918
+    },
+    {
+      "episode_index": 25,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.2649779319763184,
+      "final_deg": [
+        81.84465789794922,
+        64.51809692382812
+      ],
+      "final_abs_error_deg": [
+        1.8446578979492188,
+        0.518096923828125
+      ],
+      "fingertip_force_p99_n": 7.269272394180299,
+      "fingertip_force_max_n": 8.034363746643066,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.33890151977539
+    },
+    {
+      "episode_index": 26,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.708512544631958,
+      "final_deg": [
+        81.64618682861328,
+        63.33505630493164
+      ],
+      "final_abs_error_deg": [
+        1.6461868286132812,
+        0.6649436950683594
+      ],
+      "fingertip_force_p99_n": 7.2713594818115235,
+      "fingertip_force_max_n": 8.044734954833984,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 245,
+        "hand_group": "middle_finger",
+        "stand_part": "arm"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.09151840209961
+    },
+    {
+      "episode_index": 27,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.1167733669281006,
+      "final_deg": [
+        81.66187286376953,
+        64.56206512451172
+      ],
+      "final_abs_error_deg": [
+        1.6618728637695312,
+        0.5620651245117188
+      ],
+      "fingertip_force_p99_n": 7.270038709640504,
+      "fingertip_force_max_n": 8.027836799621582,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.483155250549316
+    },
+    {
+      "episode_index": 28,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.1775875091552734,
+      "final_deg": [
+        81.68694305419922,
+        64.43305969238281
+      ],
+      "final_abs_error_deg": [
+        1.6869430541992188,
+        0.4330596923828125
+      ],
+      "fingertip_force_p99_n": 7.262190246582032,
+      "fingertip_force_max_n": 8.045083999633789,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.251546859741211
+    },
+    {
+      "episode_index": 29,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.0935909748077393,
+      "final_deg": [
+        80.56602478027344,
+        64.2945785522461
+      ],
+      "final_abs_error_deg": [
+        0.5660247802734375,
+        0.29457855224609375
+      ],
+      "fingertip_force_p99_n": 7.264616794586183,
+      "fingertip_force_max_n": 8.03287124633789,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.83978271484375
+    },
+    {
+      "episode_index": 30,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.298731565475464,
+      "final_deg": [
+        81.82866668701172,
+        64.40042114257812
+      ],
+      "final_abs_error_deg": [
+        1.8286666870117188,
+        0.400421142578125
+      ],
+      "fingertip_force_p99_n": 7.269169702529908,
+      "fingertip_force_max_n": 8.034378051757812,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.338237762451172
+    },
+    {
+      "episode_index": 31,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.190728187561035,
+      "final_deg": [
+        81.63733673095703,
+        64.29803466796875
+      ],
+      "final_abs_error_deg": [
+        1.6373367309570312,
+        0.29803466796875
+      ],
+      "fingertip_force_p99_n": 7.3405796146392825,
+      "fingertip_force_max_n": 8.047754287719727,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.723196029663086
+    },
+    {
+      "episode_index": 32,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.6330316066741943,
+      "final_deg": [
+        81.60543823242188,
+        63.284820556640625
+      ],
+      "final_abs_error_deg": [
+        1.605438232421875,
+        0.715179443359375
+      ],
+      "fingertip_force_p99_n": 7.271911611557007,
+      "fingertip_force_max_n": 8.047985076904297,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.252084732055664
+    },
+    {
+      "episode_index": 33,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.8905541896820068,
+      "final_deg": [
+        81.23370361328125,
+        63.710670471191406
+      ],
+      "final_abs_error_deg": [
+        1.23370361328125,
+        0.28932952880859375
+      ],
+      "fingertip_force_p99_n": 7.263812885284424,
+      "fingertip_force_max_n": 8.04556941986084,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.2538480758667
+    },
+    {
+      "episode_index": 34,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.7999274730682373,
+      "final_deg": [
+        81.66191101074219,
+        63.64254379272461
+      ],
+      "final_abs_error_deg": [
+        1.6619110107421875,
+        0.3574562072753906
+      ],
+      "fingertip_force_p99_n": 7.339280939102173,
+      "fingertip_force_max_n": 8.049221992492676,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.719785690307617
+    },
+    {
+      "episode_index": 35,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.1274383068084717,
+      "final_deg": [
+        81.64386749267578,
+        64.45999908447266
+      ],
+      "final_abs_error_deg": [
+        1.6438674926757812,
+        0.45999908447265625
+      ],
+      "fingertip_force_p99_n": 7.342145376205445,
+      "fingertip_force_max_n": 8.050331115722656,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.7382173538208
+    },
+    {
+      "episode_index": 36,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.020488739013672,
+      "final_deg": [
+        81.46741485595703,
+        64.45382690429688
+      ],
+      "final_abs_error_deg": [
+        1.4674148559570312,
+        0.453826904296875
+      ],
+      "fingertip_force_p99_n": 7.266026973724365,
+      "fingertip_force_max_n": 8.045915603637695,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.257083892822266
+    },
+    {
+      "episode_index": 37,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.192091464996338,
+      "final_deg": [
+        81.63455963134766,
+        64.28933715820312
+      ],
+      "final_abs_error_deg": [
+        1.6345596313476562,
+        0.289337158203125
+      ],
+      "fingertip_force_p99_n": 7.270773887634277,
+      "fingertip_force_max_n": 8.048007011413574,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.256277084350586
+    },
+    {
+      "episode_index": 38,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 3.276597261428833,
+      "final_deg": [
+        80.41519165039062,
+        64.35225677490234
+      ],
+      "final_abs_error_deg": [
+        0.415191650390625,
+        0.35225677490234375
+      ],
+      "fingertip_force_p99_n": 7.267410163879394,
+      "fingertip_force_max_n": 8.047967910766602,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.253011703491211
+    },
+    {
+      "episode_index": 39,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.072927474975586,
+      "final_deg": [
+        80.5491943359375,
+        64.34465789794922
+      ],
+      "final_abs_error_deg": [
+        0.5491943359375,
+        0.34465789794921875
+      ],
+      "fingertip_force_p99_n": 7.245919704437256,
+      "fingertip_force_max_n": 8.059578895568848,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.514739990234375
+    },
+    {
+      "episode_index": 40,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.0865604877471924,
+      "final_deg": [
+        81.66445922851562,
+        63.523433685302734
+      ],
+      "final_abs_error_deg": [
+        1.664459228515625,
+        0.4765663146972656
+      ],
+      "fingertip_force_p99_n": 7.264073362350464,
+      "fingertip_force_max_n": 8.045164108276367,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.252331733703613
+    },
+    {
+      "episode_index": 41,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.6563389301300049,
+      "final_deg": [
+        81.59778594970703,
+        63.45307540893555
+      ],
+      "final_abs_error_deg": [
+        1.5977859497070312,
+        0.5469245910644531
+      ],
+      "fingertip_force_p99_n": 7.262051343917847,
+      "fingertip_force_max_n": 8.067940711975098,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.732237815856934
+    },
+    {
+      "episode_index": 42,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.122667074203491,
+      "final_deg": [
+        81.62713623046875,
+        64.45769500732422
+      ],
+      "final_abs_error_deg": [
+        1.62713623046875,
+        0.45769500732421875
+      ],
+      "fingertip_force_p99_n": 7.285593128204346,
+      "fingertip_force_max_n": 8.031522750854492,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.332813262939453
+    },
+    {
+      "episode_index": 43,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.9895331859588623,
+      "final_deg": [
+        81.5196533203125,
+        63.93271255493164
+      ],
+      "final_abs_error_deg": [
+        1.5196533203125,
+        0.06728744506835938
+      ],
+      "fingertip_force_p99_n": 7.26239881515503,
+      "fingertip_force_max_n": 8.049934387207031,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.248292922973633
+    },
+    {
+      "episode_index": 44,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.1629881858825684,
+      "final_deg": [
+        81.62570190429688,
+        64.34020233154297
+      ],
+      "final_abs_error_deg": [
+        1.625701904296875,
+        0.34020233154296875
+      ],
+      "fingertip_force_p99_n": 7.261879501342774,
+      "fingertip_force_max_n": 8.06089973449707,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.005020141601562
+    },
+    {
+      "episode_index": 45,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 2.137200355529785,
+      "final_deg": [
+        81.63180541992188,
+        64.42452239990234
+      ],
+      "final_abs_error_deg": [
+        1.631805419921875,
+        0.42452239990234375
+      ],
+      "fingertip_force_p99_n": 7.34083420753479,
+      "fingertip_force_max_n": 8.05033016204834,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.731295585632324
+    },
+    {
+      "episode_index": 46,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_episode_peak_depth_mm": 3.339160442352295,
+      "final_deg": [
+        81.0413818359375,
+        64.0858383178711
+      ],
+      "final_abs_error_deg": [
+        1.0413818359375,
+        0.08583831787109375
+      ],
+      "fingertip_force_p99_n": 7.254054765701294,
+      "fingertip_force_max_n": 8.058947563171387,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 242,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.540254592895508
+    },
+    {
+      "episode_index": 47,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": false,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.864596962928772,
+      "final_deg": [
+        81.57144165039062,
+        64.24677276611328
+      ],
+      "final_abs_error_deg": [
+        1.571441650390625,
+        0.24677276611328125
+      ],
+      "fingertip_force_p99_n": 7.258936986923218,
+      "fingertip_force_max_n": 8.061266899108887,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "right_episode_peak_collision": {
+        "frame": 351,
+        "hand_group": "ring_finger",
+        "stand_part": "hook_left"
+      },
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 9.830460548400879
+    }
+  ],
+  "strict_score": "physical opposing index/thumb tray contact for 3 consecutive steps (each >0.25 N, cosine <-0.5), both final hinges within 5 deg, whole-right peak depth <= threshold",
+  "source_rollout_sha256": "4844f1e1996c6b8c72fc626bd3e30a1a12f5a88709b7e5a9f98b12e2b4be3f4d"
+}

@@ -185,7 +185,7 @@ def render_priority(row):
             max(row["final_abs_error_deg"]), row["right_episode_peak_depth_mm"])
 
 
-def save_trajectory(root, chosen):
+def save_trajectory(root, chosen, *, output_dir=None):
     if chosen is None:
         return None
     case = scenario_dir(root, chosen["suite"], chosen["seed"])
@@ -195,7 +195,8 @@ def save_trajectory(root, chosen):
                                                    "tray_pose_world_xyzw", "right_peak_mm", "angle_rad")}
     name = "success_trajectory_30hz.npz"
     joints = json.loads((case / "case.json").read_text())["qpos_order"]
-    np.savez_compressed(root / "eval" / name, **fields, joint_names=np.asarray(joints), fps=30.,
+    target = root / "eval" if output_dir is None else output_dir
+    np.savez_compressed(target / name, **fields, joint_names=np.asarray(joints), fps=30.,
                         t_s=np.arange(len(fields["phase"])) / 30.,
                         hand_order=np.asarray(["left", "right"]), hinge_assist_kp_nm_per_rad=[0., 0.])
     return {"file": name, **chosen, "units": "joint rad/m, wrist position m and quaternion xyzw",

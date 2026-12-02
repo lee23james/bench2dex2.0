@@ -1,0 +1,2965 @@
+{
+  "passed": true,
+  "elapsed_s": 19.704847403801978,
+  "num_envs": 1024,
+  "nconmax": 512,
+  "half_reset": {
+    "passed": true,
+    "reset_worlds": 512,
+    "unchanged_worlds": 512,
+    "bitwise_equal_fields": [
+      "phase",
+      "episode_length_buf",
+      "time_started",
+      "brace_offset",
+      "prev",
+      "contact_force",
+      "brace_force",
+      "right_command",
+      "episode_terms",
+      "episode_contact_steps",
+      "initial_wrist_jitter",
+      "physics_parameters",
+      "physics_flags",
+      "ieee_flags",
+      "gain",
+      "bias",
+      "penetration",
+      "left/joint_pos",
+      "left/joint_vel",
+      "left/joint_pos_target",
+      "left/joint_vel_target",
+      "left/joint_effort_target",
+      "right/joint_pos",
+      "right/joint_vel",
+      "right/joint_pos_target",
+      "right/joint_vel_target",
+      "right/joint_effort_target",
+      "stand/joint_pos",
+      "stand/joint_vel",
+      "stand/joint_pos_target",
+      "stand/joint_vel_target",
+      "stand/joint_effort_target",
+      "deploy_obs",
+      "privileged_obs",
+      "episode_peak_lower",
+      "episode_kp_generation",
+      "episode_contact_hits",
+      "episode_miss_window_steps",
+      "part_contact_force"
+    ]
+  },
+  "curriculum_reset_test": {
+    "passed": true,
+    "excluded_pre_decay_and_late_start_episodes": true,
+    "cooldown_ppo_updates": 10,
+    "r_imi_and_r_bc_are_not_gates": true
+  },
+  "obs_isolation": {
+    "passed": true,
+    "perturbed_live_hinges_and_tray": true,
+    "deploy_bitwise_unchanged": true,
+    "encoder_bias_expected_deploy_effect": true,
+    "raw_randomization_vector_bitwise_isolated": true,
+    "encoder_bias_exposed_to_critic_and_actor_privileged_and_applied_to_encoder_readout": true,
+    "observed_randomization_ranges": {
+      "sliding_friction_scale": [
+        0.7008391618728638,
+        1.2995773553848267
+      ],
+      "finger_stiffness_scale": [
+        0.750333845615387,
+        1.4992650747299194
+      ],
+      "finger_damping_scale": [
+        0.3011229634284973,
+        2.9995248317718506
+      ],
+      "lower_hinge_viscous_damping_scale": [
+        0.5018209218978882,
+        1.998476505279541
+      ],
+      "upper_hinge_viscous_damping_scale": [
+        0.5004404187202454,
+        1.9989416599273682
+      ],
+      "lower_hinge_dry_friction_nm": [
+        0.5202187299728394,
+        0.7798882722854614
+      ],
+      "upper_hinge_dry_friction_nm": [
+        0.18000000715255737,
+        0.18000000715255737
+      ],
+      "right_encoder_bias_rad/virtual_tx": [
+        0.0,
+        0.0
+      ],
+      "right_encoder_bias_rad/virtual_ty": [
+        0.0,
+        0.0
+      ],
+      "right_encoder_bias_rad/virtual_tz": [
+        0.0,
+        0.0
+      ],
+      "right_encoder_bias_rad/virtual_rx": [
+        -0.009995849803090096,
+        0.00998067669570446
+      ],
+      "right_encoder_bias_rad/virtual_ry": [
+        -0.009992750361561775,
+        0.009998811408877373
+      ],
+      "right_encoder_bias_rad/virtual_rz": [
+        -0.009998048655688763,
+        0.009991281665861607
+      ],
+      "right_encoder_bias_rad/r_index_finger_mcp_flex": [
+        -0.00995553471148014,
+        0.009978141635656357
+      ],
+      "right_encoder_bias_rad/r_index_finger_mcp_abd": [
+        -0.009995229542255402,
+        0.009995358064770699
+      ],
+      "right_encoder_bias_rad/r_index_finger_pip": [
+        -0.009933925233781338,
+        0.009968471713364124
+      ],
+      "right_encoder_bias_rad/r_index_finger_dip": [
+        -0.009979423135519028,
+        0.009995169937610626
+      ],
+      "right_encoder_bias_rad/r_middle_finger_mcp_flex": [
+        -0.009958560578525066,
+        0.009975915774703026
+      ],
+      "right_encoder_bias_rad/r_middle_finger_mcp_abd": [
+        -0.009981930255889893,
+        0.009985262528061867
+      ],
+      "right_encoder_bias_rad/r_middle_finger_pip": [
+        -0.00998541247099638,
+        0.009978465735912323
+      ],
+      "right_encoder_bias_rad/r_middle_finger_dip": [
+        -0.009999474510550499,
+        0.009993214160203934
+      ],
+      "right_encoder_bias_rad/r_pinky_mcp_flex": [
+        -0.009984085336327553,
+        0.009995557367801666
+      ],
+      "right_encoder_bias_rad/r_pinky_mcp_abd": [
+        -0.00999511405825615,
+        0.009995318949222565
+      ],
+      "right_encoder_bias_rad/r_pinky_pip": [
+        -0.009997060522437096,
+        0.009982754476368427
+      ],
+      "right_encoder_bias_rad/r_pinky_dip": [
+        -0.009993116371333599,
+        0.009996793232858181
+      ],
+      "right_encoder_bias_rad/r_ring_finger_mcp_flex": [
+        -0.00998550932854414,
+        0.009993950836360455
+      ],
+      "right_encoder_bias_rad/r_ring_finger_mcp_abd": [
+        -0.009974372573196888,
+        0.009970392100512981
+      ],
+      "right_encoder_bias_rad/r_ring_finger_pip": [
+        -0.00996686052531004,
+        0.009992287494242191
+      ],
+      "right_encoder_bias_rad/r_ring_finger_dip": [
+        -0.009972763247787952,
+        0.009995995089411736
+      ],
+      "right_encoder_bias_rad/r_thumb_cmc_flex": [
+        -0.009965057484805584,
+        0.009985080920159817
+      ],
+      "right_encoder_bias_rad/r_thumb_cmc_abd": [
+        -0.009995301254093647,
+        0.00999256782233715
+      ],
+      "right_encoder_bias_rad/r_thumb_mcp": [
+        -0.009975801222026348,
+        0.009995165280997753
+      ],
+      "right_encoder_bias_rad/r_thumb_ip": [
+        -0.009990619495511055,
+        0.009953053668141365
+      ]
+    }
+  },
+  "zero_mean_initial_residual": true,
+  "physics": {
+    "peak_active_contacts": 210029,
+    "peak_broadphase_pairs": 316902,
+    "global_contact_capacity": 656384,
+    "mjwarp_flags": [],
+    "overflow": false
+  },
+  "arm": {
+    "zero_mean_head": {
+      "mean": {
+        "r_task": 0.9983055591583252,
+        "r_imi": 0.9466561079025269,
+        "r_bc": 0.998652458190918,
+        "r_con": 0.0240478515625,
+        "r_smooth": 0.0,
+        "penetration_penalty": 0.01274431124329567,
+        "total": 1.2125903367996216
+      },
+      "negative_reward_step_fraction": 0.002410888671875,
+      "max_right_hand_penetration_mm": 6.3718342781066895,
+      "finite_reward": true,
+      "early_terminated": 4,
+      "time_outs": 0,
+      "finished_episodes": 4,
+      "finished_episode_mean_length": 18.75,
+      "completed_episode_reward_means": {
+        "r_task": 0.9833415150642395,
+        "r_imi": 0.8269508481025696,
+        "r_bc": 0.9893873333930969,
+        "r_con": 0.1625550389289856
+      },
+      "eligible_contact_completed_episodes": 4,
+      "termination_reasons_count": {
+        "hinge_error": 0,
+        "fingertip_error": 0,
+        "penetration": 4
+      },
+      "termination_reason_fraction_of_early_terminations": {
+        "hinge_error": 0.0,
+        "fingertip_error": 0.0,
+        "penetration": 1.0
+      },
+      "mean_raw_action_abs": 0.0,
+      "raw_action_saturated_fraction": 0.0,
+      "raw_action_overflow_penalty": 0.0,
+      "ema_action_amplitude_penalty": 0.0,
+      "r_miss": 0.16302490234375,
+      "r_miss_penalty": 0.02445373684167862,
+      "whole_hand_tray_contact_fraction": 0.024322509765625,
+      "finite_obs": true
+    },
+    "initial_exploration": {
+      "mean": {
+        "r_task": 0.9984846115112305,
+        "r_imi": 0.5861399173736572,
+        "r_bc": 0.9569129943847656,
+        "r_con": 0.081329345703125,
+        "r_smooth": 0.027790632098913193,
+        "penetration_penalty": 0.05972202122211456,
+        "total": 1.136869192123413
+      },
+      "negative_reward_step_fraction": 0.0107421875,
+      "max_right_hand_penetration_mm": 9.64889907836914,
+      "finite_reward": true,
+      "early_terminated": 746,
+      "time_outs": 0,
+      "finished_episodes": 746,
+      "finished_episode_mean_length": 17.23458480834961,
+      "completed_episode_reward_means": {
+        "r_task": 0.9981423616409302,
+        "r_imi": 0.5558875799179077,
+        "r_bc": 0.9479685425758362,
+        "r_con": 0.323572039604187
+      },
+      "eligible_contact_completed_episodes": 233,
+      "termination_reasons_count": {
+        "hinge_error": 0,
+        "fingertip_error": 662,
+        "penetration": 87
+      },
+      "termination_reason_fraction_of_early_terminations": {
+        "hinge_error": 0.0,
+        "fingertip_error": 0.8873994946479797,
+        "penetration": 0.11662198603153229
+      },
+      "mean_raw_action_abs": 0.43943142890930176,
+      "raw_action_saturated_fraction": 0.0690256804227829,
+      "raw_action_overflow_penalty": 0.00029472087044268847,
+      "ema_action_amplitude_penalty": 0.0004451567947398871,
+      "r_miss": 0.11346435546875,
+      "r_miss_penalty": 0.01701965369284153,
+      "whole_hand_tray_contact_fraction": 0.095001220703125,
+      "finite_obs": true
+    }
+  },
+  "contact_force_coverage": {
+    "source": "MJWarp contact_force_fn, positive normal component in contact frame",
+    "reduction": "sum scalar normal loads on all right-hand/tray pairs at final physics substep",
+    "threshold_n_strictly_greater_than": 0.15,
+    "uses_penetration_as_contact": false,
+    "all_right_hand_collision_shapes_mapped": true,
+    "all_tray_collision_shapes_mapped": true,
+    "right_hand_collision_bodies": [
+      "r_index_finger_distal",
+      "r_index_finger_middle",
+      "r_index_finger_proximal",
+      "r_index_finger_proximal_abd",
+      "r_index_finger_tip_sensor_frame",
+      "r_middle_finger_distal",
+      "r_middle_finger_middle",
+      "r_middle_finger_proximal",
+      "r_middle_finger_proximal_abd",
+      "r_middle_finger_tip_sensor_frame",
+      "r_mount",
+      "r_pinky_distal",
+      "r_pinky_middle",
+      "r_pinky_proximal",
+      "r_pinky_proximal_abd",
+      "r_pinky_tip_sensor_frame",
+      "r_ring_finger_distal",
+      "r_ring_finger_middle",
+      "r_ring_finger_proximal",
+      "r_ring_finger_proximal_abd",
+      "r_ring_finger_tip_sensor_frame",
+      "r_thumb_distal",
+      "r_thumb_middle",
+      "r_thumb_proximal",
+      "r_thumb_proximal_abd",
+      "r_thumb_tip_sensor_frame",
+      "r_wrist"
+    ],
+    "right_hand_collision_geoms_per_world": 27,
+    "tray_collision_geoms_per_world": 8,
+    "num_worlds": 1024
+  },
+  "contact_force_solver_crosschecks": [
+    {
+      "frame": 106,
+      "pair_count": 4098,
+      "loaded_pairs": 4,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 4
+    },
+    {
+      "frame": 107,
+      "pair_count": 4203,
+      "loaded_pairs": 22,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 21
+    },
+    {
+      "frame": 109,
+      "pair_count": 5479,
+      "loaded_pairs": 400,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 392
+    },
+    {
+      "frame": 110,
+      "pair_count": 6285,
+      "loaded_pairs": 120,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 107
+    },
+    {
+      "frame": 111,
+      "pair_count": 6144,
+      "loaded_pairs": 406,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 362
+    },
+    {
+      "frame": 112,
+      "pair_count": 6144,
+      "loaded_pairs": 4,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 2
+    },
+    {
+      "frame": 113,
+      "pair_count": 6903,
+      "loaded_pairs": 5,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 5
+    },
+    {
+      "frame": 114,
+      "pair_count": 7787,
+      "loaded_pairs": 3,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 1
+    },
+    {
+      "frame": 128,
+      "pair_count": 4967,
+      "loaded_pairs": 79,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 79
+    },
+    {
+      "frame": 129,
+      "pair_count": 6332,
+      "loaded_pairs": 154,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 153
+    },
+    {
+      "frame": 130,
+      "pair_count": 6831,
+      "loaded_pairs": 52,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 50
+    },
+    {
+      "frame": 131,
+      "pair_count": 7076,
+      "loaded_pairs": 40,
+      "palm_or_other_loaded_pairs": 0,
+      "max_difference_n": 0.0,
+      "worlds_above_threshold": 26
+    }
+  ],
+  "fixture_geom_count": {
+    "pedestal": 1024,
+    "tabletop": 1024
+  },
+  "fixture_config_sha256": "c071e0747efff861bb4ce7b0475faef52fe09c84e01e858f9993c9aa6ac5ac24",
+  "fixture_smoke_depth_mm": {
+    "zero_mean_head": {
+      "pedestal": 0.0,
+      "tabletop": 0.0
+    },
+    "initial_exploration": {
+      "pedestal": 0.0,
+      "tabletop": 0.5614906549453735
+    }
+  },
+  "full_zero_residual_boundary_probe": [
+    {
+      "frame": 41,
+      "max_actual_tip_error_mm": 0.0026973981875926256,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 42,
+      "max_actual_tip_error_mm": 5.8818159103393555,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 43,
+      "max_actual_tip_error_mm": 10.17187213897705,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 44,
+      "max_actual_tip_error_mm": 12.983715057373047,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 45,
+      "max_actual_tip_error_mm": 10.827174186706543,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 46,
+      "max_actual_tip_error_mm": 15.151655197143555,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 47,
+      "max_actual_tip_error_mm": 14.112410545349121,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 48,
+      "max_actual_tip_error_mm": 18.530363082885742,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 49,
+      "max_actual_tip_error_mm": 15.706380844116211,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 50,
+      "max_actual_tip_error_mm": 15.158951759338379,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 51,
+      "max_actual_tip_error_mm": 14.89852523803711,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 52,
+      "max_actual_tip_error_mm": 12.410527229309082,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 53,
+      "max_actual_tip_error_mm": 13.423408508300781,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 54,
+      "max_actual_tip_error_mm": 11.220704078674316,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 55,
+      "max_actual_tip_error_mm": 10.318302154541016,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 56,
+      "max_actual_tip_error_mm": 7.686336040496826,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 57,
+      "max_actual_tip_error_mm": 7.620165824890137,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 58,
+      "max_actual_tip_error_mm": 8.045343399047852,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 59,
+      "max_actual_tip_error_mm": 6.136041164398193,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 60,
+      "max_actual_tip_error_mm": 6.881810188293457,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 61,
+      "max_actual_tip_error_mm": 7.653586387634277,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 62,
+      "max_actual_tip_error_mm": 6.239060401916504,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 63,
+      "max_actual_tip_error_mm": 5.493313789367676,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 64,
+      "max_actual_tip_error_mm": 6.104409217834473,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 65,
+      "max_actual_tip_error_mm": 5.585982799530029,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 66,
+      "max_actual_tip_error_mm": 4.403568744659424,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 67,
+      "max_actual_tip_error_mm": 3.2905242443084717,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 68,
+      "max_actual_tip_error_mm": 3.9336910247802734,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 69,
+      "max_actual_tip_error_mm": 3.495755434036255,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 70,
+      "max_actual_tip_error_mm": 3.3900246620178223,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 71,
+      "max_actual_tip_error_mm": 4.067907810211182,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 72,
+      "max_actual_tip_error_mm": 3.2642102241516113,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 73,
+      "max_actual_tip_error_mm": 3.190333127975464,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 74,
+      "max_actual_tip_error_mm": 2.694117784500122,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 75,
+      "max_actual_tip_error_mm": 2.8357300758361816,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 76,
+      "max_actual_tip_error_mm": 2.0492172241210938,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 77,
+      "max_actual_tip_error_mm": 1.949328064918518,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 78,
+      "max_actual_tip_error_mm": 1.6480220556259155,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 79,
+      "max_actual_tip_error_mm": 1.730953574180603,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 80,
+      "max_actual_tip_error_mm": 1.6258381605148315,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 81,
+      "max_actual_tip_error_mm": 1.750625729560852,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 82,
+      "max_actual_tip_error_mm": 1.599218487739563,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 83,
+      "max_actual_tip_error_mm": 1.2354555130004883,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 84,
+      "max_actual_tip_error_mm": 1.6163409948349,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 85,
+      "max_actual_tip_error_mm": 1.7003253698349,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 86,
+      "max_actual_tip_error_mm": 1.3146673440933228,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 87,
+      "max_actual_tip_error_mm": 1.9212162494659424,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 88,
+      "max_actual_tip_error_mm": 1.0155282020568848,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 89,
+      "max_actual_tip_error_mm": 1.9678627252578735,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 90,
+      "max_actual_tip_error_mm": 1.9577250480651855,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 91,
+      "max_actual_tip_error_mm": 3.519503116607666,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 92,
+      "max_actual_tip_error_mm": 3.0962038040161133,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 93,
+      "max_actual_tip_error_mm": 2.4531126022338867,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 94,
+      "max_actual_tip_error_mm": 2.8199191093444824,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 95,
+      "max_actual_tip_error_mm": 4.15293550491333,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 96,
+      "max_actual_tip_error_mm": 4.308743953704834,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 97,
+      "max_actual_tip_error_mm": 6.85368537902832,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 98,
+      "max_actual_tip_error_mm": 8.892647743225098,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 99,
+      "max_actual_tip_error_mm": 9.747211456298828,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 100,
+      "max_actual_tip_error_mm": 8.379051208496094,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 101,
+      "max_actual_tip_error_mm": 7.828756332397461,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 102,
+      "max_actual_tip_error_mm": 6.2202982902526855,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 103,
+      "max_actual_tip_error_mm": 5.758932113647461,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 104,
+      "max_actual_tip_error_mm": 5.94628381729126,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 105,
+      "max_actual_tip_error_mm": 4.557971954345703,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 106,
+      "max_actual_tip_error_mm": 4.240429401397705,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 107,
+      "max_actual_tip_error_mm": 4.204540252685547,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 108,
+      "max_actual_tip_error_mm": 3.9056572914123535,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 109,
+      "max_actual_tip_error_mm": 4.864793300628662,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 110,
+      "max_actual_tip_error_mm": 5.637020111083984,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 111,
+      "max_actual_tip_error_mm": 5.932943344116211,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 112,
+      "max_actual_tip_error_mm": 4.398457050323486,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 113,
+      "max_actual_tip_error_mm": 3.4140565395355225,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 114,
+      "max_actual_tip_error_mm": 5.12299108505249,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 115,
+      "max_actual_tip_error_mm": 4.529362201690674,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 116,
+      "max_actual_tip_error_mm": 3.2088658809661865,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 117,
+      "max_actual_tip_error_mm": 3.3367462158203125,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 118,
+      "max_actual_tip_error_mm": 3.062223434448242,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 119,
+      "max_actual_tip_error_mm": 2.960258960723877,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 120,
+      "max_actual_tip_error_mm": 2.225573778152466,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 121,
+      "max_actual_tip_error_mm": 2.1735777854919434,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 122,
+      "max_actual_tip_error_mm": 2.192014217376709,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 123,
+      "max_actual_tip_error_mm": 1.9400261640548706,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 124,
+      "max_actual_tip_error_mm": 2.3955183029174805,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 125,
+      "max_actual_tip_error_mm": 2.8956844806671143,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 126,
+      "max_actual_tip_error_mm": 3.413532257080078,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 127,
+      "max_actual_tip_error_mm": 4.542196273803711,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 128,
+      "max_actual_tip_error_mm": 5.628295421600342,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 129,
+      "max_actual_tip_error_mm": 5.461920738220215,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 130,
+      "max_actual_tip_error_mm": 5.6215620040893555,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 131,
+      "max_actual_tip_error_mm": 5.397532939910889,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 132,
+      "max_actual_tip_error_mm": 5.073268890380859,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 133,
+      "max_actual_tip_error_mm": 4.84901762008667,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 134,
+      "max_actual_tip_error_mm": 4.487499713897705,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 135,
+      "max_actual_tip_error_mm": 3.9026405811309814,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 136,
+      "max_actual_tip_error_mm": 3.9038188457489014,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 137,
+      "max_actual_tip_error_mm": 4.196569442749023,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 138,
+      "max_actual_tip_error_mm": 3.6377344131469727,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 139,
+      "max_actual_tip_error_mm": 2.4545674324035645,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 140,
+      "max_actual_tip_error_mm": 3.850571632385254,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 141,
+      "max_actual_tip_error_mm": 3.036298990249634,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 142,
+      "max_actual_tip_error_mm": 3.775968551635742,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 143,
+      "max_actual_tip_error_mm": 3.7417378425598145,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 144,
+      "max_actual_tip_error_mm": 3.1162192821502686,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 145,
+      "max_actual_tip_error_mm": 5.158236026763916,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 146,
+      "max_actual_tip_error_mm": 3.6621854305267334,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 147,
+      "max_actual_tip_error_mm": 3.4481399059295654,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 148,
+      "max_actual_tip_error_mm": 3.9400317668914795,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 149,
+      "max_actual_tip_error_mm": 3.5742428302764893,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 150,
+      "max_actual_tip_error_mm": 6.940917491912842,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 151,
+      "max_actual_tip_error_mm": 7.1025919914245605,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 152,
+      "max_actual_tip_error_mm": 6.834807872772217,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 153,
+      "max_actual_tip_error_mm": 7.626162052154541,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 154,
+      "max_actual_tip_error_mm": 8.991753578186035,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 155,
+      "max_actual_tip_error_mm": 9.524935722351074,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 156,
+      "max_actual_tip_error_mm": 9.378533363342285,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 157,
+      "max_actual_tip_error_mm": 8.677103996276855,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 158,
+      "max_actual_tip_error_mm": 9.261652946472168,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 159,
+      "max_actual_tip_error_mm": 12.179974555969238,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 160,
+      "max_actual_tip_error_mm": 10.932262420654297,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 161,
+      "max_actual_tip_error_mm": 13.97266674041748,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 162,
+      "max_actual_tip_error_mm": 17.97602653503418,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 163,
+      "max_actual_tip_error_mm": 25.04528045654297,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 164,
+      "max_actual_tip_error_mm": 30.998825073242188,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 165,
+      "max_actual_tip_error_mm": 38.446807861328125,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 166,
+      "max_actual_tip_error_mm": 28.516332626342773,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 167,
+      "max_actual_tip_error_mm": 22.609535217285156,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 168,
+      "max_actual_tip_error_mm": 19.112966537475586,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 169,
+      "max_actual_tip_error_mm": 15.714753150939941,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 170,
+      "max_actual_tip_error_mm": 16.165462493896484,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 171,
+      "max_actual_tip_error_mm": 17.368328094482422,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 172,
+      "max_actual_tip_error_mm": 17.839332580566406,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 173,
+      "max_actual_tip_error_mm": 20.3903865814209,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 174,
+      "max_actual_tip_error_mm": 18.239694595336914,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 175,
+      "max_actual_tip_error_mm": 16.58407974243164,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 176,
+      "max_actual_tip_error_mm": 14.803950309753418,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 177,
+      "max_actual_tip_error_mm": 11.965359687805176,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 178,
+      "max_actual_tip_error_mm": 9.749826431274414,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 179,
+      "max_actual_tip_error_mm": 7.869189739227295,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 180,
+      "max_actual_tip_error_mm": 6.618542194366455,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 181,
+      "max_actual_tip_error_mm": 5.204320907592773,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 182,
+      "max_actual_tip_error_mm": 4.8400421142578125,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 183,
+      "max_actual_tip_error_mm": 3.647841453552246,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 184,
+      "max_actual_tip_error_mm": 4.051401615142822,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 185,
+      "max_actual_tip_error_mm": 3.4476377964019775,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 186,
+      "max_actual_tip_error_mm": 7.205311298370361,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 187,
+      "max_actual_tip_error_mm": 4.164863586425781,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 188,
+      "max_actual_tip_error_mm": 4.3849992752075195,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 189,
+      "max_actual_tip_error_mm": 4.791415691375732,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 190,
+      "max_actual_tip_error_mm": 7.639891624450684,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 191,
+      "max_actual_tip_error_mm": 10.142659187316895,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 192,
+      "max_actual_tip_error_mm": 12.6550931930542,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 193,
+      "max_actual_tip_error_mm": 12.558920860290527,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 194,
+      "max_actual_tip_error_mm": 13.179545402526855,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 195,
+      "max_actual_tip_error_mm": 13.697428703308105,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 196,
+      "max_actual_tip_error_mm": 12.64470386505127,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 197,
+      "max_actual_tip_error_mm": 12.70302677154541,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 198,
+      "max_actual_tip_error_mm": 12.191040992736816,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 199,
+      "max_actual_tip_error_mm": 10.067811965942383,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 200,
+      "max_actual_tip_error_mm": 7.633469581604004,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 201,
+      "max_actual_tip_error_mm": 6.241391658782959,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 202,
+      "max_actual_tip_error_mm": 5.383522987365723,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 203,
+      "max_actual_tip_error_mm": 5.353384971618652,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 204,
+      "max_actual_tip_error_mm": 4.501946449279785,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 205,
+      "max_actual_tip_error_mm": 4.436014175415039,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 206,
+      "max_actual_tip_error_mm": 3.6849658489227295,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 207,
+      "max_actual_tip_error_mm": 3.5649070739746094,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 208,
+      "max_actual_tip_error_mm": 3.2343387603759766,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 209,
+      "max_actual_tip_error_mm": 3.034665107727051,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 210,
+      "max_actual_tip_error_mm": 2.263435125350952,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 211,
+      "max_actual_tip_error_mm": 2.3560609817504883,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 212,
+      "max_actual_tip_error_mm": 4.367425918579102,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 213,
+      "max_actual_tip_error_mm": 5.619725704193115,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 214,
+      "max_actual_tip_error_mm": 9.329879760742188,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 215,
+      "max_actual_tip_error_mm": 11.445097923278809,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 216,
+      "max_actual_tip_error_mm": 14.795637130737305,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 217,
+      "max_actual_tip_error_mm": 17.600854873657227,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 218,
+      "max_actual_tip_error_mm": 18.040555953979492,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 219,
+      "max_actual_tip_error_mm": 18.862157821655273,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 220,
+      "max_actual_tip_error_mm": 20.884336471557617,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 221,
+      "max_actual_tip_error_mm": 20.801471710205078,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 222,
+      "max_actual_tip_error_mm": 20.84657859802246,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 223,
+      "max_actual_tip_error_mm": 21.577272415161133,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 224,
+      "max_actual_tip_error_mm": 22.563383102416992,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 225,
+      "max_actual_tip_error_mm": 21.47319221496582,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 226,
+      "max_actual_tip_error_mm": 19.76611328125,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 227,
+      "max_actual_tip_error_mm": 19.890241622924805,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 228,
+      "max_actual_tip_error_mm": 21.295230865478516,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 229,
+      "max_actual_tip_error_mm": 19.980581283569336,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 230,
+      "max_actual_tip_error_mm": 17.98761749267578,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 231,
+      "max_actual_tip_error_mm": 14.154613494873047,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 232,
+      "max_actual_tip_error_mm": 12.567015647888184,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 233,
+      "max_actual_tip_error_mm": 10.03902816772461,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 234,
+      "max_actual_tip_error_mm": 7.895322322845459,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 235,
+      "max_actual_tip_error_mm": 6.758580684661865,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 236,
+      "max_actual_tip_error_mm": 6.063992977142334,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 237,
+      "max_actual_tip_error_mm": 5.38386869430542,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 238,
+      "max_actual_tip_error_mm": 4.5070977210998535,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 239,
+      "max_actual_tip_error_mm": 4.309263229370117,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 240,
+      "max_actual_tip_error_mm": 4.861335754394531,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 241,
+      "max_actual_tip_error_mm": 6.303557872772217,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 242,
+      "max_actual_tip_error_mm": 6.966901779174805,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 243,
+      "max_actual_tip_error_mm": 7.373241424560547,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 244,
+      "max_actual_tip_error_mm": 7.448206424713135,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 245,
+      "max_actual_tip_error_mm": 7.031476974487305,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 246,
+      "max_actual_tip_error_mm": 7.0304083824157715,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 247,
+      "max_actual_tip_error_mm": 10.450326919555664,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 248,
+      "max_actual_tip_error_mm": 13.379502296447754,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 249,
+      "max_actual_tip_error_mm": 14.040428161621094,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 250,
+      "max_actual_tip_error_mm": 14.379889488220215,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 251,
+      "max_actual_tip_error_mm": 15.49034595489502,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 252,
+      "max_actual_tip_error_mm": 15.91709041595459,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 253,
+      "max_actual_tip_error_mm": 15.87167739868164,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 254,
+      "max_actual_tip_error_mm": 19.612102508544922,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 255,
+      "max_actual_tip_error_mm": 19.35788917541504,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 256,
+      "max_actual_tip_error_mm": 20.973079681396484,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 257,
+      "max_actual_tip_error_mm": 19.8646240234375,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 258,
+      "max_actual_tip_error_mm": 20.313060760498047,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 259,
+      "max_actual_tip_error_mm": 18.350393295288086,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 260,
+      "max_actual_tip_error_mm": 18.274534225463867,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 261,
+      "max_actual_tip_error_mm": 16.935813903808594,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 262,
+      "max_actual_tip_error_mm": 17.024145126342773,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 263,
+      "max_actual_tip_error_mm": 19.909955978393555,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 264,
+      "max_actual_tip_error_mm": 17.509761810302734,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 265,
+      "max_actual_tip_error_mm": 22.51032829284668,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 266,
+      "max_actual_tip_error_mm": 25.02136993408203,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 267,
+      "max_actual_tip_error_mm": 24.501041412353516,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 268,
+      "max_actual_tip_error_mm": 22.49179458618164,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 269,
+      "max_actual_tip_error_mm": 22.648700714111328,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 270,
+      "max_actual_tip_error_mm": 24.589099884033203,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 271,
+      "max_actual_tip_error_mm": 26.300081253051758,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 272,
+      "max_actual_tip_error_mm": 25.77985382080078,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 273,
+      "max_actual_tip_error_mm": 23.7978515625,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 274,
+      "max_actual_tip_error_mm": 19.97100257873535,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 275,
+      "max_actual_tip_error_mm": 16.11176300048828,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 276,
+      "max_actual_tip_error_mm": 11.855769157409668,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 277,
+      "max_actual_tip_error_mm": 6.72714900970459,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 278,
+      "max_actual_tip_error_mm": 3.7855474948883057,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 279,
+      "max_actual_tip_error_mm": 2.5731375217437744,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 280,
+      "max_actual_tip_error_mm": 2.161332130432129,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 281,
+      "max_actual_tip_error_mm": 2.425868034362793,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 282,
+      "max_actual_tip_error_mm": 2.4365053176879883,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 283,
+      "max_actual_tip_error_mm": 2.662771701812744,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 284,
+      "max_actual_tip_error_mm": 2.2047343254089355,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 285,
+      "max_actual_tip_error_mm": 2.450782299041748,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 286,
+      "max_actual_tip_error_mm": 2.357480049133301,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 287,
+      "max_actual_tip_error_mm": 2.6708145141601562,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 288,
+      "max_actual_tip_error_mm": 2.77097749710083,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 289,
+      "max_actual_tip_error_mm": 2.3956117630004883,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 290,
+      "max_actual_tip_error_mm": 2.343339681625366,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 291,
+      "max_actual_tip_error_mm": 3.9486098289489746,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 292,
+      "max_actual_tip_error_mm": 2.9243438243865967,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 293,
+      "max_actual_tip_error_mm": 2.5825767517089844,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 294,
+      "max_actual_tip_error_mm": 1.5808665752410889,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 295,
+      "max_actual_tip_error_mm": 1.354207158088684,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 296,
+      "max_actual_tip_error_mm": 2.186647653579712,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 297,
+      "max_actual_tip_error_mm": 2.091522455215454,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 298,
+      "max_actual_tip_error_mm": 1.8103325366973877,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 299,
+      "max_actual_tip_error_mm": 2.0462520122528076,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 300,
+      "max_actual_tip_error_mm": 2.0508341789245605,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 301,
+      "max_actual_tip_error_mm": 3.2057604789733887,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 302,
+      "max_actual_tip_error_mm": 3.3751461505889893,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 303,
+      "max_actual_tip_error_mm": 3.7412095069885254,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 304,
+      "max_actual_tip_error_mm": 4.398809432983398,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 305,
+      "max_actual_tip_error_mm": 2.5065698623657227,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 306,
+      "max_actual_tip_error_mm": 2.3565378189086914,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 307,
+      "max_actual_tip_error_mm": 2.786426067352295,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 308,
+      "max_actual_tip_error_mm": 2.3241660594940186,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 309,
+      "max_actual_tip_error_mm": 1.819397211074829,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 310,
+      "max_actual_tip_error_mm": 1.2628999948501587,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 311,
+      "max_actual_tip_error_mm": 1.8942581415176392,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 312,
+      "max_actual_tip_error_mm": 2.1034138202667236,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 313,
+      "max_actual_tip_error_mm": 1.657934308052063,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 314,
+      "max_actual_tip_error_mm": 1.0422641038894653,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 315,
+      "max_actual_tip_error_mm": 1.4268401861190796,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 316,
+      "max_actual_tip_error_mm": 1.514176368713379,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 317,
+      "max_actual_tip_error_mm": 1.8951563835144043,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 318,
+      "max_actual_tip_error_mm": 1.9470336437225342,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 319,
+      "max_actual_tip_error_mm": 2.1334047317504883,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 320,
+      "max_actual_tip_error_mm": 2.0851268768310547,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 321,
+      "max_actual_tip_error_mm": 2.440487861633301,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 322,
+      "max_actual_tip_error_mm": 2.158630132675171,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 323,
+      "max_actual_tip_error_mm": 1.6592023372650146,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 324,
+      "max_actual_tip_error_mm": 2.2446513175964355,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 325,
+      "max_actual_tip_error_mm": 2.3635451793670654,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 326,
+      "max_actual_tip_error_mm": 2.790148973464966,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 327,
+      "max_actual_tip_error_mm": 2.9744558334350586,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 328,
+      "max_actual_tip_error_mm": 2.021873950958252,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 329,
+      "max_actual_tip_error_mm": 2.879640817642212,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 330,
+      "max_actual_tip_error_mm": 3.219947576522827,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 331,
+      "max_actual_tip_error_mm": 3.260585069656372,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 332,
+      "max_actual_tip_error_mm": 1.8477272987365723,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 333,
+      "max_actual_tip_error_mm": 1.6796680688858032,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 334,
+      "max_actual_tip_error_mm": 1.2993203401565552,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 335,
+      "max_actual_tip_error_mm": 1.7194856405258179,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 336,
+      "max_actual_tip_error_mm": 4.0841264724731445,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 337,
+      "max_actual_tip_error_mm": 4.75367546081543,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 338,
+      "max_actual_tip_error_mm": 3.1967084407806396,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 339,
+      "max_actual_tip_error_mm": 3.6424403190612793,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 340,
+      "max_actual_tip_error_mm": 3.224055767059326,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 341,
+      "max_actual_tip_error_mm": 3.3532285690307617,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 342,
+      "max_actual_tip_error_mm": 4.382383346557617,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 343,
+      "max_actual_tip_error_mm": 3.686856985092163,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 344,
+      "max_actual_tip_error_mm": 3.5142405033111572,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 345,
+      "max_actual_tip_error_mm": 3.3573379516601562,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 346,
+      "max_actual_tip_error_mm": 4.970643520355225,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 347,
+      "max_actual_tip_error_mm": 7.417495250701904,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 348,
+      "max_actual_tip_error_mm": 10.716710090637207,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 349,
+      "max_actual_tip_error_mm": 10.405149459838867,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 350,
+      "max_actual_tip_error_mm": 9.160597801208496,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 0
+    },
+    {
+      "frame": 351,
+      "max_actual_tip_error_mm": 13.890396118164062,
+      "tip_error_threshold_worlds_before_terminal_precedence": 0,
+      "finite": true,
+      "tip_early_termination_worlds": 0,
+      "timeout_worlds": 1024
+    }
+  ],
+  "reference_clearance": {
+    "passed": true,
+    "frames": [
+      41,
+      351
+    ],
+    "right_colliders": 27,
+    "fixtures": {
+      "pedestal": {
+        "min_clearance_mm": 20.7735422112984,
+        "frame": 232,
+        "collider": "/World/envs/env_0/right/r_pinky_distal/collisions/r_pinky_distal/mesh_42",
+        "right_penetration_frames": [],
+        "left_min_clearance_mm": 7.099875409882106,
+        "mjwarp_max_right_depth_mm": 0.0
+      },
+      "tabletop": {
+        "min_clearance_mm": 11.462726488858639,
+        "frame": 42,
+        "collider": "/World/envs/env_0/right/r_mount/collisions/r_mount/mesh_27",
+        "right_penetration_frames": [],
+        "left_min_clearance_mm": 8.18281563947082,
+        "mjwarp_max_right_depth_mm": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "reference_sha256": "80b5aadcdd9bf5ee0d62cef216fe16f6beadff1952583be91e198383de527e0f",
+  "source": "results/reference_v3_audit/reference_ring_only.npz",
+  "source_v2_sha256": "926f39e94c7a772cb3f31764b8c7ff7ded73a68802374c403574c7c432713ed2",
+  "active_frames_inclusive": [
+    41,
+    351
+  ],
+  "only_modified_joints": [
+    "r_ring_finger_mcp_flex",
+    "r_ring_finger_mcp_abd",
+    "r_ring_finger_pip",
+    "r_ring_finger_dip"
+  ],
+  "minimum_ring_hook_signed_mm": 0.504998989673979,
+  "speed_peak_within_source": true,
+  "other_joint_coordinates_bitwise_unchanged": true
+}

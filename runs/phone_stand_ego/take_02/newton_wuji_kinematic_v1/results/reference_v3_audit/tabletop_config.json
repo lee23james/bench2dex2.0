@@ -1,0 +1,11 @@
+{
+  "name": "tabletop_box",
+  "frame": "stand_base_frame",
+  "top_z_m": 0.0,
+  "size_xyz_m": [0.9, 0.75, 0.06],
+  "center_xy_m": [0.0, 0.0],
+  "shape": "box",
+  "fixed": true,
+  "basis": "Bounded workspace covering the observed tabletop interaction. Horizontal dimensions and thickness are audit assumptions; photos establish placement and top height but do not supply a metric scale.",
+  "photos": ["../../../frames/00000043.png", "../../../frames/00000130.png"]
+}

@@ -142,111 +142,38 @@ def plot_training(root, rows):
 
 
 def report():
-    root = OUT
-    settings = get(root / "training_config.json")
-    comparison = get(root / "eval" / "comparison.json")
-    preflight = get(root / "preflight.json")
-    rows = training_rows(root)
-    audit = curriculum_audit(rows)
-    validation = verify(root, comparison, settings, rows, preflight)
-    plot_training(root, rows)
-    train = comparison["training"]
-    fixed_rate = train["rsi_fixed_start_draws"] / sum(train["rsi_frame_counts"])
-    write_json(root / "summary.json", {"preflight": "preflight.json", "training_config": "training_config.json",
-               "training": train, "rsi_fixed_branch_fraction": fixed_rate, "curriculum_audit": audit,
-               "evaluation": comparison, "artifact_validation": validation})
+    from mvp2_v3_eval import AUDIT_EVAL
 
-    def rate(x):
-        return f"{100*x['rate']:.2f}% ({x['n']}/96)"
+    comparison = get(AUDIT_EVAL / "comparison.json")
+    text = ["# Teacher v3 archived evaluation with physical scoring", "",
+            "Strict success requires three consecutive opposing index/thumb contacts, both terminal hinges within 5°,"
+            " and the listed whole-right-hand peak penetration cap.", "",
+            "| Suite | Physical pinch | Both terminal hinges | Strict ≤1.5 mm | Strict ≤2.0 mm |",
+            "|---|---:|---:|---:|---:|"]
 
-    kp = train["curriculum_kp_nm_per_rad"]
-    windows = settings["contact_windows"]
-    positive = windows["contact_reward_mask"]["frames_inclusive"]
-    negative = windows["contact_miss_mask"]["frames_inclusive"]
-    coverage = preflight["contact_force_coverage"]
-    gains = audit["decay_trace"]
-    head = max(row["max_actual_tip_error_mm"] for row in preflight["boundary"]["head_from_frame_41"])
-    tail = max(row["max_actual_tip_error_mm"] for row in preflight["boundary"]["tail_from_frame_41"])
-    text = ["# MVP-2 v3 Wuji 特权 Teacher", "",
-            f"种子 {settings['seed']}，{settings['num_envs']} 个环境，{train['iteration']} 次 PPO 更新，"
-            f"墙钟 {train['measured_total_wall_clock_s']/60:.2f} 分钟，"
-            f"保存 {train['periodic_checkpoint_count']} 个定期 checkpoint。"
-            f"训练末下轴 / 上轴 kp 为 {kp[0]:.5f} / {kp[1]:.5f} N·m/rad。",
-            f"半批重置测试的 512 个互补环境逐位不变。零残差完整回放首尾区间最大指尖误差 "
-            f"{head:.2f} / {tail:.2f} mm，第 {LAST} 帧为超时。检查通过，无 NaN 或溢出。",
-            f"RSI 实测固定起步分支占 {100*fixed_rate:.2f}%。"
-            f"腕部旋转残差尺度为 {settings['wrist_rotation_residual_rad']:.2f} rad。"
-            f"自动奖励窗口 {positive}，漏接触窗口 {negative}。"
-            f"法向力汇总覆盖每环境 {coverage['right_hand_collision_geoms_per_world']} 个右手碰撞体与 "
-            f"{coverage['tray_collision_geoms_per_world']} 个托盘碰撞体。"
-            f"确定性零残差 / 随机探索 smoke 每步奖励均值 "
-            f"{preflight['arm']['zero_mean_head']['mean']['total']:.3f} / "
-            f"{preflight['arm']['initial_exploration']['mean']['total']:.3f}。", "",
-            f"## 零辅助正式评估（{FIRST}–{LAST} 帧）", "",
-            "| 套件 | 严格 ≤1.5 mm | 严格 ≤2.0 mm | 浅对夹 | 末端双轴合格 | 下 / 上轴末角中位数（°） |",
-            "|---|---:|---:|---:|---:|---:|"]
-    for suite, item in comparison["results"].items():
-        score = item["pooled"]
-        lower, upper = score["final_median_deg"]
-        text.append(f"| {suite} | {rate(score['strict_success']['1.5'])} | {rate(score['strict_success']['2.0'])} | "
-                    f"{rate(score['shallow_pinch'])} | {rate(score['final_within_5deg'])} | {lower:.2f} / {upper:.2f} |")
-    text += ["", "| 套件 | 穿透峰值中位数 / p95（mm） | 指尖力 p99 / max（N） | 抓取段食指 / 拇指误差中位数（mm） |"
-             " raw_action 饱和 | 至第 145 帧饱和 | 下轴峰值达 40° |",
-             "|---|---:|---:|---:|---:|---:|---:|"]
-    for suite, item in comparison["results"].items():
-        score = item["pooled"]
-        depth, force = score["right_episode_peak_depth_mm"], score["tip_force_n"]
-        tips = score["grasp_tip_world_error_median_mm"]
-        text.append(f"| {suite} | {depth['median']:.3f} / {depth['p95']:.3f} | "
-                    f"{force['pooled_p99']:.3f} / {force['pooled_max']:.3f} | "
-                    f"{tips['index_finger']:.2f} / {tips['thumb']:.2f} | "
-                    f"{100*score['raw_action_saturated_fraction']:.2f}% | "
-                    f"{100*score['raw_action_saturated_fraction_through_frame_145']:.2f}% | "
-                    f"{rate(score['lower_hinge_peak_at_least_40_deg'])} |")
-    text += ["", "| 套件 | 右手碰到托盘 | 形成相向对夹 | 接触但无相向对夹（全部回合） | 仅已接触回合 |",
-             "|---|---:|---:|---:|---:|"]
-    for suite, item in comparison["results"].items():
-        score = item["pooled"]
-        miss = score["right_hand_tray_contact_without_opposing_pinch"]
-        conditional = miss["rate_among_contact_episodes"]
-        text.append(f"| {suite} | {rate(score['right_hand_tray_contact'])} | {rate(score['physical_opposing_tip_pinch'])} | "
-                    f"{rate(miss)} | " + (f"{100*conditional:.2f}% |" if conditional is not None else "— |"))
-    last = audit["last_window_early_start"]
-    means = ", ".join(f"{name}={value:.3f}" if value is not None else f"{name}=无样本"
-                      for name, value in last["component_reward_means"].items())
-    blocked = ", ".join(f"{name} {count} 次" for name, count in
-                        sorted(last["blocked_iterations_by_metric"].items(), key=lambda row: -row[1])) or "无"
-    length = last["mean_episode_length"]
-    peak = last["mean_lower_hinge_peak_deg"]
-    length_text = f"{length:.1f} 步" if length is not None else "无样本"
-    peak_text = f"{peak:.2f}°" if peak is not None else "无样本"
-    text += ["", "## 早起始课程", "",
-             f"起始帧 ≤{EARLY_START_LAST} 的回合，末 50 次更新中每次平均完结 "
-             f"{last['mean_finished_episodes_per_update']:.1f} 回合，平均长度 {length_text}，"
-             f"下轴峰角均值 {peak_text}。分项均值 {means}。",
-             f"衰减 {len(audit['decay_iterations'])} 次，末档 kp 自第 {audit['final_kp_used_from_iteration']} 次更新起生效。"
-             f"末 50 次各项卡住衰减的次数为 {blocked}。"
-             f"零辅助训练 {audit['zero_kp_training_updates']} 次更新，排除了 "
-             f"{audit['pre_decay_episodes_excluded']} 个旧 kp 的早起始回合。", "",
-             "[训练日志](training.jsonl) · [预检 JSON](preflight.json) · [评估 JSON](eval/comparison.json) · "
-             "[课程和动作曲线](training_curves.png) · [模型](policy.pt)", ""]
-    if gains:
-        text += ["| 衰减更新 | 下 / 上轴 kp（N·m/rad） | r_task | 漏接触窗口命中率 | 下轴峰角均值 |",
-                 "|---:|---:|---:|---:|---:|"]
-        for move in gains:
-            kp_after = move["kp_after"]
-            text.append(f"| {move['iteration']} | {kp_after[0]:.4f} / {kp_after[1]:.4f} | {move['r_task']:.3f} | "
-                        f"{move['miss_window_contact_rate']:.3f} | {move['mean_lower_hinge_peak_deg']:.2f}° |")
-        text.append("")
-    for video in comparison["selected_videos"]:
-        text.append(f"- [{video['suite']} / seed {video['seed']} 穿透叠加回放](eval/{video['path']})")
-    if motion := comparison["strict_success_trajectory"]:
-        text.append(f"- [严格成功回合 30 Hz 轨迹](eval/{motion['file']})")
-    text += ["", "说明：零辅助评估每组包含种子 83、97 各 48 回合。"
-             "抓取段误差按 100–200 帧在世界系计算。"
-             "接触但无相向对夹按每回合是否出现过部件级接触和是否持续三步出现相向双指接触计算。"
-             + ("" if comparison["strict_success_trajectory"] else "严格成功回合为零，未导出 30 Hz 成功轨迹。"), ""]
-    (root / "summary.md").write_text("\n".join(text))
+    def rate(item, size):
+        return f"{item['n']}/{size} ({item['rate']:.2%})"
+
+    for suite, result in comparison["results"].items():
+        pooled = result["pooled"]
+        count = pooled["episodes"]
+        text.append(f"| {suite} | {rate(pooled['physical_opposing_tip_pinch'], count)} | "
+                    f"{rate(pooled['final_within_5deg'], count)} | {rate(pooled['strict_success']['1.5'], count)} | "
+                    f"{rate(pooled['strict_success']['2.0'], count)} |")
+    text += ["", "## Historical CAD comparator", "",
+             "| Suite | Legacy shallow pinch | Legacy strict ≤1.5 mm | Legacy strict ≤2.0 mm |",
+             "|---|---:|---:|---:|"]
+    for suite, result in comparison["results"].items():
+        pooled = result["pooled"]
+        count = pooled["episodes"]
+        old = pooled["historical_cad_strict_success"]
+        text.append(f"| {suite} | {rate(pooled['shallow_pinch'], count)} | {rate(old['1.5'], count)} | "
+                    f"{rate(old['2.0'], count)} |")
+    if trajectory := comparison["strict_success_trajectory"]:
+        text += ["", f"[Lowest-penetration qualifying E0 trajectory]({trajectory['file']}) from "
+                 f"seed {trajectory['seed']}, environment {trajectory['episode_index']} at 30 Hz."]
+    text += ["", "[Seed and episode results](comparison.json)", ""]
+    (AUDIT_EVAL / "summary.md").write_text("\n".join(text))
 
 
 if __name__ == "__main__":

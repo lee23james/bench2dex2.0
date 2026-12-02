@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "frames": [
+    41,
+    351
+  ],
+  "right_colliders": 27,
+  "fixtures": {
+    "pedestal": {
+      "min_clearance_mm": 20.7735422112984,
+      "frame": 232,
+      "collider": "/World/envs/env_0/right/r_pinky_distal/collisions/r_pinky_distal/mesh_42",
+      "right_penetration_frames": [],
+      "left_min_clearance_mm": 7.099875409882106,
+      "mjwarp_max_right_depth_mm": 0.0
+    },
+    "tabletop": {
+      "min_clearance_mm": 11.462726488858639,
+      "frame": 42,
+      "collider": "/World/envs/env_0/right/r_mount/collisions/r_mount/mesh_27",
+      "right_penetration_frames": [],
+      "left_min_clearance_mm": 8.18281563947082,
+      "mjwarp_max_right_depth_mm": 0.0
+    }
+  }
+}

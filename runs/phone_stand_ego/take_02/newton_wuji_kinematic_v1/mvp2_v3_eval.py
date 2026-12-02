@@ -2,9 +2,6 @@
 
 import argparse
 import json
-import subprocess
-import sys
-from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -18,7 +15,7 @@ from isaaclab_newton.physics import MJWarpSolverCfg, NewtonCfg
 from eval_step0_scene import EPISODES, GOAL_DEG, SEEDS, config
 from eval_suite import launch, write_json
 from mvp2_env import NCONMAX, TRAY
-from mvp2_eval import (SUITES, candidates, pose_world_local, pose_wxyz, render_priority, save_trajectory,
+from mvp2_eval import (SUITES, TOLS, candidates, pose_world_local, pose_wxyz, save_trajectory,
                        scenario_dir, score as score_step0)
 from mvp2_train import create_policy, ieee_stats
 from mvp2_v2_env import FIRST, HORIZON, LAST
@@ -27,6 +24,12 @@ from penetration import HAND_GROUPS
 from policy_v0 import GraspScene, RIGHT_TIPS
 from reference_v2 import read_v2
 import replay
+
+AUDIT_EVAL = OUT.with_name("reference_v3_audit") / "eval"
+STRICT_DEFINITION = "physical opposing index/thumb tray contact for 3 consecutive steps (each >0.25 N, cosine <-0.5), both final hinges within 5 deg, whole-right peak depth <= threshold"
+SCORING_ARRAYS = ("phase", "angle_rad", "edge_hit", "brace_force_n", "fingertip_force_n", "right_peak_mm",
+                  "pinch_depth_mm", "physical_opposing_tip_contact", "right_depth_components_mm",
+                  "grasp_tip_world_error_mm", "raw_action", "right_hand_tray_normal_force_n")
 
 
 def load_teacher(scene, root):
@@ -49,6 +52,8 @@ def load_teacher(scene, root):
 def evaluate_case(device, suite, seed):
     root = OUT
     output = scenario_dir(root, suite, seed)
+    if (output / "rollout.npz").exists() or (output / "case.json").exists():
+        raise FileExistsError(f"Archived v3 evaluation is already present at {output}")
     output.mkdir(parents=True, exist_ok=True)
     torch.manual_seed(seed)
     cfg = config(device, nconmax=NCONMAX)
@@ -150,6 +155,12 @@ def score(arrays, suite):
     )
     any_contact = (arrays["right_hand_tray_normal_force_n"] > CONTACT_THRESHOLD_N).any(axis=0)
     opposing = np.array([row["physical_opposing_tip_pinch"] for row in episodes], dtype=bool)
+    final = np.array([row["final_within_5deg"] for row in episodes], dtype=bool)
+    peak = arrays["right_peak_mm"].max(axis=0)
+    strict = {str(limit): opposing & final & (peak <= limit) for limit in TOLS}
+    summary["historical_cad_strict_success"] = summary["strict_success"]
+    summary["strict_success"] = {limit: {"n": int(mask.sum()), "rate": float(mask.mean())}
+                                 for limit, mask in strict.items()}
     without_pinch = any_contact & ~opposing
     contact_count = int(any_contact.sum())
     summary["right_hand_tray_contact"] = {"n": contact_count, "rate": float(any_contact.mean())}
@@ -157,68 +168,54 @@ def score(arrays, suite):
         "n": int(without_pinch.sum()), "rate": float(without_pinch.mean()),
         "rate_among_contact_episodes": float(without_pinch.sum() / contact_count) if contact_count else None}
     for i, row in enumerate(episodes):
+        row["historical_cad_strict_success"] = row["strict_success"]
+        row["strict_success"] = {limit: bool(mask[i]) for limit, mask in strict.items()}
         row.update(right_hand_tray_contact=bool(any_contact[i]),
                    right_hand_tray_contact_without_opposing_pinch=bool(without_pinch[i]),
                    peak_right_hand_tray_normal_force_n=float(arrays["right_hand_tray_normal_force_n"][:, i].max()))
     return summary, episodes
 
 
-def child(device, name, *args):
-    with (OUT / "logs" / f"{name}.log").open("w") as log:
-        subprocess.run([sys.executable, str(Path(__file__).resolve()), *args, "--device", device],
-                       check=True, stdout=log, stderr=subprocess.STDOUT)
-    print(f"Completed {name}", flush=True)
-
-
-def run_eval(device):
+def run_eval():
+    """Re-score frozen rollouts and export the cleanest passing E0 trace in the audit directory."""
+    AUDIT_EVAL.mkdir(exist_ok=True, parents=True)
     status = json.loads((OUT / "training_status.json").read_text())
     if status["status"] != "completed":
         raise RuntimeError("Formal MVP-2 v3 training must finish before evaluation")
     sha = replay.sha256(OUT / "policy.pt")
-    reference = read_v2()
-    goal = np.rad2deg(reference[1][LAST - reference[0][0], [reference[4][name] for name in replay.HINGES]])
-    np.testing.assert_allclose(goal, GOAL_DEG, atol=1e-6)
-
-    results, movies, all_rows = {}, [], []
+    results, nominal = {}, []
     for suite in SUITES:
-        seed_scores, pool, raw = {}, [], []
+        by_seed, raw = {}, []
         for seed in SEEDS:
-            output = scenario_dir(OUT, suite, seed)
-            case_file = output / "case.json"
-            if not case_file.is_file():
-                child(device, f"eval_{suite}_{seed}", "eval-case", suite, str(seed))
-            case = json.loads(case_file.read_text())
+            source = scenario_dir(OUT, suite, seed)
+            case = json.loads((source / "case.json").read_text())
             assert case["checkpoint_sha256"] == sha and case["reference_window"] == [FIRST, LAST]
-            seed_scores[str(seed)] = case["policy_metrics"]
-            pool.extend(candidates(suite, seed, case["per_episode"]))
-            with np.load(output / "rollout.npz") as data:
-                keys = ("phase", "angle_rad", "edge_hit", "brace_force_n", "fingertip_force_n", "right_peak_mm",
-                        "pinch_depth_mm", "physical_opposing_tip_contact", "right_depth_components_mm",
-                        "grasp_tip_world_error_mm", "raw_action", "right_hand_tray_normal_force_n")
-                raw.append({key: data[key] for key in keys})
-        merged = {key: np.concatenate([case[key] for case in raw], axis=1) for key in raw[0]}
-        results[suite] = {"pooled": score(merged, suite)[0], "by_seed": seed_scores}
-        all_rows.extend(pool)
-        chosen = min(pool, key=render_priority)
-        seed, world = chosen["seed"], chosen["episode_index"]
-        tag = f"{suite}_seed{seed}_world{world:02d}"
-        relative = f"videos/{tag}/replay.mp4"
-        if not (OUT / "eval" / relative).is_file():
-            child(device, f"video_{tag}", "render-eval", suite, str(seed), str(world))
-        movies.append({"path": relative, **chosen})
+            assert case["native_hinge_actuators_verified_zero"]
+            with np.load(source / "rollout.npz", allow_pickle=False) as archive:
+                arrays = {key: archive[key] for key in SCORING_ARRAYS}
+            raw.append(arrays)
+            summary, episodes = score(arrays, suite)
+            by_seed[str(seed)] = summary
+            if suite == "E0":
+                nominal.extend(candidates(suite, seed, episodes))
+            target = AUDIT_EVAL / suite / str(seed)
+            target.mkdir(parents=True, exist_ok=True)
+            write_json(target / "case.json", {**case, "policy_metrics": summary, "per_episode": episodes,
+                                            "strict_score": STRICT_DEFINITION,
+                                            "source_rollout_sha256": replay.sha256(source / "rollout.npz")})
+        merged = {key: np.concatenate([case[key] for case in raw], axis=1) for key in SCORING_ARRAYS}
+        results[suite] = {"pooled": score(merged, suite)[0], "by_seed": by_seed}
 
-    strict = [row for row in all_rows if row["strict_success"]["2.0"]]
-    trajectory = save_trajectory(OUT, min(strict, key=render_priority) if strict else None)
-    write_json(OUT / "eval" / "comparison.json", {
+    eligible = [row for row in nominal if row["strict_success"]["2.0"]]
+    chosen = min(eligible, key=lambda row: (row["right_episode_peak_depth_mm"], row["seed"], row["episode_index"])) if eligible else None
+    trajectory = save_trajectory(OUT, chosen, output_dir=AUDIT_EVAL)
+    write_json(AUDIT_EVAL / "comparison.json", {
         "training": status, "checkpoint_sha256": sha, "evaluation_kp_nm_per_rad": [0., 0.],
         "evaluation_kv_nm_s_per_rad": [0., 0.], "frames_inclusive": [FIRST, LAST],
-        "end_target_deg": goal.tolist(), "evaluation_episodes_per_seed": EPISODES,
-        "e2_protocol": "Step 0 E2 physical randomization",
-        "whole_hand_contact_definition": "at least one control sample with summed right-hand/tray normal load >0.15 N",
-        "opposing_pinch_definition": "3 consecutive control samples with index and thumb tray normal loads both >0.25 N and force cosine <-0.5",
-        "contact_without_opposing_pinch_rate_denominator": "all evaluated episodes",
-        "strict_score": "Step 0 three-sample shallow pinch + both terminal hinges within 5 deg + whole right hand peak tolerance",
-        "results": results, "selected_videos": movies, "strict_success_trajectory": trajectory,
+        "end_target_deg": list(GOAL_DEG), "evaluation_episodes_per_seed": EPISODES,
+        "e2_protocol": "Step 0 E2 physical randomization", "strict_score": STRICT_DEFINITION,
+        "historical_cad_score": "legacy shallow pinch as a separate historical comparator",
+        "results": results, "strict_success_trajectory": trajectory,
     })
 
 
@@ -226,7 +223,7 @@ def render_eval(device, suite, seed, world):
     root = OUT
     case = scenario_dir(root, suite, seed)
     tag = f"{suite}_seed{seed}_world{world:02d}"
-    output = root / "eval" / "videos" / tag
+    output = AUDIT_EVAL / "videos" / tag
     output.mkdir(parents=True, exist_ok=True)
     with np.load(case / "rollout.npz") as data:
         qpos = data["qpos"][:, world]
@@ -278,7 +275,7 @@ def main():
     video.add_argument("world", type=int)
     args = parser.parse_args()
     if args.action == "eval":
-        run_eval(args.device)
+        run_eval()
     elif args.action == "eval-case":
         evaluate_case(args.device, args.suite, args.seed)
     else:

@@ -1,0 +1,7 @@
+<mujoco model="MuJoCo Model">
+  <compiler angle="radian"/>
+
+  <worldbody>
+    <geom name="tabletop_box" size="0.45 0.375 0.03" pos="0 0 -0.03" type="box"/>
+  </worldbody>
+</mujoco>

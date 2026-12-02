@@ -1,0 +1,824 @@
+{
+  "source": "reference_ring_only.npz",
+  "geometry": {
+    "name": "tabletop_box",
+    "frame": "stand_base_frame",
+    "top_z_m": 0.0,
+    "size_xyz_m": [
+      0.9,
+      0.75,
+      0.06
+    ],
+    "center_xy_m": [
+      0.0,
+      0.0
+    ],
+    "shape": "box",
+    "fixed": true,
+    "basis": "Bounded workspace covering the observed tabletop interaction. Horizontal dimensions and thickness are audit assumptions; photos establish placement and top height but do not supply a metric scale.",
+    "photos": [
+      "../../../frames/00000043.png",
+      "../../../frames/00000130.png"
+    ]
+  },
+  "collision_method": "signed distance from finite MuJoCo box to the exact convex meshes of all 27 real right-hand MJWarp colliders",
+  "distance_negative_is_overlap": true,
+  "classification_tolerance_mm": 0.001,
+  "max_box_overlap_vs_native_mesh_top_support_difference_mm": 2.926494757637954e-07,
+  "segments": {
+    "approach": {
+      "frame_range": [
+        41,
+        128
+      ],
+      "colliding_frames": 88,
+      "ranges": [
+        {
+          "frames": [
+            41,
+            128
+          ],
+          "peak": {
+            "collider": "r_mount/collisions/r_mount/mesh",
+            "group": "mount_flange",
+            "frame_ranges": [
+              [
+                41,
+                128
+              ]
+            ],
+            "deepest_frame": 42,
+            "box_peak_overlap_mm": 48.537277485859086,
+            "max_depth_below_top_mm": 48.53727748585908
+          },
+          "colliders": [
+            {
+              "collider": "r_mount/collisions/r_mount/mesh",
+              "group": "mount_flange",
+              "frame_ranges": [
+                [
+                  41,
+                  128
+                ]
+              ],
+              "deepest_frame": 42,
+              "box_peak_overlap_mm": 48.537277485859086,
+              "max_depth_below_top_mm": 48.53727748585908
+            },
+            {
+              "collider": "r_wrist/collisions/r_wrist/mesh",
+              "group": "palm_wrist",
+              "frame_ranges": [
+                [
+                  41,
+                  45
+                ],
+                [
+                  94,
+                  94
+                ]
+              ],
+              "deepest_frame": 43,
+              "box_peak_overlap_mm": 14.063906251188428,
+              "max_depth_below_top_mm": 14.063906251188433
+            },
+            {
+              "collider": "r_thumb_proximal_abd/collisions/r_thumb_proximal_abd/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  43,
+                  44
+                ],
+                [
+                  104,
+                  128
+                ]
+              ],
+              "deepest_frame": 123,
+              "box_peak_overlap_mm": 10.311061277740889,
+              "max_depth_below_top_mm": 10.311061277740887
+            },
+            {
+              "collider": "r_thumb_middle/collisions/r_thumb_middle/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  104,
+                  128
+                ]
+              ],
+              "deepest_frame": 123,
+              "box_peak_overlap_mm": 9.180473562218596,
+              "max_depth_below_top_mm": 9.180473562218596
+            },
+            {
+              "collider": "r_thumb_distal/collisions/r_thumb_distal/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  108,
+                  128
+                ]
+              ],
+              "deepest_frame": 120,
+              "box_peak_overlap_mm": 5.216554321145164,
+              "max_depth_below_top_mm": 5.216554321145162
+            },
+            {
+              "collider": "r_thumb_proximal/collisions/r_thumb_proximal/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  43,
+                  45
+                ],
+                [
+                  109,
+                  110
+                ],
+                [
+                  113,
+                  114
+                ],
+                [
+                  116,
+                  116
+                ],
+                [
+                  119,
+                  124
+                ]
+              ],
+              "deepest_frame": 43,
+              "box_peak_overlap_mm": 3.3729233607348066,
+              "max_depth_below_top_mm": 3.372923360734805
+            },
+            {
+              "collider": "r_thumb_tip_sensor_frame/collisions/r_thumb_tip_sensor_frame/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  108,
+                  110
+                ],
+                [
+                  113,
+                  113
+                ],
+                [
+                  116,
+                  125
+                ],
+                [
+                  128,
+                  128
+                ]
+              ],
+              "deepest_frame": 120,
+              "box_peak_overlap_mm": 2.6075486909853915,
+              "max_depth_below_top_mm": 2.6075486909853898
+            },
+            {
+              "collider": "r_pinky_proximal/collisions/r_pinky_proximal/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  42,
+                  44
+                ]
+              ],
+              "deepest_frame": 44,
+              "box_peak_overlap_mm": 2.2710296433527226,
+              "max_depth_below_top_mm": 2.2710296433527226
+            },
+            {
+              "collider": "r_pinky_tip_sensor_frame/collisions/r_pinky_tip_sensor_frame/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  65,
+                  66
+                ],
+                [
+                  68,
+                  69
+                ],
+                [
+                  71,
+                  86
+                ]
+              ],
+              "deepest_frame": 78,
+              "box_peak_overlap_mm": 2.062754445959658,
+              "max_depth_below_top_mm": 2.062754445959658
+            },
+            {
+              "collider": "r_pinky_distal/collisions/r_pinky_distal/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  73,
+                  73
+                ],
+                [
+                  75,
+                  75
+                ],
+                [
+                  77,
+                  80
+                ],
+                [
+                  84,
+                  84
+                ]
+              ],
+              "deepest_frame": 78,
+              "box_peak_overlap_mm": 0.8993775866853425,
+              "max_depth_below_top_mm": 0.8993778775362276
+            }
+          ]
+        }
+      ],
+      "peak_box_overlap_mm": 48.537277485859086
+    },
+    "grasp_and_unfold": {
+      "frame_range": [
+        129,
+        351
+      ],
+      "colliding_frames": 25,
+      "ranges": [
+        {
+          "frames": [
+            129,
+            145
+          ],
+          "peak": {
+            "collider": "r_mount/collisions/r_mount/mesh",
+            "group": "mount_flange",
+            "frame_ranges": [
+              [
+                129,
+                145
+              ]
+            ],
+            "deepest_frame": 131,
+            "box_peak_overlap_mm": 29.906890426123645,
+            "max_depth_below_top_mm": 29.90689042612365
+          },
+          "colliders": [
+            {
+              "collider": "r_mount/collisions/r_mount/mesh",
+              "group": "mount_flange",
+              "frame_ranges": [
+                [
+                  129,
+                  145
+                ]
+              ],
+              "deepest_frame": 131,
+              "box_peak_overlap_mm": 29.906890426123645,
+              "max_depth_below_top_mm": 29.90689042612365
+            },
+            {
+              "collider": "r_thumb_proximal_abd/collisions/r_thumb_proximal_abd/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  129,
+                  139
+                ]
+              ],
+              "deepest_frame": 131,
+              "box_peak_overlap_mm": 11.531344069361772,
+              "max_depth_below_top_mm": 11.531344069361772
+            },
+            {
+              "collider": "r_thumb_middle/collisions/r_thumb_middle/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  129,
+                  138
+                ]
+              ],
+              "deepest_frame": 131,
+              "box_peak_overlap_mm": 10.470728250119452,
+              "max_depth_below_top_mm": 10.470728250119452
+            },
+            {
+              "collider": "r_thumb_distal/collisions/r_thumb_distal/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  129,
+                  137
+                ]
+              ],
+              "deepest_frame": 131,
+              "box_peak_overlap_mm": 6.2799025915726805,
+              "max_depth_below_top_mm": 6.2799025915726805
+            },
+            {
+              "collider": "r_thumb_tip_sensor_frame/collisions/r_thumb_tip_sensor_frame/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  129,
+                  136
+                ]
+              ],
+              "deepest_frame": 131,
+              "box_peak_overlap_mm": 2.5126851940581036,
+              "max_depth_below_top_mm": 2.5126851940581036
+            },
+            {
+              "collider": "r_thumb_proximal/collisions/r_thumb_proximal/mesh",
+              "group": "finger",
+              "frame_ranges": [
+                [
+                  129,
+                  136
+                ]
+              ],
+              "deepest_frame": 131,
+              "box_peak_overlap_mm": 1.9602780702529279,
+              "max_depth_below_top_mm": 1.960278070252926
+            }
+          ],
+          "wrist_only_probe": {
+            "clearable_frames": [
+              142,
+              143,
+              144,
+              145
+            ],
+            "unclearable_frames": [
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141
+            ],
+            "max_required_upward_lift_mm": 29.90689042612365,
+            "worst_remaining_overlap_with_pad_gap_constraint_mm": 21.731045492951857
+          }
+        },
+        {
+          "frames": [
+            159,
+            160
+          ],
+          "peak": {
+            "collider": "r_mount/collisions/r_mount/mesh",
+            "group": "mount_flange",
+            "frame_ranges": [
+              [
+                159,
+                160
+              ]
+            ],
+            "deepest_frame": 160,
+            "box_peak_overlap_mm": 2.088438853600452,
+            "max_depth_below_top_mm": 2.088438853600459
+          },
+          "colliders": [
+            {
+              "collider": "r_mount/collisions/r_mount/mesh",
+              "group": "mount_flange",
+              "frame_ranges": [
+                [
+                  159,
+                  160
+                ]
+              ],
+              "deepest_frame": 160,
+              "box_peak_overlap_mm": 2.088438853600452,
+              "max_depth_below_top_mm": 2.088438853600459
+            }
+          ],
+          "wrist_only_probe": {
+            "clearable_frames": [
+              159,
+              160
+            ],
+            "unclearable_frames": [],
+            "max_required_upward_lift_mm": 2.088438853600459,
+            "worst_remaining_overlap_with_pad_gap_constraint_mm": 0.0
+          }
+        },
+        {
+          "frames": [
+            165,
+            165
+          ],
+          "peak": {
+            "collider": "r_mount/collisions/r_mount/mesh",
+            "group": "mount_flange",
+            "frame_ranges": [
+              [
+                165,
+                165
+              ]
+            ],
+            "deepest_frame": 165,
+            "box_peak_overlap_mm": 3.1908306064015948,
+            "max_depth_below_top_mm": 3.190830606401601
+          },
+          "colliders": [
+            {
+              "collider": "r_mount/collisions/r_mount/mesh",
+              "group": "mount_flange",
+              "frame_ranges": [
+                [
+                  165,
+                  165
+                ]
+              ],
+              "deepest_frame": 165,
+              "box_peak_overlap_mm": 3.1908306064015948,
+              "max_depth_below_top_mm": 3.190830606401601
+            }
+          ],
+          "wrist_only_probe": {
+            "clearable_frames": [
+              165
+            ],
+            "unclearable_frames": [],
+            "max_required_upward_lift_mm": 3.190830606401601,
+            "worst_remaining_overlap_with_pad_gap_constraint_mm": 0.0
+          }
+        },
+        {
+          "frames": [
+            228,
+            232
+          ],
+          "peak": {
+            "collider": "r_mount/collisions/r_mount/mesh",
+            "group": "mount_flange",
+            "frame_ranges": [
+              [
+                228,
+                232
+              ]
+            ],
+            "deepest_frame": 229,
+            "box_peak_overlap_mm": 6.65095602592497,
+            "max_depth_below_top_mm": 6.65095602592497
+          },
+          "colliders": [
+            {
+              "collider": "r_mount/collisions/r_mount/mesh",
+              "group": "mount_flange",
+              "frame_ranges": [
+                [
+                  228,
+                  232
+                ]
+              ],
+              "deepest_frame": 229,
+              "box_peak_overlap_mm": 6.65095602592497,
+              "max_depth_below_top_mm": 6.65095602592497
+            }
+          ],
+          "wrist_only_probe": {
+            "clearable_frames": [
+              228,
+              232
+            ],
+            "unclearable_frames": [
+              229,
+              230,
+              231
+            ],
+            "max_required_upward_lift_mm": 6.65095602592497,
+            "worst_remaining_overlap_with_pad_gap_constraint_mm": 2.7827776453285824
+          }
+        }
+      ],
+      "peak_box_overlap_mm": 29.906890426123645
+    }
+  },
+  "wrist_feasibility": {
+    "geometry_only": true,
+    "axis": "line through the measured reference index and thumb tip centers",
+    "tested_twist_range_deg": [
+      -20.0,
+      20.0
+    ],
+    "grid_step_deg": 0.5,
+    "local_extrema_refined": true,
+    "max_allowed_tip_sensor_tray_gap_change_mm": 0.5,
+    "vertical_translation_moves_both_contact_points": true,
+    "frames": {
+      "129": {
+        "original_min_signed_mm": -28.09923677578774,
+        "best_wrist_twist_signed_mm": -1.7597344884012538,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -20.799613048618845,
+        "best_with_pad_gap_constraint_twist_deg": 4.873798546780499,
+        "max_pad_gap_change_mm": 0.4999989629282735,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 28.099236775787745
+      },
+      "130": {
+        "original_min_signed_mm": -29.572984041543947,
+        "best_wrist_twist_signed_mm": -2.814119079826268,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -21.731045492951857,
+        "best_with_pad_gap_constraint_twist_deg": 5.179785822193012,
+        "max_pad_gap_change_mm": 0.4999990849843673,
+        "max_fingertip_center_displacement_mm": 3.469446951953614e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 29.572984041543954
+      },
+      "131": {
+        "original_min_signed_mm": -29.906890426123645,
+        "best_wrist_twist_signed_mm": -2.8792595948355504,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -20.099765366206125,
+        "best_with_pad_gap_constraint_twist_deg": 6.394297812612399,
+        "max_pad_gap_change_mm": 0.49999923989778705,
+        "max_fingertip_center_displacement_mm": 3.878959614448864e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 29.90689042612365
+      },
+      "132": {
+        "original_min_signed_mm": -28.969505793518486,
+        "best_wrist_twist_signed_mm": -2.088075426380993,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -19.11228622306548,
+        "best_with_pad_gap_constraint_twist_deg": 6.312438285968093,
+        "max_pad_gap_change_mm": 0.4999992406380884,
+        "max_fingertip_center_displacement_mm": 2.4532694666933986e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 28.969505793518486
+      },
+      "133": {
+        "original_min_signed_mm": -28.861489873907907,
+        "best_wrist_twist_signed_mm": -2.180264223550974,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -19.158089390898734,
+        "best_with_pad_gap_constraint_twist_deg": 6.206405138097613,
+        "max_pad_gap_change_mm": 0.49999921924974,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 28.861489873907907
+      },
+      "134": {
+        "original_min_signed_mm": -28.34305842558712,
+        "best_wrist_twist_signed_mm": -1.7929937435402725,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -19.969124350844833,
+        "best_with_pad_gap_constraint_twist_deg": 5.3313560644974505,
+        "max_pad_gap_change_mm": 0.4999991151467609,
+        "max_fingertip_center_displacement_mm": 3.469446951953614e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 28.343058425587124
+      },
+      "135": {
+        "original_min_signed_mm": -28.004194598039483,
+        "best_wrist_twist_signed_mm": -1.4000126368647199,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -19.726976216669968,
+        "best_with_pad_gap_constraint_twist_deg": 5.253743099108639,
+        "max_pad_gap_change_mm": 0.4999991074126373,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 28.004194598039486
+      },
+      "136": {
+        "original_min_signed_mm": -28.405656788877348,
+        "best_wrist_twist_signed_mm": -1.8972220433574587,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -20.691723568943342,
+        "best_with_pad_gap_constraint_twist_deg": 5.015772564137634,
+        "max_pad_gap_change_mm": 0.4999990311926923,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 28.405656788877348
+      },
+      "137": {
+        "original_min_signed_mm": -25.28772273935207,
+        "best_wrist_twist_signed_mm": 1.0671428173634947,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -17.16359020913672,
+        "best_with_pad_gap_constraint_twist_deg": 5.476322653096795,
+        "max_pad_gap_change_mm": 0.4999989982049975,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 25.287722739352073
+      },
+      "138": {
+        "original_min_signed_mm": -21.170204670257792,
+        "best_wrist_twist_signed_mm": 3.3343367476806,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -12.692269332599862,
+        "best_with_pad_gap_constraint_twist_deg": 5.8155032914506215,
+        "max_pad_gap_change_mm": 0.4999990956285627,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 21.170204670257792
+      },
+      "139": {
+        "original_min_signed_mm": -18.244555054684245,
+        "best_wrist_twist_signed_mm": 5.909703510440655,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -8.885037194872131,
+        "best_with_pad_gap_constraint_twist_deg": 6.4684249000388805,
+        "max_pad_gap_change_mm": 0.49999918268642274,
+        "max_fingertip_center_displacement_mm": 3.469446951953614e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 18.244555054684245
+      },
+      "140": {
+        "original_min_signed_mm": -14.727591958057209,
+        "best_wrist_twist_signed_mm": 7.97814856724798,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -6.624601148413067,
+        "best_with_pad_gap_constraint_twist_deg": 5.64794054442206,
+        "max_pad_gap_change_mm": 0.49999910320116925,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 14.727591958057209
+      },
+      "141": {
+        "original_min_signed_mm": -12.407027725097985,
+        "best_wrist_twist_signed_mm": 12.257223073196275,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -1.2599703780708862,
+        "best_with_pad_gap_constraint_twist_deg": 7.9183373794535905,
+        "max_pad_gap_change_mm": 0.49999928719359055,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 12.407027725097986
+      },
+      "142": {
+        "original_min_signed_mm": -10.105602024272395,
+        "best_wrist_twist_signed_mm": 14.928371773221405,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 1.1209243105907847,
+        "best_with_pad_gap_constraint_twist_deg": 8.011118276949263,
+        "max_pad_gap_change_mm": 0.49999929185148595,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 10.105602024272395
+      },
+      "143": {
+        "original_min_signed_mm": -9.238129789016263,
+        "best_wrist_twist_signed_mm": 17.57175239814257,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 6.312154374020975,
+        "best_with_pad_gap_constraint_twist_deg": 11.493163616961457,
+        "max_pad_gap_change_mm": 0.49999954496350796,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 9.238129789016263
+      },
+      "144": {
+        "original_min_signed_mm": -6.094435628486162,
+        "best_wrist_twist_signed_mm": 20.499259624004797,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 8.735222117038623,
+        "best_with_pad_gap_constraint_twist_deg": 11.020296508448778,
+        "max_pad_gap_change_mm": 0.49999944654960693,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 6.094435628486162
+      },
+      "145": {
+        "original_min_signed_mm": -1.2203624033845715,
+        "best_wrist_twist_signed_mm": 25.22815374927688,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 17.674580885302923,
+        "best_with_pad_gap_constraint_twist_deg": 14.167554377548692,
+        "max_pad_gap_change_mm": 0.4999996605937813,
+        "max_fingertip_center_displacement_mm": 3.469446951953614e-15,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 1.2203624033845715
+      },
+      "159": {
+        "original_min_signed_mm": -0.9653228962000563,
+        "best_wrist_twist_signed_mm": 23.622430604283206,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 10.28187426705729,
+        "best_with_pad_gap_constraint_twist_deg": 9.366953280654622,
+        "max_pad_gap_change_mm": 0.499999515519599,
+        "max_fingertip_center_displacement_mm": 1.734723475976807e-15,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 0.9653228962000527
+      },
+      "160": {
+        "original_min_signed_mm": -2.088438853600452,
+        "best_wrist_twist_signed_mm": 22.9648755822189,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 9.851347334766459,
+        "best_with_pad_gap_constraint_twist_deg": 8.110733006448957,
+        "max_pad_gap_change_mm": 0.49999941666105063,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 2.088438853600459
+      },
+      "165": {
+        "original_min_signed_mm": -3.1908306064015948,
+        "best_wrist_twist_signed_mm": 31.992506595487193,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 7.801646226081351,
+        "best_with_pad_gap_constraint_twist_deg": 5.932421687057705,
+        "max_pad_gap_change_mm": 0.4999992536786717,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 3.190830606401601
+      },
+      "228": {
+        "original_min_signed_mm": -3.0711984519244875,
+        "best_wrist_twist_signed_mm": 28.727592600923572,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 6.094903376308691,
+        "best_with_pad_gap_constraint_twist_deg": 6.446744914896035,
+        "max_pad_gap_change_mm": 0.4999992318311919,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 3.071198451924495
+      },
+      "229": {
+        "original_min_signed_mm": -6.65095602592497,
+        "best_wrist_twist_signed_mm": 19.86223500577382,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -0.9822822782006024,
+        "best_with_pad_gap_constraint_twist_deg": 5.066697492230664,
+        "max_pad_gap_change_mm": 0.4999990312122051,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 6.65095602592497
+      },
+      "230": {
+        "original_min_signed_mm": -6.457869410578986,
+        "best_wrist_twist_signed_mm": 13.800267632662129,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -2.6260605143833686,
+        "best_with_pad_gap_constraint_twist_deg": 4.67649200267454,
+        "max_pad_gap_change_mm": 0.49999893553578734,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 6.457869410578993
+      },
+      "231": {
+        "original_min_signed_mm": -5.956385309613375,
+        "best_wrist_twist_signed_mm": 12.021877646712927,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": -2.7827776453285824,
+        "best_with_pad_gap_constraint_twist_deg": 4.300088943999874,
+        "max_pad_gap_change_mm": 0.4999988395432578,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": false,
+        "required_upward_lift_mm": 5.956385309613375
+      },
+      "232": {
+        "original_min_signed_mm": -1.501520185579884,
+        "best_wrist_twist_signed_mm": 11.721913431661623,
+        "best_wrist_twist_deg": 20.0,
+        "best_with_pad_gap_constraint_signed_mm": 0.6960230829767265,
+        "best_with_pad_gap_constraint_twist_deg": 4.184603729512403,
+        "max_pad_gap_change_mm": 0.49999881707657323,
+        "max_fingertip_center_displacement_mm": 0.0,
+        "clears_box_with_pad_gap_constraint": true,
+        "required_upward_lift_mm": 1.501520185579891
+      }
+    }
+  },
+  "join_126_130": {
+    "126": {
+      "min_box_signed_mm": -25.271552232463907,
+      "r_mount_z_mm": 3.0428189784288406
+    },
+    "127": {
+      "min_box_signed_mm": -24.991283850151625,
+      "r_mount_z_mm": 3.2058150973170996
+    },
+    "128": {
+      "min_box_signed_mm": -26.78661423398056,
+      "r_mount_z_mm": 1.5368291642516851
+    },
+    "129": {
+      "min_box_signed_mm": -28.09923677578774,
+      "r_mount_z_mm": 0.0898158541531302
+    },
+    "130": {
+      "min_box_signed_mm": -29.572984041543947,
+      "r_mount_z_mm": -1.5517569845542312
+    }
+  }
+}

@@ -1,0 +1,1009 @@
+{
+  "training": {
+    "status": "completed",
+    "stop_reason": "iteration_limit",
+    "iteration": 2000,
+    "elapsed_s": 3524.233713244088,
+    "curriculum_scale": 0.0,
+    "curriculum_generation": 29,
+    "curriculum_kp_nm_per_rad": [
+      0.0,
+      0.0
+    ],
+    "curriculum_kv_nominal_for_worlds_nm_s_per_rad": [
+      0.0,
+      0.0
+    ],
+    "measured_total_wall_clock_s": 3524.2408741761465,
+    "rsi_frames_inclusive": [
+      41,
+      160
+    ],
+    "rsi_frame_counts": [
+      127238,
+      994,
+      1074,
+      1101,
+      1000,
+      1064,
+      1014,
+      1100,
+      1032,
+      1079,
+      1101,
+      1003,
+      1017,
+      1041,
+      1045,
+      1093,
+      1021,
+      1099,
+      1021,
+      1088,
+      1042,
+      1089,
+      1049,
+      1056,
+      1053,
+      1028,
+      1036,
+      1028,
+      1041,
+      1104,
+      1076,
+      1095,
+      1010,
+      1061,
+      1040,
+      1068,
+      1058,
+      1039,
+      1006,
+      1049,
+      1036,
+      1034,
+      1066,
+      1049,
+      1055,
+      1096,
+      1108,
+      1003,
+      1008,
+      1030,
+      1080,
+      1021,
+      1071,
+      1046,
+      1041,
+      1050,
+      1024,
+      1070,
+      1119,
+      1084,
+      1018,
+      1089,
+      1067,
+      1055,
+      1090,
+      1075,
+      1029,
+      1065,
+      1142,
+      1078,
+      1051,
+      1083,
+      1067,
+      1063,
+      1085,
+      1053,
+      1060,
+      1082,
+      1091,
+      1069,
+      1086,
+      1014,
+      1017,
+      993,
+      988,
+      1043,
+      1043,
+      1048,
+      1040,
+      1056,
+      1006,
+      1062,
+      1055,
+      1064,
+      1049,
+      1026,
+      1063,
+      1063,
+      1047,
+      1069,
+      1019,
+      1104,
+      995,
+      1026,
+      1046,
+      1055,
+      1049,
+      1071,
+      1088,
+      1080,
+      1096,
+      1076,
+      1050,
+      1059,
+      1039,
+      1060,
+      1051,
+      994,
+      1078,
+      1005
+    ],
+    "rsi_fixed_start_draws": 126135,
+    "periodic_checkpoint_count": 40
+  },
+  "checkpoint_sha256": "2404ba3f27bc3103564bae62bed1ae918a7708d3ab01ebe5b55e583a255bfbde",
+  "fixture_config_sha256": "c071e0747efff861bb4ce7b0475faef52fe09c84e01e858f9993c9aa6ac5ac24",
+  "evaluation_kp_nm_per_rad": [
+    0.0,
+    0.0
+  ],
+  "evaluation_kv_nm_s_per_rad": [
+    0.0,
+    0.0
+  ],
+  "frames_inclusive": [
+    41,
+    351
+  ],
+  "end_target_deg": [
+    80.0,
+    64.0
+  ],
+  "evaluation_episodes_per_seed": 48,
+  "strict_score": "physical opposing index/thumb tray contact for 3 consecutive steps (each >0.25 N, cosine <-0.5), both final hinges within 5 deg, whole-right peak depth <= threshold (including pedestal and tabletop)",
+  "fixture_clearance_definition": "per-sample exact native mesh-to-finite-box signed distance combined with the recorded maximum MJWarp substep overlap",
+  "e2_protocol": "original seeded E2 joint/contact randomization, with the fixture sharing its friction scale",
+  "results": {
+    "E0": {
+      "pooled": {
+        "episodes": 96,
+        "e0_loose": {
+          "n": 0,
+          "rate": 0.0
+        },
+        "strict_success": {
+          "1.5": {
+            "n": 22,
+            "rate": 0.22916666666666666
+          },
+          "2.0": {
+            "n": 96,
+            "rate": 1.0
+          }
+        },
+        "shallow_pinch": {
+          "n": 0,
+          "rate": 0.0
+        },
+        "final_within_5deg": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "final_median_deg": [
+          81.14508056640625,
+          63.418670654296875
+        ],
+        "final_abs_error_median_deg": [
+          1.1450767517089844,
+          0.581329345703125
+        ],
+        "right_episode_peak_depth_mm": {
+          "median": 1.5618007183074951,
+          "p95": 1.7561260163784027
+        },
+        "thumb_tray_control_samples_above_2mm_rate": 0.0,
+        "tip_force_n": {
+          "pooled_p99": 6.99081570148468,
+          "pooled_max": 7.740738868713379,
+          "by_fingertip": {
+            "index_finger": {
+              "p99": 5.008346462249766,
+              "max": 6.0236663818359375
+            },
+            "thumb": {
+              "p99": 7.524073314666748,
+              "max": 7.740738868713379
+            },
+            "middle_finger": {
+              "p99": 0.0,
+              "max": 3.100165843963623
+            },
+            "ring_finger": {
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "pinky": {
+              "p99": 0.0,
+              "max": 0.0
+            }
+          }
+        },
+        "tracking_mae": {},
+        "physical_opposing_tip_pinch": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "physical_pinch_and_terminal_open": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "physical_pinch_and_terminal_open_depth_le_2_mm": 96,
+        "right_episode_peak_collision_counts": {
+          "index_finger/tray": 96
+        },
+        "mean_raw_action_abs": 0.2534704804420471,
+        "raw_action_saturated_fraction": 0.05154742765273312,
+        "raw_action_saturated_fraction_through_frame_145": 0.05556382275132275,
+        "grasp_tip_world_error_median_mm": {
+          "index_finger": 5.446951343825605,
+          "thumb": 16.577693967332248
+        },
+        "lower_hinge_peak_median_deg": 81.26335144042969,
+        "lower_hinge_peak_at_least_40_deg": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "historical_cad_strict_success": {
+          "1.5": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "2.0": {
+            "n": 0,
+            "rate": 0.0
+          }
+        },
+        "right_hand_tray_contact": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "right_hand_tray_contact_without_opposing_pinch": {
+          "n": 0,
+          "rate": 0.0,
+          "rate_among_contact_episodes": 0.0
+        },
+        "fixture_clearance_mm": {
+          "pedestal": {
+            "min": 22.671416253662954,
+            "median_episode_min": 22.671425720892877,
+            "episodes_with_overlap": 0,
+            "max_aggregate_control_step_depth_mm": 0.0
+          },
+          "tabletop": {
+            "min": 12.965758145849861,
+            "median_episode_min": 13.256604352117328,
+            "episodes_with_overlap": 0,
+            "max_aggregate_control_step_depth_mm": 0.0
+          }
+        }
+      },
+      "by_seed": {
+        "83": {
+          "episodes": 48,
+          "e0_loose": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "strict_success": {
+            "1.5": {
+              "n": 13,
+              "rate": 0.2708333333333333
+            },
+            "2.0": {
+              "n": 48,
+              "rate": 1.0
+            }
+          },
+          "shallow_pinch": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "final_within_5deg": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "final_median_deg": [
+            81.14530944824219,
+            63.522178649902344
+          ],
+          "final_abs_error_median_deg": [
+            1.1453094482421875,
+            0.47781944274902344
+          ],
+          "right_episode_peak_depth_mm": {
+            "median": 1.5541592836380005,
+            "p95": 1.7456646382808685
+          },
+          "thumb_tray_control_samples_above_2mm_rate": 0.0,
+          "tip_force_n": {
+            "pooled_p99": 6.991050868034363,
+            "pooled_max": 7.740217685699463,
+            "by_fingertip": {
+              "index_finger": {
+                "p99": 4.999700336456296,
+                "max": 5.9382758140563965
+              },
+              "thumb": {
+                "p99": 7.523930106163025,
+                "max": 7.740217685699463
+              },
+              "middle_finger": {
+                "p99": 0.0,
+                "max": 3.100165843963623
+              },
+              "ring_finger": {
+                "p99": 0.0,
+                "max": 0.0
+              },
+              "pinky": {
+                "p99": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "tracking_mae": {},
+          "physical_opposing_tip_pinch": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "physical_pinch_and_terminal_open": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "physical_pinch_and_terminal_open_depth_le_2_mm": 48,
+          "right_episode_peak_collision_counts": {
+            "index_finger/tray": 48
+          },
+          "mean_raw_action_abs": 0.2534116506576538,
+          "raw_action_saturated_fraction": 0.05150835119685602,
+          "raw_action_saturated_fraction_through_frame_145": 0.05552248677248677,
+          "grasp_tip_world_error_median_mm": {
+            "index_finger": 5.447980646348826,
+            "thumb": 16.57748966863094
+          },
+          "lower_hinge_peak_median_deg": 81.26278686523438,
+          "lower_hinge_peak_at_least_40_deg": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "historical_cad_strict_success": {
+            "1.5": {
+              "n": 0,
+              "rate": 0.0
+            },
+            "2.0": {
+              "n": 0,
+              "rate": 0.0
+            }
+          },
+          "right_hand_tray_contact": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "right_hand_tray_contact_without_opposing_pinch": {
+            "n": 0,
+            "rate": 0.0,
+            "rate_among_contact_episodes": 0.0
+          },
+          "fixture_clearance_mm": {
+            "pedestal": {
+              "min": 22.671416586491496,
+              "median_episode_min": 22.671425758603746,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            },
+            "tabletop": {
+              "min": 12.965758145849861,
+              "median_episode_min": 13.278192290475403,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            }
+          }
+        },
+        "97": {
+          "episodes": 48,
+          "e0_loose": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "strict_success": {
+            "1.5": {
+              "n": 9,
+              "rate": 0.1875
+            },
+            "2.0": {
+              "n": 48,
+              "rate": 1.0
+            }
+          },
+          "shallow_pinch": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "final_within_5deg": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "final_median_deg": [
+            81.14402770996094,
+            63.14215087890625
+          ],
+          "final_abs_error_median_deg": [
+            1.1440315246582031,
+            0.85784912109375
+          ],
+          "right_episode_peak_depth_mm": {
+            "median": 1.5727148056030273,
+            "p95": 1.7554204702377318
+          },
+          "thumb_tray_control_samples_above_2mm_rate": 0.0,
+          "tip_force_n": {
+            "pooled_p99": 6.9906461048126225,
+            "pooled_max": 7.740738868713379,
+            "by_fingertip": {
+              "index_finger": {
+                "p99": 5.036802396774282,
+                "max": 6.0236663818359375
+              },
+              "thumb": {
+                "p99": 7.524441294670104,
+                "max": 7.740738868713379
+              },
+              "middle_finger": {
+                "p99": 0.0,
+                "max": 3.099698066711426
+              },
+              "ring_finger": {
+                "p99": 0.0,
+                "max": 0.0
+              },
+              "pinky": {
+                "p99": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "tracking_mae": {},
+          "physical_opposing_tip_pinch": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "physical_pinch_and_terminal_open": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "physical_pinch_and_terminal_open_depth_le_2_mm": 48,
+          "right_episode_peak_collision_counts": {
+            "index_finger/tray": 48
+          },
+          "mean_raw_action_abs": 0.2535291910171509,
+          "raw_action_saturated_fraction": 0.051586504108610216,
+          "raw_action_saturated_fraction_through_frame_145": 0.05560515873015873,
+          "grasp_tip_world_error_median_mm": {
+            "index_finger": 5.446138573841116,
+            "thumb": 16.577877275060928
+          },
+          "lower_hinge_peak_median_deg": 81.26365661621094,
+          "lower_hinge_peak_at_least_40_deg": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "historical_cad_strict_success": {
+            "1.5": {
+              "n": 0,
+              "rate": 0.0
+            },
+            "2.0": {
+              "n": 0,
+              "rate": 0.0
+            }
+          },
+          "right_hand_tray_contact": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "right_hand_tray_contact_without_opposing_pinch": {
+            "n": 0,
+            "rate": 0.0,
+            "rate_among_contact_episodes": 0.0
+          },
+          "fixture_clearance_mm": {
+            "pedestal": {
+              "min": 22.671416253662954,
+              "median_episode_min": 22.67142473487197,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            },
+            "tabletop": {
+              "min": 12.997761235819201,
+              "median_episode_min": 13.22682335195341,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            }
+          }
+        }
+      }
+    },
+    "E2": {
+      "pooled": {
+        "episodes": 96,
+        "e0_loose": null,
+        "strict_success": {
+          "1.5": {
+            "n": 12,
+            "rate": 0.125
+          },
+          "2.0": {
+            "n": 59,
+            "rate": 0.6145833333333334
+          }
+        },
+        "shallow_pinch": {
+          "n": 0,
+          "rate": 0.0
+        },
+        "final_within_5deg": {
+          "n": 95,
+          "rate": 0.9895833333333334
+        },
+        "final_median_deg": [
+          81.16461181640625,
+          63.3707275390625
+        ],
+        "final_abs_error_median_deg": [
+          1.2293663024902344,
+          0.7584934234619141
+        ],
+        "right_episode_peak_depth_mm": {
+          "median": 1.8424369096755981,
+          "p95": 3.4998579025268555
+        },
+        "thumb_tray_control_samples_above_2mm_rate": 0.0012057877813504824,
+        "tip_force_n": {
+          "pooled_p99": 7.320605845451349,
+          "pooled_max": 11.177532196044922,
+          "by_fingertip": {
+            "index_finger": {
+              "p99": 4.961894869804382,
+              "max": 9.099992752075195
+            },
+            "thumb": {
+              "p99": 8.252433300018312,
+              "max": 11.177532196044922
+            },
+            "middle_finger": {
+              "p99": 0.0,
+              "max": 9.8909912109375
+            },
+            "ring_finger": {
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "pinky": {
+              "p99": 0.0,
+              "max": 0.0
+            }
+          }
+        },
+        "tracking_mae": {},
+        "physical_opposing_tip_pinch": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "physical_pinch_and_terminal_open": {
+          "n": 95,
+          "rate": 0.9895833333333334
+        },
+        "physical_pinch_and_terminal_open_depth_le_2_mm": 59,
+        "right_episode_peak_collision_counts": {
+          "index_finger/tray": 51,
+          "thumb/tray": 23,
+          "middle_finger/tray": 18,
+          "ring_finger/hook_left": 2,
+          "middle_finger/hook_left": 1,
+          "index_finger/arm": 1
+        },
+        "mean_raw_action_abs": 0.25657525658607483,
+        "raw_action_saturated_fraction": 0.05452840300107181,
+        "raw_action_saturated_fraction_through_frame_145": 0.05734953703703704,
+        "grasp_tip_world_error_median_mm": {
+          "index_finger": 6.301266827193079,
+          "thumb": 17.446860838249826
+        },
+        "lower_hinge_peak_median_deg": 81.2862548828125,
+        "lower_hinge_peak_at_least_40_deg": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "historical_cad_strict_success": {
+          "1.5": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "2.0": {
+            "n": 0,
+            "rate": 0.0
+          }
+        },
+        "right_hand_tray_contact": {
+          "n": 96,
+          "rate": 1.0
+        },
+        "right_hand_tray_contact_without_opposing_pinch": {
+          "n": 0,
+          "rate": 0.0,
+          "rate_among_contact_episodes": 0.0
+        },
+        "fixture_clearance_mm": {
+          "pedestal": {
+            "min": 20.821089079794277,
+            "median_episode_min": 22.509287221962342,
+            "episodes_with_overlap": 0,
+            "max_aggregate_control_step_depth_mm": 0.0
+          },
+          "tabletop": {
+            "min": 12.404321270375329,
+            "median_episode_min": 13.17051197475109,
+            "episodes_with_overlap": 0,
+            "max_aggregate_control_step_depth_mm": 0.0
+          }
+        }
+      },
+      "by_seed": {
+        "83": {
+          "episodes": 48,
+          "e0_loose": null,
+          "strict_success": {
+            "1.5": {
+              "n": 8,
+              "rate": 0.16666666666666666
+            },
+            "2.0": {
+              "n": 32,
+              "rate": 0.6666666666666666
+            }
+          },
+          "shallow_pinch": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "final_within_5deg": {
+            "n": 47,
+            "rate": 0.9791666666666666
+          },
+          "final_median_deg": [
+            81.14071655273438,
+            63.34477233886719
+          ],
+          "final_abs_error_median_deg": [
+            1.140716552734375,
+            0.8012237548828125
+          ],
+          "right_episode_peak_depth_mm": {
+            "median": 1.7339837551116943,
+            "p95": 3.3255234718322755
+          },
+          "thumb_tray_control_samples_above_2mm_rate": 0.0015407288317256162,
+          "tip_force_n": {
+            "pooled_p99": 7.246391925811768,
+            "pooled_max": 10.518476486206055,
+            "by_fingertip": {
+              "index_finger": {
+                "p99": 4.958798947334289,
+                "max": 9.099992752075195
+              },
+              "thumb": {
+                "p99": 8.233174247741696,
+                "max": 10.518476486206055
+              },
+              "middle_finger": {
+                "p99": 0.0,
+                "max": 9.8909912109375
+              },
+              "ring_finger": {
+                "p99": 0.0,
+                "max": 0.0
+              },
+              "pinky": {
+                "p99": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "tracking_mae": {},
+          "physical_opposing_tip_pinch": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "physical_pinch_and_terminal_open": {
+            "n": 47,
+            "rate": 0.9791666666666666
+          },
+          "physical_pinch_and_terminal_open_depth_le_2_mm": 32,
+          "right_episode_peak_collision_counts": {
+            "index_finger/tray": 27,
+            "thumb/tray": 10,
+            "middle_finger/tray": 9,
+            "ring_finger/hook_left": 2
+          },
+          "mean_raw_action_abs": 0.2552674412727356,
+          "raw_action_saturated_fraction": 0.05425486780993212,
+          "raw_action_saturated_fraction_through_frame_145": 0.05701058201058201,
+          "grasp_tip_world_error_median_mm": {
+            "index_finger": 6.096089717783182,
+            "thumb": 17.51975057206394
+          },
+          "lower_hinge_peak_median_deg": 81.27204895019531,
+          "lower_hinge_peak_at_least_40_deg": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "historical_cad_strict_success": {
+            "1.5": {
+              "n": 0,
+              "rate": 0.0
+            },
+            "2.0": {
+              "n": 0,
+              "rate": 0.0
+            }
+          },
+          "right_hand_tray_contact": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "right_hand_tray_contact_without_opposing_pinch": {
+            "n": 0,
+            "rate": 0.0,
+            "rate_among_contact_episodes": 0.0
+          },
+          "fixture_clearance_mm": {
+            "pedestal": {
+              "min": 21.74767686914163,
+              "median_episode_min": 22.540765207880114,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            },
+            "tabletop": {
+              "min": 12.644398827446729,
+              "median_episode_min": 13.236683032186631,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            }
+          }
+        },
+        "97": {
+          "episodes": 48,
+          "e0_loose": null,
+          "strict_success": {
+            "1.5": {
+              "n": 4,
+              "rate": 0.08333333333333333
+            },
+            "2.0": {
+              "n": 27,
+              "rate": 0.5625
+            }
+          },
+          "shallow_pinch": {
+            "n": 0,
+            "rate": 0.0
+          },
+          "final_within_5deg": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "final_median_deg": [
+            81.1836166381836,
+            63.379188537597656
+          ],
+          "final_abs_error_median_deg": [
+            1.4762344360351562,
+            0.6979484558105469
+          ],
+          "right_episode_peak_depth_mm": {
+            "median": 1.9597690105438232,
+            "p95": 3.535253000259399
+          },
+          "thumb_tray_control_samples_above_2mm_rate": 0.0008708467309753484,
+          "tip_force_n": {
+            "pooled_p99": 7.395018572807312,
+            "pooled_max": 11.177532196044922,
+            "by_fingertip": {
+              "index_finger": {
+                "p99": 4.985473132133481,
+                "max": 7.588506698608398
+              },
+              "thumb": {
+                "p99": 8.265059576034545,
+                "max": 11.177532196044922
+              },
+              "middle_finger": {
+                "p99": 0.0,
+                "max": 6.706114768981934
+              },
+              "ring_finger": {
+                "p99": 0.0,
+                "max": 0.0
+              },
+              "pinky": {
+                "p99": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "tracking_mae": {},
+          "physical_opposing_tip_pinch": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "physical_pinch_and_terminal_open": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "physical_pinch_and_terminal_open_depth_le_2_mm": 27,
+          "right_episode_peak_collision_counts": {
+            "index_finger/tray": 24,
+            "middle_finger/tray": 9,
+            "thumb/tray": 13,
+            "middle_finger/hook_left": 1,
+            "index_finger/arm": 1
+          },
+          "mean_raw_action_abs": 0.2578830122947693,
+          "raw_action_saturated_fraction": 0.054801938192211505,
+          "raw_action_saturated_fraction_through_frame_145": 0.05768849206349207,
+          "grasp_tip_world_error_median_mm": {
+            "index_finger": 6.505196217684334,
+            "thumb": 17.36859724767617
+          },
+          "lower_hinge_peak_median_deg": 81.30586242675781,
+          "lower_hinge_peak_at_least_40_deg": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "historical_cad_strict_success": {
+            "1.5": {
+              "n": 0,
+              "rate": 0.0
+            },
+            "2.0": {
+              "n": 0,
+              "rate": 0.0
+            }
+          },
+          "right_hand_tray_contact": {
+            "n": 48,
+            "rate": 1.0
+          },
+          "right_hand_tray_contact_without_opposing_pinch": {
+            "n": 0,
+            "rate": 0.0,
+            "rate_among_contact_episodes": 0.0
+          },
+          "fixture_clearance_mm": {
+            "pedestal": {
+              "min": 20.821089079794277,
+              "median_episode_min": 22.50020779103639,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            },
+            "tabletop": {
+              "min": 12.404321270375329,
+              "median_episode_min": 13.120384040535733,
+              "episodes_with_overlap": 0,
+              "max_aggregate_control_step_depth_mm": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "selected_videos": [
+    {
+      "path": "eval/videos/E0_seed97_world42/replay.mp4",
+      "suite": "E0",
+      "seed": 97,
+      "episode_index": 42,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": false,
+      "strict_success": {
+        "1.5": true,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.3873926401138306,
+      "final_deg": [
+        81.09243774414062,
+        62.53361511230469
+      ],
+      "final_abs_error_deg": [
+        1.092437744140625,
+        1.4663848876953125
+      ],
+      "fingertip_force_p99_n": 6.992381134033203,
+      "fingertip_force_max_n": 7.689061164855957,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 11.252436637878418,
+      "right_fixture_clearance_mm": {
+        "pedestal": 22.67143068921121,
+        "tabletop": 13.361646647381951
+      },
+      "right_fixture_depth_mm": {
+        "pedestal": 0.0,
+        "tabletop": 0.0
+      },
+      "right_episode_peak_collision": {
+        "frame": 268,
+        "stand_part": "tray",
+        "hand_group": "index_finger"
+      }
+    },
+    {
+      "path": "eval/videos/E2_seed97_world33/replay.mp4",
+      "suite": "E2",
+      "seed": 97,
+      "episode_index": 33,
+      "shallow_pinch": false,
+      "final_within_5deg": true,
+      "e0_loose": null,
+      "strict_success": {
+        "1.5": true,
+        "2.0": true
+      },
+      "right_episode_peak_depth_mm": 1.276201605796814,
+      "final_deg": [
+        80.78585052490234,
+        62.89187240600586
+      ],
+      "final_abs_error_deg": [
+        0.7858505249023438,
+        1.1081275939941406
+      ],
+      "fingertip_force_p99_n": 5.653117237091066,
+      "fingertip_force_max_n": 6.024855613708496,
+      "tracking_mae": {},
+      "physical_opposing_tip_pinch": true,
+      "historical_cad_strict_success": {
+        "1.5": false,
+        "2.0": false
+      },
+      "right_hand_tray_contact": true,
+      "right_hand_tray_contact_without_opposing_pinch": false,
+      "peak_right_hand_tray_normal_force_n": 8.717732429504395,
+      "right_fixture_clearance_mm": {
+        "pedestal": 21.997834265311212,
+        "tabletop": 13.260033574872372
+      },
+      "right_fixture_depth_mm": {
+        "pedestal": 0.0,
+        "tabletop": 0.0
+      },
+      "right_episode_peak_collision": {
+        "frame": 248,
+        "stand_part": "tray",
+        "hand_group": "index_finger"
+      }
+    }
+  ],
+  "qualified_episodes_le_2mm": 155
+}

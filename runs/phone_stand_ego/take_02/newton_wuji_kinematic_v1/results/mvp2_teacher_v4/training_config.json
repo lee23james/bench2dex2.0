@@ -1,0 +1,305 @@
+{
+  "seed": 83,
+  "num_envs": 1024,
+  "nconmax": 512,
+  "actor_hidden_dims": [
+    512,
+    256,
+    128
+  ],
+  "critic_hidden_dims": [
+    512,
+    512,
+    256,
+    128
+  ],
+  "num_minibatches": 32,
+  "epochs": 4,
+  "lr": 0.0001,
+  "entropy_coefficient": 0.001,
+  "steps_per_env": 32,
+  "iteration_limit": 2000,
+  "wall_clock_limit_s": 10800,
+  "checkpoint_interval": 50,
+  "action_ema": 0.3,
+  "residual_head": "zero initialized",
+  "initial_log_std_exp": 0.55,
+  "grace_steps": 10,
+  "episode_step_limit": 414,
+  "hinge_tracking_sigma_deg": 10.0,
+  "fingertip_tracking_sigma_m": {
+    "index_thumb": 0.02,
+    "others_palm": 0.01
+  },
+  "joint_angle_sigma_deg": 15.0,
+  "r_con": "any part of the right hand contacting the tray via summed solver normal force",
+  "termination": {
+    "hinge_error_deg": 20.0,
+    "fingertip_error_m": 0.04,
+    "penetration_mm": 5.0
+  },
+  "reward_weights": {
+    "r_task": 1.0,
+    "r_imi": 0.15,
+    "r_bc": 0.1,
+    "r_con": 0.4,
+    "r_smooth": -0.01,
+    "penetration": 0.08,
+    "free_penetration_mm": 0.4,
+    "raw_action_overflow": -0.05,
+    "ema_action_amplitude": -0.01,
+    "r_miss": -0.15
+  },
+  "physics_randomization_per_world_at_startup": {
+    "sliding_friction_scale": [
+      0.7,
+      1.3
+    ],
+    "finger_pd_stiffness_scale_log_uniform": [
+      0.75,
+      1.5
+    ],
+    "finger_pd_damping_scale_log_uniform": [
+      0.3,
+      3.0
+    ],
+    "hinge_viscous_damping_scale": [
+      0.5,
+      2.0
+    ],
+    "lower_hinge_dry_friction_nm_e2": [
+      0.52,
+      0.78
+    ],
+    "right_angular_encoder_bias_rad": [
+      -0.01,
+      0.01
+    ]
+  },
+  "curriculum": {
+    "full_pd_rsi_steps_while_active": 20,
+    "initial_kp_nm_per_rad": [
+      30,
+      10
+    ],
+    "decay_factor": 0.8,
+    "min_kp_nm_per_rad": 0.05,
+    "early_start_frame_max": 140,
+    "mean_completed_episode_lower_hinge_peak_min_deg": 40.0,
+    "r_task_gate": 0.8,
+    "miss_window_contact_hit_rate_gate": 0.5,
+    "cooldown_ppo_updates": 10,
+    "exclude_episodes_started_prior_to_current_kp": true,
+    "miss_window_contact_aggregation": "pooled valid contact samples across completed early-start cohort"
+  },
+  "fixed_base": true,
+  "left_hold_brace_script": true,
+  "right_scripts": [],
+  "reference": {
+    "reference_path": "results/reference_v3/reference.npz",
+    "reference_sha256": "80b5aadcdd9bf5ee0d62cef216fe16f6beadff1952583be91e198383de527e0f",
+    "fixture_config_sha256": "c071e0747efff861bb4ce7b0475faef52fe09c84e01e858f9993c9aa6ac5ac24",
+    "active_frames_inclusive": [
+      41,
+      351
+    ],
+    "contact_windows": {
+      "fps": 30.0,
+      "angular_speed_difference": "centered finite difference",
+      "min_abs_hinge_speed_deg_s": 2.0,
+      "max_filled_gap_frames": 15,
+      "raw_motion_frames": [
+        [
+          134,
+          200
+        ],
+        [
+          220,
+          227
+        ],
+        [
+          229,
+          272
+        ]
+      ],
+      "core_motion_frames": [
+        [
+          134,
+          200
+        ],
+        [
+          220,
+          272
+        ]
+      ],
+      "contact_reward_mask": {
+        "padding_before_after_frames": [
+          25,
+          5
+        ],
+        "frames_inclusive": [
+          [
+            109,
+            277
+          ]
+        ]
+      },
+      "contact_miss_mask": {
+        "padding_before_after_frames": [
+          5,
+          5
+        ],
+        "frames_inclusive": [
+          [
+            129,
+            205
+          ],
+          [
+            215,
+            277
+          ]
+        ]
+      }
+    }
+  },
+  "runtime": {
+    "torch": "2.7.0",
+    "newton": "1.6.1",
+    "mujoco-warp": "3.12.0",
+    "warp-lang": "1.19.0",
+    "rsl-rl-lib": "3.1.2"
+  },
+  "active_frames_inclusive": [
+    41,
+    351
+  ],
+  "timeout_priority": "reference or step horizon before failure",
+  "wrist_rotation_residual_rad": 0.1,
+  "rsi": {
+    "fixed_probability": 0.5,
+    "fixed_frame": 41,
+    "uniform_probability": 0.5,
+    "uniform_frames_inclusive": [
+      41,
+      160
+    ]
+  },
+  "stiff_stand": true,
+  "tray_profile": "stiff",
+  "contact_windows": {
+    "fps": 30.0,
+    "angular_speed_difference": "centered finite difference",
+    "min_abs_hinge_speed_deg_s": 2.0,
+    "max_filled_gap_frames": 15,
+    "raw_motion_frames": [
+      [
+        134,
+        200
+      ],
+      [
+        220,
+        227
+      ],
+      [
+        229,
+        272
+      ]
+    ],
+    "core_motion_frames": [
+      [
+        134,
+        200
+      ],
+      [
+        220,
+        272
+      ]
+    ],
+    "contact_reward_mask": {
+      "padding_before_after_frames": [
+        25,
+        5
+      ],
+      "frames_inclusive": [
+        [
+          109,
+          277
+        ]
+      ]
+    },
+    "contact_miss_mask": {
+      "padding_before_after_frames": [
+        5,
+        5
+      ],
+      "frames_inclusive": [
+        [
+          129,
+          205
+        ],
+        [
+          215,
+          277
+        ]
+      ]
+    }
+  },
+  "right_hand_tray_contact_threshold_n": 0.15,
+  "fixture": {
+    "frame": "stand_base_frame",
+    "base_origin_is_env_origin": true,
+    "base_bottom_footprint_xy_m": [
+      [
+        0.0,
+        0.11
+      ],
+      [
+        -0.035,
+        0.035
+      ]
+    ],
+    "fixtures": {
+      "pedestal": {
+        "size_m": [
+          0.1,
+          0.06,
+          0.06
+        ],
+        "center_m": [
+          0.055,
+          0.0,
+          -0.03
+        ],
+        "material": {
+          "static_friction": 0.6,
+          "dynamic_friction": 0.6
+        },
+        "inset_each_x_y_edge_m": 0.005
+      },
+      "tabletop": {
+        "size_m": [
+          0.9,
+          0.75,
+          0.06
+        ],
+        "center_m": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "material": {
+          "static_friction": 0.6,
+          "dynamic_friction": 0.6
+        }
+      }
+    },
+    "interfaces_z_m": {
+      "stand_base_bottom": 0.0,
+      "pedestal_top": 0.0,
+      "pedestal_bottom": -0.06,
+      "tabletop_top": -0.06
+    },
+    "filter": "per-world static colliders, outside the stand/base brace sensor filter",
+    "notes": "Pedestal and tabletop modeled as rigid immovable fixture geometry. Friction is a simulation setting."
+  }
+}
